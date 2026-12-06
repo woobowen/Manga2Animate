@@ -1,0 +1,117 @@
+{
+  "verified_date": "2026-12-06",
+  "sources": [
+    {
+      "id": "SRC_M2_CODE",
+      "urls": [
+        "https://github.com/annchenn/Manga2Animate",
+        "https://github.com/annchenn/Manga2Animate/blob/9f9d3d454c913f9e50eba9ba99b7d5b40e9c2999/src/create_video.py#L364-L543"
+      ],
+      "evidence_status": "CODE_VERIFIED / NOT_EXECUTED",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_m2_code"
+    },
+    {
+      "id": "SRC_M2_PAPER",
+      "urls": [
+        "https://annchenn.github.io/Manga2Animate/",
+        "https://arxiv.org/html/2610.26851v1"
+      ],
+      "evidence_status": "PRIMARY_READ / AUTHOR_REPORTED_RESULTS / NOT_REPRODUCED",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_m2_paper"
+    },
+    {
+      "id": "SRC_SKALD",
+      "urls": [
+        "https://arxiv.org/abs/2503.08010",
+        "https://arxiv.org/html/2503.08010v2",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Lu_SKALD_Learning-Based_Shot_Assembly_for_Coherent_Multi-Shot_Video_Creation_ICCV_2025_paper.pdf"
+      ],
+      "evidence_status": "PRIMARY_READ / WEIGHTS_NOT_CONFIRMED / NOT_EXECUTED",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_skald"
+    },
+    {
+      "id": "SRC_GROUNDSHOT",
+      "urls": [
+        "https://arxiv.org/html/2606.20799v3",
+        "https://github.com/YixuannnL/GroundShot"
+      ],
+      "evidence_status": "PRIMARY_READ / REPOSITORY_PRESENT / NOT_EXECUTED",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_groundshot"
+    },
+    {
+      "id": "SRC_VIDEOMEMORY",
+      "urls": [
+        "https://arxiv.org/html/2601.03655v1",
+        "https://github.com/EnVision-Research/VideoMemory",
+        "https://hit-perfect.github.io/VideoMemory/"
+      ],
+      "evidence_status": "CODE_VERIFIED / PAPER_CODE_SCOPE_DISTINGUISHED / NOT_EXECUTED",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_videomemory"
+    },
+    {
+      "id": "SRC_CANVAS",
+      "urls": [
+        "https://arxiv.org/html/2604.13452v1",
+        "https://ishani-mondal.github.io/canvas-project-page/"
+      ],
+      "evidence_status": "PRIMARY_READ / OFFICIAL_RUNNABLE_CODE_NOT_CONFIRMED",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_canvas"
+    },
+    {
+      "id": "SRC_AARD",
+      "urls": [
+        "https://arxiv.org/html/2605.06924v1",
+        "https://dxlong2000.github.io/AARD/",
+        "https://github.com/dxlong2000/AARD"
+      ],
+      "evidence_status": "PRIMARY_READ / TREE_VERIFIED / NO_GENERATION_CODE_IN_OBSERVED_TREE",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_aard"
+    },
+    {
+      "id": "SRC_STATESTREAM",
+      "urls": [
+        "https://arxiv.org/html/2611.40451v1",
+        "https://github.com/Colezwhy/StateStream"
+      ],
+      "evidence_status": "PRIMARY_READ / BLACKBOX_API_NOT_DROP_IN",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_statestream"
+    },
+    {
+      "id": "SRC_LONGLIVE_EVAL",
+      "urls": [
+        "https://github.com/NVlabs/LongLive",
+        "https://github.com/NVlabs/LongLive/blob/d8cef331ea9375b3ec6d1de30e9317b950418021/Agentic-LongLive/docs/benchmark.md",
+        "https://nvlabs.github.io/LongLive/Agentic-LongLive/"
+      ],
+      "evidence_status": "CODE_DOCUMENT_VERIFIED / PROTOCOL_ADAPTATION_REQUIRED",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_longlive_eval"
+    },
+    {
+      "id": "SRC_GIVER",
+      "urls": [
+        "https://arxiv.org/html/2611.39307v1"
+      ],
+      "evidence_status": "PRIMARY_READ / METHOD_REUSE_CANDIDATE / RUNNABLE_CODE_NOT_CONFIRMED / NOT_EXECUTED",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_giver"
+    },
+    {
+      "id": "SRC_ANIMAKER",
+      "urls": [
+        "https://arxiv.org/html/2506.10540v2"
+      ],
+      "evidence_status": "PRIMARY_READ / METHOD_REUSE_CANDIDATE / FULL_STACK_NOT_REPRODUCED / NOT_EXECUTED",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_animaker"
+    }
+  ]
+}

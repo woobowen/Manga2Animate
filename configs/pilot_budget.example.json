@@ -1,0 +1,19 @@
+{
+  "kind": "illustrative_template_not_spending_authorization",
+  "current_turn_paid_execution_enabled": false,
+  "wave_id": null,
+  "selected_experiment_ids": [],
+  "suggested_max_selected_cards": 2,
+  "suggested_max_new_video_tasks": 6,
+  "max_new_output_seconds": null,
+  "max_image_generation_tasks": null,
+  "max_understanding_or_review_requests": null,
+  "max_quality_regenerations": null,
+  "max_concurrent_paid_tasks": 1,
+  "currency": null,
+  "max_total_amount": null,
+  "reserved_amount": null,
+  "actual_spent_amount": null,
+  "authorized_budget_reference": null,
+  "note": "实际实验前填入当前卡所需的秒数/图像/审核/返工及金额上限；预算包内自主推进，缺失价格不按零记。并发1是保守示例，独立任务可在总额度内调整。"
+}

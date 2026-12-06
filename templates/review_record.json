@@ -1,0 +1,16 @@
+{
+  "kind": "blank_template_not_result",
+  "review_id": null,
+  "scope": null,
+  "artifact_version": null,
+  "author": null,
+  "independent_reviewer": null,
+  "raw_evidence_checked": [],
+  "findings": [],
+  "fixes": [],
+  "rechecked_items": [],
+  "plan_review_status": "DRAFT",
+  "result_audit_status": "NOT_REVIEWED",
+  "method_effect_status": "NOT_EVALUATED",
+  "remaining_limitations": []
+}

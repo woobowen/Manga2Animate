@@ -1,0 +1,1 @@
+wave_id,experiment_id,group,logical_job_id,attempt_id,operation,input_hash,model_version,provider_job_id,submitted_at,status,output_seconds,image_count,input_video_seconds,review_units,billing_units,currency,reserved_amount,actual_amount,cost_status,conditioned_on,output_hash,failure_reason

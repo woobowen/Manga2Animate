@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "requirements": [
+    {
+      "id": "R01",
+      "requirement": "以 Manga2Animate 为基础，优先局部复用；新增方法与上游能力分开说明",
+      "acceptance_evidence": "上游版本与来源记录、模块变更说明",
+      "origin": "USER-RETAINED"
+    },
+    {
+      "id": "R02",
+      "requirement": "主问题是跨多次生成的长期剧情状态；第二问题是有限候选的整体选择",
+      "acceptance_evidence": "研究问题、竞争假设和实验目录",
+      "origin": "USER-CONFIRMED"
+    },
+    {
+      "id": "R03",
+      "requirement": "研究主线必须被研究，不等于某个记忆机制必须成功；允许“原基线足够”“方法无收益”等结果",
+      "acceptance_evidence": "每个主问题至少有一个反假设和否定后动作",
+      "origin": "USER-CURRENT"
+    },
+    {
+      "id": "R04",
+      "requirement": "本地默认 CPU；RTX 4060 8GB 仅用于已定位的必要小任务，不承诺未测模型可运行",
+      "acceptance_evidence": "实际硬件、耗时、内存记录；GPU 使用理由",
+      "origin": "USER-CONFIRMED"
+    },
+    {
+      "id": "R05",
+      "requirement": "生成优先 API、按能力选模型；第一阶段不训练、不默认租 GPU",
+      "acceptance_evidence": "能力检查表、配置与预算",
+      "origin": "USER-CONFIRMED"
+    },
+    {
+      "id": "R06",
+      "requirement": "裁剪与填充不列主动研究或必跑专项；仅在选定素材阻塞时局部解决",
+      "acceptance_evidence": "实验目录无独立异形大规模研究；阻塞日志若有",
+      "origin": "USER-CONFIRMED"
+    },
+    {
+      "id": "R07",
+      "requirement": "允许黑白转彩色，不把严格作者笔触复刻当主目标；成片内设定仍应合理稳定",
+      "acceptance_evidence": "视觉目标与素材说明",
+      "origin": "USER-CONFIRMED"
+    },
+    {
+      "id": "R08",
+      "requirement": "最终展示是真实动作与完整故事，不用静态轮播替代；时长按内容、效果、费用决定",
+      "acceptance_evidence": "最终成片、输入范围与时长决策记录",
+      "origin": "USER-CONFIRMED / USER-RETAINED"
+    },
+    {
+      "id": "E01",
+      "requirement": "为主要现象提出多个竞争解释，不能只沿“记忆不足”一条解释设计所有实验",
+      "acceptance_evidence": "假设登记表与反例测试",
+      "origin": "USER-CURRENT"
+    },
+    {
+      "id": "E02",
+      "requirement": "先设计简单单因素对照，再根据结果决定是否融合；整套原版可作为既有基线",
+      "acceptance_evidence": "每张实验卡明确自变量、固定项、组别",
+      "origin": "USER-CURRENT"
+    },
+    {
+      "id": "E03",
+      "requirement": "第一轮只做少量片段、少量事实、单一变化；不默认生成二十段或整部长片",
+      "acceptance_evidence": "最小运行清单与实际调用账",
+      "origin": "USER-CONFIRMED"
+    },
+    {
+      "id": "E04",
+      "requirement": "实验目录可以宽，当前批次必须窄；不把候选目录等同全部必跑任务",
+      "acceptance_evidence": "每轮选中的卡片、未选理由、预算",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "E05",
+      "requirement": "依据观察结果更新方向；原假设被否定也属于有效研究结果",
+      "acceptance_evidence": "决策日志、保留/修改/停止理由",
+      "origin": "USER-CURRENT"
+    },
+    {
+      "id": "E06",
+      "requirement": "并行仅针对输入已冻结、相互独立且资源预算允许的任务",
+      "acceptance_evidence": "依赖表、任务占用与结果目录",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "E07",
+      "requirement": "所有成本计入：视频、图像、理解与审核、输入视频若收费、重试和废片",
+      "acceptance_evidence": "调用账本、收费凭据或使用量回执",
+      "origin": "USER-CONFIRMED"
+    },
+    {
+      "id": "E08",
+      "requirement": "区分生成预算相同、评审预算相同和总费用相同；不能用更多生成机会冒充算法收益",
+      "acceptance_evidence": "每组预算与实际消耗、差异解释",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "E09",
+      "requirement": "人工正确状态、自动规划状态、实际视频确认状态分别标记，不能混报",
+      "acceptance_evidence": "历史来源与状态来源字段",
+      "origin": "USER-CONFIRMED"
+    },
+    {
+      "id": "E10",
+      "requirement": "固定候选池比较与依赖前序结果的条件生成分别测试；不能无视候选依赖任意组合",
+      "acceptance_evidence": "候选来源与允许衔接关系",
+      "origin": "USER-CONFIRMED"
+    },
+    {
+      "id": "E11",
+      "requirement": "不把计划发生当成已经发生；允许未知、看不清与不适用",
+      "acceptance_evidence": "状态与评价记录保留至少四类结果",
+      "origin": "USER-CONFIRMED / DESIGN"
+    },
+    {
+      "id": "E12",
+      "requirement": "评价同时关注动作与事实完成，不能靠不动、隐藏物品或换剧情获得高一致性",
+      "acceptance_evidence": "事实完成、可见性、动作、接缝分项",
+      "origin": "USER-CONFIRMED"
+    },
+    {
+      "id": "E13",
+      "requirement": "最终评价不能仅使用优化时的同一个评分器；有独立检查或人工盲看",
+      "acceptance_evidence": "独立评审记录与分歧说明",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "E14",
+      "requirement": "选择适合演示的素材可以；保留失败、总尝试和调参未用样例，限定适用范围",
+      "acceptance_evidence": "样本用途标签、完整运行清单",
+      "origin": "USER-RETAINED / DESIGN"
+    },
+    {
+      "id": "E15",
+      "requirement": "小样本通过不代表长期问题解决；最终按选定展示长度进行完整连续验证",
+      "acceptance_evidence": "真实完整运行与实际历史记录",
+      "origin": "USER-CONFIRMED"
+    },
+    {
+      "id": "E16",
+      "requirement": "效果、速度、最低显存等未经运行确认的事项标为未知；不编造实验数值",
+      "acceptance_evidence": "来源表、状态字段、报告措辞",
+      "origin": "USER-CURRENT"
+    },
+    {
+      "id": "E17",
+      "requirement": "复用方法注明来源，不把“长期记忆”“动态规划”等概念本身包装成首创",
+      "acceptance_evidence": "引用、上游归属、实际新增贡献说明",
+      "origin": "USER-RETAINED"
+    },
+    {
+      "id": "C01",
+      "requirement": "两名实验者能从固定输入或人工确认的小样本开始独立推进，不互相等待全部完成",
+      "acceptance_evidence": "任务边界、共享输入样例与依赖说明",
+      "origin": "USER-RETAINED"
+    },
+    {
+      "id": "C02",
+      "requirement": "关键共享文件有明确负责人；并发写入和重复付费有控制",
+      "acceptance_evidence": "所有权表与调度记录",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "C03",
+      "requirement": "至少一轮非作者审查并完成缺陷关闭或明确延期，才算本轮计划完成",
+      "acceptance_evidence": "审核记录、发现项、修订回读",
+      "origin": "USER-CURRENT"
+    },
+    {
+      "id": "D01",
+      "requirement": "本轮上传已授权的计划、要求、来源和必要仓库内容；保留已有用户内容、核对实际远端结果",
+      "acceptance_evidence": "commit、远端文件回读、清单/哈希",
+      "origin": "USER-CURRENT"
+    },
+    {
+      "id": "D02",
+      "requirement": "本轮不制作正式实验者 ZIP；未来 ZIP 仍仅含通俗完整工作文档与 AI 启动提示词",
+      "acceptance_evidence": "交付范围说明",
+      "origin": "USER-CURRENT / USER-RETAINED"
+    },
+    {
+      "id": "D03",
+      "requirement": "聊天解释应能独立阅读，技术点配通俗例子，明确已知、假设和未决定项",
+      "acceptance_evidence": "主答复与计划文档",
+      "origin": "USER-CURRENT"
+    }
+  ],
+  "note": "约束与证据要求，不要求每项实验产生正结果。"
+}

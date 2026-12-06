@@ -1,0 +1,3 @@
+[submodule "upstream/Manga2Animate"]
+	path = upstream/Manga2Animate
+	url = https://github.com/annchenn/Manga2Animate.git

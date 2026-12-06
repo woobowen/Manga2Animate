@@ -1,0 +1,1 @@
+story_id,entity_id,story_time,shot_id,source_panels,attribute_or_relation,expected_value,expected_source,observed_value,observed_evidence,observation_time,verdict,required_visible,state_version,valid_from,valid_until,reviewer

@@ -1,0 +1,14 @@
+{
+  "kind": "blank_template_not_result",
+  "decision_id": null,
+  "date": null,
+  "observations_and_evidence": [],
+  "alternative_explanations": [],
+  "decision": null,
+  "why": null,
+  "rejected_options_and_reasons": [],
+  "next_smallest_distinguishing_experiment": null,
+  "budget_impact": null,
+  "owner": null,
+  "reviewer": null
+}

@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/annchenn/Manga2Animate",
+  "branch_observed": "master",
+  "commit": "9f9d3d454c913f9e50eba9ba99b7d5b40e9c2999",
+  "tree": "7de12d17d01a29c2ff74a7e3a4a330297bffba44",
+  "path": "upstream/Manga2Animate",
+  "reference_method": "git_submodule",
+  "observed_date": "2026-12-06",
+  "local_generation_reproduction": "NOT_RUN",
+  "root_license_status": "NOT_FOUND_IN_OBSERVED_TREE",
+  "license_note": "子组件许可不等于主流程许可；保留原作者来源，不替上游指定许可证。"
+}

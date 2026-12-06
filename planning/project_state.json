@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-06",
+  "project": "Manga2Animate：跨次状态与低成本整体选片",
+  "phase": "PLANNING",
+  "plan_review_status": "PLAN_ACCEPTED",
+  "experiment_execution_status": "NOT_RUN",
+  "method_effect_status": "NOT_EVALUATED",
+  "current_turn_paid_generation": false,
+  "current_turn_training": false,
+  "constraints": {
+    "default_local_device": "cpu",
+    "auxiliary_gpu": {
+      "user_reported_model": "RTX 4060",
+      "vram_gb": 8,
+      "role": "necessary_small_auxiliary_tasks_only",
+      "performance_verified": false
+    },
+    "generation_route": "capability_selected_api",
+    "vendor_fixed": false,
+    "training_in_initial_stage": false,
+    "gpu_rental_default": false,
+    "strict_author_stroke_preservation": false,
+    "color_adaptation_allowed": true,
+    "irregular_panel_research_active": false,
+    "final_duration_seconds": null,
+    "final_duration_basis": "story_quality_budget_results",
+    "primary_research": "cross_call_story_state",
+    "secondary_research": "low_cost_global_candidate_selection",
+    "positive_gain_required_for_valid_research": false,
+    "handoff_zip_in_current_scope": false
+  },
+  "initial_wave_proposal": {
+    "selected_cards": [],
+    "max_selected_cards": 2,
+    "max_new_video_tasks": 6,
+    "clips_per_case": [
+      2,
+      3
+    ],
+    "actual_money_budget": null
+  },
+  "documents": [
+    "docs/PLAN.zh-CN.md",
+    "docs/EXPERIMENTS.zh-CN.md",
+    "docs/REQUIREMENTS_AND_COLLABORATION.zh-CN.md",
+    "docs/SOURCES.md",
+    "docs/DECISIONS.zh-CN.md",
+    "docs/REVIEW.zh-CN.md"
+  ],
+  "open_decisions": [
+    "material",
+    "api_capabilities_and_backend",
+    "total_budget",
+    "first_selected_card",
+    "evaluation_thresholds",
+    "final_story_length"
+  ],
+  "upstream_lock": "planning/upstream.lock.json",
+  "review_scope": "planning_requirements_sources_experiment_protocol_and_clarity_only",
+  "closed_review_findings": 8
+}
