@@ -27,5 +27,12 @@
   "owner": null,
   "independent_reviewer": null,
   "status": "NOT_RUN",
-  "results": []
+  "results": [],
+  "schema_version": "2.0",
+  "consistency_ids": [],
+  "evaluation_node": null,
+  "generation_setting": null,
+  "comparison_contract_id": null,
+  "coverage_contract_ids": [],
+  "generation_map_id": null
 }

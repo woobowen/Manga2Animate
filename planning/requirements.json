@@ -1,5 +1,6 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
+  "plan_version": "Plan v2",
   "requirements": [
     {
       "id": "R01",
@@ -9,9 +10,9 @@
     },
     {
       "id": "R02",
-      "requirement": "主问题是跨多次生成的长期剧情状态；第二问题是有限候选的整体选择",
-      "acceptance_evidence": "研究问题、竞争假设和实验目录",
-      "origin": "USER-CONFIRMED"
+      "requirement": "全面一致性先诊断；长期状态与整体选片继续保留为重点技术候选，不覆盖其他单次/跨次问题",
+      "acceptance_evidence": "完整清单、三范围矩阵、问题到实验的映射",
+      "origin": "USER-CURRENT / USER-CONFIRMED"
     },
     {
       "id": "R03",
@@ -111,9 +112,9 @@
     },
     {
       "id": "E11",
-      "requirement": "不把计划发生当成已经发生；允许未知、看不清与不适用",
-      "acceptance_evidence": "状态与评价记录保留至少四类结果",
-      "origin": "USER-CONFIRMED / DESIGN"
+      "requirement": "不把计划发生当成已经发生；事实记录与汇总评价分层",
+      "acceptance_evidence": "原子事实四类；矩阵六类并保留未测试、不适用、未知区别",
+      "origin": "USER-CONFIRMED / USER-CURRENT / DESIGN"
     },
     {
       "id": "E12",
@@ -177,7 +178,7 @@
     },
     {
       "id": "D02",
-      "requirement": "本轮不制作正式实验者 ZIP；未来 ZIP 仍仅含通俗完整工作文档与 AI 启动提示词",
+      "requirement": "本轮不制作实验者ZIP或专门启动提示词；用户审核后再交接；未来ZIP仍仅含工作文档与AI启动提示词",
       "acceptance_evidence": "交付范围说明",
       "origin": "USER-CURRENT / USER-RETAINED"
     },
@@ -186,7 +187,97 @@
       "requirement": "聊天解释应能独立阅读，技术点配通俗例子，明确已知、假设和未决定项",
       "acceptance_evidence": "主答复与计划文档",
       "origin": "USER-CURRENT"
+    },
+    {
+      "id": "I01",
+      "requirement": "保留已确认44项检查内容，用CONS-*编号；允许后续有依据地修订但保留映射",
+      "acceptance_evidence": "清单、版本与机器索引一一对应",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "I02",
+      "requirement": "区分单次内部、相邻生成边界、远距离/状态持续；区分流程、请求、候选、片段与镜头",
+      "acceptance_evidence": "生成记录、边界表、范围字段",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "I03",
+      "requirement": "原漫画忠实、合理改编设定和作品内部一致分开",
+      "acceptance_evidence": "事实来源、改编设定、允许变化",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "I04",
+      "requirement": "有单次诊断、多次诊断、改进后同项复评三个评价节点",
+      "acceptance_evidence": "对照矩阵与可回查证据",
+      "origin": "USER-CURRENT"
+    },
+    {
+      "id": "I05",
+      "requirement": "尽量同故事、同后端、同关键事实和相近时长；差异无法控制时标系统比较",
+      "acceptance_evidence": "匹配表、混杂因素与结论范围",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "I06",
+      "requirement": "完整清单不要求一个样例覆盖全部；没覆盖为未测试，不涉及为不适用",
+      "acceptance_evidence": "运行前覆盖表与未覆盖理由",
+      "origin": "USER-CURRENT"
+    },
+    {
+      "id": "I07",
+      "requirement": "未知不算通过；应显示但遗漏与真正看不清分开；PARTIAL给具体证据",
+      "acceptance_evidence": "必需观察机会与六态汇总",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "I08",
+      "requirement": "长期项关联基础项；同一错误多标签但按事件ID去重，不平均44项得总分",
+      "acceptance_evidence": "事件台账与分母说明",
+      "origin": "DESIGN"
+    },
+    {
+      "id": "I09",
+      "requirement": "每个问题记录最早错误环节与至少一个竞争解释，未确定原因明确未知",
+      "acceptance_evidence": "问题登记和下一张最小区分卡",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "I10",
+      "requirement": "原始候选与原选择后结果分别记录，不只用最佳片代表基础能力",
+      "acceptance_evidence": "候选清单、选择规则与输出映射",
+      "origin": "DESIGN"
+    },
+    {
+      "id": "I11",
+      "requirement": "首波只选少数问题；未发现相关失败不强行开对应优化模块",
+      "acceptance_evidence": "波次计划、触发条件和停止理由",
+      "origin": "USER-CURRENT"
+    },
+    {
+      "id": "I12",
+      "requirement": "不要求先把单次全部修好才诊断多次；但影响当前比较的上游错误须控制或明确分层",
+      "acceptance_evidence": "诊断顺序与人工帮助标记",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "I13",
+      "requirement": "单次/多次比较使用同一评价定义、合法变化规则与观察机会；人工独立判后对齐",
+      "acceptance_evidence": "固定评价版本、盲评与分歧记录",
+      "origin": "DESIGN"
+    },
+    {
+      "id": "I14",
+      "requirement": "短距离返回不冒充任意长期记忆已验证；记录真实间隔与实际生成历史",
+      "acceptance_evidence": "间隔秒数、镜头数、任务数、历史来源",
+      "origin": "USER-CURRENT / DESIGN"
+    },
+    {
+      "id": "I15",
+      "requirement": "补回画风/音频/符号等检查不等于恢复严格作者笔触、裁剪专项或全面重训练",
+      "acceptance_evidence": "优先级说明与触发式任务范围",
+      "origin": "USER-CURRENT"
     }
   ],
-  "note": "约束与证据要求，不要求每项实验产生正结果。"
+  "note": "要求来源与实现状态分开；本索引不是实验验收结果。"
 }

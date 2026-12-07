@@ -1,0 +1,821 @@
+{
+  "schema_version": "2.0",
+  "catalogue_only": true,
+  "base_count": 31,
+  "longitudinal_view_count": 13,
+  "checks": [
+    {
+      "id": "CONS-V01",
+      "legacy_id": "V01",
+      "group": "V",
+      "name": "人物身份",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "是否换脸、串人或身份混淆",
+      "multi_output_question": "同一角色跨任务是否仍可识别",
+      "allowed_change_or_applicability": "合理视角、表情、年龄变化要看剧情依据"
+    },
+    {
+      "id": "CONS-V02",
+      "legacy_id": "V02",
+      "group": "V",
+      "name": "人物外观",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "发型、衣服、配饰、体型有无无依据变化",
+      "multi_output_question": "是否延续当前有效外观版本",
+      "allowed_change_or_applicability": "剧情明确换装不能强制恢复旧衣"
+    },
+    {
+      "id": "CONS-V03",
+      "legacy_id": "V03",
+      "group": "V",
+      "name": "人物数量与对应",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "凭空增人、复制人物、角色对应错误",
+      "multi_output_question": "再次出现者是否匹配正确实体",
+      "allowed_change_or_applicability": "合理入场、离场、遮挡不等于人数错误"
+    },
+    {
+      "id": "CONS-V04",
+      "legacy_id": "V04",
+      "group": "V",
+      "name": "整体画风",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "画法是否无故变成另一种形式",
+      "multi_output_question": "各片段是否形成协调视觉风格",
+      "allowed_change_or_applicability": "不要求复刻作者笔触；有意表现手法另记"
+    },
+    {
+      "id": "CONS-V05",
+      "legacy_id": "V05",
+      "group": "V",
+      "name": "色彩与光照",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "发色、服色、主物品色或光照是否异常跳变",
+      "multi_output_question": "当前场景配色与光照是否合理延续",
+      "allowed_change_or_applicability": "黑白转彩允许；白天转夜晚、光源改变可合理变色"
+    },
+    {
+      "id": "CONS-V06",
+      "legacy_id": "V06",
+      "group": "V",
+      "name": "物品外观",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "同一道具形状、标志、材质有无无故改变",
+      "multi_output_question": "道具重现是否仍为同一物体",
+      "allowed_change_or_applicability": "破损属于状态版本；新物品替换要有新身份或事件"
+    },
+    {
+      "id": "CONS-S01",
+      "legacy_id": "S01",
+      "group": "S",
+      "name": "场景身份",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_T2V_COMPBENCH",
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "房间、街道是否无故更换",
+      "multi_output_question": "返回地点是否仍为原场景",
+      "allowed_change_or_applicability": "剧情换地点或同地点不同时刻分别记录"
+    },
+    {
+      "id": "CONS-S02",
+      "legacy_id": "S02",
+      "group": "S",
+      "name": "空间布局",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_T2V_COMPBENCH",
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "门、窗、桌椅的相对位置是否自洽",
+      "multi_output_question": "不同视角的布局是否能合理对应",
+      "allowed_change_or_applicability": "换机位会改变屏幕坐标，不要求逐像素相同"
+    },
+    {
+      "id": "CONS-S03",
+      "legacy_id": "S03",
+      "group": "S",
+      "name": "人物空间关系",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_T2V_COMPBENCH",
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "朝向、站位、视线、左右关系是否合理",
+      "multi_output_question": "动作续接与切镜后的空间关系是否成立",
+      "allowed_change_or_applicability": "合法反打不等于人物瞬移"
+    },
+    {
+      "id": "CONS-S04",
+      "legacy_id": "S04",
+      "group": "S",
+      "name": "物品数量",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_T2V_COMPBENCH",
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "道具是否无故增殖、重复或消失",
+      "multi_output_question": "物品数量是否随已知事件合理变化",
+      "allowed_change_or_applicability": "暂时出画、遮挡不能直接当消失"
+    },
+    {
+      "id": "CONS-S05",
+      "legacy_id": "S05",
+      "group": "S",
+      "name": "物品归属",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_T2V_COMPBENCH",
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "谁拿着或拥有物品，交接前后是否正确",
+      "multi_output_question": "归属是否保持或按新事件更新",
+      "allowed_change_or_applicability": "短暂触碰不一定等于所有权转移；先定义所测关系"
+    },
+    {
+      "id": "CONS-S06",
+      "legacy_id": "S06",
+      "group": "S",
+      "name": "物体动态状态",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_T2V_COMPBENCH",
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "开关、破损、湿干等变化及结果是否成立",
+      "multi_output_question": "后续是否延续当前有效状态",
+      "allowed_change_or_applicability": "合理修复、替换、回忆镜头不能被当作回退"
+    },
+    {
+      "id": "CONS-S07",
+      "legacy_id": "S07",
+      "group": "S",
+      "name": "新增内容",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_T2V_COMPBENCH",
+        "SRC_VBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "补出的身体、背景或道具是否与已知信息协调",
+      "multi_output_question": "已确定的补充内容是否后续自洽",
+      "allowed_change_or_applicability": "不开展主动裁剪填充专项；仅评价实际已新增部分"
+    },
+    {
+      "id": "CONS-T01",
+      "legacy_id": "T01",
+      "group": "T",
+      "name": "动作连续",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH",
+        "SRC_T2V_COMPBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "动作是否突跳、倒退或不合理中断",
+      "multi_output_question": "连续动作跨任务是否自然续接",
+      "allowed_change_or_applicability": "合法剪辑省略与时间跳跃应按类型判断"
+    },
+    {
+      "id": "CONS-T02",
+      "legacy_id": "T02",
+      "group": "T",
+      "name": "动作完成",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH",
+        "SRC_T2V_COMPBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "要求的动作是否真的发生并达到结果",
+      "multi_output_question": "跨段关键过程或结果是否遗漏",
+      "allowed_change_or_applicability": "计划写了动作不等于实际执行；不能靠静止得高分"
+    },
+    {
+      "id": "CONS-T03",
+      "legacy_id": "T03",
+      "group": "T",
+      "name": "身体结构与姿态",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH",
+        "SRC_T2V_COMPBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "多手、多腿、严重变形等质量缺陷",
+      "multi_output_question": "姿态是否承接合理，异常是否延续",
+      "allowed_change_or_applicability": "作者夸张表达与生成畸形先人工区分"
+    },
+    {
+      "id": "CONS-T04",
+      "legacy_id": "T04",
+      "group": "T",
+      "name": "物理交互",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH",
+        "SRC_T2V_COMPBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "接触、拿取、碰撞是否明显穿透或瞬移",
+      "multi_output_question": "前段交互结果是否正确出现在后段",
+      "allowed_change_or_applicability": "漫画明确超现实动作不按现实物理强罚"
+    },
+    {
+      "id": "CONS-T05",
+      "legacy_id": "T05",
+      "group": "T",
+      "name": "时间顺序",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH",
+        "SRC_T2V_COMPBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "动作发生次序是否符合源剧情",
+      "multi_output_question": "片段顺序和故事时间线是否相容",
+      "allowed_change_or_applicability": "阅读顺序不一定等于时间顺序；回忆单独标记"
+    },
+    {
+      "id": "CONS-T06",
+      "legacy_id": "T06",
+      "group": "T",
+      "name": "镜头与主体运动",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH",
+        "SRC_T2V_COMPBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "是否用推拉镜头代替指定人物动作",
+      "multi_output_question": "镜头切换、续接和主体运动是否协调",
+      "allowed_change_or_applicability": "单纯镜头移动本身可合理；关键看是否完成任务动作"
+    },
+    {
+      "id": "CONS-T07",
+      "legacy_id": "T07",
+      "group": "T",
+      "name": "画面时序稳定",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_VBENCH",
+        "SRC_T2V_COMPBENCH"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "纹理闪烁、脸部漂移、轮廓抖动等",
+      "multi_output_question": "边界处是否存在不合理视觉断层",
+      "allowed_change_or_applicability": "正常切镜、光照变化与不稳定分开"
+    },
+    {
+      "id": "CONS-N01",
+      "legacy_id": "N01",
+      "group": "N",
+      "name": "原作关键事实",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_M2_CODE",
+        "SRC_M2_PAPER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "谁做什么、主要事件和结果是否正确",
+      "multi_output_question": "是否保持全篇事实且不遗漏关键事件",
+      "allowed_change_or_applicability": "内部都画错不能因稳定而判忠实"
+    },
+    {
+      "id": "CONS-N02",
+      "legacy_id": "N02",
+      "group": "N",
+      "name": "剧情因果",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_M2_CODE",
+        "SRC_M2_PAPER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "原因、动作、结果是否具有所需关系",
+      "multi_output_question": "前段事件是否产生应有后果",
+      "allowed_change_or_applicability": "未给出的因果不能凭想象强加"
+    },
+    {
+      "id": "CONS-N03",
+      "legacy_id": "N03",
+      "group": "N",
+      "name": "格间逻辑与补全",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_M2_CODE",
+        "SRC_M2_PAPER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "补出的过程是否符合漫画含义",
+      "multi_output_question": "格、页、批次之间逻辑是否合理",
+      "allowed_change_or_applicability": "不是每格都需补连续动作；合理省略可保留"
+    },
+    {
+      "id": "CONS-N04",
+      "legacy_id": "N04",
+      "group": "N",
+      "name": "漫画符号表达",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_M2_CODE",
+        "SRC_M2_PAPER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "速度线、汗滴、拟声词等含义是否合理转译",
+      "multi_output_question": "同类符号在相同语境下是否协调",
+      "allowed_change_or_applicability": "不要求所有符号照原样动画化；结合作者语境"
+    },
+    {
+      "id": "CONS-N05",
+      "legacy_id": "N05",
+      "group": "N",
+      "name": "表情与情绪",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_M2_CODE",
+        "SRC_M2_PAPER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "情绪是否符合当前事件",
+      "multi_output_question": "前后情绪是否按剧情过渡",
+      "allowed_change_or_applicability": "恐惧变高兴可以是合理变化"
+    },
+    {
+      "id": "CONS-N06",
+      "legacy_id": "N06",
+      "group": "N",
+      "name": "对白与说话人",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_M2_CODE",
+        "SRC_M2_PAPER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "对白文字、说话角色与顺序是否正确",
+      "multi_output_question": "多段对话的身份和上下文是否对得上",
+      "allowed_change_or_applicability": "无声但有字幕可检查内容；音色另在A01检查"
+    },
+    {
+      "id": "CONS-N07",
+      "legacy_id": "N07",
+      "group": "N",
+      "name": "节奏、遗漏与冗余",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [
+        "SRC_M2_CODE",
+        "SRC_M2_PAPER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "是否漏关键事件、误补事件或拖慢表达",
+      "multi_output_question": "是否重复动作、误连时间跳跃或缺过渡",
+      "allowed_change_or_applicability": "不是时间越长越好；合理剪辑和停顿不自动失败"
+    },
+    {
+      "id": "CONS-A01",
+      "legacy_id": "A01",
+      "group": "A",
+      "name": "人物声音",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "同一角色音色是否无故改变",
+      "multi_output_question": "跨任务后是否突然换声",
+      "allowed_change_or_applicability": "首轮无配音时不适用；合理情绪变化不能全当换声"
+    },
+    {
+      "id": "CONS-A02",
+      "legacy_id": "A02",
+      "group": "A",
+      "name": "口型与对白",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "口型、发声对象和时机是否协调",
+      "multi_output_question": "连续对话有无错接或说话人跳变",
+      "allowed_change_or_applicability": "没有口型要求的配音形式应事先说明"
+    },
+    {
+      "id": "CONS-A03",
+      "legacy_id": "A03",
+      "group": "A",
+      "name": "动作与音效",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "碰撞、脚步等是否对应事件",
+      "multi_output_question": "跨段有无错时、重复或缺失",
+      "allowed_change_or_applicability": "没有该音效设计要求时不擅自强加"
+    },
+    {
+      "id": "CONS-A04",
+      "legacy_id": "A04",
+      "group": "A",
+      "name": "环境声与音乐",
+      "kind": "base_check",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [],
+      "source_ids": [],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "single_output_question": "音量、背景声音是否无故突变",
+      "multi_output_question": "拼接处是否突兀、场景声是否合理",
+      "allowed_change_or_applicability": "静音方案不适用；声音后期统一处理可单独记录"
+    },
+    {
+      "id": "CONS-L01",
+      "legacy_id": "L01",
+      "group": "L",
+      "name": "边界动作衔接",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-T01",
+        "CONS-T04",
+        "CONS-T06",
+        "CONS-S03"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "两次任务之间需要连续伸手，后段是否从合理姿态开始"
+    },
+    {
+      "id": "CONS-L02",
+      "legacy_id": "L02",
+      "group": "L",
+      "name": "边界状态继承",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-S05",
+        "CONS-S06",
+        "CONS-T02"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "前段接到球，后段是否保持持球；必须是实际已确认结果"
+    },
+    {
+      "id": "CONS-L03",
+      "legacy_id": "L03",
+      "group": "L",
+      "name": "人物远距重现",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-V01",
+        "CONS-V02",
+        "CONS-V03"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "人物离开后再出现，身份和当前外观是否保留"
+    },
+    {
+      "id": "CONS-L04",
+      "legacy_id": "L04",
+      "group": "L",
+      "name": "场景远距重现",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-S01",
+        "CONS-S02",
+        "CONS-V05"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "离开房间再返回，场景和布局是否正确"
+    },
+    {
+      "id": "CONS-L05",
+      "legacy_id": "L05",
+      "group": "L",
+      "name": "物品远距重现",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-V06",
+        "CONS-S04"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "背包久未出现，再出现是否同一物体、正确数量"
+    },
+    {
+      "id": "CONS-L06",
+      "legacy_id": "L06",
+      "group": "L",
+      "name": "状态持续保持",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-S06",
+        "CONS-N02"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "杯子已碎，隔几段后有无无依据恢复"
+    },
+    {
+      "id": "CONS-L07",
+      "legacy_id": "L07",
+      "group": "L",
+      "name": "多次变化与版本",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-V06",
+        "CONS-S05",
+        "CONS-S06",
+        "CONS-T05"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "完整杯→碎杯→新杯能否分清对象和状态版本"
+    },
+    {
+      "id": "CONS-L08",
+      "legacy_id": "L08",
+      "group": "L",
+      "name": "关系记忆",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-S05",
+        "CONS-S03",
+        "CONS-N01"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "包交给乙后，隔一段是否又回到甲手中"
+    },
+    {
+      "id": "CONS-L09",
+      "legacy_id": "L09",
+      "group": "L",
+      "name": "干扰后的保持",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-V01",
+        "CONS-V06",
+        "CONS-S01",
+        "CONS-S05",
+        "CONS-S06"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "中间切到其他角色/地点后，返回是否丢设定"
+    },
+    {
+      "id": "CONS-L10",
+      "legacy_id": "L10",
+      "group": "L",
+      "name": "错误历史传播",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-V05",
+        "CONS-V06",
+        "CONS-S05",
+        "CONS-S06",
+        "CONS-N01"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "误画的红包成为参考，后面是否继续变红"
+    },
+    {
+      "id": "CONS-L11",
+      "legacy_id": "L11",
+      "group": "L",
+      "name": "全局事件冲突与覆盖",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-N01",
+        "CONS-N02",
+        "CONS-N03",
+        "CONS-N07",
+        "CONS-T05"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "单段可看，合起来是否重复交包、遗漏破碎或自相矛盾"
+    },
+    {
+      "id": "CONS-L12",
+      "legacy_id": "L12",
+      "group": "L",
+      "name": "生成依赖兼容",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-S03",
+        "CONS-S05",
+        "CONS-S06",
+        "CONS-T01",
+        "CONS-T06"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "后段根据前段A生成，换成B后是否仍可成立"
+    },
+    {
+      "id": "CONS-L13",
+      "legacy_id": "L13",
+      "group": "L",
+      "name": "累积漂移",
+      "kind": "longitudinal_view",
+      "origin": "USER_APPROVED_CHECKLIST_WITH_PROJECT_OPERATIONALIZATION",
+      "related_base_checks": [
+        "CONS-V01",
+        "CONS-V02",
+        "CONS-V04",
+        "CONS-V05",
+        "CONS-V06",
+        "CONS-S01",
+        "CONS-S02",
+        "CONS-T07"
+      ],
+      "source_ids": [
+        "SRC_STATESTREAM",
+        "SRC_LONGLIVE_EVAL",
+        "SRC_GIVER"
+      ],
+      "source_scope_note": "方法分类参考，非44维现成基准；具体定义为用户需求与本项目设计。",
+      "trigger_and_example": "随调用增加，人物、物品或场景逐渐偏离"
+    }
+  ],
+  "generation_settings": [
+    "SINGLE_OUTPUT",
+    "MULTI_OUTPUT"
+  ],
+  "observation_scopes": [
+    "WITHIN_OUTPUT",
+    "CROSS_OUTPUT_ADJACENT",
+    "CROSS_OUTPUT_LONG",
+    "WHOLE_STORY"
+  ],
+  "evaluation_nodes": [
+    "EVAL-S",
+    "EVAL-M",
+    "EVAL-R"
+  ],
+  "summary_statuses": [
+    "PASS",
+    "PARTIAL",
+    "FAIL",
+    "UNKNOWN",
+    "NOT_TESTED",
+    "NOT_APPLICABLE"
+  ],
+  "atomic_fact_verdicts": [
+    "CORRECT",
+    "INCORRECT",
+    "UNKNOWN",
+    "NOT_REQUIRED"
+  ],
+  "aggregate_error_counting": "unique_error_event_id_not_sum_of_check_tags",
+  "benchmark_equivalence_claimed": false
+}

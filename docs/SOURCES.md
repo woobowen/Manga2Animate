@@ -1,8 +1,10 @@
 # 研究计划来源核验与复用边界
 
-核验日期：2026-12-06。用途：本轮研究计划的来源台账与独立证据核对。只读查询 GitHub 与论文；没有运行模型、视频生成、付费接口或训练，也核验阶段没有修改远程仓库；材料发布记录另见 REVIEW.zh-CN.md。
+版本：Plan v2。v1核验日期为2026-12-06；v2保留既有证据，新增两项评价来源并复核M2关键调用路径。本文是来源台账，不是模型复现报告；没有运行模型、付费生成或训练。材料发布与本轮审核记录另见[审核报告](REVIEW.zh-CN.md)。
 
-本文记录 **11 项关键来源**，使用 `SRC_*` 标识。**文献支持方法具有先例或值得研究，不等于证明本项目的漫画、模型和预算下必然有效。** 所有本项目小样本规模、停止条件、角色分工和实验顺序均应标为本项目设计建议，而非作者结论。
+本文记录 **13 项关键来源**（保留v1的11项，v2新增VBench与T2V-CompBench；本轮不声称重读全部旧来源），使用 `SRC_*` 标识。**文献支持方法具有先例或值得研究，不等于证明本项目的漫画、模型和预算下必然有效。** 所有本项目小样本规模、停止条件、角色分工和实验顺序均应标为本项目设计建议，而非作者结论。
+
+版本说明：下列原11项中的“本轮读取/核验”等记述是v1的历史核验记录，除明确注明v2再次核对的事项，不代表v2重查了所有页面或仓库。v2实际新增及复核范围见末节。
 
 ## 1. 基础代码状态与引入方式
 
@@ -15,6 +17,7 @@
 - 本轮再次读取：`src/create_video.py` 364–543 行；README；完整递归文件树；仓库元数据。
 - 确认：整分镜路线创建两个完整候选并二选一；逐格路线先生成全体候选，再在选择时使用前一个已选片段。不是根据上一段实际成片再生成下一段。
 - 证据：<https://github.com/annchenn/Manga2Animate/blob/9f9d3d454c913f9e50eba9ba99b7d5b40e9c2999/src/create_video.py#L364-L543>
+- v2时长配置证据：<https://github.com/annchenn/Manga2Animate/blob/9f9d3d454c913f9e50eba9ba99b7d5b40e9c2999/src/video_models.py>，`ref_duration`与`panel_clamp`并非所有后端同值；15秒不能外推为统一极限。
 - 适用结论：固定候选池的选择算法实验与这条逐格路径兼容；需要另行区分原短片基线与我们新增的多批次长故事基线。
 - 不支持的结论：作者完全没有考虑一致性；所有视频模型最多 15 秒；该代码已经证明长期故事状态保持；我们的改进必然有效。
 - 状态：**CODE_VERIFIED / NOT_EXECUTED**。
@@ -150,6 +153,38 @@
 - 限制：论文采用包括 Wan 2.1 在内的完整制作链；本轮仅核论文，不声称已经验证完整代码、CPU 可运行性或我们 API 配置下的成本。多代理数量本身不能成为本项目技术收益的证据。
 - 状态：**PRIMARY_READ / METHOD_REUSE_CANDIDATE / FULL_STACK_NOT_REPRODUCED / NOT_EXECUTED**。
 
+## SRC_VBENCH
+### VBench：视频质量分项而非单一总分
+
+- 论文：<https://arxiv.org/abs/2311.17982>；CVPR 2024。
+- 正式论文链接：<https://openaccess.thecvf.com/content/CVPR2024/papers/Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.pdf>。
+- 官方代码：<https://github.com/Vchitect/VBench>。
+- 本轮观察并固定的仓库提交：`fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490`；tree `1b6f4d91a465144fc727e4d41f087f9c83f4aaef`。
+- 固定README：<https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/README.md>。
+- 已确认：VBench基础评价分为16个维度，包含主体一致性、背景一致性、时序闪烁、运动平滑、动态程度、动作、颜色、空间关系、场景和风格等。官方README将不同维度分别列出，并区分视频质量与语义项目。
+- 可借：为基础一致性逐项记录证据，同时把动态程度/动作与外观稳定分开，避免只因为人物不动就认为结果更好。
+- 重要边界：基础VBench的16维不等于本项目44个检查项；高主体/背景相似度不是漫画事实或长期物品状态已正确的证明。正常切镜、场景转移和剧情要求的变化必须按镜头/事件背景解释；这是本项目的适配判断，不能把跨场景相似度下降一律当失败。
+- 自定义视频入口限制：固定README第209行只明确列出六项可用于customized videos/prompts：subject_consistency、background_consistency、motion_smoothness、dynamic_degree、aesthetic_quality、imaging_quality。不能声称“输入任何漫画视频，16维或44项全部无需适配即可自动评分”。其他维度需核对该维度的元数据与调用要求。
+- 资源边界：官方环境说明和依赖包括PyTorch/CUDA及多种视觉模型；本轮未验证CPU运行速度或4060 8GB可用性。不把整套VBench作为首轮硬依赖；先借评价维度人工诊断，只有需要时拆用少量现成指标。
+- 版本边界：同一官方仓库还包含VBench++的I2V/Long模块与VBench-2.0，不能把这些新增组件的能力归给2024基础16维方法。本次未核验或要求复现这些完整扩展。
+- 状态：**PRIMARY_READ / OFFICIAL_README_VERIFIED / METRICS_NOT_RUN / CPU_GPU_NOT_VERIFIED**。
+
+## SRC_T2V_COMPBENCH
+### T2V-CompBench：状态变化、关系、动作归属与数量分别检查
+
+- 论文：<https://arxiv.org/abs/2407.14505>；本轮页面为v2，2025-01-15修订；CVPR 2025。
+- 正式论文：<https://openaccess.thecvf.com/content/CVPR2025/papers/Sun_T2V-CompBench_A_Comprehensive_Benchmark_for_Compositional_Text-to-video_Generation_CVPR_2025_paper.pdf>。
+- 官方项目：<https://t2v-compbench-2025.github.io/>。
+- 官方代码：<https://github.com/KaiyueSun98/T2V-CompBench>。
+- 本轮观察分支`V2`，固定提交：`dd5eff7b93af0550b9efa2bdabbb21b3b017ceda`；tree `734cb47e493be69a67a915c6993615971685f342`。
+- 固定README：<https://github.com/KaiyueSun98/T2V-CompBench/blob/dd5eff7b93af0550b9efa2bdabbb21b3b017ceda/README.md>。
+- 已确认：7类包括稳定属性绑定、动态属性绑定、空间关系、运动绑定、动作绑定、物体交互与数量。官方设计使用多模态模型、检测与跟踪评价，而不是单一视觉相似度。
+- 可借：把“谁穿什么”“谁做了什么”“物品是否变成正确状态”“数量对不对”分别登记。保持一致并不等于拒绝剧情要求的变化。
+- 关键边界：原任务是文本到视频的组合能力，不能直接宣布它已经覆盖漫画阅读、跨调用身份、远距离剧情记忆、字幕配音或作者风格。本项目对照中的这些要求需要独立定义和证据。
+- 失败分母边界：固定README第74—75行明确说明未生成的样例会跳过并排除均分。若借其评价方法，本项目仍必须另报生成失败、完成率、未评估数与全部成本；不能把失败排除后得到的均分说成完整流程成功率。这是对本项目评价的适配要求，不是在指责原基准错误。
+- 资源边界：官方运行涉及LLaVA、GroundingSAM、Depth Anything、跟踪模型和CUDA相关环境。没有验证CPU与8GB能跑全套，也不要求首轮安装全套。优先借问题分类，用少量人工/已选API核对；选择自动指标时单独记录其依赖与费用。
+- 状态：**PRIMARY_READ / OFFICIAL_README_VERIFIED / METRICS_NOT_RUN / ADAPTATION_REQUIRED**。
+
 ## 3. 计划中应区分的证据标签
 
 | 标签 | 允许表达 | 不允许替代 |
@@ -162,7 +197,7 @@
 
 ## 4. 对主计划的审核建议
 
-1. 长期记忆是主研究方向，但应保留“固定参考已经足够”“动态更新引入错误”“失败来自分镜而非记忆”的竞争解释。
+1. 先完成完整一致性的单次与多次诊断，再按实际问题选择研究。长期记忆仍是重点候选，保留“固定参考已经足够”“动态更新引入错误”“失败来自分镜而非记忆”的竞争解释。
 2. 全局选片需固定候选池和评分信息；只对所定义的单段+相邻目标求优，不保证所有长程事实。
 3. 条件生成后段依赖具体前段时，候选组合必须保留来源依赖；不能随意交叉配对。
 4. 文字状态是否有用、视觉参考是否有用、筛选是否有用、确认写入是否有用，应分开实验。
@@ -170,9 +205,11 @@
 6. 多代理研究与审核可以采用角色分离，但不应把“代理一致赞成”当作事实证据或实验通过。
 7. 上游 170 MB 内容含网站媒体与多套评测依赖，不适合为了计划发布全部复制；固定版本来源与轻量获取入口更清楚。
 
-## 5. 本轮核验记录摘要
+## 5. v1历史核验摘要与v2增量
 
 - GitHub 成功读取：M2 递归树、README、元数据、视频主路径；VideoMemory 主图/提示规则；GroundShot README；AARD 完整树；LongLive 评测文档。
 - GitHub 明确 404：M2 根 LICENSE；树与 metadata 同时支持“未发现主仓库许可证”，并非把一次 404 当成唯一依据。
 - 网页成功读取：M2、SKALD、GroundShot、VideoMemory、CANVAS、A²RD、StateStream、GIVER、AniMaker 论文页面；StateStream 商业接口限制定位。新增 GIVER 与 AniMaker 仅核方法与适用边界，未将其完整代码或效果标为已复现。
 - 没有新模型性能结果；没有下载模型；没有进行代码运行复现；没有付费请求；来源核验阶段没有远端修改，后续计划入库不属于模型实验。
+
+v2增量：重新核对固定M2视频路径的完整候选/逐格候选与选择次序、批处理及不同时长设置；读取VBench与T2V-CompBench论文和固定官方README。主编另外独立回读这两份README，确认自定义指标入口、失败样例分母与运行依赖的边界。既有11项的“未执行/未复现”状态保持不变。

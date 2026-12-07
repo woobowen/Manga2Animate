@@ -1,0 +1,21 @@
+{
+  "kind": "blank_template_not_result",
+  "schema_version": "2.0",
+  "generation_map_id": null,
+  "workflow_run_id": null,
+  "baseline_origin": null,
+  "generation_setting": null,
+  "evaluation_node": null,
+  "comparison_id": null,
+  "logical_video_tasks": [],
+  "provider_requests": [],
+  "candidates": [],
+  "output_files": [],
+  "shots": [],
+  "within_output_cuts": [],
+  "cross_output_boundaries": [],
+  "selected_trajectory": [],
+  "conditioned_on_edges": [],
+  "actual_billing_records": [],
+  "note": "逻辑视频任务、网络请求、进程、替代候选、片段与镜头分别记录；不推测供应商内部推理次数。"
+}

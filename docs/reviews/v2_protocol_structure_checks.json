@@ -1,0 +1,46 @@
+{
+  "catalogue_count": 44,
+  "unique": 44,
+  "matches_44_expected": true,
+  "markdown_table_matches": true,
+  "matrix_rows": 44,
+  "matrix_matches_order": true,
+  "bad_base_refs": [],
+  "all_matrix_values_not_tested": true,
+  "matrix_status_columns": 12,
+  "generation_settings": [
+    "SINGLE_OUTPUT",
+    "MULTI_OUTPUT"
+  ],
+  "observation_scopes": [
+    "WITHIN_OUTPUT",
+    "CROSS_OUTPUT_ADJACENT",
+    "CROSS_OUTPUT_LONG",
+    "WHOLE_STORY"
+  ],
+  "evaluation_nodes": [
+    "EVAL-S",
+    "EVAL-M",
+    "EVAL-R"
+  ],
+  "hashes": {
+    "docs/PLAN.zh-CN.md": "9283c3591e89e8aa953e79d0f6382c88ddd745c2e49c2e2d2dea635070092920",
+    "docs/CONSISTENCY_CHECKLIST.zh-CN.md": "ff2f9643666650065ba9f7990538baec074b86a8c4b3a4940e6bf4b40a0a27a7",
+    "planning/consistency_catalogue.json": "d6d1c489765df6b3c0d6861774deaa4d7b026e6a6a296ea4c8e301432e7c996c",
+    "templates/consistency_matrix.csv": "9ba9b1bc61b4410c4446f41a0c8c9104154ae722dbbbca1648b94d799aa70e4b",
+    "templates/generation_map.json": "61fd294595d3f571b754019986f0e4b6bbf5552f1a4fe279f53209682f16813b"
+  },
+  "recheck": {
+    "matrix_context_fields_present": true,
+    "generation_map_has_id": true,
+    "experiment_count": 26,
+    "requirements_count": 46,
+    "sources_count": 13,
+    "hashes": {
+      "docs/CONSISTENCY_CHECKLIST.zh-CN.md": "d1de877fda17a0a00697c9825610e08cc81f4475e042ca3f4fb2d98a81ec1904",
+      "templates/consistency_matrix.csv": "8b1d0aa5cafa5a5b59d0910600f372bf39b610039394b2f37d79b8c3605e6147",
+      "templates/generation_map.json": "db2caf3824fbbeb78e200a696edf96d137f2a4835edd9d2291faa39880795c6b",
+      "scripts/validate_plan.py": "a426235ee6223818ef50b23c84ffd7de6d66c9bfcb148bffb528c684e23d3915"
+    }
+  }
+}

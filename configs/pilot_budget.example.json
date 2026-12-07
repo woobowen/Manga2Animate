@@ -15,5 +15,10 @@
   "reserved_amount": null,
   "actual_spent_amount": null,
   "authorized_budget_reference": null,
-  "note": "实际实验前填入当前卡所需的秒数/图像/审核/返工及金额上限；预算包内自主推进，缺失价格不按零记。并发1是保守示例，独立任务可在总额度内调整。"
+  "note": "首波最多两张卡、建议至多6个新视频候选任务是项目建议，不是已排期或花费授权。先单次诊断，视证据再拆分。实际执行前补齐秒数、图像、理解/审核、返工及金额上限；未知价格不按零记，44项不等于44次审核请求。预算内独立任务可并行，历史依赖任务顺序执行。",
+  "plan_version": "Plan v2",
+  "generation_task_unit": "logical_video_candidate_generation_task",
+  "max_extra_consistency_review_requests": null,
+  "initial_diagnostic_examples_are_alternatives": true,
+  "task_request_candidate_billing_units_recorded_separately": true
 }

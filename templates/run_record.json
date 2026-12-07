@@ -32,5 +32,15 @@
   "currency": null,
   "failure_reason": null,
   "execution_status": "NOT_RUN",
-  "result_audit_status": "NOT_REVIEWED"
+  "result_audit_status": "NOT_REVIEWED",
+  "schema_version": "2.0",
+  "consistency_ids": [],
+  "evaluation_node": null,
+  "generation_setting": null,
+  "comparison_contract_id": null,
+  "coverage_contract_ids": [],
+  "generation_map_id": null,
+  "error_event_ids": [],
+  "consistency_assessment_ids": [],
+  "candidate_or_selected_output": null
 }

@@ -1,15 +1,19 @@
 {
-  "verified_date": "2026-12-06",
+  "schema_version": "2.0",
+  "plan_version": "Plan v2",
+  "prior_verified_date": "2026-12-06",
   "sources": [
     {
       "id": "SRC_M2_CODE",
       "urls": [
         "https://github.com/annchenn/Manga2Animate",
-        "https://github.com/annchenn/Manga2Animate/blob/9f9d3d454c913f9e50eba9ba99b7d5b40e9c2999/src/create_video.py#L364-L543"
+        "https://github.com/annchenn/Manga2Animate/blob/9f9d3d454c913f9e50eba9ba99b7d5b40e9c2999/src/create_video.py#L364-L543",
+        "https://github.com/annchenn/Manga2Animate/blob/9f9d3d454c913f9e50eba9ba99b7d5b40e9c2999/src/video_models.py"
       ],
       "evidence_status": "CODE_VERIFIED / NOT_EXECUTED",
       "locally_reproduced": false,
-      "details": "docs/SOURCES.md#src_m2_code"
+      "details": "docs/SOURCES.md#src_m2_code",
+      "verification_scope": "v1_retained_and_v2_key_path_rechecked"
     },
     {
       "id": "SRC_M2_PAPER",
@@ -19,7 +23,8 @@
       ],
       "evidence_status": "PRIMARY_READ / AUTHOR_REPORTED_RESULTS / NOT_REPRODUCED",
       "locally_reproduced": false,
-      "details": "docs/SOURCES.md#src_m2_paper"
+      "details": "docs/SOURCES.md#src_m2_paper",
+      "verification_scope": "v1_evidence_retained_not_all_reread_in_v2"
     },
     {
       "id": "SRC_SKALD",
@@ -30,7 +35,8 @@
       ],
       "evidence_status": "PRIMARY_READ / WEIGHTS_NOT_CONFIRMED / NOT_EXECUTED",
       "locally_reproduced": false,
-      "details": "docs/SOURCES.md#src_skald"
+      "details": "docs/SOURCES.md#src_skald",
+      "verification_scope": "v1_evidence_retained_not_all_reread_in_v2"
     },
     {
       "id": "SRC_GROUNDSHOT",
@@ -40,7 +46,8 @@
       ],
       "evidence_status": "PRIMARY_READ / REPOSITORY_PRESENT / NOT_EXECUTED",
       "locally_reproduced": false,
-      "details": "docs/SOURCES.md#src_groundshot"
+      "details": "docs/SOURCES.md#src_groundshot",
+      "verification_scope": "v1_evidence_retained_not_all_reread_in_v2"
     },
     {
       "id": "SRC_VIDEOMEMORY",
@@ -51,7 +58,8 @@
       ],
       "evidence_status": "CODE_VERIFIED / PAPER_CODE_SCOPE_DISTINGUISHED / NOT_EXECUTED",
       "locally_reproduced": false,
-      "details": "docs/SOURCES.md#src_videomemory"
+      "details": "docs/SOURCES.md#src_videomemory",
+      "verification_scope": "v1_evidence_retained_not_all_reread_in_v2"
     },
     {
       "id": "SRC_CANVAS",
@@ -61,7 +69,8 @@
       ],
       "evidence_status": "PRIMARY_READ / OFFICIAL_RUNNABLE_CODE_NOT_CONFIRMED",
       "locally_reproduced": false,
-      "details": "docs/SOURCES.md#src_canvas"
+      "details": "docs/SOURCES.md#src_canvas",
+      "verification_scope": "v1_evidence_retained_not_all_reread_in_v2"
     },
     {
       "id": "SRC_AARD",
@@ -72,7 +81,8 @@
       ],
       "evidence_status": "PRIMARY_READ / TREE_VERIFIED / NO_GENERATION_CODE_IN_OBSERVED_TREE",
       "locally_reproduced": false,
-      "details": "docs/SOURCES.md#src_aard"
+      "details": "docs/SOURCES.md#src_aard",
+      "verification_scope": "v1_evidence_retained_not_all_reread_in_v2"
     },
     {
       "id": "SRC_STATESTREAM",
@@ -82,7 +92,8 @@
       ],
       "evidence_status": "PRIMARY_READ / BLACKBOX_API_NOT_DROP_IN",
       "locally_reproduced": false,
-      "details": "docs/SOURCES.md#src_statestream"
+      "details": "docs/SOURCES.md#src_statestream",
+      "verification_scope": "v1_evidence_retained_not_all_reread_in_v2"
     },
     {
       "id": "SRC_LONGLIVE_EVAL",
@@ -93,7 +104,8 @@
       ],
       "evidence_status": "CODE_DOCUMENT_VERIFIED / PROTOCOL_ADAPTATION_REQUIRED",
       "locally_reproduced": false,
-      "details": "docs/SOURCES.md#src_longlive_eval"
+      "details": "docs/SOURCES.md#src_longlive_eval",
+      "verification_scope": "v1_evidence_retained_not_all_reread_in_v2"
     },
     {
       "id": "SRC_GIVER",
@@ -102,7 +114,8 @@
       ],
       "evidence_status": "PRIMARY_READ / METHOD_REUSE_CANDIDATE / RUNNABLE_CODE_NOT_CONFIRMED / NOT_EXECUTED",
       "locally_reproduced": false,
-      "details": "docs/SOURCES.md#src_giver"
+      "details": "docs/SOURCES.md#src_giver",
+      "verification_scope": "v1_evidence_retained_not_all_reread_in_v2"
     },
     {
       "id": "SRC_ANIMAKER",
@@ -111,7 +124,35 @@
       ],
       "evidence_status": "PRIMARY_READ / METHOD_REUSE_CANDIDATE / FULL_STACK_NOT_REPRODUCED / NOT_EXECUTED",
       "locally_reproduced": false,
-      "details": "docs/SOURCES.md#src_animaker"
+      "details": "docs/SOURCES.md#src_animaker",
+      "verification_scope": "v1_evidence_retained_not_all_reread_in_v2"
+    },
+    {
+      "id": "SRC_VBENCH",
+      "urls": [
+        "https://arxiv.org/abs/2311.17982",
+        "https://github.com/Vchitect/VBench",
+        "https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/README.md",
+        "https://openaccess.thecvf.com/content/CVPR2024/papers/Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.pdf"
+      ],
+      "evidence_status": "PRIMARY_READ / OFFICIAL_README_VERIFIED / METRICS_NOT_RUN / CPU_GPU_NOT_VERIFIED",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_vbench",
+      "verification_scope": "v2_new_primary_sources"
+    },
+    {
+      "id": "SRC_T2V_COMPBENCH",
+      "urls": [
+        "https://arxiv.org/abs/2407.14505",
+        "https://github.com/KaiyueSun98/T2V-CompBench",
+        "https://github.com/KaiyueSun98/T2V-CompBench/blob/dd5eff7b93af0550b9efa2bdabbb21b3b017ceda/README.md",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Sun_T2V-CompBench_A_Comprehensive_Benchmark_for_Compositional_Text-to-video_Generation_CVPR_2025_paper.pdf",
+        "https://t2v-compbench-2025.github.io/"
+      ],
+      "evidence_status": "PRIMARY_READ / OFFICIAL_README_VERIFIED / METRICS_NOT_RUN / ADAPTATION_REQUIRED",
+      "locally_reproduced": false,
+      "details": "docs/SOURCES.md#src_t2v_compbench",
+      "verification_scope": "v2_new_primary_sources"
     }
   ]
 }

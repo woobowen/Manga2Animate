@@ -1,9 +1,8 @@
 {
-  "schema_version": "1.0",
-  "date": "2026-12-06",
-  "project": "Manga2Animate：跨次状态与低成本整体选片",
+  "schema_version": "2.0",
+  "project": "Manga2Animate：全面一致性诊断、长期状态与低成本整体选片",
   "phase": "PLANNING",
-  "plan_review_status": "PLAN_ACCEPTED",
+  "plan_review_status": "INDEPENDENT_REVIEW_PASSED",
   "experiment_execution_status": "NOT_RUN",
   "method_effect_status": "NOT_EVALUATED",
   "current_turn_paid_generation": false,
@@ -25,10 +24,18 @@
     "irregular_panel_research_active": false,
     "final_duration_seconds": null,
     "final_duration_basis": "story_quality_budget_results",
-    "primary_research": "cross_call_story_state",
+    "primary_research": "full_consistency_diagnosis_before_targeted_optimization",
     "secondary_research": "low_cost_global_candidate_selection",
     "positive_gain_required_for_valid_research": false,
-    "handoff_zip_in_current_scope": false
+    "handoff_zip_in_current_scope": false,
+    "technical_candidates": [
+      "cross_call_story_state",
+      "low_cost_global_candidate_selection"
+    ],
+    "single_output_equals_single_shot": false,
+    "perfect_single_output_required_before_multi_diagnosis": false,
+    "all_44_checks_required_in_first_case": false,
+    "dedicated_experimenter_prompt_in_current_scope": false
   },
   "initial_wave_proposal": {
     "selected_cards": [],
@@ -38,15 +45,59 @@
       2,
       3
     ],
-    "actual_money_budget": null
+    "actual_money_budget": null,
+    "evaluation_before_optimization": true,
+    "video_task_count_does_not_replace_seconds_or_money_caps": true,
+    "examples_are_alternatives_not_cumulative": true,
+    "conditional_examples": [
+      {
+        "name": "single_diagnosis_only",
+        "cards": [
+          "D01"
+        ],
+        "new_video_tasks": 2,
+        "candidate_policy": "upstream_ref_two_complete_alternatives"
+      },
+      {
+        "name": "matched_single_plus_two_outputs",
+        "cards": [
+          "D01",
+          "D05"
+        ],
+        "new_video_tasks": 6,
+        "candidate_policy": "K2_single_and_K2_at_each_of_two_positions",
+        "staged_after_single_review": true
+      },
+      {
+        "name": "budget_controlled_pair",
+        "cards": [
+          "D01",
+          "D05"
+        ],
+        "new_video_tasks": 3,
+        "candidate_policy": "K1_B2_adapted_not_original_default",
+        "staged_after_single_review": true
+      },
+      {
+        "name": "reuse_existing_revisit",
+        "cards": [
+          "D06"
+        ],
+        "new_video_tasks": 0,
+        "requires": "traceable_existing_prefix_and_return_evidence"
+      }
+    ]
   },
   "documents": [
-    "docs/PLAN.zh-CN.md",
-    "docs/EXPERIMENTS.zh-CN.md",
-    "docs/REQUIREMENTS_AND_COLLABORATION.zh-CN.md",
-    "docs/SOURCES.md",
+    "docs/CONSISTENCY_CHECKLIST.zh-CN.md",
     "docs/DECISIONS.zh-CN.md",
-    "docs/REVIEW.zh-CN.md"
+    "docs/DIAGNOSTIC_PROTOCOL.zh-CN.md",
+    "docs/EXPERIMENTS.zh-CN.md",
+    "docs/PLAIN_GUIDE.zh-CN.md",
+    "docs/PLAN.zh-CN.md",
+    "docs/REQUIREMENTS_AND_COLLABORATION.zh-CN.md",
+    "docs/REVIEW.zh-CN.md",
+    "docs/SOURCES.md"
   ],
   "open_decisions": [
     "material",
@@ -54,9 +105,32 @@
     "total_budget",
     "first_selected_card",
     "evaluation_thresholds",
-    "final_story_length"
+    "final_story_length",
+    "first_case_coverage_and_audio_scope",
+    "single_multi_matchability",
+    "first_observed_failure_and_target",
+    "candidate_pairing_and_selection_policy",
+    "final_model_capability_limits"
   ],
   "upstream_lock": "planning/upstream.lock.json",
-  "review_scope": "planning_requirements_sources_experiment_protocol_and_clarity_only",
-  "closed_review_findings": 8
+  "review_scope": "plan_sources_protocol_templates_integrity_only",
+  "plan_version": "Plan v2",
+  "prior_plan_accepted_by_user": true,
+  "catalogue_counts": {
+    "consistency_checks": 44,
+    "base_checks": 31,
+    "longitudinal_views": 13,
+    "experiment_cards": 26,
+    "requirements": 46,
+    "sources": 13
+  },
+  "diagnosis_order": [
+    "EVAL-S",
+    "EVAL-M",
+    "EVAL-R"
+  ],
+  "checklist_index": "planning/consistency_catalogue.json",
+  "user_review_status": "UPDATED_PLAN_SUBMITTED_FOR_REVIEW",
+  "closed_review_findings": 7,
+  "open_material_review_findings": 0
 }

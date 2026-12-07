@@ -1,7 +1,7 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
+  "plan_version": "Plan v2",
   "scope": "candidate_catalogue_not_execution_queue",
-  "proposal_date": "2026-12-06",
   "cards": [
     {
       "id": "D00",
@@ -24,27 +24,33 @@
         "SRC_M2_CODE"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "D01",
-      "title": "原版是否已足够好？",
+      "title": "单次视频内部，各项一致性已做到什么程度？",
       "status": "NOT_RUN",
       "selected_for_current_wave": false,
       "catalogue_only": true,
       "fields": {
-        "竞争假设": "H0 对当前短故事成立；或者原版短故事已有可定位的问题。本卡只验证原版选定短故事路径，不能据一次完整视频生成支持跨调用长期保持。",
-        "最小规模": "先一个小故事，只选一条原版视频路线。",
-        "控制": "保留原配置，不暗改原版提示、参考、候选数；若必须适配，单列差异。",
-        "观察": "源漫画事实、动作、身份与物品、费用和中间产物。",
-        "预算": "若选默认 ref，视频阶段 G=2、J=1；剧本与分镜的 L、I 按实际流程另记，不把整流程误写为仅两次调用。[SRC_M2_CODE](SOURCES.md#src_m2_code)",
-        "反证与下一步": "短故事基线稳定后，若要判断跨调用 H0，另开一个明确标为 B1 的两三批小故事，并单独核算视频、图片和审核请求。例如每批一个候选时 G=2或3，这是我们为节约成本定义的扩展配置，不是原版默认候选数。复用 B1 的输出做 D02；不能用 D01 的一次短故事成功替代 B1。若 D01 已失败则先定位，不立即上复杂融合。"
+        "竞争假设": "原版在当前小例子已足够；或单次本就存在身份、场景、动作、剧情等缺陷；或样例/观察不足以判断。不能预设单次很好。",
+        "最小规模": "一个短故事，选择真正输出完整候选的单次路线（如ref），检查每条候选及原选择结果；没有该接口能力时记录未测试，不把i2v拼片冒充单次。",
+        "控制": "固定漫画、关键事实、视觉设定、评价机会和原候选政策；任何手工改动/替换后端单列。",
+        "观察": "44项全部保留覆盖状态，但只评价真实涉及的项目；单次多镜头按实际切镜检查；费用和中间输出完整留存。",
+        "预算": "原版ref视频阶段G=2；原生二选一J=1个关系评价单元。新增一致性诊断先人工看两条，不等于对44项各发一次请求；如用额外审核API另列额度。理解L、图片I及重试另计。",
+        "输出": "EVAL-S矩阵、原始候选与选中结果、观察位置、事件ID、UNKNOWN/NOT_TESTED/NOT_APPLICABLE区分。",
+        "反证与下一步": "原版好则保留；具体失败做D02，必要时D03/D04/J01。需要跨调用结论转D05/D06，不能用单次成功代替。不要求先修好所有单次问题才进入多次诊断。",
+        "来源": "[SRC_M2_CODE](SOURCES.md#src_m2_code)；44项诊断和执行安排为用户新要求及本项目设计。"
       },
       "source_ids": [
         "SRC_M2_CODE"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "D02",
@@ -55,14 +61,16 @@
       "fields": {
         "问题": "裁切/阅读、剧本、分镜、视频执行、评价之中，哪一步先偏离漫画？",
         "自变量": "无；同一案例逐层对照源事实。",
-        "最小规模": "复用 D01 的所有产物，选一个明显错误和一个正确点。",
+        "最小规模": "复用D01/D05/D06已有产物，按CONS-ID检查一个具体错误/未知和一个正确点；无失败时如实记录，不强造错误。",
         "预算": "G=0、I=0；人工优先。需要模型辅助时 L 不超过 3 个重点检查、J 不超过 2 条已有片段。",
-        "输出": "错误的最早位置、后续受影响部分、仍不确定的原因。不能把裁图丢失的物品归因长期记忆，也不能把审核误判归因生成失败。",
-        "分支": "剧本错误→D03；关键帧错误→D04；视频执行错误→M 系列或接口测试；评价错误→J01；没有正确候选→不先优化搜索。"
+        "输出": "唯一error_event_id、相关CONS项、错误的最早位置、后续受影响部分、至少两个竞争解释和仍不确定的原因。不能把裁图丢失的物品归因长期记忆，也不能把审核误判归因生成失败。",
+        "分支": "剧本错误→D03；关键帧错误→D04；视频执行错误→先按单次/边界/远距定位，再选择M系列、D03/D04或接口能力测试；评价错误→J01；没有正确候选→不先优化搜索。"
       },
       "source_ids": [],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "D03",
@@ -81,7 +89,9 @@
       },
       "source_ids": [],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "D04",
@@ -99,7 +109,64 @@
       },
       "source_ids": [],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
+    },
+    {
+      "id": "D05",
+      "title": "同一故事单次生成与拆分生成，差异出现在哪里？",
+      "status": "NOT_RUN",
+      "selected_for_current_wave": false,
+      "catalogue_only": true,
+      "fields": {
+        "问题": "跨调用是否带来新的不一致，还是单次本来就有问题？",
+        "竞争解释": "边界丢失信息；单次容量不足而拆分反而更好；输入形式/时长等变化造成差异；结果只是随机波动；单次和多次都已足够。",
+        "自变量": "在可匹配条件下改变同一故事的生成分段方式。若同时改后端/整图与裁图等，明确降级为系统路线比较。",
+        "最小规模": "一个故事；单次一单元，对比拆成两单元。每条件每位置K=1时，新建全部视频G=1+2=3；K=2时G=2+4=6。",
+        "控制": "同故事事实、模型、视觉设定、总目标时长、评价清单和已说明的候选政策。输入差异单列。",
+        "预算": "G如上仅为全新建造的候选任务；已完成D01中条件完全匹配的单次候选可以复用。新图片、理解和审核均另列；总生成秒数为各候选时长之和。",
+        "输出": "每条候选与最终选择的EVAL-S/EVAL-M矩阵；跨调用边界位置；问题条目与CONS-ID；可比性/混杂说明；完整费用。",
+        "反证": "多次并未退化；单次更差；差异集中在上游；数据不足以区别随机波动。均允许成立。",
+        "下一步": "按最早错误层级选D03/D04/J01或相应M/S卡，不自动加记忆。",
+        "来源": "USER-V2 / DESIGN；M2路线事实见[SRC_M2_CODE](SOURCES.md#src_m2_code)。",
+        "状态": "NOT_RUN。"
+      },
+      "source_ids": [
+        "SRC_M2_CODE"
+      ],
+      "results": [],
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v2",
+      "consistency_mapping_required_at_execution": true
+    },
+    {
+      "id": "D06",
+      "title": "少量真实跨段生成中的返回与状态保持诊断",
+      "status": "NOT_RUN",
+      "selected_for_current_wave": false,
+      "catalogue_only": true,
+      "fields": {
+        "问题": "经过离开画面、干扰镜头或状态改变后，相关事实是否仍然正确？",
+        "竞争解释": "固定参考/原流程已足够；持有关系或状态输入遗漏；错误前缀传播；参考过期；模型未完成原动作；检查器看不清；叙事分段本身不合理。",
+        "最小规模": "优先一个三单元的“出现或变化—暂离/干扰—返回”故事。仅两单元也可检查边界继承，但没有足够返回结构时不得宣称完成远距重现验证。",
+        "初始条件": "使用原定基线，不自动加入新记忆模块。既有固定参考与输入信息保留。",
+        "预算": "全部新建时K=1、三个单元G=3；K=2时G=6。已有合法真实轨迹可零新增视频复评。图像/理解/审核及必要前缀费用另计。",
+        "候选依赖": "G=6指每个位置只生成两条，采用固定公共条件，或先选定真实前缀再继续；后者只能组合与该前缀相容的候选。不是让每个前缀都分叉两次的完整生成树，展开新分支须另记预算。",
+        "控制": "明确状态变化的源漫画证据、观察要求、实际生成历史和片段依赖；不为省钱用人工完美中间视频冒充已运行前缀。",
+        "输出": "EVAL-M矩阵的单元内部、边界、长距三视图；CONS-L相关场景标签；实际变化是否发生；源剧情失败与保持失败分开；问题和预算。",
+        "反证": "未发生需要记忆的动作；缺少可观察证据；返回状态本来正确；错误已在关键帧出现。不可直接得出“没有长期记忆所以失败”。",
+        "下一步": "符合问题特征才选M01/M03/M05/M06/M08、S05或其他卡；无问题可保留简单基线。",
+        "来源": "USER-V2 / DESIGN；M2路线事实见[SRC_M2_CODE](SOURCES.md#src_m2_code)。",
+        "状态": "NOT_RUN。"
+      },
+      "source_ids": [
+        "SRC_M2_CODE"
+      ],
+      "results": [],
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v2",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "J01",
@@ -121,7 +188,9 @@
         "SRC_LONGLIVE_EVAL"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "M01",
@@ -144,7 +213,9 @@
         "SRC_STATESTREAM"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "M02",
@@ -165,7 +236,9 @@
         "SRC_GROUNDSHOT"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "M03",
@@ -189,7 +262,9 @@
         "SRC_VIDEOMEMORY"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "M04",
@@ -210,7 +285,9 @@
         "SRC_AARD"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "M05",
@@ -233,7 +310,9 @@
         "SRC_STATESTREAM"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "M06",
@@ -256,7 +335,9 @@
         "SRC_STATESTREAM"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "M07",
@@ -278,7 +359,9 @@
         "SRC_STATESTREAM"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "M08",
@@ -300,7 +383,9 @@
         "SRC_STATESTREAM"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "M09",
@@ -322,7 +407,9 @@
         "SRC_STATESTREAM"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "S01",
@@ -344,7 +431,9 @@
         "SRC_SKALD"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "S02",
@@ -367,7 +456,9 @@
         "SRC_SKALD"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "S03",
@@ -388,7 +479,9 @@
         "SRC_M2_CODE"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "S04",
@@ -409,7 +502,9 @@
         "SRC_ANIMAKER"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "S05",
@@ -430,7 +525,9 @@
         "SRC_STATESTREAM"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "S06",
@@ -448,7 +545,9 @@
       },
       "source_ids": [],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "C01",
@@ -470,7 +569,9 @@
         "SRC_ANIMAKER"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "C02",
@@ -492,7 +593,9 @@
         "SRC_STATESTREAM"
       ],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     },
     {
       "id": "X01",
@@ -510,7 +613,9 @@
       },
       "source_ids": [],
       "results": [],
-      "requires_specific_run_card_before_execution": true
+      "requires_specific_run_card_before_execution": true,
+      "introduced_in": "Plan v1",
+      "consistency_mapping_required_at_execution": true
     }
   ]
 }
