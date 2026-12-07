@@ -27,7 +27,7 @@
     "primary_research": "full_consistency_diagnosis_before_targeted_optimization",
     "secondary_research": "low_cost_global_candidate_selection",
     "positive_gain_required_for_valid_research": false,
-    "handoff_zip_in_current_scope": false,
+    "handoff_zip_in_current_scope": true,
     "technical_candidates": [
       "cross_call_story_state",
       "low_cost_global_candidate_selection"
@@ -35,7 +35,7 @@
     "single_output_equals_single_shot": false,
     "perfect_single_output_required_before_multi_diagnosis": false,
     "all_44_checks_required_in_first_case": false,
-    "dedicated_experimenter_prompt_in_current_scope": false
+    "dedicated_experimenter_prompt_in_current_scope": true
   },
   "initial_wave_proposal": {
     "selected_cards": [],
@@ -97,7 +97,10 @@
     "docs/PLAN.zh-CN.md",
     "docs/REQUIREMENTS_AND_COLLABORATION.zh-CN.md",
     "docs/REVIEW.zh-CN.md",
-    "docs/SOURCES.md"
+    "docs/SOURCES.md",
+    "handoff/01_Experiment_Guide.zh-CN.md",
+    "handoff/02_AI_Context.zh-CN.md",
+    "docs/HANDOFF_REVIEW.zh-CN.md"
   ],
   "open_decisions": [
     "material",
@@ -130,7 +133,15 @@
     "EVAL-R"
   ],
   "checklist_index": "planning/consistency_catalogue.json",
-  "user_review_status": "UPDATED_PLAN_SUBMITTED_FOR_REVIEW",
+  "user_review_status": "APPROVED_BY_USER",
   "closed_review_findings": 7,
-  "open_material_review_findings": 0
+  "open_material_review_findings": 0,
+  "delivery_stage": "EXPERIMENTER_HANDOFF",
+  "handoff_version": "Handoff v1",
+  "approved_plan_commit": "f6fb1eefbdf8e3ec36eeb490c7f0da2f33374ea9",
+  "handoff_review_status": "INDEPENDENT_REVIEW_PASSED",
+  "handoff_review_scope": "handoff_content_protocol_file_integrity_not_model_effects",
+  "handoff_package_integrity_status": "INDEPENDENT_REVIEW_PASSED",
+  "handoff_open_material_findings": 0,
+  "handoff_offline_integrity_status": "PASS"
 }

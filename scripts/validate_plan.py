@@ -2,6 +2,7 @@
 """Offline integrity checks for this planning snapshot; no API or model execution."""
 from pathlib import Path
 import csv
+import os
 import hashlib
 import json
 import re
@@ -68,22 +69,22 @@ check(state.get('catalogue_counts') == {'consistency_checks':44,'base_checks':31
 check(state.get('diagnosis_order') == expected_nodes, 'single/multi/reevaluation order mismatch')
 check(upstream.get('commit') == '9f9d3d454c913f9e50eba9ba99b7d5b40e9c2999', 'unexpected upstream pin')
 check(upstream.get('path') == 'upstream/Manga2Animate', 'unexpected submodule path')
-check('https://github.com/annchenn/Manga2Animate.git' in (ROOT / '.gitmodules').read_text(), 'submodule URL mismatch')
+check('https://github.com/annchenn/Manga2Animate.git' in (ROOT / '.gitmodules').read_text(encoding='utf-8'), 'submodule URL mismatch')
 
 for card in experiments:
     check(set(card.get('source_ids', [])) <= source_ids, f'{card.get("id")}: unresolved source')
     check('预算' in card.get('fields', {}), f'{card.get("id")}: missing budget description')
     check('最小规模' in card.get('fields', {}), f'{card.get("id")}: missing minimum scale')
 
-exp_doc = (ROOT / 'docs/EXPERIMENTS.zh-CN.md').read_text()
+exp_doc = (ROOT / 'docs/EXPERIMENTS.zh-CN.md').read_text(encoding='utf-8')
 document_ids = set(re.findall(r'^### ([A-Z]\d{2}) — ', exp_doc, re.M))
 check(document_ids == exp_ids, 'experiment document and index differ')
-req_doc = (ROOT / 'docs/REQUIREMENTS_AND_COLLABORATION.zh-CN.md').read_text()
+req_doc = (ROOT / 'docs/REQUIREMENTS_AND_COLLABORATION.zh-CN.md').read_text(encoding='utf-8')
 document_req_ids = set(re.findall(r'^\| ([A-Z]\d{2}) \|', req_doc, re.M))
 check(document_req_ids == req_ids, 'requirements document and index differ')
-source_doc = (ROOT / 'docs/SOURCES.md').read_text()
+source_doc = (ROOT / 'docs/SOURCES.md').read_text(encoding='utf-8')
 check(set(re.findall(r'^## (SRC_[A-Z0-9_]+)$', source_doc, re.M)) == source_ids, 'source document and index differ')
-cons_doc = (ROOT / 'docs/CONSISTENCY_CHECKLIST.zh-CN.md').read_text()
+cons_doc = (ROOT / 'docs/CONSISTENCY_CHECKLIST.zh-CN.md').read_text(encoding='utf-8')
 check(set(re.findall(r'^\| (CONS-[VSTNAL]\d{2})（',cons_doc,re.M)) == cons_ids, 'checklist and machine index differ')
 matrix_path = ROOT / 'templates/consistency_matrix.csv'
 with matrix_path.open(newline='', encoding='utf-8') as handle:
@@ -96,6 +97,18 @@ for row in matrix:
     for col in ['matrix_id','story_id','comparison_id','evaluation_contract_version','candidate_or_selected_output','configuration_refs','evidence_refs']:
         check(col in row, f'matrix context field missing: {col}')
 
+
+def snapshot_files():
+    """Main-repository snapshot files; the locked gitlink is checked separately."""
+    upstream_path = upstream.get('path', 'upstream/Manga2Animate')
+    for current, directories, names in os.walk(ROOT):
+        directories[:] = [name for name in directories
+                          if name not in {'.git', '__pycache__'}
+                          and (Path(current) / name).relative_to(ROOT).as_posix() != upstream_path]
+        for name in names:
+            if name != '.git':
+                yield Path(current) / name
+
 def heading_anchors(text):
     anchors = set()
     for heading in re.findall(r'^#{1,6} (.+)$', text, re.M):
@@ -103,7 +116,7 @@ def heading_anchors(text):
         anchors.add(cleaned)
     return anchors
 
-for path in sorted(ROOT.rglob('*.md')):
+for path in sorted(p for p in snapshot_files() if p.suffix == '.md'):
     text = path.read_text(encoding='utf-8')
     # Relative Markdown links are publication dependencies. External source URLs
     # are checked separately in the human source review, without network here.
@@ -114,11 +127,11 @@ for path in sorted(ROOT.rglob('*.md')):
         resolved = (path.parent / target_path).resolve() if target_path else path
         check(resolved.exists(), f'{path.relative_to(ROOT)}: missing link {target}')
         if resolved.exists() and anchor and resolved.suffix == '.md':
-            check(anchor in heading_anchors(resolved.read_text()), f'{path.relative_to(ROOT)}: missing anchor {target}')
+            check(anchor in heading_anchors(resolved.read_text(encoding='utf-8')), f'{path.relative_to(ROOT)}: missing anchor {target}')
     used = set(re.findall(r'SRC_[A-Z0-9_]+', text))
     check(used <= source_ids, f'{path.relative_to(ROOT)}: unknown sources {used - source_ids}')
 
-for path in ROOT.rglob('*.json'):
+for path in (p for p in snapshot_files() if p.suffix == '.json'):
     read_json(str(path.relative_to(ROOT)))
 
 if state.get('phase') == 'PLANNING':
@@ -127,14 +140,19 @@ if state.get('phase') == 'PLANNING':
     check(state.get('current_turn_training') is False, 'training unexpectedly enabled')
     check(all(c.get('status') == 'NOT_RUN' and not c.get('results') for c in experiments), 'catalogue contains fabricated/completed results')
     check(not state.get('initial_wave_proposal', {}).get('selected_cards'), 'current snapshot should not schedule cards')
-    check(state.get('constraints',{}).get('handoff_zip_in_current_scope') is False, 'handoff ZIP unexpectedly in current scope')
-    check(state.get('constraints',{}).get('dedicated_experimenter_prompt_in_current_scope') is False, 'experimenter prompt unexpectedly in current scope')
+    handoff_scope = state.get('delivery_stage') == 'EXPERIMENTER_HANDOFF'
+    check(state.get('constraints',{}).get('handoff_zip_in_current_scope') is handoff_scope, 'handoff ZIP scope does not match delivery stage')
+    check(state.get('constraints',{}).get('dedicated_experimenter_prompt_in_current_scope') is handoff_scope, 'AI context scope does not match delivery stage')
+    if handoff_scope:
+        check(state.get('user_review_status') == 'APPROVED_BY_USER', 'handoff lacks approved plan status')
+        for name in ['01_Experiment_Guide.zh-CN.md','02_AI_Context.zh-CN.md']:
+            check((ROOT/'handoff'/name).is_file(), f'handoff document missing: {name}')
 
 check(budget.get('current_turn_paid_execution_enabled') is False, 'example budget enables paid execution')
 check(budget.get('max_total_amount') is None, 'unknown money budget filled as known')
 check(budget.get('suggested_max_new_video_tasks') == state.get('initial_wave_proposal', {}).get('max_new_video_tasks'), 'wave count mismatch')
 for path in ROOT.joinpath('templates').glob('*.json'):
-    data = json.loads(path.read_text())
+    data = json.loads(path.read_text(encoding='utf-8'))
     check(data.get('kind') == 'blank_template_not_result', f'{path.name}: template/result ambiguity')
     if path.name in ['run_record.json','experiment_card.json']:
         check('generation_map_id' in data, f'{path.name}: missing generation map link')
@@ -144,9 +162,9 @@ check(read_json('templates/consistency_observation.json').get('summary_status') 
 
 manifest_path = ROOT / 'planning/file_manifest.json'
 if manifest_path.exists():
-    manifest = json.loads(manifest_path.read_text())
+    manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
     declared = {item['path'] for item in manifest['files']}
-    actual = {str(p.relative_to(ROOT)) for p in ROOT.rglob('*') if p.is_file() and '.git' not in p.relative_to(ROOT).parts and p != manifest_path and '__pycache__' not in p.parts}
+    actual = {p.relative_to(ROOT).as_posix() for p in snapshot_files() if p != manifest_path}
     check(declared == actual, 'file manifest paths differ from planning tree')
     for item in manifest['files']:
         path = ROOT / item['path']

@@ -178,8 +178,8 @@
     },
     {
       "id": "D02",
-      "requirement": "本轮不制作实验者ZIP或专门启动提示词；用户审核后再交接；未来ZIP仍仅含工作文档与AI启动提示词",
-      "acceptance_evidence": "交付范围说明",
+      "requirement": "用户已批准Plan v2；本轮正式交付仅含完整实验手册与通俗AI理解/启动文档的ZIP，代码、模板、来源及审核证据归GitHub",
+      "acceptance_evidence": "两文件包、仓库入口与实际完整性记录",
       "origin": "USER-CURRENT / USER-RETAINED"
     },
     {
@@ -279,5 +279,6 @@
       "origin": "USER-CURRENT"
     }
   ],
-  "note": "要求来源与实现状态分开；本索引不是实验验收结果。"
+  "note": "要求来源与实现状态分开；本索引不是实验验收结果。",
+  "delivery_scope_update": "Handoff v1; D02 follows the latest user approval"
 }

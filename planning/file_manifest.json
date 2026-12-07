@@ -1,9 +1,10 @@
 {
-  "version": "Plan v2",
+  "version": "Plan v2 / Handoff v1",
   "excludes": [
     "planning/file_manifest.json",
     ".git/**",
-    "**/__pycache__/**"
+    "**/__pycache__/**",
+    "upstream/Manga2Animate/** (separate gitlink)"
   ],
   "files": [
     {
@@ -20,15 +21,15 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 3830,
-      "sha256": "a97ca1c1088df5b990bba66d8012f7b0854afb051aa9f3a18d2e479985aa2597",
-      "git_blob_sha1": "6e0ea02b3c9ae9bcac1e2d3c8c914e6da95bd57f"
+      "bytes": 4297,
+      "sha256": "e7d93a2bdd67ddf276a27173d34f1f62c275dfd2377e43b129c798b149b52c96",
+      "git_blob_sha1": "bc9151a8293f494da9a6ab9eb59df355cc70193a"
     },
     {
       "path": "README.md",
-      "bytes": 3994,
-      "sha256": "10a0e1eed4f4e0be6b4b736404f9000b369654a68215f139ca386b9c3e455a51",
-      "git_blob_sha1": "84895815764eff596c4555ffcefdf21303c2b4d9"
+      "bytes": 5154,
+      "sha256": "0966eb182a4f1dd81a2f3a3ef7adc4f8d02787092d2aa13071ec69c083722d1e",
+      "git_blob_sha1": "8e09491510c1221aaeeaf8aa3334f115446f063f"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -50,9 +51,9 @@
     },
     {
       "path": "docs/DECISIONS.zh-CN.md",
-      "bytes": 4622,
-      "sha256": "be3e556b6478d8765dd8f352a3357927b0fd3cdbe00e910ce99e62955c5f2749",
-      "git_blob_sha1": "491eb70a5e6a276a8723cfbc44b1ee6118ded3f6"
+      "bytes": 5068,
+      "sha256": "da83d274f2cd6d5ee76e30f3dec563871be821488572d64614afe39753d98384",
+      "git_blob_sha1": "4b2bd95999ade3bb8c15def803dc5b8c2a76a3e1"
     },
     {
       "path": "docs/DIAGNOSTIC_PROTOCOL.zh-CN.md",
@@ -67,6 +68,12 @@
       "git_blob_sha1": "f7d6f5461ddef884318b18d083c894f7b831b1b7"
     },
     {
+      "path": "docs/HANDOFF_REVIEW.zh-CN.md",
+      "bytes": 6272,
+      "sha256": "4abada49200ae435a18f6ca7cf0f406a54f1c79a760730980ba33d9f8d32d16b",
+      "git_blob_sha1": "8f8a4433434567feb43c8e38e9c4d03295864f14"
+    },
+    {
       "path": "docs/PLAIN_GUIDE.zh-CN.md",
       "bytes": 16494,
       "sha256": "0605897bd77fff8158eb3a91b7b8635afdbd9674be471a4cd09cbf8976b536d3",
@@ -74,21 +81,21 @@
     },
     {
       "path": "docs/PLAN.zh-CN.md",
-      "bytes": 30445,
-      "sha256": "828bcf3d8e3431750c8ccd7665c1ba1d45e1009df6a03a186bdb9d194cf4fed9",
-      "git_blob_sha1": "b5e82a612d454c490f944f6a8e9c6a797fbf54ad"
+      "bytes": 30766,
+      "sha256": "7e4c24fab9e086db7a3d62c52479a5699eca9eb4cb5d49a44a0099441689976e",
+      "git_blob_sha1": "5c83cf7d128ad9945706a1567624a4c90c4fb281"
     },
     {
       "path": "docs/REQUIREMENTS_AND_COLLABORATION.zh-CN.md",
-      "bytes": 24225,
-      "sha256": "c5e286a8cec2d7fd4e2cde798da92c3e705d27a315aff889f5f3d426e041095c",
-      "git_blob_sha1": "77b8e779a185deac14914b63daebc71b32ff1d6a"
+      "bytes": 24812,
+      "sha256": "5a2712ab4a4dd9ee970d51e51b0eb6de208521e8f26681eb8cc079e66583ef4c",
+      "git_blob_sha1": "086e3f291164d2039c99146a5f32c330a321f32c"
     },
     {
       "path": "docs/REVIEW.zh-CN.md",
-      "bytes": 5712,
-      "sha256": "a074fafd86371f76f7a72b0f3cfef5356390893c322ad78ae0bb0cf9b3803f36",
-      "git_blob_sha1": "22157b4caba081cd051872884d2e66456cdd71ed"
+      "bytes": 5962,
+      "sha256": "fb05ea0df7f0488dbb8a3afa1362cad09a6516dee65283b5e8d54bc5b5ca9e15",
+      "git_blob_sha1": "571c10e49774d218f1dd37d7aa654533e3c35f2c"
     },
     {
       "path": "docs/SOURCES.md",
@@ -101,6 +108,48 @@
       "bytes": 9110,
       "sha256": "da8f95f62d027439a3ea56323ee8bd7cdd2d057d76e11ea9e82ee83c02c6a20b",
       "git_blob_sha1": "c502d6ee364cc1323937d1a9cdff46b16a9a2566"
+    },
+    {
+      "path": "docs/reviews/handoff_coverage_review.md",
+      "bytes": 10949,
+      "sha256": "6c6ef9cc68810443ae46272a97cca011e5082cd679711db8f14bb8ee55b7f357",
+      "git_blob_sha1": "420e1b201998dac8ea0671941872deb1bd51a6fa"
+    },
+    {
+      "path": "docs/reviews/handoff_final_gate.json",
+      "bytes": 5320,
+      "sha256": "8ddc92c6f76faf5cf4535452dc0fbe77efdb2209baf367e437eabce76361639d",
+      "git_blob_sha1": "256d19d2dadfd6a2b2281ebf91d69d551735e440"
+    },
+    {
+      "path": "docs/reviews/handoff_guide_review.md",
+      "bytes": 8632,
+      "sha256": "06e03143034f73b810e98303fdba52c2f20d2f273680ba14ea615e3aaf6d36bd",
+      "git_blob_sha1": "f728bf9af4a057693dbb92de1bb9dcd098dac4da"
+    },
+    {
+      "path": "docs/reviews/handoff_operations_review.md",
+      "bytes": 10129,
+      "sha256": "ec42c62a7a8af22aaefddd94400b1a2f65e3142707280aafeb0ab7af7249ec2d",
+      "git_blob_sha1": "fdc8796353bdf98dc493c46dae20460a5bcace2c"
+    },
+    {
+      "path": "docs/reviews/handoff_package_checks.json",
+      "bytes": 2425,
+      "sha256": "d03148a9352a1ee6b04f1aca7d4e95e4b3b852b676ac5bb1dd661e146a255405",
+      "git_blob_sha1": "2945374ffdff5a63d2741d7f0981302d2a544190"
+    },
+    {
+      "path": "docs/reviews/handoff_structure_checks.json",
+      "bytes": 360,
+      "sha256": "ddba0ea19d01d91dc730863310209eda0748810875e6535603a0dd26a5d7e81c",
+      "git_blob_sha1": "c2362ffcbdad6e936db46625c014c624585d1686"
+    },
+    {
+      "path": "docs/reviews/handoff_validator_scope_probe.json",
+      "bytes": 2622,
+      "sha256": "71179b3fe9914ed7a72c41a44ee060e52436b58893b69e1ccb977e4379b0019c",
+      "git_blob_sha1": "4c47e8ad4e0db29683abab39a10d390f39efd082"
     },
     {
       "path": "docs/reviews/protocol_review.md",
@@ -139,6 +188,24 @@
       "git_blob_sha1": "d91b64a209c7ea9a52fb28e561dc77e2b17d3344"
     },
     {
+      "path": "handoff/01_Experiment_Guide.zh-CN.md",
+      "bytes": 103083,
+      "sha256": "0a747669d292489ab032f5d87c7f284c05238f3c7fe0ea455d4a5877a2a653d0",
+      "git_blob_sha1": "1942bb06d0f80e46c1956426861a6a74501de1cb"
+    },
+    {
+      "path": "handoff/02_AI_Context.zh-CN.md",
+      "bytes": 24434,
+      "sha256": "0dc2a8824e46f138036b56ded97844a703242079141778fea8443909d5961e59",
+      "git_blob_sha1": "b2d28b536a3d50f90a6f31173b7d6863ec818400"
+    },
+    {
+      "path": "handoff/manifest.json",
+      "bytes": 2020,
+      "sha256": "6af8193cfa848be61f3f155882165bd58d5ea7983482a9bb5d59042b14563ac0",
+      "git_blob_sha1": "87ef994abf3965f9ad87b0412878789443e93836"
+    },
+    {
       "path": "planning/consistency_catalogue.json",
       "bytes": 31079,
       "sha256": "d6d1c489765df6b3c0d6861774deaa4d7b026e6a6a296ea4c8e301432e7c996c",
@@ -152,15 +219,15 @@
     },
     {
       "path": "planning/project_state.json",
-      "bytes": 4250,
-      "sha256": "16c1958280f23c55a2ec151faf752790cb7a9ea323da12449afddfff88cfb938",
-      "git_blob_sha1": "c313802b2068058751e00308040a51566ba38e90"
+      "bytes": 4793,
+      "sha256": "5207f1644c0b9027a0774a6d2ef8fb36fa930be05df89b88d1aabb97bf9df5b3",
+      "git_blob_sha1": "dfcd43b4622b7dd5bff8afbdf668eadde85166d8"
     },
     {
       "path": "planning/requirements.json",
-      "bytes": 12275,
-      "sha256": "20d1ede564060a49c0cd2430353054cd910975b13cd8359ff7afef71a84b59b7",
-      "git_blob_sha1": "10ac86f531c751ae8787051d50b1a0d779b20ebd"
+      "bytes": 12410,
+      "sha256": "cc3f9e9646b094f8ea42c7bc47a564029ca6518457bda9d73b3b6d4ed9f9fd58",
+      "git_blob_sha1": "3068e76a3bd7dfc357c55868f37f10ae47aaa181"
     },
     {
       "path": "planning/source_manifest.json",
@@ -176,9 +243,9 @@
     },
     {
       "path": "scripts/validate_plan.py",
-      "bytes": 11198,
-      "sha256": "a426235ee6223818ef50b23c84ffd7de6d66c9bfcb148bffb528c684e23d3915",
-      "git_blob_sha1": "50bb8dabdabf48c61270ca1412d63c2495c0cd24"
+      "bytes": 12251,
+      "sha256": "7e0f1b4dea3c0a2fe58ed889604f0ec132e92bb07ef7ca6a5168f9cb5261bec7",
+      "git_blob_sha1": "cb22e95e28aa55da45380765722f9282af6e31d6"
     },
     {
       "path": "templates/call_ledger.csv",

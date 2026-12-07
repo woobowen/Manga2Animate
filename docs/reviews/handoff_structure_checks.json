@@ -1,0 +1,17 @@
+{
+  "scope": "offline_planning_integrity_only",
+  "experiment_cards": 26,
+  "requirements": 46,
+  "sources": 13,
+  "consistency_checks": 44,
+  "manifest_checked": true,
+  "errors": [],
+  "status": "PASS",
+  "not_verified": [
+    "model performance",
+    "CPU/GPU runtime",
+    "paid API behavior",
+    "generated video quality",
+    "remote publication"
+  ]
+}

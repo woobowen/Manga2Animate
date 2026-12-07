@@ -1,0 +1,52 @@
+{
+  "handoff_version": "Handoff v1",
+  "status": "CONTENT_AND_PACKAGE_REVIEW_PASSED",
+  "repository": "https://github.com/woobowen/Manga2Animate",
+  "approved_plan_commit": "f6fb1eefbdf8e3ec36eeb490c7f0da2f33374ea9",
+  "upstream_commit": "9f9d3d454c913f9e50eba9ba99b7d5b40e9c2999",
+  "archive": {
+    "filename": "Manga2Animate_Experiment_Handoff_v1.zip",
+    "bytes": 55075,
+    "sha256": "3675fd4599403f8424c625ea1df1a8d6ee277bfd5573202381097170b3152501",
+    "member_count": 2,
+    "crc_check": "PASS",
+    "extracted_bytes_equal_repository_documents": true,
+    "contains_code_or_media": false
+  },
+  "documents": [
+    {
+      "archive_member": "Manga2Animate_Experiment_Handoff_v1/01_Experiment_Guide.zh-CN.md",
+      "repository_path": "handoff/01_Experiment_Guide.zh-CN.md",
+      "bytes": 103083,
+      "sha256": "0a747669d292489ab032f5d87c7f284c05238f3c7fe0ea455d4a5877a2a653d0",
+      "git_blob_sha1": "1942bb06d0f80e46c1956426861a6a74501de1cb"
+    },
+    {
+      "archive_member": "Manga2Animate_Experiment_Handoff_v1/02_AI_Context.zh-CN.md",
+      "repository_path": "handoff/02_AI_Context.zh-CN.md",
+      "bytes": 24434,
+      "sha256": "0dc2a8824e46f138036b56ded97844a703242079141778fea8443909d5961e59",
+      "git_blob_sha1": "b2d28b536a3d50f90a6f31173b7d6863ec818400"
+    }
+  ],
+  "catalogue_counts": {
+    "consistency_checks": 44,
+    "base_checks": 31,
+    "longitudinal_views": 13,
+    "experiment_cards": 26,
+    "requirements": 46,
+    "sources": 13
+  },
+  "experiment_execution_status": "NOT_RUN",
+  "method_effect_status": "NOT_EVALUATED",
+  "actual_model_execution_in_this_handoff": false,
+  "review_scope": "materials_and_delivery_integrity_only",
+  "independent_review_reports": [
+    "docs/reviews/handoff_guide_review.md",
+    "docs/reviews/handoff_coverage_review.md",
+    "docs/reviews/handoff_operations_review.md",
+    "docs/reviews/handoff_package_checks.json"
+  ],
+  "offline_snapshot_integrity": "PASS",
+  "offline_validation_record": "docs/reviews/handoff_structure_checks.json"
+}

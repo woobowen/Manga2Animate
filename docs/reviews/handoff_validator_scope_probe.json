@@ -1,0 +1,96 @@
+{
+  "scope": "offline_fixture_only_not_actual_clone",
+  "probe_directory": "/workspace/scratch/f93ee989509b/handoff_v1_work/validator_submodule_probe_v9__oik3/snapshot",
+  "results": [
+    {
+      "label": "v2_clean_snapshot",
+      "exit_code": 0,
+      "result": {
+        "scope": "offline_planning_integrity_only",
+        "experiment_cards": 26,
+        "requirements": 46,
+        "sources": 13,
+        "consistency_checks": 44,
+        "manifest_checked": true,
+        "errors": [],
+        "status": "PASS",
+        "not_verified": [
+          "model performance",
+          "CPU/GPU runtime",
+          "paid API behavior",
+          "generated video quality",
+          "remote publication"
+        ]
+      }
+    },
+    {
+      "label": "v2_after_submodule_path_has_file",
+      "exit_code": 1,
+      "result": {
+        "scope": "offline_planning_integrity_only",
+        "experiment_cards": 26,
+        "requirements": 46,
+        "sources": 13,
+        "consistency_checks": 44,
+        "manifest_checked": true,
+        "errors": [
+          "file manifest paths differ from planning tree"
+        ],
+        "status": "FAIL",
+        "not_verified": [
+          "model performance",
+          "CPU/GPU runtime",
+          "paid API behavior",
+          "generated video quality",
+          "remote publication"
+        ]
+      }
+    },
+    {
+      "label": "patched_validator_with_submodule_path",
+      "exit_code": 0,
+      "result": {
+        "scope": "offline_planning_integrity_only",
+        "experiment_cards": 26,
+        "requirements": 46,
+        "sources": 13,
+        "consistency_checks": 44,
+        "manifest_checked": true,
+        "errors": [],
+        "status": "PASS",
+        "not_verified": [
+          "model performance",
+          "CPU/GPU runtime",
+          "paid API behavior",
+          "generated video quality",
+          "remote publication"
+        ]
+      }
+    },
+    {
+      "label": "patched_validator_detects_main_file_change",
+      "exit_code": 1,
+      "result": {
+        "scope": "offline_planning_integrity_only",
+        "experiment_cards": 26,
+        "requirements": 46,
+        "sources": 13,
+        "consistency_checks": 44,
+        "manifest_checked": true,
+        "errors": [
+          "README.md: manifest hash mismatch",
+          "README.md: Git blob hash mismatch"
+        ],
+        "status": "FAIL",
+        "not_verified": [
+          "model performance",
+          "CPU/GPU runtime",
+          "paid API behavior",
+          "generated video quality",
+          "remote publication"
+        ]
+      }
+    }
+  ],
+  "main_tree_modified": false
+}

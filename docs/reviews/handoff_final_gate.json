@@ -1,0 +1,141 @@
+{
+  "reviewer": "handoff_operational_audit",
+  "status": "PASS",
+  "scope": "final_local_material_integrity_and_package_unchanged_check",
+  "main_validation": {
+    "command": "python scripts/validate_plan.py",
+    "working_directory": "/workspace/scratch/f93ee989509b/Manga2Animate_plan",
+    "exit_code": 0,
+    "output": {
+      "scope": "offline_planning_integrity_only",
+      "experiment_cards": 26,
+      "requirements": 46,
+      "sources": 13,
+      "consistency_checks": 44,
+      "manifest_checked": true,
+      "errors": [],
+      "status": "PASS",
+      "not_verified": [
+        "model performance",
+        "CPU/GPU runtime",
+        "paid API behavior",
+        "generated video quality",
+        "remote publication"
+      ]
+    },
+    "record_basis": "Independent actual main-tree invocation immediately before this evidence file was written; no main-tree mutation by this reviewer"
+  },
+  "checks": {
+    "documents_unchanged": true,
+    "documents_match_zip_and_manifest": true,
+    "archive_unchanged": true,
+    "archive_matches_manifest": true,
+    "two_zip_files_and_crc": true,
+    "review_states_materials_separately_from_remote_publication": true,
+    "review_keeps_model_and_experiment_nonclaims": true,
+    "state_review_passed": true,
+    "state_experiments_remain_not_run": true,
+    "state_paid_and_training_false": true,
+    "handoff_manifest_content_package_passed": true,
+    "upstream_fixture_passes": true,
+    "main_mutation_fails_with_integrity_error": true
+  },
+  "documents": [
+    {
+      "repository_path": "handoff/01_Experiment_Guide.zh-CN.md",
+      "bytes": 103083,
+      "sha256": "0a747669d292489ab032f5d87c7f284c05238f3c7fe0ea455d4a5877a2a653d0",
+      "git_blob_sha1": "1942bb06d0f80e46c1956426861a6a74501de1cb",
+      "unchanged_since_independent_package_review": true,
+      "equals_zip_member_bytes": true,
+      "matches_manifest": true
+    },
+    {
+      "repository_path": "handoff/02_AI_Context.zh-CN.md",
+      "bytes": 24434,
+      "sha256": "0dc2a8824e46f138036b56ded97844a703242079141778fea8443909d5961e59",
+      "git_blob_sha1": "b2d28b536a3d50f90a6f31173b7d6863ec818400",
+      "unchanged_since_independent_package_review": true,
+      "equals_zip_member_bytes": true,
+      "matches_manifest": true
+    }
+  ],
+  "archive": {
+    "filename": "Manga2Animate_Experiment_Handoff_v1.zip",
+    "bytes": 55075,
+    "sha256": "3675fd4599403f8424c625ea1df1a8d6ee277bfd5573202381097170b3152501"
+  },
+  "reviewed_snapshot_files": {
+    "scripts/validate_plan.py": "7e0f1b4dea3c0a2fe58ed889604f0ec132e92bb07ef7ca6a5168f9cb5261bec7",
+    "docs/HANDOFF_REVIEW.zh-CN.md": "aa1f2b4ddcd32a66c9c98a6f158ab74208e2f09205832c479c6ae9e7bb7248ff",
+    "planning/project_state.json": "5207f1644c0b9027a0774a6d2ef8fb36fa930be05df89b88d1aabb97bf9df5b3",
+    "planning/file_manifest.json": "129f0b51bcf322fceaf4978f387b1701349218e8a3594ce8308a0ddf24fca000",
+    "handoff/manifest.json": "6af8193cfa848be61f3f155882165bd58d5ea7983482a9bb5d59042b14563ac0"
+  },
+  "offline_fixture_checks": {
+    "upstream_subtree_ignored": {
+      "exit_code": 0,
+      "stdout": {
+        "scope": "offline_planning_integrity_only",
+        "experiment_cards": 26,
+        "requirements": 46,
+        "sources": 13,
+        "consistency_checks": 44,
+        "manifest_checked": true,
+        "errors": [],
+        "status": "PASS",
+        "not_verified": [
+          "model performance",
+          "CPU/GPU runtime",
+          "paid API behavior",
+          "generated video quality",
+          "remote publication"
+        ]
+      },
+      "stderr": ""
+    },
+    "main_readme_change_detected": {
+      "exit_code": 1,
+      "stdout": {
+        "scope": "offline_planning_integrity_only",
+        "experiment_cards": 26,
+        "requirements": 46,
+        "sources": 13,
+        "consistency_checks": 44,
+        "manifest_checked": true,
+        "errors": [
+          "README.md: manifest hash mismatch",
+          "README.md: Git blob hash mismatch"
+        ],
+        "status": "FAIL",
+        "not_verified": [
+          "model performance",
+          "CPU/GPU runtime",
+          "paid API behavior",
+          "generated video quality",
+          "remote publication"
+        ]
+      },
+      "stderr": ""
+    }
+  },
+  "state_excerpt": {
+    "phase": "PLANNING",
+    "delivery_stage": "EXPERIMENTER_HANDOFF",
+    "user_review_status": "APPROVED_BY_USER",
+    "handoff_review_status": "INDEPENDENT_REVIEW_PASSED",
+    "experiment_execution_status": "NOT_RUN",
+    "method_effect_status": "NOT_EVALUATED",
+    "current_turn_paid_generation": false,
+    "current_turn_training": false
+  },
+  "publication_statement_review": "No completed-remote-publication claim was found. HANDOFF_REVIEW states actual remote readback is required and final delivery will provide actual commit link.",
+  "remote_publication_verified": false,
+  "actual_clone_or_model_execution": false,
+  "main_tree_modified_by_reviewer": false,
+  "notes": [
+    "Fixtures ran only in a disposable scratch copy; not an actual initialized upstream clone.",
+    "This evidence file was written outside the main tree to avoid a self-referential publication manifest.",
+    "If the publisher copies this evidence into the repository, it must regenerate the main file manifest and recheck the resulting publication snapshot."
+  ]
+}

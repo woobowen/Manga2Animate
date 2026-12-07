@@ -1,0 +1,59 @@
+{
+  "reviewer": "handoff_operational_audit",
+  "scope": "independent_local_zip_document_integrity_not_model_or_remote_execution",
+  "status": "PASS",
+  "archive": {
+    "path": "/workspace/scratch/f93ee989509b/deliverables/Manga2Animate_Experiment_Handoff_v1.zip",
+    "filename": "Manga2Animate_Experiment_Handoff_v1.zip",
+    "bytes": 55075,
+    "sha256": "3675fd4599403f8424c625ea1df1a8d6ee277bfd5573202381097170b3152501",
+    "member_count": 2
+  },
+  "checks": {
+    "exactly_two_expected_members": true,
+    "no_duplicate_members": true,
+    "no_directory_entries": true,
+    "safe_member_paths": true,
+    "no_symbolic_links": true,
+    "no_encrypted_members": true,
+    "crc_check": true,
+    "all_document_bytes_and_hashes_match_manifest": true,
+    "zip_relative_links_and_anchors_valid": true,
+    "archive_size_matches_manifest": true,
+    "archive_sha256_matches_manifest": true
+  },
+  "documents": [
+    {
+      "archive_member": "Manga2Animate_Experiment_Handoff_v1/01_Experiment_Guide.zh-CN.md",
+      "repository_path": "handoff/01_Experiment_Guide.zh-CN.md",
+      "bytes": 103083,
+      "sha256": "0a747669d292489ab032f5d87c7f284c05238f3c7fe0ea455d4a5877a2a653d0",
+      "git_blob_sha1": "1942bb06d0f80e46c1956426861a6a74501de1cb",
+      "crc32": "7c00dd1f",
+      "utf8_decoding": "PASS",
+      "decompressed_bytes_equal_repository": true,
+      "size_matches_manifest": true,
+      "sha256_matches_manifest": true,
+      "git_blob_matches_manifest": true
+    },
+    {
+      "archive_member": "Manga2Animate_Experiment_Handoff_v1/02_AI_Context.zh-CN.md",
+      "repository_path": "handoff/02_AI_Context.zh-CN.md",
+      "bytes": 24434,
+      "sha256": "0dc2a8824e46f138036b56ded97844a703242079141778fea8443909d5961e59",
+      "git_blob_sha1": "b2d28b536a3d50f90a6f31173b7d6863ec818400",
+      "crc32": "5a3e56c3",
+      "utf8_decoding": "PASS",
+      "decompressed_bytes_equal_repository": true,
+      "size_matches_manifest": true,
+      "sha256_matches_manifest": true,
+      "git_blob_matches_manifest": true
+    }
+  ],
+  "zip_link_findings": [],
+  "publication_manifest_reviewed": "/workspace/scratch/f93ee989509b/Manga2Animate_plan/handoff/manifest.json",
+  "publication_manifest_status_at_review": "PACKAGE_BUILT_PENDING_INDEPENDENT_REVIEW",
+  "final_repository_snapshot_validator": "NOT_RUN_YET_AWAITING_MANIFEST_FREEZE",
+  "remote_publication_verified": false,
+  "paid_or_model_execution": false
+}
