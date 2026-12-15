@@ -1,0 +1,62 @@
+{
+ "key": "1a7e550c8532f9f569e9f0e77ca11daf82de7f6fe1387f68c988ee42ff505b95",
+ "tag": "R07devctl/L1b/s3c2__local_glitch/2.75/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3235,
+  "total_tokens": 3526,
+  "completion_tokens": 291,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2616
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 15.69,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__local_glitch",
+  "t": 2.75
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.5, \"content\": \"框内区域被一个纯黑色的矩形遮挡，覆盖了左侧脸颊和部分头发，与周围肤色和发色形成生硬边界。\"}, {\"t\": 2.62, \"content\": \"黑色矩形块持续存在，大小位置不变，遮挡左侧脸颊。\"}, {\"t\": 2.75, \"content\": \"黑色矩形块持续存在，大小位置不变。\"}, {\"t\": 2.88, \"content\": \"黑色矩形块消失，露出完整的左侧脸颊，无异常。\"}, {\"t\": 3.0, \"content\": \"框内区域为正常的左侧脸颊皮肤，无任何遮挡。\"}], \"verdict\": \"DEFECT\", \"type\": \"短时错误\", \"t0\": 2.5, \"t1\": 2.75, \"region\": \"左下，像素框 x 320–502，y 450–585\", \"evidence\": \"F02-F04 帧在人物左脸颊处出现不自然的纯黑色矩形色块，F05 帧该色块消失，属于典型的局部渲染故障或遮挡错误。\", \"reason\": \"该黑色矩形块在分镜格中不存在，且与人物面部肤色和头发颜色完全不匹配，持续约 0.25 秒后自动消失，属于短时错误。\"}",
+ "time_utc": "2026-12-13T03:23:22Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.5,
+    "content": "框内区域被一个纯黑色的矩形遮挡，覆盖了左侧脸颊和部分头发，与周围肤色和发色形成生硬边界。"
+   },
+   {
+    "t": 2.62,
+    "content": "黑色矩形块持续存在，大小位置不变，遮挡左侧脸颊。"
+   },
+   {
+    "t": 2.75,
+    "content": "黑色矩形块持续存在，大小位置不变。"
+   },
+   {
+    "t": 2.88,
+    "content": "黑色矩形块消失，露出完整的左侧脸颊，无异常。"
+   },
+   {
+    "t": 3.0,
+    "content": "框内区域为正常的左侧脸颊皮肤，无任何遮挡。"
+   }
+  ],
+  "verdict": "DEFECT",
+  "type": "短时错误",
+  "t0": 2.5,
+  "t1": 2.75,
+  "region": "左下，像素框 x 320–502，y 450–585",
+  "evidence": "F02-F04 帧在人物左脸颊处出现不自然的纯黑色矩形色块，F05 帧该色块消失，属于典型的局部渲染故障或遮挡错误。",
+  "reason": "该黑色矩形块在分镜格中不存在，且与人物面部肤色和头发颜色完全不匹配，持续约 0.25 秒后自动消失，属于短时错误。"
+ }
+}

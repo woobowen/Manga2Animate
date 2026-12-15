@@ -1,0 +1,129 @@
+{
+ "key": "544d9cfc13dd5acf1232fe64b5d078c61912f0d6b5b06ee25d5961cef4fdd4f6",
+ "tag": "R05b/seg/s1c3/P2/J3/t3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7234,
+  "total_tokens": 7768,
+  "completion_tokens": 534,
+  "prompt_tokens_details": {
+   "cached_tokens": 7168,
+   "image_tokens": 6044
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 60.83,
+ "n_images": 30,
+ "prompt_variant": "J3",
+ "sample_id": "t3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "t3",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.75,
+   3.8333,
+   3.9583,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \" काले बालों वाली लड़की का चेहरा क्लोज-अप में है, आँखें संकरी और सतर्क हैं।\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5], \"reason\": \"लड़की लकड़ी की तलवार लेकर झुकी हुई मुद्रा में है, जो हमले की तैयारी दर्शाती है।\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"चश्मे वाला लड़का रेलिंग के पीछे से सिर निकाले दिखाई दे रहा है।\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0], \"reason\": \"पात्रों की पहचान, केश-शैली और वेशभूषा मूल से मेल खाती है।\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.5], \"reason\": \"तलवार उठाने की मुद्रा तो है, परंतु वार या आगे बढ़ने की पूरी गति स्पष्ट नहीं है।\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.5], \"reason\": \"फ्रेम 10 से 28 तक दाहिनी ओर एक अलग थैला बिना किसी सहारे के हवा में तैरता दिखाई दे रहा है।\"}], \"observations\": [{\"id\": \"lovehina-s1c3-probe\", \"seen\": \"गहरे रंग का थैला हवा में तैरता हुआ दिखाई देता है।\", \"evidence\": [2.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:01:36Z",
+ "parsed": {
+  "id": "lovehina-s1c3",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": " काले बालों वाली लड़की का चेहरा क्लोज-अप में है, आँखें संकरी और सतर्क हैं।"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5
+    ],
+    "reason": "लड़की लकड़ी की तलवार लेकर झुकी हुई मुद्रा में है, जो हमले की तैयारी दर्शाती है।"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "चश्मे वाला लड़का रेलिंग के पीछे से सिर निकाले दिखाई दे रहा है।"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0
+    ],
+    "reason": "पात्रों की पहचान, केश-शैली और वेशभूषा मूल से मेल खाती है।"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5
+    ],
+    "reason": "तलवार उठाने की मुद्रा तो है, परंतु वार या आगे बढ़ने की पूरी गति स्पष्ट नहीं है।"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.5
+    ],
+    "reason": "फ्रेम 10 से 28 तक दाहिनी ओर एक अलग थैला बिना किसी सहारे के हवा में तैरता दिखाई दे रहा है।"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c3-probe",
+    "seen": "गहरे रंग का थैला हवा में तैरता हुआ दिखाई देता है।",
+    "evidence": [
+     2.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

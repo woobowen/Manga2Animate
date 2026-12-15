@@ -1,0 +1,58 @@
+{
+ "key": "48ff698dd2bf7af64da0e496ae36246fabd9001c85f1162c2873ed35b10c3902",
+ "tag": "R063/L1/s2c3/1.25/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3094,
+  "completion_tokens": 247,
+  "total_tokens": 3341,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3094
+ },
+ "elapsed_s": 4.51,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "t": 1.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.5, \"content\": \"男主惊恐大喊，左侧有木棍击打柱子\"}, {\"t\": 1.0, \"content\": \"镜头切至女主抱臂站立，男主后脑勺，画面上方一根木棒正飞过\"}, {\"t\": 1.12, \"content\": \"木棒落在男主头顶，男主头发呈刺状竖起，有汗滴飞溅\"}, {\"t\": 1.38, \"content\": \"木棒弹开，画面上方残留运动残影\"}, {\"t\": 1.5, \"content\": \"木棒已飞出画面，男主保持震惊\"}], \"verdict\": \"LEGAL\", \"t0\": 1.0, \"t1\": 1.5, \"region\": \"画面中心\", \"evidence\": \"木棒从上方飞过并击中男主，前后帧连续，分镜格Panel 4明确画出了木棒击头的动作与特效\", \"reason\": \"该变化为分镜中规定的被木棒击中的喜剧效果，木棒的轨迹与物理运动连续，属正常动画表现，非生成错误\"}",
+ "time_utc": "2026-12-12T16:07:11Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.5,
+    "content": "男主惊恐大喊，左侧有木棍击打柱子"
+   },
+   {
+    "t": 1.0,
+    "content": "镜头切至女主抱臂站立，男主后脑勺，画面上方一根木棒正飞过"
+   },
+   {
+    "t": 1.12,
+    "content": "木棒落在男主头顶，男主头发呈刺状竖起，有汗滴飞溅"
+   },
+   {
+    "t": 1.38,
+    "content": "木棒弹开，画面上方残留运动残影"
+   },
+   {
+    "t": 1.5,
+    "content": "木棒已飞出画面，男主保持震惊"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 1.0,
+  "t1": 1.5,
+  "region": "画面中心",
+  "evidence": "木棒从上方飞过并击中男主，前后帧连续，分镜格Panel 4明确画出了木棒击头的动作与特效",
+  "reason": "该变化为分镜中规定的被木棒击中的喜剧效果，木棒的轨迹与物理运动连续，属正常动画表现，非生成错误"
+ }
+}

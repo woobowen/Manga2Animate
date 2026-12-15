@@ -1,0 +1,102 @@
+{
+ "key": "b19f3ac248c5683536aa763f68f5354b9e6e2ef92af9b287a513f79fb1d3c206",
+ "tag": "R07/elf3/seam/WHc1w2->WHc1w3/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4770,
+  "completion_tokens": 386,
+  "total_tokens": 5156,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 162
+ },
+ "elapsed_s": 9.35,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w2->WHc1w3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   9.2083,
+   9.3333,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.8333,
+   9.9583,
+   10.0,
+   10.125,
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc1w2->WHc1w3\", \"before\": {\"people\": \"精灵女性，长银发、尖耳、紫色上衣，处于极度惊讶表情\", \"objects\": \"无特殊物品\", \"scene\": \"白底背景，带有惊讶特效线条\"}, \"after\": {\"people\": \"黑发男性冒险者，蓝色上衣、黑色裤子、持剑；多只绿色和棕色恐龙型生物\", \"objects\": \"男性手持长剑，生物伴随跑步扬尘\", \"scene\": \"户外沙地，天空与云朵背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [9.21, 9.96], \"evidence_after\": [10.0, 10.75], \"reason\": \"前段为银发精灵女性，后段完全切换为黑发男性及恐龙群，人物及服饰不延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [9.21, 9.96], \"evidence_after\": [10.0, 10.75], \"reason\": \"前段人物处于静止惊讶状态，后段为奔跑追逐场面，动作状态完全跳变；前段无武器，后段出现长剑。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [9.21, 9.96], \"evidence_after\": [10.0, 10.75], \"reason\": \"前段为白底抽象反应镜头，后段为户外沙地追逐场景，虽切镜类型为反应转揭示，但缺乏任何空间或视线引导，直接硬切导致明显矛盾。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:29:14Z",
+ "parsed": {
+  "id": "elf3-WHc1w2->WHc1w3",
+  "before": {
+   "people": "精灵女性，长银发、尖耳、紫色上衣，处于极度惊讶表情",
+   "objects": "无特殊物品",
+   "scene": "白底背景，带有惊讶特效线条"
+  },
+  "after": {
+   "people": "黑发男性冒险者，蓝色上衣、黑色裤子、持剑；多只绿色和棕色恐龙型生物",
+   "objects": "男性手持长剑，生物伴随跑步扬尘",
+   "scene": "户外沙地，天空与云朵背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     9.21,
+     9.96
+    ],
+    "evidence_after": [
+     10.0,
+     10.75
+    ],
+    "reason": "前段为银发精灵女性，后段完全切换为黑发男性及恐龙群，人物及服饰不延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     9.21,
+     9.96
+    ],
+    "evidence_after": [
+     10.0,
+     10.75
+    ],
+    "reason": "前段人物处于静止惊讶状态，后段为奔跑追逐场面，动作状态完全跳变；前段无武器，后段出现长剑。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     9.21,
+     9.96
+    ],
+    "evidence_after": [
+     10.0,
+     10.75
+    ],
+    "reason": "前段为白底抽象反应镜头，后段为户外沙地追逐场景，虽切镜类型为反应转揭示，但缺乏任何空间或视线引导，直接硬切导致明显矛盾。"
+   }
+  ],
+  "review_needed": true
+ }
+}

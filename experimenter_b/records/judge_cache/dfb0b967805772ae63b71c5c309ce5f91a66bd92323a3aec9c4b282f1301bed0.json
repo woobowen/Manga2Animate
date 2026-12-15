@@ -1,0 +1,123 @@
+{
+ "key": "dfb0b967805772ae63b71c5c309ce5f91a66bd92323a3aec9c4b282f1301bed0",
+ "tag": "R02/control/shuffle/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6158,
+  "completion_tokens": 387,
+  "total_tokens": 6545,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152
+  },
+  "prompt_cache_hit_tokens": 1152,
+  "prompt_cache_miss_tokens": 5006
+ },
+ "elapsed_s": 7.87,
+ "n_images": 26,
+ "meta": {
+  "step": "controls",
+  "control": "shuffle",
+  "segment": 1,
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ],
+  "n_frames": 24
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 1.25, 2.42], \"reason\": \"画面中可见齐刘海女生侧脸和警觉目光，以及栏杆后戴眼镜的紧张男生。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [0.0, 0.38, 0.62], \"reason\": \"女生手持木刀前冲并挥出，并非站着不动。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 0.0], \"reason\": \"人物身份、齐刘海黑发、白色上衣和深色裙、眼镜男生均与设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.38, 0.62], \"reason\": \"握木刀前冲挥出的起始与过程完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.62, 1.54], \"reason\": \"动作过程中可见深色刀袋与木刀重叠或悬空，物体出现/消失略不自然，但无肢体面部崩坏或字幕。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg1-probe\", \"seen\": \"深色刀袋在动作帧中随挥刀落下，位于木刀附近，后续帧未持续追踪其去向。\", \"evidence\": [0.62, 1.54]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:38:20Z",
+ "parsed": {
+  "id": "lovehina-c1-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     1.25,
+     2.42
+    ],
+    "reason": "画面中可见齐刘海女生侧脸和警觉目光，以及栏杆后戴眼镜的紧张男生。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.38,
+     0.62
+    ],
+    "reason": "女生手持木刀前冲并挥出，并非站着不动。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.0
+    ],
+    "reason": "人物身份、齐刘海黑发、白色上衣和深色裙、眼镜男生均与设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.38,
+     0.62
+    ],
+    "reason": "握木刀前冲挥出的起始与过程完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.62,
+     1.54
+    ],
+    "reason": "动作过程中可见深色刀袋与木刀重叠或悬空，物体出现/消失略不自然，但无肢体面部崩坏或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg1-probe",
+    "seen": "深色刀袋在动作帧中随挥刀落下，位于木刀附近，后续帧未持续追踪其去向。",
+    "evidence": [
+     0.62,
+     1.54
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "shuffle",
+ "facts_version": "2",
+ "backfilled": true
+}

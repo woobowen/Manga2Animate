@@ -1,0 +1,93 @@
+{
+ "key": "c5ac3a5dcd58b843c78902d72418090f5a00f9dbe0493754d049fd91ccdd53ef",
+ "tag": "R063/J4/s3c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8478,
+  "completion_tokens": 374,
+  "total_tokens": 8852,
+  "prompt_tokens_details": {
+   "cached_tokens": 768
+  },
+  "prompt_cache_hit_tokens": 768,
+  "prompt_cache_miss_tokens": 7710
+ },
+ "elapsed_s": 4.74,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.88, 3.12], \"reason\": \"近景中同一名齐刘海黑长发少女表情严肃/愤怒，嘴部在0-2.88秒间持续张合说话。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.38, 7.0], \"reason\": \"最后一个镜头中她双手在胸前横握一根棕色木刀，贯穿F19至F32。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.38], \"reason\": \"黑长直齐刘海、白色上衣/道服与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.38], \"reason\": \"近景说话动作完整，最后镜头双手横握木刀的姿势完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 7.0], \"reason\": \"逐帧检查未见肢体/面部崩坏、道具突变、悬浮或文字字幕出现。\"}], \"observations\": [{\"id\": \"lovehina-s3c1-probe\", \"seen\": \"脸颊出现红晕；画面全程无“実力”文字框，无字幕或文字。\", \"evidence\": [3.12, 3.38]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-12T16:02:59Z",
+ "parsed": {
+  "id": "lovehina-s3c1",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.88,
+     3.12
+    ],
+    "reason": "近景中同一名齐刘海黑长发少女表情严肃/愤怒，嘴部在0-2.88秒间持续张合说话。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.38,
+     7.0
+    ],
+    "reason": "最后一个镜头中她双手在胸前横握一根棕色木刀，贯穿F19至F32。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.38
+    ],
+    "reason": "黑长直齐刘海、白色上衣/道服与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.38
+    ],
+    "reason": "近景说话动作完整，最后镜头双手横握木刀的姿势完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     7.0
+    ],
+    "reason": "逐帧检查未见肢体/面部崩坏、道具突变、悬浮或文字字幕出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1-probe",
+    "seen": "脸颊出现红晕；画面全程无“実力”文字框，无字幕或文字。",
+    "evidence": [
+     3.12,
+     3.38
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

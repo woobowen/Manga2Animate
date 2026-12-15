@@ -1,0 +1,54 @@
+{
+ "key": "c73613b3285dcd89adeee6c0d71d8a8588e90d798d504025bc45bfa343b4e474",
+ "tag": "R07/elf3/SPEC/s1c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 570,
+  "total_tokens": 843,
+  "completion_tokens": 273,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 6.3,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"[opening close-up] Exactly one character is visible. (allowed: none)\", \"status\": \"CONSISTENT\", \"quote\": \"黑发带浅色挑染的少年，蓝白相间立领服装，微笑，轻微转头和面部表情变化\", \"t0\": 0.0, \"t1\": 2.88}, {\"spec\": \"[small animal] On the right, one small, chubby, reptilian monster wearing a patterned bandana collar is surrounded by floating musical notes. (allowed: musical notes may be absent)\", \"status\": \"NOT_OBSERVED\", \"quote\": \"棕色毛茸茸的小型生物，站立，张嘴笑，双手举起随音乐摆动\", \"t0\": 3.0, \"t1\": 5.0}, {\"spec\": \"[Character 3 (elf)] long straight silver-white hair with neat bangs and longer sidelocks; fair skin with purple eyes, prominent pointed elf ears (allowed: eye colour not checked)\", \"status\": \"CONSISTENT\", \"quote\": \"银白长发精灵耳的女性，紫色长袍，表情平静，右手食指指向右侧，左手食指抬起\", \"t0\": 3.0, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:45Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "[opening close-up] Exactly one character is visible. (allowed: none)",
+    "status": "CONSISTENT",
+    "quote": "黑发带浅色挑染的少年，蓝白相间立领服装，微笑，轻微转头和面部表情变化",
+    "t0": 0.0,
+    "t1": 2.88
+   },
+   {
+    "spec": "[small animal] On the right, one small, chubby, reptilian monster wearing a patterned bandana collar is surrounded by floating musical notes. (allowed: musical notes may be absent)",
+    "status": "NOT_OBSERVED",
+    "quote": "棕色毛茸茸的小型生物，站立，张嘴笑，双手举起随音乐摆动",
+    "t0": 3.0,
+    "t1": 5.0
+   },
+   {
+    "spec": "[Character 3 (elf)] long straight silver-white hair with neat bangs and longer sidelocks; fair skin with purple eyes, prominent pointed elf ears (allowed: eye colour not checked)",
+    "status": "CONSISTENT",
+    "quote": "银白长发精灵耳的女性，紫色长袍，表情平静，右手食指指向右侧，左手食指抬起",
+    "t0": 3.0,
+    "t1": 5.0
+   }
+  ]
+ }
+}

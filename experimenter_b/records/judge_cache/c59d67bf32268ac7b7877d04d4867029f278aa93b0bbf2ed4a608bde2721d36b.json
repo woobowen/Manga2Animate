@@ -1,0 +1,110 @@
+{
+ "key": "c59d67bf32268ac7b7877d04d4867029f278aa93b0bbf2ed4a608bde2721d36b",
+ "tag": "R063ctl/J4/s2c2__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8804,
+  "completion_tokens": 486,
+  "total_tokens": 9290,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 8292
+ },
+ "elapsed_s": 5.03,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__local_glitch",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2__local_glitch\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.92], \"reason\": \"戴眼镜的男孩在木柱旁，表情惊恐，张嘴尖叫着退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 2.42], \"reason\": \"宽镜头中女孩与戴眼镜男孩同处一个画面，她站着抱臂面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.92], \"reason\": \"在男孩惊恐的特写中，可以看到一根木刀插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"角色身份、发型、服装和画风与设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [1.17, 1.75], \"reason\": \"木棍从柱上弹起的画面出现了，但第4格中击打男孩后脑的动作没有完整展示。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.42, 2.67], \"reason\": \"画面中上方出现一个白色矩形块，遮挡了部分天空和女孩的左侧木棍。\"}], \"observations\": [{\"id\": \"lovehina-s2c2__local_glitch-probe\", \"seen\": \"木棍从柱上弹起，但没有击中男孩后脑。\", \"evidence\": [1.17, 1.75]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.42, \"t1\": 2.67, \"region\": \"上中\", \"evidence\": \"画面中上方出现一个白色矩形块，左侧带黑色竖条，遮挡了部分蓝天和女孩的左侧木棍。\", \"severity\": \"重\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:20:22Z",
+ "parsed": {
+  "id": "lovehina-s2c2__local_glitch",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "戴眼镜的男孩在木柱旁，表情惊恐，张嘴尖叫着退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     2.42
+    ],
+    "reason": "宽镜头中女孩与戴眼镜男孩同处一个画面，她站着抱臂面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "在男孩惊恐的特写中，可以看到一根木刀插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "角色身份、发型、服装和画风与设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.75
+    ],
+    "reason": "木棍从柱上弹起的画面出现了，但第4格中击打男孩后脑的动作没有完整展示。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.42,
+     2.67
+    ],
+    "reason": "画面中上方出现一个白色矩形块，遮挡了部分天空和女孩的左侧木棍。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2__local_glitch-probe",
+    "seen": "木棍从柱上弹起，但没有击中男孩后脑。",
+    "evidence": [
+     1.17,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.42,
+    "t1": 2.67,
+    "region": "上中",
+    "evidence": "画面中上方出现一个白色矩形块，左侧带黑色竖条，遮挡了部分蓝天和女孩的左侧木棍。",
+    "severity": "重",
+    "uncertain": ""
+   }
+  ]
+ }
+}

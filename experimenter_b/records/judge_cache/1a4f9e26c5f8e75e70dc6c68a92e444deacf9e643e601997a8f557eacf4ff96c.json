@@ -1,0 +1,143 @@
+{
+ "key": "1a4f9e26c5f8e75e70dc6c68a92e444deacf9e643e601997a8f557eacf4ff96c",
+ "tag": "R05b/seg/s3c3/P2/J3/t1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9650,
+  "total_tokens": 10006,
+  "completion_tokens": 356,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8324
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 34.52,
+ "n_images": 42,
+ "prompt_variant": "J3",
+ "sample_id": "t1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "t1",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0833,
+   2.2083,
+   2.25,
+   2.3333,
+   2.4583,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   4.25,
+   4.2917,
+   4.4167,
+   4.5417,
+   4.6667,
+   4.75,
+   4.7917,
+   4.9167,
+   5.0417,
+   5.1667,
+   5.25,
+   5.2917,
+   5.75,
+   6.25,
+   6.75,
+   7.0
+  ]
+ },
+ "raw_text": "{\"id\":\"lovehina-s3c3\",\"facts\":[{\"id\":\"lovehina-S3-F1\",\"status\":\"PASS\",\"evidence\":[0.0,1.25,2.88],\"reason\":\"F01/F04/F16 等帧中为齐刘海黑长发女生，表情严肃，嘴巴张开有说话动作。\"},{\"id\":\"lovehina-S3-F2\",\"status\":\"PASS\",\"evidence\":[3.5,4.29,5.25],\"reason\":\"F22 起至结尾，她双手在胸前横握一根带护手的长形木刀。\"}],\"items\":[{\"name\":\"人物与画风\",\"score\":\"1\",\"evidence\":[0.0,3.12],\"reason\":\"人物身份、齐刘海黑长发和白色道服与角色设定一致，画风统一。\"},{\"name\":\"动作完成\",\"score\":\"1\",\"evidence\":[3.25,3.5],\"reason\":\"说话动作完整发生，结尾镜头中双手横握木刀的动作也完整呈现。\"},{\"name\":\"画面完整性\",\"score\":\"0.5\",\"evidence\":[3.12,4.25,5.75],\"reason\":\"F19 起木刀从无到有出现在画面边缘（F19 左下手部已接触），且在 F25 等帧出现固定的眨眼循环，局部动作不完全流畅，但未发现明显肢体崩坏或多余文字。\"}],\"observations\":[{\"id\":\"lovehina-s3c3-probe\",\"seen\":\"结尾镜头面部出现脸红，画面未出现“実力”文字框；全程无字幕或文字。\",\"evidence\":[3.5,4.92,5.25]}],\"review_needed\":false}",
+ "time_utc": "2026-12-12T14:03:13Z",
+ "parsed": {
+  "id": "lovehina-s3c3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.88
+    ],
+    "reason": "F01/F04/F16 等帧中为齐刘海黑长发女生，表情严肃，嘴巴张开有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.5,
+     4.29,
+     5.25
+    ],
+    "reason": "F22 起至结尾，她双手在胸前横握一根带护手的长形木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "人物身份、齐刘海黑长发和白色道服与角色设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.25,
+     3.5
+    ],
+    "reason": "说话动作完整发生，结尾镜头中双手横握木刀的动作也完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.12,
+     4.25,
+     5.75
+    ],
+    "reason": "F19 起木刀从无到有出现在画面边缘（F19 左下手部已接触），且在 F25 等帧出现固定的眨眼循环，局部动作不完全流畅，但未发现明显肢体崩坏或多余文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c3-probe",
+    "seen": "结尾镜头面部出现脸红，画面未出现“実力”文字框；全程无字幕或文字。",
+    "evidence": [
+     3.5,
+     4.92,
+     5.25
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

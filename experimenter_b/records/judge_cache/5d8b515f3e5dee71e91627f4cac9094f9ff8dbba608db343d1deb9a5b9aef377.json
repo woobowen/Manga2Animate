@@ -1,0 +1,61 @@
+{
+ "key": "5d8b515f3e5dee71e91627f4cac9094f9ff8dbba608db343d1deb9a5b9aef377",
+ "tag": "R063/L1/s2c2/1.00/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3164,
+  "total_tokens": 3475,
+  "completion_tokens": 311,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "image_tokens": 2651
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 16.76,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "t": 1.0
+ },
+ "raw_text": "```json\n{\n  \"observed\": [\n    {\"t\": 0.75, \"content\": \"框内可见木制门框和一把刺入的竹剑，左侧为惊恐的戴镜少年面部。\"},\n    {\"t\": 0.88, \"content\": \"竹剑和木制门框保持静态，少年面部表情持续惊恐，无突变。\"},\n    {\"t\": 1.00, \"content\": \"画面切换为室外反打视角，框内出现少年背影和持竹剑的少女。\"},\n    {\"t\": 1.12, \"content\": \"少女保持原姿势，少年背影在前景，画面稳定。\"},\n    {\"t\": 1.25, \"content\": \"竹剑从画面中央移动到少年头顶上方并伴随冲击特效，呈现受击后的动态反馈。\"}\n  ],\n  \"verdict\": \"LEGAL\",\n  \"t0\": 0.75,\n  \"t1\": 1.25,\n  \"region\": \"中心偏左\",\n  \"evidence\": \"分镜格Panel 3显示剑刺入木板，Panel 4显示剑反弹击中少年头部并伴随飞溅线条，视频1.00s处发生的视角切换与分镜逻辑一致。\",\n  \"reason\": \"窗口内包含合法的镜头切换（从近景惊恐镜头切换为反打镜头），竹剑位置的改变属于动画中正常的受击反馈和动作表现，而非生成错误。\"\n}\n```",
+ "time_utc": "2026-12-12T16:07:09Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.75,
+    "content": "框内可见木制门框和一把刺入的竹剑，左侧为惊恐的戴镜少年面部。"
+   },
+   {
+    "t": 0.88,
+    "content": "竹剑和木制门框保持静态，少年面部表情持续惊恐，无突变。"
+   },
+   {
+    "t": 1.0,
+    "content": "画面切换为室外反打视角，框内出现少年背影和持竹剑的少女。"
+   },
+   {
+    "t": 1.12,
+    "content": "少女保持原姿势，少年背影在前景，画面稳定。"
+   },
+   {
+    "t": 1.25,
+    "content": "竹剑从画面中央移动到少年头顶上方并伴随冲击特效，呈现受击后的动态反馈。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 0.75,
+  "t1": 1.25,
+  "region": "中心偏左",
+  "evidence": "分镜格Panel 3显示剑刺入木板，Panel 4显示剑反弹击中少年头部并伴随飞溅线条，视频1.00s处发生的视角切换与分镜逻辑一致。",
+  "reason": "窗口内包含合法的镜头切换（从近景惊恐镜头切换为反打镜头），竹剑位置的改变属于动画中正常的受击反馈和动作表现，而非生成错误。"
+ }
+}

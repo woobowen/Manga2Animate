@@ -1,0 +1,104 @@
+{
+ "key": "b4c40512c0aea6fcf243887c9bc41de4787d8c988c617f1dd1c41375b41623f8",
+ "tag": "R04/dispute/seam/s1c2->s2c1/J1-seam/s8",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "total_tokens": 4710,
+  "completion_tokens": 491,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 47.86,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s8",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s8",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2->s2c1\", \"before\": {\"people\": \"黑发齐刘海马尾少女，白色道服上衣，深色百褶裙和腰带，双手各持一把木刀（或竹刀）\", \"objects\": \"两把木刀，右侧垂下绳带的深色方包\", \"scene\": \"木质走廊，以速度线为背景\"}, \"after\": {\"people\": \"黑色短发、戴圆框眼镜的男孩，白色衬衫，双手撑在木栏杆上；黑发齐刘海少女，白色道服上衣，深色百褶裙和腰带，双臂交叉，腋下夹着一把木刀\", \"objects\": \"插在木柱上的木刀，木栏杆，木柱\", \"scene\": \"木制走廊和木柱，白天天空\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段少女黑发齐刘海、白色道服上衣和深色百褶裙，后段 B07 中她的发型与服饰与之一致；但前段没有清晰男孩形象，后段男孩在第一帧登场，同屏衔接需要观众识别。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段少女举刀、砍下；后段 B01 木刀插在木柱上，B02 男孩受惊。插刀正是前一动作的直接结果，符合动作接反应，物品状态连续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段速度线背景，后段从木柱特写开始，符合允许的速度线转木柱特写；场景由少女砍击转至走廊木柱与男孩反应，空间逻辑清楚，允许人物不同屏。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:51:47Z",
+ "parsed": {
+  "id": "lovehina-s1c2->s2c1",
+  "before": {
+   "people": "黑发齐刘海马尾少女，白色道服上衣，深色百褶裙和腰带，双手各持一把木刀（或竹刀）",
+   "objects": "两把木刀，右侧垂下绳带的深色方包",
+   "scene": "木质走廊，以速度线为背景"
+  },
+  "after": {
+   "people": "黑色短发、戴圆框眼镜的男孩，白色衬衫，双手撑在木栏杆上；黑发齐刘海少女，白色道服上衣，深色百褶裙和腰带，双臂交叉，腋下夹着一把木刀",
+   "objects": "插在木柱上的木刀，木栏杆，木柱",
+   "scene": "木制走廊和木柱，白天天空"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段少女黑发齐刘海、白色道服上衣和深色百褶裙，后段 B07 中她的发型与服饰与之一致；但前段没有清晰男孩形象，后段男孩在第一帧登场，同屏衔接需要观众识别。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段少女举刀、砍下；后段 B01 木刀插在木柱上，B02 男孩受惊。插刀正是前一动作的直接结果，符合动作接反应，物品状态连续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段速度线背景，后段从木柱特写开始，符合允许的速度线转木柱特写；场景由少女砍击转至走廊木柱与男孩反应，空间逻辑清楚，允许人物不同屏。"
+   }
+  ],
+  "review_needed": false
+ }
+}

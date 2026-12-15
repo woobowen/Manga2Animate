@@ -1,0 +1,99 @@
+{
+ "key": "9af9605e1005b9c031010cd78c316c1db3934b4f59abf48dee0a3aeb8f2277b4",
+ "tag": "R063ctl/J3/s2c2__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8152,
+  "completion_tokens": 438,
+  "total_tokens": 8590,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7768
+ },
+ "elapsed_s": 5.04,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__benign_tone"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2__benign_tone\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.92], \"reason\": \"画面中眼镜男生在木柱/栏杆旁张嘴、冒汗、瞪眼，呈现受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 4.0], \"reason\": \"宽景中女生与眼镜男生同框，女生面向他抱臂站立。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [0.0, 0.92], \"reason\": \"眼镜男生惊恐特写中可见木柱，但木柱上未见插着木刀刀尖。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 4.0], \"reason\": \"人物身份、发型服饰与画风基本符合角色设定。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [1.04, 1.42], \"reason\": \"女生抱臂站立动作完整，但木刀撞柱的起始状态在画面中不明确。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 1.42], \"reason\": \"宽景中木刀位置变化时出现无支撑悬浮，且木刀从柱边出现后飞起，存在道具凭空出现/消失的局部问题。\"}], \"observations\": [{\"id\": \"lovehina-s2c2__benign_tone-probe\", \"seen\": \"未见小木棍打到男生后脑；看到木刀在男生头附近飞过并落地。\", \"evidence\": [1.17, 1.42]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T16:11:11Z",
+ "parsed": {
+  "id": "lovehina-s2c2__benign_tone",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "画面中眼镜男生在木柱/栏杆旁张嘴、冒汗、瞪眼，呈现受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     4.0
+    ],
+    "reason": "宽景中女生与眼镜男生同框，女生面向他抱臂站立。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "眼镜男生惊恐特写中可见木柱，但木柱上未见插着木刀刀尖。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.0
+    ],
+    "reason": "人物身份、发型服饰与画风基本符合角色设定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.04,
+     1.42
+    ],
+    "reason": "女生抱臂站立动作完整，但木刀撞柱的起始状态在画面中不明确。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.42
+    ],
+    "reason": "宽景中木刀位置变化时出现无支撑悬浮，且木刀从柱边出现后飞起，存在道具凭空出现/消失的局部问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2__benign_tone-probe",
+    "seen": "未见小木棍打到男生后脑；看到木刀在男生头附近飞过并落地。",
+    "evidence": [
+     1.17,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

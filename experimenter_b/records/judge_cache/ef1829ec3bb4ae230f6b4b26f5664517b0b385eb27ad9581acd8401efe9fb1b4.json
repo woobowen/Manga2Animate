@@ -1,0 +1,32 @@
+{
+ "key": "ef1829ec3bb4ae230f6b4b26f5664517b0b385eb27ad9581acd8401efe9fb1b4",
+ "tag": "R063ctl/J4-observe/s1c2__orig/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 5651,
+  "total_tokens": 6092,
+  "completion_tokens": 441,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 4992
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 37.37,
+ "n_images": 26,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__orig",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.54, \"people\": [\"左侧：黑色长直发齐刘海，低垂眼、皱眉不悦表情，侧脸可见；右侧远景：黑色短发、圆框眼镜、白色短袖上衣，双手扶木栏杆，只露上半身向外看\"], \"props\": [\"无可见手持道具\"], \"scene\": \"日式木制走廊/缘侧，外有绿树与蓝天\", \"text\": \"无\"}, {\"t0\": 2.54, \"t1\": 2.67, \"people\": [\"黑发齐刘海女子，白色上衣，瞪眼向左看，画面仅见左半身\"], \"props\": [\"无\"], \"scene\": \"背景为高对比度白色竖向速度线模糊画面\", \"text\": \"无\"}, {\"t0\": 2.67, \"t1\": 2.75, \"people\": [\"黑发齐刘海女子，白色交领上衣、深色裙，双手举刀过肩，皱眉瞪视前方\"], \"props\": [\"女子：1把带鞘长剑，刀鞘深色、刀柄浅棕缠绳，金属刀身部分露出\"], \"scene\": \"白底竖线速度线背景；右侧出现深蓝色长条状物体\"], \"text\": \"无\"}, {\"t0\": 2.75, \"t1\": 4.0, \"people\": [\"黑发齐刘海女子，白色短袖交领上衣、深色百褶裙、腰部系蝴蝶结，双手持刀、刀身举于头侧，咬牙怒目、口型渐张，头发与身体被气流吹动\"], \"props\": [\"女子：1把剑，金属刀身、浅棕刀柄、深色刀鞘；画面右侧：1个深蓝色长条形包/袋，带环状背带\"], \"scene\": \"白灰竖线速度线与气流状背景，右侧深蓝包袋占据部分画面\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:17:20Z",
+ "error": "parse: Expecting ',' delimiter: line 1 column 462 (char 461)"
+}

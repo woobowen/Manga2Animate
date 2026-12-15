@@ -1,0 +1,105 @@
+{
+ "key": "f09a5fc464e47d3b4f42b17138b8fdd484214829d6dce4fa452cebfa7e401362",
+ "tag": "R07/kick/seam/s1c1->s2c2/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4907,
+  "completion_tokens": 469,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 21.3,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1->s2c2\", \"before\": {\"people\": \"双马尾女孩（黑色双马尾、浅米色立领外套，惊恐表情，特写眼部）\", \"objects\": \"无（圆柱体未在可见帧内出现）\", \"scene\": \"无法判定（仅眼部特写，背景仅见少量皮肤）\"}, \"after\": {\"people\": \"双马尾女孩（黑色双马尾、浅米色立领外套，张嘴惊恐表情，面部中景）\", \"objects\": \"无（圆柱体未在可见帧内出现）\", \"scene\": \"抽象放射线背景，无具体环境\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧均为同一女孩：黑色双马尾、浅米色立领外套，服饰与发型完全一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾为眼部特写、表情惊恐；后段开头为面部中景、张嘴惊恐并进入放射线状态，情绪是延续的，但景别由眼部扩到面部，且圆柱体在前段所有可见帧中均未出现，仅能从原漫画文本推断其落下，因此有可察觉但不太严重的问题。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为特写，后段为人物加放射线背景，未见可对应的环境参照，空间关系无法严格验证；但作为动作延续的切至面部，允许物体暂时出画，且在漫画原作中该镜头为圆柱体险情后的惊恐反应，因此判定有可察觉但不太严重的问题。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:57:35Z",
+ "parsed": {
+  "id": "kick-s1c1->s2c2",
+  "before": {
+   "people": "双马尾女孩（黑色双马尾、浅米色立领外套，惊恐表情，特写眼部）",
+   "objects": "无（圆柱体未在可见帧内出现）",
+   "scene": "无法判定（仅眼部特写，背景仅见少量皮肤）"
+  },
+  "after": {
+   "people": "双马尾女孩（黑色双马尾、浅米色立领外套，张嘴惊恐表情，面部中景）",
+   "objects": "无（圆柱体未在可见帧内出现）",
+   "scene": "抽象放射线背景，无具体环境"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧均为同一女孩：黑色双马尾、浅米色立领外套，服饰与发型完全一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾为眼部特写、表情惊恐；后段开头为面部中景、张嘴惊恐并进入放射线状态，情绪是延续的，但景别由眼部扩到面部，且圆柱体在前段所有可见帧中均未出现，仅能从原漫画文本推断其落下，因此有可察觉但不太严重的问题。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为特写，后段为人物加放射线背景，未见可对应的环境参照，空间关系无法严格验证；但作为动作延续的切至面部，允许物体暂时出画，且在漫画原作中该镜头为圆柱体险情后的惊恐反应，因此判定有可察觉但不太严重的问题。"
+   }
+  ],
+  "review_needed": false
+ }
+}

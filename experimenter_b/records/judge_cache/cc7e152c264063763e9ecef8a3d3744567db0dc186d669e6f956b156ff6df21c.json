@@ -1,0 +1,100 @@
+{
+ "key": "cc7e152c264063763e9ecef8a3d3744567db0dc186d669e6f956b156ff6df21c",
+ "tag": "R07/elf3/J4/s2c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9610,
+  "completion_tokens": 453,
+  "total_tokens": 10063,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 9098
+ },
+ "elapsed_s": 8.67,
+ "n_images": 36,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.42], \"reason\": \"前景右手张开五指，手掌朝前，呈挥手招呼状，持续到镜头切换。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.42, 5.0], \"reason\": \"银发尖耳女孩近景：双眼睁大、张嘴、脸颊有汗珠，呈惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.42, 5.0], \"reason\": \"银发尖耳紫瞳少女形象与原作设定一致，画风为正常动画赛璐璐风格。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"挥手动作在首镜头中可见，惊愕表情在第二镜头中完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [1.92, 2.25], \"reason\": \"女孩嘴部出现白色矩形物体（疑似胶布或纸条）覆盖，与角色设定不符，属明显异常。\"}], \"observations\": [{\"id\": \"elf3-s2c3-probe\", \"seen\": \"远处山丘上有一个戴宽檐帽、穿深色外衣的小剪影人物，静止站立；旁边有深色团状物短暂出现并消失。画面未显示画外男孩的喊话动作。\", \"evidence\": [0.0, 1.42]}], \"review_needed\": true, \"defects\": [{\"t0\": 1.92, \"t1\": 2.25, \"region\": \"女孩嘴部\", \"evidence\": \"嘴角附近出现白色矩形物体，像胶布或纸条覆盖在嘴上。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-13T05:42:23Z",
+ "parsed": {
+  "id": "elf3-s2c3",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.42
+    ],
+    "reason": "前景右手张开五指，手掌朝前，呈挥手招呼状，持续到镜头切换。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.42,
+     5.0
+    ],
+    "reason": "银发尖耳女孩近景：双眼睁大、张嘴、脸颊有汗珠，呈惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.42,
+     5.0
+    ],
+    "reason": "银发尖耳紫瞳少女形象与原作设定一致，画风为正常动画赛璐璐风格。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "挥手动作在首镜头中可见，惊愕表情在第二镜头中完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     1.92,
+     2.25
+    ],
+    "reason": "女孩嘴部出现白色矩形物体（疑似胶布或纸条）覆盖，与角色设定不符，属明显异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c3-probe",
+    "seen": "远处山丘上有一个戴宽檐帽、穿深色外衣的小剪影人物，静止站立；旁边有深色团状物短暂出现并消失。画面未显示画外男孩的喊话动作。",
+    "evidence": [
+     0.0,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 1.92,
+    "t1": 2.25,
+    "region": "女孩嘴部",
+    "evidence": "嘴角附近出现白色矩形物体，像胶布或纸条覆盖在嘴上。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

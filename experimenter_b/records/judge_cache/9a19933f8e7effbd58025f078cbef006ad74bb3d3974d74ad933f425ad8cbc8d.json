@@ -1,0 +1,137 @@
+{
+ "key": "9a19933f8e7effbd58025f078cbef006ad74bb3d3974d74ad933f425ad8cbc8d",
+ "tag": "R07/elf3/seg/s2c1/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9487,
+  "total_tokens": 9826,
+  "completion_tokens": 339,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8357
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.98,
+ "n_images": 39,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.0833,
+   1.2083,
+   1.25,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.25,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4167,
+   3.4583,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 3.92], \"reason\": \"画面持续显示一只张开五指的手掌，呈挥手的姿态。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.92, 5.0], \"reason\": \"尖耳女孩面部近景，睁大双眼、张嘴且脸颊有汗珠，呈现惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.92], \"reason\": \"尖耳女孩的发型、紫瞳和尖耳与原设定一致，画风精美无崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"挥手招呼和惊愕反应的片段均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"画面无肢体或面部崩坏，无物体凭空出现消失，无文字或字幕。\"}], \"observations\": [{\"id\": \"elf3-s2c1-probe\", \"seen\": \"远处山丘上出现带有角状或帽状轮廓的黑色剪影。\", \"evidence\": [0.0, 3.92]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:11:55Z",
+ "parsed": {
+  "id": "elf3-s2c1",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "画面持续显示一只张开五指的手掌，呈挥手的姿态。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.92,
+     5.0
+    ],
+    "reason": "尖耳女孩面部近景，睁大双眼、张嘴且脸颊有汗珠，呈现惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "尖耳女孩的发型、紫瞳和尖耳与原设定一致，画风精美无崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "挥手招呼和惊愕反应的片段均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "画面无肢体或面部崩坏，无物体凭空出现消失，无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c1-probe",
+    "seen": "远处山丘上出现带有角状或帽状轮廓的黑色剪影。",
+    "evidence": [
+     0.0,
+     3.92
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

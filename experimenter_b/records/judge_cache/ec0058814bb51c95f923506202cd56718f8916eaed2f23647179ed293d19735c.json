@@ -1,0 +1,64 @@
+{
+ "key": "ec0058814bb51c95f923506202cd56718f8916eaed2f23647179ed293d19735c",
+ "tag": "R07/elf3/J4-observe/s2c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7884,
+  "completion_tokens": 242,
+  "total_tokens": 8126,
+  "prompt_tokens_details": {
+   "cached_tokens": 7680
+  },
+  "prompt_cache_hit_tokens": 7680,
+  "prompt_cache_miss_tokens": 204
+ },
+ "elapsed_s": 4.94,
+ "n_images": 37,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.79, \"people\": [\"画面右侧：仅见一只浅肤色右手，五指张开，背景中远处有一戴高帽者与一圆头形人影的黑色剪影\"], \"props\": [\"无可见道具\"], \"scene\": \"蓝色放射状线条天空与灰色岩石边缘，远处强烈白光\", \"text\": \"无\"}, {\"t0\": 3.92, \"t1\": 5.0, \"people\": [\"银白长发、尖耳、紫色眼睛的女性角色，面部特写，神情震惊，额头有竖线阴影，脸颊有汗珠，嘴微张\"], \"props\": [\"无可见道具\"], \"scene\": \"深蓝背景，角色面部特写\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 0.0, \"t1\": 3.79, \"region\": \"右中\", \"what\": \"右手为五根手指，但大拇指与其余手指的朝向和关节结构不符，呈六个指节状轮廓\", \"confidence\": \"中\"}]}",
+ "time_utc": "2026-12-13T05:40:54Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.79,
+    "people": [
+     "画面右侧：仅见一只浅肤色右手，五指张开，背景中远处有一戴高帽者与一圆头形人影的黑色剪影"
+    ],
+    "props": [
+     "无可见道具"
+    ],
+    "scene": "蓝色放射状线条天空与灰色岩石边缘，远处强烈白光",
+    "text": "无"
+   },
+   {
+    "t0": 3.92,
+    "t1": 5.0,
+    "people": [
+     "银白长发、尖耳、紫色眼睛的女性角色，面部特写，神情震惊，额头有竖线阴影，脸颊有汗珠，嘴微张"
+    ],
+    "props": [
+     "无可见道具"
+    ],
+    "scene": "深蓝背景，角色面部特写",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 0.0,
+    "t1": 3.79,
+    "region": "右中",
+    "what": "右手为五根手指，但大拇指与其余手指的朝向和关节结构不符，呈六个指节状轮廓",
+    "confidence": "中"
+   }
+  ]
+ }
+}

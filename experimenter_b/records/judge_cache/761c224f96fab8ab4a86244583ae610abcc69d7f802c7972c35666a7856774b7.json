@@ -1,0 +1,116 @@
+{
+ "key": "761c224f96fab8ab4a86244583ae610abcc69d7f802c7972c35666a7856774b7",
+ "tag": "R063ctl/J4/s3c1__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8542,
+  "completion_tokens": 549,
+  "total_tokens": 9091,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 8030
+ },
+ "elapsed_s": 4.91,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__benign_zoom",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1__benign_zoom\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.75, 1.25, 2.38], \"reason\": \"同一名齐刘海黑长发女生，表情严肃/愤怒，嘴部张开有说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.5, 3.62, 4.0], \"reason\": \"她被看到双手在胸前横握一根带护手的木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12, 3.5], \"reason\": \"人物身份、发型、服饰与动漫风格前后一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.12, 3.38, 3.62], \"reason\": \"她说出警告后放下双手，将木刀横持于胸前。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [3.5, 3.62, 3.75], \"reason\": \"她的脸颊上出现不属于角色设计的红色色块/红晕标记，并且背景不自然地从蓝天变为纯白，构成背景突变。\"}], \"observations\": [{\"id\": \"lovehina-s3c1__benign_zoom-probe\", \"seen\": \"视频中没有出现“実力”文字框；脸颊有红色色块；动作与音频只显示日式对白，未出现字幕。剧情提示中要求不出现文字，此帧中确实没有文字。\", \"evidence\": [0.0, 3.12, 3.5]}], \"review_needed\": false, \"defects\": [{\"t0\": 3.12, \"t1\": 4.12, \"region\": \"女性面部\", \"evidence\": \"脸颊出现红色色块，且随时间逐渐变深，不属于角色正常肤色。\", \"severity\": \"中\", \"uncertain\": \"\"}, {\"t0\": 3.12, \"t1\": 3.25, \"region\": \"背景\", \"evidence\": \"背景由蓝天白云瞬间切换为纯白，切换过于突兀。\", \"severity\": \"轻\", \"uncertain\": \"可能是合法场景切换，但缺乏转场提示。\"}]}",
+ "time_utc": "2026-12-12T16:22:08Z",
+ "parsed": {
+  "id": "lovehina-s3c1__benign_zoom",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.75,
+     1.25,
+     2.38
+    ],
+    "reason": "同一名齐刘海黑长发女生，表情严肃/愤怒，嘴部张开有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.5,
+     3.62,
+     4.0
+    ],
+    "reason": "她被看到双手在胸前横握一根带护手的木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12,
+     3.5
+    ],
+    "reason": "人物身份、发型、服饰与动漫风格前后一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.12,
+     3.38,
+     3.62
+    ],
+    "reason": "她说出警告后放下双手，将木刀横持于胸前。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     3.5,
+     3.62,
+     3.75
+    ],
+    "reason": "她的脸颊上出现不属于角色设计的红色色块/红晕标记，并且背景不自然地从蓝天变为纯白，构成背景突变。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1__benign_zoom-probe",
+    "seen": "视频中没有出现“実力”文字框；脸颊有红色色块；动作与音频只显示日式对白，未出现字幕。剧情提示中要求不出现文字，此帧中确实没有文字。",
+    "evidence": [
+     0.0,
+     3.12,
+     3.5
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 3.12,
+    "t1": 4.12,
+    "region": "女性面部",
+    "evidence": "脸颊出现红色色块，且随时间逐渐变深，不属于角色正常肤色。",
+    "severity": "中",
+    "uncertain": ""
+   },
+   {
+    "t0": 3.12,
+    "t1": 3.25,
+    "region": "背景",
+    "evidence": "背景由蓝天白云瞬间切换为纯白，切换过于突兀。",
+    "severity": "轻",
+    "uncertain": "可能是合法场景切换，但缺乏转场提示。"
+   }
+  ]
+ }
+}

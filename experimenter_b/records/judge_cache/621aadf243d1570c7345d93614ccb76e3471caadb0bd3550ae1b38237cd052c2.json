@@ -1,0 +1,68 @@
+{
+ "key": "621aadf243d1570c7345d93614ccb76e3471caadb0bd3550ae1b38237cd052c2",
+ "tag": "R063/J4-observe/s3c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6869,
+  "total_tokens": 7070,
+  "completion_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6144
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 11.35,
+ "n_images": 32,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"黑长直齐刘海少女，穿白色上衣，表情愤怒，张嘴说话\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 3.25, \"people\": [\"黑长直齐刘海少女，穿白色道服，表情严肃，脸红\"], \"props\": [], \"scene\": \"白色背景\", \"text\": \"无\"}, {\"t0\": 3.25, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，穿白色道服，表情愤怒，脸红，双手握木刀\"], \"props\": [\"木刀：少女持有，1把，木制，棕色\"], \"scene\": \"白色背景\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:02:54Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.12,
+    "people": [
+     "黑长直齐刘海少女，穿白色上衣，表情愤怒，张嘴说话"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.12,
+    "t1": 3.25,
+    "people": [
+     "黑长直齐刘海少女，穿白色道服，表情严肃，脸红"
+    ],
+    "props": [],
+    "scene": "白色背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.25,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海少女，穿白色道服，表情愤怒，脸红，双手握木刀"
+    ],
+    "props": [
+     "木刀：少女持有，1把，木制，棕色"
+    ],
+    "scene": "白色背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

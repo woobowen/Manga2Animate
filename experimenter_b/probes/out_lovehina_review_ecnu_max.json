@@ -1,0 +1,195 @@
+{
+  "model_reported": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 3265,
+    "total_tokens": 3937,
+    "completion_tokens": 672,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2880
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_s": 20.9,
+  "n_frames": 15,
+  "rows": [
+    {
+      "id": "Q1",
+      "expected": "YES",
+      "got": "YES",
+      "match": true
+    },
+    {
+      "id": "Q2",
+      "expected": "YES",
+      "got": "YES",
+      "match": true
+    },
+    {
+      "id": "Q3",
+      "expected": "YES",
+      "got": "YES",
+      "match": true
+    },
+    {
+      "id": "Q4",
+      "expected": "NO",
+      "got": "NO",
+      "match": true
+    },
+    {
+      "id": "Q5",
+      "expected": "NO",
+      "got": "NO",
+      "match": true
+    },
+    {
+      "id": "Q6",
+      "expected": "NO",
+      "got": "NO",
+      "match": true
+    },
+    {
+      "id": "Q7",
+      "expected": "YES",
+      "got": "YES",
+      "match": true
+    },
+    {
+      "id": "Q8",
+      "expected": "YES",
+      "got": "YES",
+      "match": true
+    },
+    {
+      "id": "Q9",
+      "expected": "NO",
+      "got": "NO",
+      "match": true
+    },
+    {
+      "id": "Q10",
+      "expected": "YES",
+      "got": "YES",
+      "match": true
+    }
+  ],
+  "matched": 10,
+  "total": 10,
+  "raw_answers": [
+    {
+      "id": 1,
+      "answer": "YES",
+      "frames": [
+        "t=4s"
+      ],
+      "why": "At t=4s, a wooden sword is visibly embedded in the wooden pillar near the boy's face."
+    },
+    {
+      "id": 2,
+      "answer": "YES",
+      "frames": [
+        "t=12s",
+        "t=13s",
+        "t=14s"
+      ],
+      "why": "From t=12s to t=14s, the girl is holding a wooden sword horizontally with both hands."
+    },
+    {
+      "id": 3,
+      "answer": "YES",
+      "frames": [
+        "t=0s",
+        "t=1s",
+        "t=2s",
+        "t=4s",
+        "t=5s",
+        "t=6s"
+      ],
+      "why": "The boy is wearing glasses in multiple frames, including t=0s, t=1s, t=2s, t=4s, t=5s, and t=6s."
+    },
+    {
+      "id": 4,
+      "answer": "NO",
+      "frames": [
+        "t=5s",
+        "t=6s",
+        "t=7s",
+        "t=8s",
+        "t=10s",
+        "t=11s"
+      ],
+      "why": "The girl does not punch the boy with her fist at any point in the shown frames."
+    },
+    {
+      "id": 5,
+      "answer": "NO",
+      "frames": [
+        "t=0s",
+        "t=5s",
+        "t=10s",
+        "t=14s"
+      ],
+      "why": "Only the girl and the boy appear in the frames; no third person is visible."
+    },
+    {
+      "id": 6,
+      "answer": "NO",
+      "frames": [
+        "t=0s",
+        "t=5s",
+        "t=10s",
+        "t=14s"
+      ],
+      "why": "The girl's hair remains black throughout all frames."
+    },
+    {
+      "id": 7,
+      "answer": "YES",
+      "frames": [
+        "t=5s",
+        "t=6s",
+        "t=7s",
+        "t=8s"
+      ],
+      "why": "Between t=5s and t=8s, the girl is standing with her arms crossed."
+    },
+    {
+      "id": 8,
+      "answer": "YES",
+      "frames": [
+        "t=5s",
+        "t=6s",
+        "t=7s",
+        "t=8s"
+      ],
+      "why": "From t=5s to t=8s, the boy is shown from behind with the back of his head facing the camera."
+    },
+    {
+      "id": 9,
+      "answer": "NO",
+      "frames": [
+        "t=0s",
+        "t=4s",
+        "t=5s",
+        "t=10s",
+        "t=14s"
+      ],
+      "why": "The background remains daytime with a blue sky in all frames; the scene never changes to nighttime."
+    },
+    {
+      "id": 10,
+      "answer": "YES",
+      "frames": [
+        "t=0s",
+        "t=1s",
+        "t=2s"
+      ],
+      "why": "During the first three seconds (t=0s to t=2s), the girl is shown in an extreme close-up of her eyes."
+    }
+  ],
+  "note": "rescored offline from the same raw_answers after fixing id normalisation (model returned 1 instead of Q1); no second call"
+}

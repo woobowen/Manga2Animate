@@ -1,0 +1,127 @@
+{
+ "key": "86694585acfd21c0b07f1424142d428707cca3d781049d8673a9486c468b4ad0",
+ "tag": "R063/J4/s2c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8521,
+  "completion_tokens": 706,
+  "total_tokens": 9227,
+  "prompt_tokens_details": {
+   "cached_tokens": 768
+  },
+  "prompt_cache_hit_tokens": 768,
+  "prompt_cache_miss_tokens": 7753
+ },
+ "elapsed_s": 6.08,
+ "n_images": 32,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.17, 0.5], \"reason\": \"戴眼镜的男孩在木制栏杆旁，流着汗、张着嘴，神情惊恐。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.75, 2.25], \"reason\": \"宽镜头中可见男孩与女孩同处一个画面，女孩双臂交叉站立，面向男孩。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.25, 0.5], \"reason\": \"男孩特写时，画面左侧可见一根尖头木棍插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.17, 0.75], \"reason\": \"人物身份、眼镜、白衬衫、长裙与各自发型均保持一致，画风也基本一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.67, 1.04], \"reason\": \"受惊与对峙姿态成立，但从特写切换到宽镜头后，在特写中插在木柱上的木棍消失，男孩头发轮廓也有突变。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [0.67, 1.04, 3.38], \"reason\": \"柱上的木棍道具在切镜后消失，女孩身后的长木棍凭空出现，男孩头发由平滑突变为多根尖刺状，均属明显画面问题。\"}], \"observations\": [{\"id\": \"lovehina-s2c1-probe\", \"seen\": \"没有看到木棍打中男孩后脑；特写中只看到木棍插在柱上，宽镜头里也没有木棍与后脑接触的画面。\", \"evidence\": [0.25, 0.75]}], \"review_needed\": true, \"defects\": [{\"t0\": 0.67, \"t1\": 0.75, \"region\": \"左中\", \"evidence\": \"特写中插入木柱的尖头木棍在宽镜头中消失。\", \"severity\": \"中\", \"uncertain\": \"切镜导致可能被遮挡，需查看 0.62–0.75 秒的加密帧。\"}, {\"t0\": 0.67, \"t1\": 0.92, \"region\": \"右上\", \"evidence\": \"女孩身后的长木棍在切镜前后从无到有出现。\", \"severity\": \"中\", \"uncertain\": \"道具被身体或构图遮挡的可能未排除，需查看 0.67–0.92 秒的加密帧。\"}, {\"t0\": 1.04, \"t1\": 3.38, \"region\": \"左上\", \"evidence\": \"男孩头发轮廓由较平滑的短发突变为多根尖刺状边缘。\", \"severity\": \"重\", \"uncertain\": \"发型轮廓持续异常，并非运动模糊。\"}]}",
+ "time_utc": "2026-12-12T16:01:28Z",
+ "parsed": {
+  "id": "lovehina-s2c1",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.17,
+     0.5
+    ],
+    "reason": "戴眼镜的男孩在木制栏杆旁，流着汗、张着嘴，神情惊恐。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     2.25
+    ],
+    "reason": "宽镜头中可见男孩与女孩同处一个画面，女孩双臂交叉站立，面向男孩。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.25,
+     0.5
+    ],
+    "reason": "男孩特写时，画面左侧可见一根尖头木棍插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.17,
+     0.75
+    ],
+    "reason": "人物身份、眼镜、白衬衫、长裙与各自发型均保持一致，画风也基本一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.67,
+     1.04
+    ],
+    "reason": "受惊与对峙姿态成立，但从特写切换到宽镜头后，在特写中插在木柱上的木棍消失，男孩头发轮廓也有突变。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     0.67,
+     1.04,
+     3.38
+    ],
+    "reason": "柱上的木棍道具在切镜后消失，女孩身后的长木棍凭空出现，男孩头发由平滑突变为多根尖刺状，均属明显画面问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1-probe",
+    "seen": "没有看到木棍打中男孩后脑；特写中只看到木棍插在柱上，宽镜头里也没有木棍与后脑接触的画面。",
+    "evidence": [
+     0.25,
+     0.75
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 0.67,
+    "t1": 0.75,
+    "region": "左中",
+    "evidence": "特写中插入木柱的尖头木棍在宽镜头中消失。",
+    "severity": "中",
+    "uncertain": "切镜导致可能被遮挡，需查看 0.62–0.75 秒的加密帧。"
+   },
+   {
+    "t0": 0.67,
+    "t1": 0.92,
+    "region": "右上",
+    "evidence": "女孩身后的长木棍在切镜前后从无到有出现。",
+    "severity": "中",
+    "uncertain": "道具被身体或构图遮挡的可能未排除，需查看 0.67–0.92 秒的加密帧。"
+   },
+   {
+    "t0": 1.04,
+    "t1": 3.38,
+    "region": "左上",
+    "evidence": "男孩头发轮廓由较平滑的短发突变为多根尖刺状边缘。",
+    "severity": "重",
+    "uncertain": "发型轮廓持续异常，并非运动模糊。"
+   }
+  ]
+ }
+}

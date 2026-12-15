@@ -1,0 +1,135 @@
+{
+ "key": "fb176c1c2b74d2055ce9d03e6be7ba80210faaa587e7b5fa18054d6d28b3c100",
+ "tag": "R07/elf3/seg/WHc2w2/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9210,
+  "total_tokens": 9708,
+  "completion_tokens": 498,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7973
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.28,
+ "n_images": 37,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.5833,
+   5.7083,
+   5.75,
+   5.8333,
+   5.9583,
+   6.0833,
+   6.2083,
+   6.25,
+   6.3333,
+   6.4583,
+   6.75,
+   7.1667,
+   7.25,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.75,
+   7.7917,
+   7.9167,
+   8.0417,
+   8.1667,
+   8.25,
+   8.75,
+   9.25,
+   9.75,
+   10.25,
+   10.4583
+  ]
+ },
+ "raw_text": "```json\n{\n  \"id\": \"elf3-WHc2w2\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [5.0, 5.58],\n      \"reason\": \"视频从5.00秒到5.58秒，画面右侧清晰显示了一只张开五指、掌心向外的手部，处于挥手招呼的姿势。\"\n    },\n    {\n      \"id\": \"elf3-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [8.04, 8.75],\n      \"reason\": \"视频从8.04秒开始，尖耳女孩呈现明显的惊愕表情，眼睛睁大，嘴巴张开且额头有表示紧张的黑线，到8.75秒仍保持震惊神态，特征符合事实描述。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [8.04, 10.25],\n      \"reason\": \"女孩尖耳、银发、紫瞳的特征以及动画画风与原设定的漫画分镜高度一致，未见明显画风崩坏。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [5.0, 8.75],\n      \"reason\": \"视频完整展示了画外手部的挥手招呼动作，以及尖耳女孩惊愕反应的完整过程，时长充足。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [6.08, 6.21],\n      \"reason\": \"在6.08秒至6.21秒之间，画面左侧突然出现一个模糊的蓝色人影又迅速消失，存在非设定物体的突兀跳变，破坏了画面的连续性。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-WHc2w2-probe\",\n      \"seen\": \"画面左上方远处山丘上出现一个长着尖角、有尾巴的黑色剪影，形态呈类似鸟类或具有角的生物形状。\",\n      \"evidence\": [4.5, 5.0]\n    }\n  ],\n  \"review_needed\": false\n}\n```",
+ "time_utc": "2026-12-13T05:30:03Z",
+ "parsed": {
+  "id": "elf3-WHc2w2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     5.0,
+     5.58
+    ],
+    "reason": "视频从5.00秒到5.58秒，画面右侧清晰显示了一只张开五指、掌心向外的手部，处于挥手招呼的姿势。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     8.04,
+     8.75
+    ],
+    "reason": "视频从8.04秒开始，尖耳女孩呈现明显的惊愕表情，眼睛睁大，嘴巴张开且额头有表示紧张的黑线，到8.75秒仍保持震惊神态，特征符合事实描述。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.04,
+     10.25
+    ],
+    "reason": "女孩尖耳、银发、紫瞳的特征以及动画画风与原设定的漫画分镜高度一致，未见明显画风崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     5.0,
+     8.75
+    ],
+    "reason": "视频完整展示了画外手部的挥手招呼动作，以及尖耳女孩惊愕反应的完整过程，时长充足。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     6.08,
+     6.21
+    ],
+    "reason": "在6.08秒至6.21秒之间，画面左侧突然出现一个模糊的蓝色人影又迅速消失，存在非设定物体的突兀跳变，破坏了画面的连续性。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc2w2-probe",
+    "seen": "画面左上方远处山丘上出现一个长着尖角、有尾巴的黑色剪影，形态呈类似鸟类或具有角的生物形状。",
+    "evidence": [
+     4.5,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

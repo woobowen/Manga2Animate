@@ -1,0 +1,105 @@
+{
+ "key": "f2b03c944c24955ffb8c8f207c1a19f960c03c5c790536e7eca3fac554f46651",
+ "tag": "R07/elf3/seam/s1c3->s2c1/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5201,
+  "completion_tokens": 438,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 26.15,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c3->s2c1\", \"before\": {\"people\": \"精灵少女（银色长发、尖耳、紫色露肩长裙配深紫色外袍、戴有金色方扣腰带）；小魔兽（棕色毛发、大耳、胸前有白色绒毛和蓝灰色小包/挂饰）\", \"objects\": \"无\", \"scene\": \"沙滩，左侧有棕榈树干和叶片，背景有音符特效\"}, \"after\": {\"people\": \"画面内为精灵少女的一只手（浅肤色、袖口有紫色和深紫色层叠）；远景悬崖上另有黑影（一只形似戴高帽站立，一只形似蹲坐）\", \"objects\": \"无\", \"scene\": \"悬崖边缘，背景为蓝色放射状速度线及强光\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": 1, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段人物为精灵少女，后段画面内伸出的手上紫色袖口与精灵少女的服饰相符，属于人物切换视角的延续。\"}, {\"name\": \"动作和物品状态\", \"score\": 0.5, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段精灵少女双手在胸前比划，后段变为一只手伸出，属于可察觉的动作跳变，但在人物切换和景别变化的允许范围内。\"}, {\"name\": \"空间与转场逻辑\", \"score\": 0.5, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为海滩平视，后段变为悬崖边缘并带速度线特效，转场存在明显的空间跳跃，但与漫画分镜的切换逻辑相符。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:16:08Z",
+ "parsed": {
+  "id": "elf3-s1c3->s2c1",
+  "before": {
+   "people": "精灵少女（银色长发、尖耳、紫色露肩长裙配深紫色外袍、戴有金色方扣腰带）；小魔兽（棕色毛发、大耳、胸前有白色绒毛和蓝灰色小包/挂饰）",
+   "objects": "无",
+   "scene": "沙滩，左侧有棕榈树干和叶片，背景有音符特效"
+  },
+  "after": {
+   "people": "画面内为精灵少女的一只手（浅肤色、袖口有紫色和深紫色层叠）；远景悬崖上另有黑影（一只形似戴高帽站立，一只形似蹲坐）",
+   "objects": "无",
+   "scene": "悬崖边缘，背景为蓝色放射状速度线及强光"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 1,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段人物为精灵少女，后段画面内伸出的手上紫色袖口与精灵少女的服饰相符，属于人物切换视角的延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 0.5,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段精灵少女双手在胸前比划，后段变为一只手伸出，属于可察觉的动作跳变，但在人物切换和景别变化的允许范围内。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 0.5,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为海滩平视，后段变为悬崖边缘并带速度线特效，转场存在明显的空间跳跃，但与漫画分镜的切换逻辑相符。"
+   }
+  ],
+  "review_needed": false
+ }
+}

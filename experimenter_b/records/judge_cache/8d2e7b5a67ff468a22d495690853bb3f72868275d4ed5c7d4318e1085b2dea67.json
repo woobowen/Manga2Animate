@@ -1,0 +1,127 @@
+{
+ "key": "8d2e7b5a67ff468a22d495690853bb3f72868275d4ed5c7d4318e1085b2dea67",
+ "tag": "R07/kick/seg/WHc1w3/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8066,
+  "completion_tokens": 410,
+  "total_tokens": 8476,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7682
+ },
+ "elapsed_s": 7.14,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.5,
+   11.5833,
+   11.7083,
+   11.8333,
+   11.9583,
+   12.0,
+   12.0833,
+   12.2083,
+   12.3333,
+   12.4583,
+   12.5,
+   13.0,
+   13.0833,
+   13.2083,
+   13.3333,
+   13.4583,
+   13.5,
+   13.5833,
+   13.7083,
+   13.8333,
+   13.9583,
+   14.0,
+   14.5,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [12.08], \"reason\": \"F14 起，一个浅色刺猬头、穿白衬衫、深色西装打领带的男生做出高踢腿动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [12.08], \"reason\": \"F14-F31 中他的鞋底一直抵在大圆柱体表面并使其开裂，并非踢空。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [12.08, 13.0], \"reason\": \"男生的浅色刺猬头、白衬衫、深色西装和领带与角色设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [10.25, 12.08, 14.0], \"reason\": \"视频先特写脚步落地，再完整展示高踢命中圆柱体，但结尾停在踢中物体破裂，未展示收腿或物体偏转，动作结果只完成到接触破裂。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [10.25, 12.08], \"reason\": \"未发现多出道具、角色色块、肢体崩坏，也未出现文字或字幕，画面元素保持稳定。\"}], \"observations\": [{\"id\": \"kick-WHc1w3-probe\", \"seen\": \"先看到脚步重重落地特写（F01-F13），随后在 F14 接触圆柱体并造成破裂；未看到物体偏转或女孩脱险。\", \"evidence\": [10.25, 12.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:21:11Z",
+ "parsed": {
+  "id": "kick-WHc1w3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     12.08
+    ],
+    "reason": "F14 起，一个浅色刺猬头、穿白衬衫、深色西装打领带的男生做出高踢腿动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     12.08
+    ],
+    "reason": "F14-F31 中他的鞋底一直抵在大圆柱体表面并使其开裂，并非踢空。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     12.08,
+     13.0
+    ],
+    "reason": "男生的浅色刺猬头、白衬衫、深色西装和领带与角色设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     10.25,
+     12.08,
+     14.0
+    ],
+    "reason": "视频先特写脚步落地，再完整展示高踢命中圆柱体，但结尾停在踢中物体破裂，未展示收腿或物体偏转，动作结果只完成到接触破裂。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     10.25,
+     12.08
+    ],
+    "reason": "未发现多出道具、角色色块、肢体崩坏，也未出现文字或字幕，画面元素保持稳定。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w3-probe",
+    "seen": "先看到脚步重重落地特写（F01-F13），随后在 F14 接触圆柱体并造成破裂；未看到物体偏转或女孩脱险。",
+    "evidence": [
+     10.25,
+     12.08
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

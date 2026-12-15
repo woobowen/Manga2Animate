@@ -1,0 +1,104 @@
+{
+ "key": "557fc9758861d41dbab5435d188436194c79fdf61d8806b109e3318f8446fa5c",
+ "tag": "R04/base/seam/s2c1->s3c2/J1-seam/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "total_tokens": 4654,
+  "completion_tokens": 464,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 19.76,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1->s3c2\", \"before\": {\"people\": \"左侧前景男生：黑色短发、圆框眼镜、白色衬衫；右侧女生：黑色长直发齐刘海、白色短袖上衣、深蓝/黑色百褶长裙，双手抱臂，右臂夹持木刀（竹刀）\", \"objects\": \"男生双手扶在木制栏杆上，栏杆横贯画面下缘；女生右侧夹持木刀；木质屋檐横梁在上方\", \"scene\": \"白天户外，蓝天白云，木制建筑（屋檐、栏杆）\"}, \"after\": {\"people\": \"女生半身近景：黑色长直发齐刘海、白色衬衫（仅见领口及肩部）\", \"objects\": \"无可见道具（木刀未入镜）\", \"scene\": \"白天户外，蓝天白云，背景已淡去/虚化\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧女生均为黑色长直发齐刘海，白色上衣，身份与服饰一致；男生按允许变化可不入镜。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双手抱臂、右臂夹持木刀，后段切为近景仅见说话表情，木刀因特写未入镜，道具状态在接缝处被隐藏而非矛盾。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"接缝为对峙转特写，由中景切至女生面部近景，背景由实景淡去符合允许的变化，空间逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:45:32Z",
+ "parsed": {
+  "id": "lovehina-s2c1->s3c2",
+  "before": {
+   "people": "左侧前景男生：黑色短发、圆框眼镜、白色衬衫；右侧女生：黑色长直发齐刘海、白色短袖上衣、深蓝/黑色百褶长裙，双手抱臂，右臂夹持木刀（竹刀）",
+   "objects": "男生双手扶在木制栏杆上，栏杆横贯画面下缘；女生右侧夹持木刀；木质屋檐横梁在上方",
+   "scene": "白天户外，蓝天白云，木制建筑（屋檐、栏杆）"
+  },
+  "after": {
+   "people": "女生半身近景：黑色长直发齐刘海、白色衬衫（仅见领口及肩部）",
+   "objects": "无可见道具（木刀未入镜）",
+   "scene": "白天户外，蓝天白云，背景已淡去/虚化"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧女生均为黑色长直发齐刘海，白色上衣，身份与服饰一致；男生按允许变化可不入镜。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双手抱臂、右臂夹持木刀，后段切为近景仅见说话表情，木刀因特写未入镜，道具状态在接缝处被隐藏而非矛盾。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "接缝为对峙转特写，由中景切至女生面部近景，背景由实景淡去符合允许的变化，空间逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

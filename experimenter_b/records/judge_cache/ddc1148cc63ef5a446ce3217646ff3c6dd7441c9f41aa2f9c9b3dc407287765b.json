@@ -1,0 +1,130 @@
+{
+ "key": "ddc1148cc63ef5a446ce3217646ff3c6dd7441c9f41aa2f9c9b3dc407287765b",
+ "tag": "R07/kick/seg/s3c2/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8062,
+  "completion_tokens": 507,
+  "total_tokens": 8569,
+  "prompt_tokens_details": {
+   "cached_tokens": 7808
+  },
+  "prompt_cache_hit_tokens": 7808,
+  "prompt_cache_miss_tokens": 254
+ },
+ "elapsed_s": 5.43,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.2083,
+   1.25,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0833,
+   2.25,
+   2.75,
+   3.25,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"kick-s3c2\",\n  \"facts\": [\n    {\n      \"id\": \"kick-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [1.71, 2.08],\n      \"reason\": \"视频从 1.71s 开始显示一位浅色刺猬头、穿深色西装和白衬衫并打领带的男生，随后在 2.08s 及之后做出高踢动作。\"\n    },\n    {\n      \"id\": \"kick-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.08, 4.12],\n      \"reason\": \"在 2.08s 至 4.12s 的多帧画面中，男生的脚清楚接触到大圆柱形物体，并使物体表面出现裂纹。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [1.71, 2.08, 5.00],\n      \"reason\": \"主要人物的发型、西装领带和画面画风与原漫画设定一致，未见明显崩坏。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [1.71, 2.08],\n      \"reason\": \"视频完整呈现了男生从助跑到高踢并踢中圆柱形物体的动作。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [0.00, 5.00],\n      \"reason\": \"未发现道具数量突变、角色面部/肢体崩坏、物体不符合物理规律地悬浮或画面中出现文字字幕等问题。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"kick-s3c2-probe\",\n      \"seen\": \"视频以脚部特写开场，0.00s 脚在空中，约 0.50s-1.96s 有踏地动作（接近）；约 2.08s 开始脚接触圆柱形物体，之后物体表面裂纹扩大，但没有显示物体偏转或女孩脱险的镜头。\",\n      \"evidence\": [0.50, 1.96, 2.08]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T04:51:13Z",
+ "parsed": {
+  "id": "kick-s3c2",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.71,
+     2.08
+    ],
+    "reason": "视频从 1.71s 开始显示一位浅色刺猬头、穿深色西装和白衬衫并打领带的男生，随后在 2.08s 及之后做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.08,
+     4.12
+    ],
+    "reason": "在 2.08s 至 4.12s 的多帧画面中，男生的脚清楚接触到大圆柱形物体，并使物体表面出现裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.71,
+     2.08,
+     5.0
+    ],
+    "reason": "主要人物的发型、西装领带和画面画风与原漫画设定一致，未见明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.71,
+     2.08
+    ],
+    "reason": "视频完整呈现了男生从助跑到高踢并踢中圆柱形物体的动作。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "未发现道具数量突变、角色面部/肢体崩坏、物体不符合物理规律地悬浮或画面中出现文字字幕等问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c2-probe",
+    "seen": "视频以脚部特写开场，0.00s 脚在空中，约 0.50s-1.96s 有踏地动作（接近）；约 2.08s 开始脚接触圆柱形物体，之后物体表面裂纹扩大，但没有显示物体偏转或女孩脱险的镜头。",
+    "evidence": [
+     0.5,
+     1.96,
+     2.08
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "key": "df78c727f941cedec6a0088836f571e31d94512a354f8bc405c7fb6f5cf5605c",
+ "tag": "R07/elf3/J4-observe/s1c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8087,
+  "total_tokens": 8288,
+  "completion_tokens": 201,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936,
+   "image_tokens": 7296
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 11.18,
+ "n_images": 38,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.96, \"people\": [\"少年：深蓝色短发带浅色挑染、浅蓝色上衣、表情由平静微笑变为张嘴笑、仅头部特写无明显肢体动作\"], \"props\": [], \"scene\": \"纯白背景\", \"text\": \"无\"}, {\"t0\": 2.96, \"t1\": 5.0, \"people\": [\"精灵少女：银灰色长发、尖耳、紫色披风与紫色上衣、平静表情、坐着并用右手食指指向右侧\", \"棕色小兽：棕色绒毛、浅色腹部、张嘴笑、双臂抬起跳舞晃动\"], \"props\": [\"五线音符：悬浮在空中，由橙、蓝、绿、紫等颜色组成，共约5个\"], \"scene\": \"沙滩，左侧有椰子树干和绿叶\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:40:25Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.96,
+    "people": [
+     "少年：深蓝色短发带浅色挑染、浅蓝色上衣、表情由平静微笑变为张嘴笑、仅头部特写无明显肢体动作"
+    ],
+    "props": [],
+    "scene": "纯白背景",
+    "text": "无"
+   },
+   {
+    "t0": 2.96,
+    "t1": 5.0,
+    "people": [
+     "精灵少女：银灰色长发、尖耳、紫色披风与紫色上衣、平静表情、坐着并用右手食指指向右侧",
+     "棕色小兽：棕色绒毛、浅色腹部、张嘴笑、双臂抬起跳舞晃动"
+    ],
+    "props": [
+     "五线音符：悬浮在空中，由橙、蓝、绿、紫等颜色组成，共约5个"
+    ],
+    "scene": "沙滩，左侧有椰子树干和绿叶",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

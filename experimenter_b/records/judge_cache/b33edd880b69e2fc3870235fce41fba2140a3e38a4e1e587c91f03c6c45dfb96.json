@@ -1,0 +1,151 @@
+{
+ "key": "b33edd880b69e2fc3870235fce41fba2140a3e38a4e1e587c91f03c6c45dfb96",
+ "tag": "R07/kick/seg/s1c2/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9458,
+  "total_tokens": 9896,
+  "completion_tokens": 438,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8212
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 44.74,
+ "n_images": 41,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   0.9167,
+   1.0,
+   1.0417,
+   1.125,
+   1.1667,
+   1.25,
+   1.2917,
+   1.375,
+   1.4167,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.25,
+   2.75,
+   3.25,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c2\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [1.42, 3.92], \"reason\": \"在 F17 中，女孩站立时双马尾可见且面部朝上，随后在 F31 中泪眼大眼特写显示她向上看。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [1.42, 3.92], \"reason\": \"从 F17 到 F30，一只带有裂纹的大型圆柱形物体从上方朝女孩落下，其尺寸在右下角逐渐增大。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.42, 4.17], \"reason\": \"女孩的双马尾、连帽衫和裙子与设定相符，画风保持一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.42, 3.75], \"reason\": \"险情通过女孩站立及反应、头顶上方下落的圆柱体得到完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.42, 1.54, 1.67, 1.75, 1.79, 1.92, 2.25, 2.75, 3.25, 3.42, 3.54, 3.67, 3.75, 3.79, 3.92], \"reason\": \"F17 至 F30 中下落圆柱体表面裂纹图案逐帧明显变化，属于道具材质不一致。\"}], \"observations\": [{\"id\": \"kick-s1c2-probe\", \"seen\": \"第 1 格的小圆柱体在空中翻滚，初始特写显示其处于旋转状态。\", \"evidence\": [0.0, 1.04]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:49:16Z",
+ "parsed": {
+  "id": "kick-s1c2",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     1.42,
+     3.92
+    ],
+    "reason": "在 F17 中，女孩站立时双马尾可见且面部朝上，随后在 F31 中泪眼大眼特写显示她向上看。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     1.42,
+     3.92
+    ],
+    "reason": "从 F17 到 F30，一只带有裂纹的大型圆柱形物体从上方朝女孩落下，其尺寸在右下角逐渐增大。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.42,
+     4.17
+    ],
+    "reason": "女孩的双马尾、连帽衫和裙子与设定相符，画风保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.42,
+     3.75
+    ],
+    "reason": "险情通过女孩站立及反应、头顶上方下落的圆柱体得到完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.42,
+     1.54,
+     1.67,
+     1.75,
+     1.79,
+     1.92,
+     2.25,
+     2.75,
+     3.25,
+     3.42,
+     3.54,
+     3.67,
+     3.75,
+     3.79,
+     3.92
+    ],
+    "reason": "F17 至 F30 中下落圆柱体表面裂纹图案逐帧明显变化，属于道具材质不一致。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c2-probe",
+    "seen": "第 1 格的小圆柱体在空中翻滚，初始特写显示其处于旋转状态。",
+    "evidence": [
+     0.0,
+     1.04
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

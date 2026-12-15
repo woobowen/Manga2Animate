@@ -1,0 +1,131 @@
+{
+ "key": "28a786accfa630b086c93f4a8a6976ff72574ec75e9a6b9f37cf3302cf3b6c94",
+ "tag": "R07/elf3/seg/WHc2w2/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9085,
+  "completion_tokens": 347,
+  "total_tokens": 9432,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 8829
+ },
+ "elapsed_s": 7.17,
+ "n_images": 37,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.5833,
+   5.7083,
+   5.75,
+   5.8333,
+   5.9583,
+   6.0833,
+   6.2083,
+   6.25,
+   6.3333,
+   6.4583,
+   6.75,
+   7.1667,
+   7.25,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.75,
+   7.7917,
+   7.9167,
+   8.0417,
+   8.1667,
+   8.25,
+   8.75,
+   9.25,
+   9.75,
+   10.25,
+   10.4583
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.5], \"reason\": \"画面右侧可见一只张开五指的手掌，呈挥手招呼状。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [7.67, 8.04], \"reason\": \"尖耳女孩近景中睁大双眼、额头冒汗，随后张口，呈惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.5, 7.67], \"reason\": \"尖耳女孩发型、发饰和画风与原设定一致，挥手者手臂画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.5, 7.67], \"reason\": \"从开场张开手掌挥手到切入女孩惊愕近景，动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [4.5, 7.67], \"reason\": \"未发现肢体崩坏、物体凭空出现消失或画面文字。\"}], \"observations\": [{\"id\": \"elf3-WHc2w2-probe\", \"seen\": \"山丘上可见带角状轮廓的黑色剪影，旁有较小黑影，喊话者未在画面中明确出现。\", \"evidence\": [4.5, 6.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:30:00Z",
+ "parsed": {
+  "id": "elf3-WHc2w2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.5
+    ],
+    "reason": "画面右侧可见一只张开五指的手掌，呈挥手招呼状。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     7.67,
+     8.04
+    ],
+    "reason": "尖耳女孩近景中睁大双眼、额头冒汗，随后张口，呈惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.5,
+     7.67
+    ],
+    "reason": "尖耳女孩发型、发饰和画风与原设定一致，挥手者手臂画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.5,
+     7.67
+    ],
+    "reason": "从开场张开手掌挥手到切入女孩惊愕近景，动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     4.5,
+     7.67
+    ],
+    "reason": "未发现肢体崩坏、物体凭空出现消失或画面文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc2w2-probe",
+    "seen": "山丘上可见带角状轮廓的黑色剪影，旁有较小黑影，喊话者未在画面中明确出现。",
+    "evidence": [
+     4.5,
+     6.08
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

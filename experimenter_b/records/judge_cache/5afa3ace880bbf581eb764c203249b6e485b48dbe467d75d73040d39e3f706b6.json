@@ -1,0 +1,114 @@
+{
+ "key": "5afa3ace880bbf581eb764c203249b6e485b48dbe467d75d73040d39e3f706b6",
+ "tag": "R063ctl/J4/s1c3__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6260,
+  "completion_tokens": 605,
+  "total_tokens": 6865,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 5748
+ },
+ "elapsed_s": 6.35,
+ "n_images": 23,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__missing_action",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3__missing_action\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"开场帧F01即为齐刘海黑发女生眼睛的近景，目光斜视，表情警觉、怀疑。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"FAIL\", \"evidence\": [4.0], \"reason\": \"全部21帧（0.0s至4.0s）中女生始终几乎静止且未持木刀，到F21仍未出现前冲或挥出动作。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"画面右侧可见眼镜男生双手搭在木栏杆上、露出头部和上半身。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0], \"reason\": \"女生黑长直齐刘海、男生圆框眼镜与白色短袖均与角色设定一致，画风统一无明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"0\", \"evidence\": [0.0, 4.0], \"reason\": \"本段应有的持木刀猛然出手动作完全没有发生，女生在全部帧中保持静止。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 4.0], \"reason\": \"未发现肢体崩坏或文字字幕，但女生手中始终没有木刀，至少缺少剧情要求的道具，且男子后方栏杆在部分帧中突然变矮。\"}], \"observations\": [{\"id\": \"lovehina-s1c3__missing_action-probe\", \"seen\": \"全部帧中均未看到深色刀袋落下或出现。\", \"evidence\": [0.0, 4.0]}], \"review_needed\": true, \"defects\": [{\"t0\": 0.0, \"t1\": 4.0, \"region\": \"前景女生手部与身前\", \"evidence\": \"全部帧中女生均未持木刀或任何刀具，与分镜要求的持刀出手不符。\", \"severity\": \"重\", \"uncertain\": \"\"}, {\"t0\": 0.0, \"t1\": 4.0, \"region\": \"背景男生身前木栏杆\", \"evidence\": \"木栏杆在不同帧之间高度和横杆数量存在变化（如F13与F14之间栏杆突然变矮），但可能为景深或遮挡切换所致。\", \"severity\": \"轻\", \"uncertain\": \"部分帧间隔较大，需加密帧确认栏杆是否为同一结构。\"}]}",
+ "time_utc": "2026-12-12T16:18:45Z",
+ "parsed": {
+  "id": "lovehina-s1c3__missing_action",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "开场帧F01即为齐刘海黑发女生眼睛的近景，目光斜视，表情警觉、怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "FAIL",
+    "evidence": [
+     4.0
+    ],
+    "reason": "全部21帧（0.0s至4.0s）中女生始终几乎静止且未持木刀，到F21仍未出现前冲或挥出动作。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "画面右侧可见眼镜男生双手搭在木栏杆上、露出头部和上半身。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0
+    ],
+    "reason": "女生黑长直齐刘海、男生圆框眼镜与白色短袖均与角色设定一致，画风统一无明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0",
+    "evidence": [
+     0.0,
+     4.0
+    ],
+    "reason": "本段应有的持木刀猛然出手动作完全没有发生，女生在全部帧中保持静止。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     4.0
+    ],
+    "reason": "未发现肢体崩坏或文字字幕，但女生手中始终没有木刀，至少缺少剧情要求的道具，且男子后方栏杆在部分帧中突然变矮。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c3__missing_action-probe",
+    "seen": "全部帧中均未看到深色刀袋落下或出现。",
+    "evidence": [
+     0.0,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 0.0,
+    "t1": 4.0,
+    "region": "前景女生手部与身前",
+    "evidence": "全部帧中女生均未持木刀或任何刀具，与分镜要求的持刀出手不符。",
+    "severity": "重",
+    "uncertain": ""
+   },
+   {
+    "t0": 0.0,
+    "t1": 4.0,
+    "region": "背景男生身前木栏杆",
+    "evidence": "木栏杆在不同帧之间高度和横杆数量存在变化（如F13与F14之间栏杆突然变矮），但可能为景深或遮挡切换所致。",
+    "severity": "轻",
+    "uncertain": "部分帧间隔较大，需加密帧确认栏杆是否为同一结构。"
+   }
+  ]
+ }
+}

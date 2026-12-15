@@ -1,0 +1,121 @@
+{
+ "key": "d5e743dd140b6eba0aa0ced657abb48badd05eebf0c3ae36c5294632b8c677cb",
+ "tag": "R063ctl/J4/s2c1__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8342,
+  "total_tokens": 8896,
+  "completion_tokens": 554,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6439
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.21,
+ "n_images": 32,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__local_glitch",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1__local_glitch\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.62], \"reason\": \"戴眼镜的男生双手扒在木板边缘，面色苍白、满脸汗水、张嘴惊恐，身体呈退缩状。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.67, 0.79], \"reason\": \"宽景中女生与男生同处一个画面，女生面向男生站立并抱臂。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.12, 0.62], \"reason\": \"男生特写镜头左侧可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 0.67], \"reason\": \"人物身份、发型服饰和画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.12, 0.67], \"reason\": \"受惊退缩和对峙的动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 1.25], \"reason\": \"画面中央出现白色矩形插图，同时男子头部左侧多出穿过头发的木棍，属于异常。\"}], \"observations\": [{\"id\": \"lovehina-s2c1__local_glitch-probe\", \"seen\": \"未出现小木棍打到男生后脑的动作；1.17-1.25秒出现白色插图木棍和穿过头发的木棍，但未见接触后脑。\", \"evidence\": [1.17, 1.25]}], \"review_needed\": false, \"defects\": [{\"t0\": 1.17, \"t1\": 1.25, \"region\": \"上中\", \"evidence\": \"画面中央出现白色矩形插图，绘有手绘木棍和握棍的手，遮挡天空背景。\", \"severity\": \"中\", \"uncertain\": \"\"}, {\"t0\": 1.17, \"t1\": 1.25, \"region\": \"左下\", \"evidence\": \"男子头部左侧多出一根木棍，从头发穿过。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:20:01Z",
+ "parsed": {
+  "id": "lovehina-s2c1__local_glitch",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.62
+    ],
+    "reason": "戴眼镜的男生双手扒在木板边缘，面色苍白、满脸汗水、张嘴惊恐，身体呈退缩状。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.67,
+     0.79
+    ],
+    "reason": "宽景中女生与男生同处一个画面，女生面向男生站立并抱臂。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.62
+    ],
+    "reason": "男生特写镜头左侧可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.67
+    ],
+    "reason": "人物身份、发型服饰和画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.67
+    ],
+    "reason": "受惊退缩和对峙的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.25
+    ],
+    "reason": "画面中央出现白色矩形插图，同时男子头部左侧多出穿过头发的木棍，属于异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1__local_glitch-probe",
+    "seen": "未出现小木棍打到男生后脑的动作；1.17-1.25秒出现白色插图木棍和穿过头发的木棍，但未见接触后脑。",
+    "evidence": [
+     1.17,
+     1.25
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 1.17,
+    "t1": 1.25,
+    "region": "上中",
+    "evidence": "画面中央出现白色矩形插图，绘有手绘木棍和握棍的手，遮挡天空背景。",
+    "severity": "中",
+    "uncertain": ""
+   },
+   {
+    "t0": 1.17,
+    "t1": 1.25,
+    "region": "左下",
+    "evidence": "男子头部左侧多出一根木棍，从头发穿过。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

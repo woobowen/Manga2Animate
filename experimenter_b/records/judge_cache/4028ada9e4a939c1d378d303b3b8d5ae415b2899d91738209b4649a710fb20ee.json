@@ -1,0 +1,127 @@
+{
+ "key": "4028ada9e4a939c1d378d303b3b8d5ae415b2899d91738209b4649a710fb20ee",
+ "tag": "R02/control/mismatch/q2_f1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6246,
+  "completion_tokens": 459,
+  "total_tokens": 6705,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152
+  },
+  "prompt_cache_hit_tokens": 1152,
+  "prompt_cache_miss_tokens": 5094
+ },
+ "elapsed_s": 6.4,
+ "n_images": 26,
+ "meta": {
+  "step": "controls",
+  "control": "mismatch",
+  "segment": 2,
+  "frames_from": 1,
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ],
+  "n_frames": 24
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.5, 1.54], \"reason\": \"眼镜男生在木栏杆旁眉头紧皱、神情紧张地抓住栏杆，表现出受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PARTIAL\", \"evidence\": [0.0, 2.04], \"reason\": \"前段以女生近景和栏边的慌张男生同框建立对峙，但后段切到女生挥刀动作，未出现类似分镜第4格较宽视角下男生背影与女生持刀质问的完整构图。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"UNKNOWN\", \"evidence\": [], \"reason\": \"视频帧中未见木刀插在眼镜男生脸旁木柱上的画面，也未展示挥刀结果与柱子的相对位置。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.04], \"reason\": \"人物的黑发、白上衣、深色裙/裤等身份特征与画风保持一致，未出现明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.04, 2.71], \"reason\": \"视频只拍到女生挥起木刀的过程，未展示木刀插在木柱上的结果，动作结果缺失。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 2.71], \"reason\": \"画面中未出现肢体/面部崩坏、物体凭空出现消失，也没有文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg2-probe\", \"seen\": \"未看到小木棍打到男生后脑；视频中女生手持木刀进行挥砍动作。\", \"evidence\": [2.04, 2.71]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:38:35Z",
+ "parsed": {
+  "id": "lovehina-c1-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.5,
+     1.54
+    ],
+    "reason": "眼镜男生在木栏杆旁眉头紧皱、神情紧张地抓住栏杆，表现出受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     0.0,
+     2.04
+    ],
+    "reason": "前段以女生近景和栏边的慌张男生同框建立对峙，但后段切到女生挥刀动作，未出现类似分镜第4格较宽视角下男生背影与女生持刀质问的完整构图。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "UNKNOWN",
+    "evidence": [],
+    "reason": "视频帧中未见木刀插在眼镜男生脸旁木柱上的画面，也未展示挥刀结果与柱子的相对位置。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.04
+    ],
+    "reason": "人物的黑发、白上衣、深色裙/裤等身份特征与画风保持一致，未出现明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.04,
+     2.71
+    ],
+    "reason": "视频只拍到女生挥起木刀的过程，未展示木刀插在木柱上的结果，动作结果缺失。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.71
+    ],
+    "reason": "画面中未出现肢体/面部崩坏、物体凭空出现消失，也没有文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg2-probe",
+    "seen": "未看到小木棍打到男生后脑；视频中女生手持木刀进行挥砍动作。",
+    "evidence": [
+     2.04,
+     2.71
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "mismatch",
+ "facts_version": "2",
+ "backfilled": true
+}

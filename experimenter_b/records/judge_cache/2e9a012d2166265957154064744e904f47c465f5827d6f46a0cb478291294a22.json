@@ -1,0 +1,104 @@
+{
+ "key": "2e9a012d2166265957154064744e904f47c465f5827d6f46a0cb478291294a22",
+ "tag": "R07/kick/seam/WHc2w2->WHc2w3/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4461,
+  "total_tokens": 4908,
+  "completion_tokens": 447,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.92,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2->WHc2w3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s4",
+  "step": "whole",
+  "frame_times": [
+   9.4583,
+   9.5833,
+   9.7083,
+   9.8333,
+   9.9583,
+   10.0833,
+   10.2083,
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w2->WHc2w3\", \"before\": {\"people\": \"刺猬头男性（仅眼部特写，无法确认完整服饰），双马尾女孩（漫画页可见，浅色外套），其他无关角色（漫画页）\", \"objects\": \"格纹瓷砖地面，柱子（漫画页）\", \"scene\": \"室内格纹瓷砖场地\"}, \"after\": {\"people\": \"穿棕色工装靴、深色裤子的男性（仅脚部），双马尾女孩（背影，浅色上衣+深色短裙+黑裤袜），金发西装男性（漫画页）\", \"objects\": \"格纹瓷砖地面，柱子（漫画页）\", \"scene\": \"室内格纹瓷砖场地\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": 0.5, \"evidence_before\": [9.46, 10.21], \"evidence_after\": [10.25, 11.0], \"reason\": \"前段结尾是刺猬头男性眼睛特写，后段开头是棕色工装靴与深色裤脚，无法仅凭视频帧确认二者为同一人；漫画页中女孩位置由近景变为后段背影，服饰部分一致但机位变化大。\"}, {\"name\": \"动作和物品状态\", \"score\": 1, \"evidence_before\": [10.21], \"evidence_after\": [10.25, 10.62], \"reason\": \"前段结尾脚已离地，后段开头脚仍悬空并顺势踩下，动作方向与状态连续自然。\"}, {\"name\": \"空间与转场逻辑\", \"score\": 1, \"evidence_before\": [9.46, 10.21], \"evidence_after\": [10.25, 11.0], \"reason\": \"同处格纹瓷砖场地，前段结尾脚部特写与后段开头脚部特写直接衔接，切镜类型为察觉接行动，空间逻辑成立。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:25:40Z",
+ "parsed": {
+  "id": "kick-WHc2w2->WHc2w3",
+  "before": {
+   "people": "刺猬头男性（仅眼部特写，无法确认完整服饰），双马尾女孩（漫画页可见，浅色外套），其他无关角色（漫画页）",
+   "objects": "格纹瓷砖地面，柱子（漫画页）",
+   "scene": "室内格纹瓷砖场地"
+  },
+  "after": {
+   "people": "穿棕色工装靴、深色裤子的男性（仅脚部），双马尾女孩（背影，浅色上衣+深色短裙+黑裤袜），金发西装男性（漫画页）",
+   "objects": "格纹瓷砖地面，柱子（漫画页）",
+   "scene": "室内格纹瓷砖场地"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 0.5,
+    "evidence_before": [
+     9.46,
+     10.21
+    ],
+    "evidence_after": [
+     10.25,
+     11.0
+    ],
+    "reason": "前段结尾是刺猬头男性眼睛特写，后段开头是棕色工装靴与深色裤脚，无法仅凭视频帧确认二者为同一人；漫画页中女孩位置由近景变为后段背影，服饰部分一致但机位变化大。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 1,
+    "evidence_before": [
+     10.21
+    ],
+    "evidence_after": [
+     10.25,
+     10.62
+    ],
+    "reason": "前段结尾脚已离地，后段开头脚仍悬空并顺势踩下，动作方向与状态连续自然。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 1,
+    "evidence_before": [
+     9.46,
+     10.21
+    ],
+    "evidence_after": [
+     10.25,
+     11.0
+    ],
+    "reason": "同处格纹瓷砖场地，前段结尾脚部特写与后段开头脚部特写直接衔接，切镜类型为察觉接行动，空间逻辑成立。"
+   }
+  ],
+  "review_needed": false
+ }
+}

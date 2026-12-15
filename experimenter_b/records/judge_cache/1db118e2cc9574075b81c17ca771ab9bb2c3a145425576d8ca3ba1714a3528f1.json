@@ -1,0 +1,61 @@
+{
+ "key": "1db118e2cc9574075b81c17ca771ab9bb2c3a145425576d8ca3ba1714a3528f1",
+ "tag": "R063/L1/s3c3/2.25/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3084,
+  "total_tokens": 3315,
+  "completion_tokens": 231,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2571
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 17.15,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "t": 2.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.00, \"content\": \"框内为角色右耳上部，有耳廓线和阴影。\"}, {\"t\": 2.12, \"content\": \"耳朵形状略微变化，位置有细微移动。\"}, {\"t\": 2.25, \"content\": \"耳廓线的角度和长度略有变化，整体保持连贯。\"}, {\"t\": 2.38, \"content\": \"耳廓线继续微调，与头部相对位置稳定。\"}, {\"t\": 2.50, \"content\": \"耳朵区域基本无异常变化，轮廓清晰。\"}], \"verdict\": \"LEGAL\", \"t0\": 2.0, \"t1\": 2.5, \"region\": \"右中\", \"evidence\": \"框内区域为角色耳朵区域，帧间仅有正常的细微形变和位置微调，未见突兀线条、色块、消失或穿模等异常。\", \"reason\": \"属于动画中正常的头部/耳朵动态变化，符合分镜图中该角色的造型，并非生成错误。\"}",
+ "time_utc": "2026-12-12T16:07:56Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.0,
+    "content": "框内为角色右耳上部，有耳廓线和阴影。"
+   },
+   {
+    "t": 2.12,
+    "content": "耳朵形状略微变化，位置有细微移动。"
+   },
+   {
+    "t": 2.25,
+    "content": "耳廓线的角度和长度略有变化，整体保持连贯。"
+   },
+   {
+    "t": 2.38,
+    "content": "耳廓线继续微调，与头部相对位置稳定。"
+   },
+   {
+    "t": 2.5,
+    "content": "耳朵区域基本无异常变化，轮廓清晰。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 2.0,
+  "t1": 2.5,
+  "region": "右中",
+  "evidence": "框内区域为角色耳朵区域，帧间仅有正常的细微形变和位置微调，未见突兀线条、色块、消失或穿模等异常。",
+  "reason": "属于动画中正常的头部/耳朵动态变化，符合分镜图中该角色的造型，并非生成错误。"
+ }
+}

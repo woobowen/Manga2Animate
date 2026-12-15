@@ -1,0 +1,78 @@
+{
+ "key": "a9689b9bcce8fa5ebe7000cf94e6e573a1e3a159674c3a0799977a01803b2a90",
+ "tag": "R063/J4-observe/s3c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8493,
+  "total_tokens": 8776,
+  "completion_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7680
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 11.11,
+ "n_images": 40,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"黑长直齐刘海少女，穿白色上衣，表情愤怒，张嘴说话，头部微动\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 3.25, \"t1\": 4.75, \"people\": [\"黑长直齐刘海少女，穿白色道服，表情严肃愤怒，双手握木刀横在身前\"], \"props\": [\"少女：1把木刀，木质，棕褐色\"], \"scene\": \"白色背景\", \"text\": \"无\"}, {\"t0\": 4.79, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，穿白色道服，脸颊泛红，张嘴喊叫，双手握木刀横在身前\"], \"props\": [\"少女：1把木刀，木质，棕褐色\"], \"scene\": \"白色背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 4.79, \"t1\": 7.0, \"region\": \"中心\", \"what\": \"少女脸颊出现粉红色块（红晕），从F31开始出现并持续到结尾\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:05:18Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.12,
+    "people": [
+     "黑长直齐刘海少女，穿白色上衣，表情愤怒，张嘴说话，头部微动"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.25,
+    "t1": 4.75,
+    "people": [
+     "黑长直齐刘海少女，穿白色道服，表情严肃愤怒，双手握木刀横在身前"
+    ],
+    "props": [
+     "少女：1把木刀，木质，棕褐色"
+    ],
+    "scene": "白色背景",
+    "text": "无"
+   },
+   {
+    "t0": 4.79,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海少女，穿白色道服，脸颊泛红，张嘴喊叫，双手握木刀横在身前"
+    ],
+    "props": [
+     "少女：1把木刀，木质，棕褐色"
+    ],
+    "scene": "白色背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 4.79,
+    "t1": 7.0,
+    "region": "中心",
+    "what": "少女脸颊出现粉红色块（红晕），从F31开始出现并持续到结尾",
+    "confidence": "高"
+   }
+  ]
+ }
+}

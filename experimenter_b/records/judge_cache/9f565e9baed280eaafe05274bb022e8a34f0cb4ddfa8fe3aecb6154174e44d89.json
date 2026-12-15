@@ -1,0 +1,98 @@
+{
+ "key": "9f565e9baed280eaafe05274bb022e8a34f0cb4ddfa8fe3aecb6154174e44d89",
+ "tag": "R04/dispute/seam/s1c3->s2c2/J1-seam/s8",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "total_tokens": 4637,
+  "completion_tokens": 418,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 44.09,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s8",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s8",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3->s2c2\", \"before\": {\"people\": \"黑发齐刘海少女，白色短袖上衣、深蓝色百褶裙，右手持木刀，左臂高举，表情愤怒张嘴\", \"objects\": \"木刀（少女持有），深蓝色单肩包（悬挂中）\", \"scene\": \"竖线速度线背景，无具体环境\"}, \"after\": {\"people\": \"黑发戴圆框眼镜少年，白色衬衫，双手撑在木柱横梁上，表情惊恐、满头大汗，背后有黑色尖刺状受惊符号\", \"objects\": \"木柱、横梁、插入木柱的木刀碎片、另一根木刀（斜插在横梁下方）\", \"scene\": \"木质走廊栏杆旁，竖线速度线背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [3.5], \"evidence_after\": [0.12], \"reason\": \"切镜类型为动作接反应，前后段为不同角色，不要求人物同屏或服饰延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.88], \"evidence_after\": [0.0], \"reason\": \"前段少女举木刀蓄力，后段少年受惊并有木刀插入木柱；动作因果关系成立，但前段木刀仍在少女手中，后段已出现插入木柱的木刀碎片，武器状态存在可察觉的偏移。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.0], \"evidence_after\": [0.0], \"reason\": \"允许速度线转到木柱特写，不要求人物同屏；前段速度线背景与后段木柱特写自然衔接。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:50:47Z",
+ "parsed": {
+  "id": "lovehina-s1c3->s2c2",
+  "before": {
+   "people": "黑发齐刘海少女，白色短袖上衣、深蓝色百褶裙，右手持木刀，左臂高举，表情愤怒张嘴",
+   "objects": "木刀（少女持有），深蓝色单肩包（悬挂中）",
+   "scene": "竖线速度线背景，无具体环境"
+  },
+  "after": {
+   "people": "黑发戴圆框眼镜少年，白色衬衫，双手撑在木柱横梁上，表情惊恐、满头大汗，背后有黑色尖刺状受惊符号",
+   "objects": "木柱、横梁、插入木柱的木刀碎片、另一根木刀（斜插在横梁下方）",
+   "scene": "木质走廊栏杆旁，竖线速度线背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     3.5
+    ],
+    "evidence_after": [
+     0.12
+    ],
+    "reason": "切镜类型为动作接反应，前后段为不同角色，不要求人物同屏或服饰延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.88
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段少女举木刀蓄力，后段少年受惊并有木刀插入木柱；动作因果关系成立，但前段木刀仍在少女手中，后段已出现插入木柱的木刀碎片，武器状态存在可察觉的偏移。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "允许速度线转到木柱特写，不要求人物同屏；前段速度线背景与后段木柱特写自然衔接。"
+   }
+  ],
+  "review_needed": false
+ }
+}

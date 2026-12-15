@@ -1,0 +1,138 @@
+{
+ "key": "b6e15fe545ec5e44897fd243fd7aff377af83f1c52dc60ea3059d21ff52448a3",
+ "tag": "R07/elf3/seg/s3c2/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8006,
+  "completion_tokens": 475,
+  "total_tokens": 8481,
+  "prompt_tokens_details": {
+   "cached_tokens": 7808
+  },
+  "prompt_cache_hit_tokens": 7808,
+  "prompt_cache_miss_tokens": 198
+ },
+ "elapsed_s": 7.34,
+ "n_images": 31,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0833,
+   2.2083,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s3c2\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.25, 0.38, 0.5], \"reason\": \"F03-F05 清晰显示男孩在前方奔跑，身后有多只张大嘴的生物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.96, 3.08, 3.25], \"reason\": \"F23 起生物的双眼闭合、嘴部下垂，且面部出现叉形标记，符合被打倒的特征。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [2.83, 3.08], \"reason\": \"F22 男孩举剑跃起挥砍，随后 F23-F24 他落在被打倒的生物旁边。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"人物身份、发型、服饰及画风在整段视频中与角色设定保持一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 2.83, 5.0], \"reason\": \"完整呈现了从奔跑、挥剑跃起，到生物被击倒并落在旁边的全过程。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 2.83], \"reason\": \"画面中男孩手持剑，但腰间还挂着一把带鞘的剑，存在道具数量冗余；且 F22 挥剑时长剑部分穿模或凭空出现于画面边缘，存在物体完整性瑕疵。\"}], \"observations\": [{\"id\": \"elf3-s3c2-probe\", \"seen\": \"追赶的生物数量为 5 只（4 只绿色，1 只红褐色），与剧本要求的 5 只一致，并且清晰展示了奔跑和击杀的结果。\", \"evidence\": [0.38, 4.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:10:04Z",
+ "parsed": {
+  "id": "elf3-s3c2",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.25,
+     0.38,
+     0.5
+    ],
+    "reason": "F03-F05 清晰显示男孩在前方奔跑，身后有多只张大嘴的生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.96,
+     3.08,
+     3.25
+    ],
+    "reason": "F23 起生物的双眼闭合、嘴部下垂，且面部出现叉形标记，符合被打倒的特征。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     2.83,
+     3.08
+    ],
+    "reason": "F22 男孩举剑跃起挥砍，随后 F23-F24 他落在被打倒的生物旁边。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "人物身份、发型、服饰及画风在整段视频中与角色设定保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.83,
+     5.0
+    ],
+    "reason": "完整呈现了从奔跑、挥剑跃起，到生物被击倒并落在旁边的全过程。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     2.83
+    ],
+    "reason": "画面中男孩手持剑，但腰间还挂着一把带鞘的剑，存在道具数量冗余；且 F22 挥剑时长剑部分穿模或凭空出现于画面边缘，存在物体完整性瑕疵。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c2-probe",
+    "seen": "追赶的生物数量为 5 只（4 只绿色，1 只红褐色），与剧本要求的 5 只一致，并且清晰展示了奔跑和击杀的结果。",
+    "evidence": [
+     0.38,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

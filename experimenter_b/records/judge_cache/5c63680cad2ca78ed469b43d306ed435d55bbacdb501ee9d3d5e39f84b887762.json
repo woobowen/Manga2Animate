@@ -1,0 +1,71 @@
+{
+ "key": "5c63680cad2ca78ed469b43d306ed435d55bbacdb501ee9d3d5e39f84b887762",
+ "tag": "R063/J4-observe/s1c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 5854,
+  "total_tokens": 6122,
+  "completion_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 5184
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 21.2,
+ "n_images": 27,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.5, \"people\": [\"黑发齐刘海女性，仅露左脸，眼神锐利，静止\", \"黑色短发男性，戴眼镜，穿白衬衫，趴伏在木栏杆后，表情惊讶\"], \"props\": [\"男性：无\", \"女性：无\"], \"scene\": \"木制走廊/阳台，背景有绿树和天空\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 4.0, \"people\": [\"黑发齐刘海女性，穿白色上衣和深色袴，表情愤怒，举起右手，左手持木刀\"], \"props\": [\"女性：1把木刀，腰间悬挂，棕色\", \"女性：1个深色包袋，右侧悬浮/下落\"], \"scene\": \"白色背景，有密集的垂直线条\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.5, \"t1\": 4.0, \"region\": \"右下\", \"what\": \"一个深色包袋在女性右侧出现，与画面脱离，似乎悬浮或下落，无明确持有者\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T15:59:24Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.5,
+    "people": [
+     "黑发齐刘海女性，仅露左脸，眼神锐利，静止",
+     "黑色短发男性，戴眼镜，穿白衬衫，趴伏在木栏杆后，表情惊讶"
+    ],
+    "props": [
+     "男性：无",
+     "女性：无"
+    ],
+    "scene": "木制走廊/阳台，背景有绿树和天空",
+    "text": "无"
+   },
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "people": [
+     "黑发齐刘海女性，穿白色上衣和深色袴，表情愤怒，举起右手，左手持木刀"
+    ],
+    "props": [
+     "女性：1把木刀，腰间悬挂，棕色",
+     "女性：1个深色包袋，右侧悬浮/下落"
+    ],
+    "scene": "白色背景，有密集的垂直线条",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "region": "右下",
+    "what": "一个深色包袋在女性右侧出现，与画面脱离，似乎悬浮或下落，无明确持有者",
+    "confidence": "高"
+   }
+  ]
+ }
+}

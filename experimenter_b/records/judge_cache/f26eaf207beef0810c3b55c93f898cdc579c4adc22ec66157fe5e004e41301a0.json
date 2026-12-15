@@ -1,0 +1,104 @@
+{
+ "key": "f26eaf207beef0810c3b55c93f898cdc579c4adc22ec66157fe5e004e41301a0",
+ "tag": "R05b/seam/s2c2->s3c2/S2/t2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "total_tokens": 4736,
+  "completion_tokens": 444,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 32.95,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t2",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2->s3c2\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，白色短袖衬衫，深色百褶裙，双臂抱胸，木刀斜靠于右肩；男生：黑色短发戴眼镜，白色衬衫，背对镜头处于画面左下方\", \"objects\": \"木刀一把，由女生持有，斜靠于右肩\", \"scene\": \"室外晴天，蓝天白云，左侧可见木制建筑结构\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色衬衫，仅露肩部以上近景\", \"objects\": \"无可见道具\", \"scene\": \"室外晴天，蓝天白云，背景淡去\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧女生均为黑色长直发齐刘海、白色衬衫，发型与服饰一致，无冲突。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双臂抱胸、木刀斜靠右肩，后段切为近景后面向说话，木刀未入镜；对峙到特写的切镜可解释动作变化，但木刀从可见到不可见属于可察觉的跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段同场景双人镜头男生位于左前景，后段切为女生近景且男生不入镜，属于对峙转特写的正常空间变化，背景淡去为允许的变化，无冲突。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:08:20Z",
+ "parsed": {
+  "id": "lovehina-s2c2->s3c2",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，白色短袖衬衫，深色百褶裙，双臂抱胸，木刀斜靠于右肩；男生：黑色短发戴眼镜，白色衬衫，背对镜头处于画面左下方",
+   "objects": "木刀一把，由女生持有，斜靠于右肩",
+   "scene": "室外晴天，蓝天白云，左侧可见木制建筑结构"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，白色衬衫，仅露肩部以上近景",
+   "objects": "无可见道具",
+   "scene": "室外晴天，蓝天白云，背景淡去"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧女生均为黑色长直发齐刘海、白色衬衫，发型与服饰一致，无冲突。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双臂抱胸、木刀斜靠右肩，后段切为近景后面向说话，木刀未入镜；对峙到特写的切镜可解释动作变化，但木刀从可见到不可见属于可察觉的跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段同场景双人镜头男生位于左前景，后段切为女生近景且男生不入镜，属于对峙转特写的正常空间变化，背景淡去为允许的变化，无冲突。"
+   }
+  ],
+  "review_needed": false
+ }
+}

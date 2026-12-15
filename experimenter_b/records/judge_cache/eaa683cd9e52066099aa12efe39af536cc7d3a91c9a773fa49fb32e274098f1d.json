@@ -1,0 +1,47 @@
+{
+ "key": "eaa683cd9e52066099aa12efe39af536cc7d3a91c9a773fa49fb32e274098f1d",
+ "tag": "R07/kick/L1b/s2c2/4.25/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3193,
+  "completion_tokens": 258,
+  "total_tokens": 3451,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 3065
+ },
+ "elapsed_s": 7.06,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "t": 4.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 4.0, \"content\": \"框内是角色头部的特写，包括黑发、左眼、眉毛、部分脸颊和背景的速度线；眼睛睁开，视线向左；脸颊上有汗珠；头发与背景之间的区域有几层不同程度的黑灰色；没有多余的道具或色块\"}, {\"t\": 4.5, \"content\": \"框内内容与前一帧一致，只是速度线背景因眼部动画而有细微变化；没有物体凭空出现或消失\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 4.0, \"t1\": 4.5, \"region\": \"中心约在中心，像素框 x 320–868，y 0–720\", \"evidence\": \"视频帧是角色眼部特写；分镜格 Panel 4 也是同一角色眼睛和脸颊的特写，速度线背景与构图一致；标记区域的内容只是分镜格的裁切放大，不含分镜之外的新增物体\", \"reason\": \"框内内容与分镜 Panel 4 对应，差异属于机位、景别、裁切放大以及背景速度线动画，属合法差异\"}",
+ "time_utc": "2026-12-13T05:38:58Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 4.0,
+    "content": "框内是角色头部的特写，包括黑发、左眼、眉毛、部分脸颊和背景的速度线；眼睛睁开，视线向左；脸颊上有汗珠；头发与背景之间的区域有几层不同程度的黑灰色；没有多余的道具或色块"
+   },
+   {
+    "t": 4.5,
+    "content": "框内内容与前一帧一致，只是速度线背景因眼部动画而有细微变化；没有物体凭空出现或消失"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 4.0,
+  "t1": 4.5,
+  "region": "中心约在中心，像素框 x 320–868，y 0–720",
+  "evidence": "视频帧是角色眼部特写；分镜格 Panel 4 也是同一角色眼睛和脸颊的特写，速度线背景与构图一致；标记区域的内容只是分镜格的裁切放大，不含分镜之外的新增物体",
+  "reason": "框内内容与分镜 Panel 4 对应，差异属于机位、景别、裁切放大以及背景速度线动画，属合法差异"
+ }
+}

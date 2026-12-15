@@ -1,0 +1,66 @@
+{
+ "key": "66cba13bf20fea4e3faa2665e36a13b58e7ce569e3d24d4384856105668a0aef",
+ "tag": "R07/kick/J4-observe/s1c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8087,
+  "completion_tokens": 246,
+  "total_tokens": 8333,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936
+  },
+  "prompt_cache_hit_tokens": 7936,
+  "prompt_cache_miss_tokens": 151
+ },
+ "elapsed_s": 4.53,
+ "n_images": 38,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.38, \"people\": [], \"props\": [\"灰色金属圆柱体，有裂缝，中心，1个\"], \"scene\": \"白色背景，圆柱体旋转，周围有碎片\", \"text\": \"无\"}, {\"t0\": 1.42, \"t1\": 3.92, \"people\": [\"左侧男子：浅色短发，深色西装，表情紧张，奔跑\", \"中间女孩：黑色双马尾，米色连帽衫，深色短裙，站立，表情僵硬\", \"右侧男子：深色短发，深色西装，蹲下，双手抱头\"], \"props\": [\"灰色金属圆柱体，有裂缝，右上，1个\"], \"scene\": \"室内，灰色瓷砖地面，天花板有裂缝\", \"text\": \"无\"}, {\"t0\": 4.04, \"t1\": 5.0, \"people\": [\"女孩：黑色头发，左眼特写，瞳孔放大，表情震惊\"], \"props\": [], \"scene\": \"眼睛特写\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:33:01Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 1.38,
+    "people": [],
+    "props": [
+     "灰色金属圆柱体，有裂缝，中心，1个"
+    ],
+    "scene": "白色背景，圆柱体旋转，周围有碎片",
+    "text": "无"
+   },
+   {
+    "t0": 1.42,
+    "t1": 3.92,
+    "people": [
+     "左侧男子：浅色短发，深色西装，表情紧张，奔跑",
+     "中间女孩：黑色双马尾，米色连帽衫，深色短裙，站立，表情僵硬",
+     "右侧男子：深色短发，深色西装，蹲下，双手抱头"
+    ],
+    "props": [
+     "灰色金属圆柱体，有裂缝，右上，1个"
+    ],
+    "scene": "室内，灰色瓷砖地面，天花板有裂缝",
+    "text": "无"
+   },
+   {
+    "t0": 4.04,
+    "t1": 5.0,
+    "people": [
+     "女孩：黑色头发，左眼特写，瞳孔放大，表情震惊"
+    ],
+    "props": [],
+    "scene": "眼睛特写",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

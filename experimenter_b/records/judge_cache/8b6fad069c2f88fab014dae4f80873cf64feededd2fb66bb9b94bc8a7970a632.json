@@ -1,0 +1,62 @@
+{
+ "key": "8b6fad069c2f88fab014dae4f80873cf64feededd2fb66bb9b94bc8a7970a632",
+ "tag": "R07/kick/L1/s2c1/3.25/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3081,
+  "total_tokens": 3345,
+  "completion_tokens": 264,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2556
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.08,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "t": 3.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 3.0, \"content\": \"角色眼睛特写，黑发、大眼、深色瞳孔，背景为速度线\"}, {\"t\": 3.12, \"content\": \"眼睛与头发位置轻微移动，画面无异常，继续呈现惊讶表情\"}, {\"t\": 3.25, \"content\": \"眼睛略微转动，面部阴影与速度线保持连贯\"}, {\"t\": 3.38, \"content\": \"角色表情持续，高光与瞳孔稳定，无物体出现或消失\"}, {\"t\": 3.5, \"content\": \"同一特写持续，无闪烁、撕裂或肢体异常\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 3.0, \"t1\": 3.5, \"region\": \"中心约在中心，像素框 x 45–1280，y 0–720\", \"evidence\": \"3.00s–3.50s 内眼睛、头发与面部轮廓保持连续，仅见正常轻微表情及镜头运动，无生成错误痕迹\", \"reason\": \"该时间段属于正常的特写镜头持续，角色惊讶表情与背景速度线无矛盾变化。\"}",
+ "time_utc": "2026-12-13T05:37:35Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 3.0,
+    "content": "角色眼睛特写，黑发、大眼、深色瞳孔，背景为速度线"
+   },
+   {
+    "t": 3.12,
+    "content": "眼睛与头发位置轻微移动，画面无异常，继续呈现惊讶表情"
+   },
+   {
+    "t": 3.25,
+    "content": "眼睛略微转动，面部阴影与速度线保持连贯"
+   },
+   {
+    "t": 3.38,
+    "content": "角色表情持续，高光与瞳孔稳定，无物体出现或消失"
+   },
+   {
+    "t": 3.5,
+    "content": "同一特写持续，无闪烁、撕裂或肢体异常"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 3.0,
+  "t1": 3.5,
+  "region": "中心约在中心，像素框 x 45–1280，y 0–720",
+  "evidence": "3.00s–3.50s 内眼睛、头发与面部轮廓保持连续，仅见正常轻微表情及镜头运动，无生成错误痕迹",
+  "reason": "该时间段属于正常的特写镜头持续，角色惊讶表情与背景速度线无矛盾变化。"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "key": "307e5c84ebe40b5aaebf599aa31f6bb78bc8d3769951911ee2c0a683b72b9b64",
+ "tag": "R04/whole/seam/D01c1w2->D01c1w3/J1-seam/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4194,
+  "total_tokens": 4608,
+  "completion_tokens": 414,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 29.42,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w2->D01c1w3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "frame_times": [
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.2083,
+   7.3333,
+   7.4583,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w2->D01c1w3\", \"before\": {\"people\": \"黑发齐刘海长发女生，白色上衣、深色百褶裙，双手交叉抱臂，背后斜挎木刀；黑发戴眼镜男生，白色衬衫，背对镜头，手握木栏杆。\", \"objects\": \"女生背后的木刀；男生手扶的木栏杆；画面右侧木柱。\", \"scene\": \"户外，蓝天白云，木质围栏与木柱。\"}, \"after\": {\"people\": \"黑发齐刘海长发女生，白色上衣（仅见上半身），肩后可见木刀，表情严肃说话。\", \"objects\": \"女生肩后的木刀。\", \"scene\": \"户外，蓝天白云（背景淡化）。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [6.71, 7.46], \"evidence_after\": [7.5, 8.25], \"reason\": \"两侧女生均为黑发齐刘海长发、白色上衣，服饰和发型一致，身份可确认。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [6.71, 7.46], \"evidence_after\": [7.5, 8.25], \"reason\": \"前段女生抱臂、木刀挎在背后，后段特写中木刀仍在肩后，动作状态无矛盾。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [6.71, 7.46], \"evidence_after\": [7.5, 8.25], \"reason\": \"对峙转特写，角度发生变化，但背景由完整户外变为淡化蓝天，淡去背景属于允许变化，整体逻辑可接。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:53:20Z",
+ "parsed": {
+  "id": "lovehina-D01c1w2->D01c1w3",
+  "before": {
+   "people": "黑发齐刘海长发女生，白色上衣、深色百褶裙，双手交叉抱臂，背后斜挎木刀；黑发戴眼镜男生，白色衬衫，背对镜头，手握木栏杆。",
+   "objects": "女生背后的木刀；男生手扶的木栏杆；画面右侧木柱。",
+   "scene": "户外，蓝天白云，木质围栏与木柱。"
+  },
+  "after": {
+   "people": "黑发齐刘海长发女生，白色上衣（仅见上半身），肩后可见木刀，表情严肃说话。",
+   "objects": "女生肩后的木刀。",
+   "scene": "户外，蓝天白云（背景淡化）。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "两侧女生均为黑发齐刘海长发、白色上衣，服饰和发型一致，身份可确认。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前段女生抱臂、木刀挎在背后，后段特写中木刀仍在肩后，动作状态无矛盾。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "对峙转特写，角度发生变化，但背景由完整户外变为淡化蓝天，淡去背景属于允许变化，整体逻辑可接。"
+   }
+  ],
+  "review_needed": false
+ }
+}

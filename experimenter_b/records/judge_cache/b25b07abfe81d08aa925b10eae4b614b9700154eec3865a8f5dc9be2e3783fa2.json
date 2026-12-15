@@ -1,0 +1,131 @@
+{
+ "key": "b25b07abfe81d08aa925b10eae4b614b9700154eec3865a8f5dc9be2e3783fa2",
+ "tag": "R02d/v3/J2/a/c1/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7004,
+  "completion_tokens": 402,
+  "total_tokens": 7406,
+  "prompt_tokens_details": {
+   "cached_tokens": 6784
+  },
+  "prompt_cache_hit_tokens": 6784,
+  "prompt_cache_miss_tokens": 220
+ },
+ "elapsed_s": 7.76,
+ "n_images": 29,
+ "meta": {
+  "video": "c1",
+  "segment": 2,
+  "rep": "a",
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [3.12, 3.5], \"reason\": \"戴眼镜的男生抓住木栏杆，在木柱旁流汗、瞪眼、张嘴，露出受惊的表情。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.58, 4.5], \"reason\": \"在较宽的镜头中，女生站在男生对面，双臂交叉，肩上扛着一根长木刀。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [3.12, 3.5], \"reason\": \"在男生受惊的特写镜头中，木柱上插着一把木刀的刀尖。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.75, 3.58], \"reason\": \"角色身份、发型和服饰均与漫画设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.12, 3.58], \"reason\": \"男生的受惊反应和女生的对峙姿态均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [3.0, 7.46], \"reason\": \"没有肢体或面部崩坏，没有物体凭空出现或消失，也没有字幕。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg2-probe\", \"seen\": \"一根木刀插入木柱，没有打到男生的后脑或与其接触。\", \"evidence\": [3.0, 3.12]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:52:28Z",
+ "parsed": {
+  "id": "lovehina-c1-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.5
+    ],
+    "reason": "戴眼镜的男生抓住木栏杆，在木柱旁流汗、瞪眼、张嘴，露出受惊的表情。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.58,
+     4.5
+    ],
+    "reason": "在较宽的镜头中，女生站在男生对面，双臂交叉，肩上扛着一根长木刀。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.5
+    ],
+    "reason": "在男生受惊的特写镜头中，木柱上插着一把木刀的刀尖。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.75,
+     3.58
+    ],
+    "reason": "角色身份、发型和服饰均与漫画设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.12,
+     3.58
+    ],
+    "reason": "男生的受惊反应和女生的对峙姿态均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     3.0,
+     7.46
+    ],
+    "reason": "没有肢体或面部崩坏，没有物体凭空出现或消失，也没有字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg2-probe",
+    "seen": "一根木刀插入木柱，没有打到男生的后脑或与其接触。",
+    "evidence": [
+     3.0,
+     3.12
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "a",
+ "facts_version": "3",
+ "backfilled": true
+}

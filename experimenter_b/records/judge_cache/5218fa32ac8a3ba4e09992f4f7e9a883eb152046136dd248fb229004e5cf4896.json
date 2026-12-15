@@ -1,0 +1,127 @@
+{
+ "key": "5218fa32ac8a3ba4e09992f4f7e9a883eb152046136dd248fb229004e5cf4896",
+ "tag": "R02d/v3/J2/a/c1/seg3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9121,
+  "completion_tokens": 305,
+  "total_tokens": 9426,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 8865
+ },
+ "elapsed_s": 6.3,
+ "n_images": 40,
+ "meta": {
+  "video": "c1",
+  "segment": 3,
+  "rep": "a",
+  "frame_times": [
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.75,
+   9.25,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.75,
+   9.8333,
+   9.9583,
+   10.0833,
+   10.2083,
+   10.25,
+   10.2917,
+   10.3333,
+   10.4167,
+   10.5417,
+   10.6667,
+   10.75,
+   10.7917,
+   10.9167,
+   11.0417,
+   11.1667,
+   11.25,
+   11.2917,
+   11.75,
+   12.25,
+   12.75,
+   13.25,
+   13.75,
+   14.25,
+   14.75,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\":\"lovehina-c1-seg3\",\"facts\":[{\"id\":\"lovehina-S3-F1\",\"status\":\"PASS\",\"evidence\":[7.75],\"reason\":\"近景中保持同一名齐刘海黑长发女生，表情严肃，F02-F11嘴部连续开合有说话动作。\"},{\"id\":\"lovehina-S3-F2\",\"status\":\"PASS\",\"evidence\":[11.29],\"reason\":\"最后一段F27-F38中，她双手在胸前横握木刀，木刀横贯画面下方。\"}],\"items\":[{\"name\":\"人物与画风\",\"score\":\"1\",\"evidence\":[7.5],\"reason\":\"齐刘海黑长发、白衬衫形象与分镜一致，画风稳定无明显偏离。\"},{\"name\":\"动作完成\",\"score\":\"1\",\"evidence\":[8.0],\"reason\":\"说话动作持续发生，结尾双手横握木刀的动作完整呈现。\"},{\"name\":\"画面完整性\",\"score\":\"0.5\",\"evidence\":[10.79],\"reason\":\"画面本身无肢体或面部崩坏，也未出现字幕文字；“実力”文字框未出现，与观察项提示的排版差异相符。\"}],\"observations\":[{\"id\":\"lovehina-c1-seg3-probe\",\"seen\":\"结尾镜头可见女生脸红，未出现“実力”文字框；音轨未在画面中呈现，仅英语音频不可见。\",\"evidence\":[10.79]}],\"review_needed\":false}",
+ "time_utc": "2026-12-12T12:52:34Z",
+ "parsed": {
+  "id": "lovehina-c1-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     7.75
+    ],
+    "reason": "近景中保持同一名齐刘海黑长发女生，表情严肃，F02-F11嘴部连续开合有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.29
+    ],
+    "reason": "最后一段F27-F38中，她双手在胸前横握木刀，木刀横贯画面下方。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     7.5
+    ],
+    "reason": "齐刘海黑长发、白衬衫形象与分镜一致，画风稳定无明显偏离。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     8.0
+    ],
+    "reason": "说话动作持续发生，结尾双手横握木刀的动作完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     10.79
+    ],
+    "reason": "画面本身无肢体或面部崩坏，也未出现字幕文字；“実力”文字框未出现，与观察项提示的排版差异相符。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg3-probe",
+    "seen": "结尾镜头可见女生脸红，未出现“実力”文字框；音轨未在画面中呈现，仅英语音频不可见。",
+    "evidence": [
+     10.79
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "a",
+ "facts_version": "3",
+ "backfilled": true
+}

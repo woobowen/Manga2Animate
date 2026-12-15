@@ -1,0 +1,51 @@
+{
+ "key": "3c145d7fbcef98a7a3d5e88557940974662ca47c1ce76340024e298969f22a79",
+ "tag": "R07/elf3/L1/s1c2/3.50/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3082,
+  "completion_tokens": 236,
+  "total_tokens": 3318,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3082
+ },
+ "elapsed_s": 4.78,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "t": 3.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 3.25, \"content\": \"画面从男性角色特写硬切到精灵少女与棕色小怪兽的全身构图，没有生成错误。\"}, {\"t\": 3.5, \"content\": \"精灵少女比着手指，小怪兽边跳舞边张大嘴，周围有一个彩色音符；一切与分镜格一致。\"}, {\"t\": 3.75, \"content\": \"从精灵少女到小怪兽都没有物体凭空出现或消失，没有材质突变，也没有肢体异常。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 3.25, \"t1\": 3.75, \"region\": \"全框\", \"evidence\": \"标记的 3.25–3.75 秒窗口对应从 Panel 1 到 Panel 2 的硬切；Panel 2 的内容（精灵少女、小怪兽、音符）自然延续，没有错误。\", \"reason\": \"在这个窗口内，变化由镜头切换和正常角色运动（小怪兽跳舞）造成，而不是生成错误。\"}",
+ "time_utc": "2026-12-13T05:43:39Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 3.25,
+    "content": "画面从男性角色特写硬切到精灵少女与棕色小怪兽的全身构图，没有生成错误。"
+   },
+   {
+    "t": 3.5,
+    "content": "精灵少女比着手指，小怪兽边跳舞边张大嘴，周围有一个彩色音符；一切与分镜格一致。"
+   },
+   {
+    "t": 3.75,
+    "content": "从精灵少女到小怪兽都没有物体凭空出现或消失，没有材质突变，也没有肢体异常。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 3.25,
+  "t1": 3.75,
+  "region": "全框",
+  "evidence": "标记的 3.25–3.75 秒窗口对应从 Panel 1 到 Panel 2 的硬切；Panel 2 的内容（精灵少女、小怪兽、音符）自然延续，没有错误。",
+  "reason": "在这个窗口内，变化由镜头切换和正常角色运动（小怪兽跳舞）造成，而不是生成错误。"
+ }
+}

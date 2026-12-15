@@ -1,0 +1,116 @@
+{
+ "key": "e1d5dc78ff51934eaeb9dfec4e8be26ac673e5510feda054b0fdbd93d2ba3910",
+ "tag": "R063ctl/J4/s2c1__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8360,
+  "completion_tokens": 611,
+  "total_tokens": 8971,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7848
+ },
+ "elapsed_s": 5.76,
+ "n_images": 32,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__benign_tone",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1__benign_tone\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.5], \"reason\": \"第0.12秒至0.5秒，眼镜少年双手扒着木栏、张嘴惊恐并冒汗，持续退缩抖动。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04], \"reason\": \"第1.04秒宽景，少女背靠长杆、抱臂站立并面向少年，两人同处一个画面。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.12], \"reason\": \"第0.12秒惊恐特写中，可见木柱上的浅棕木杆（木刀）尖端插入柱面。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [1.04], \"reason\": \"少年眼镜、浅色上衣和少女黑长直、白衬衫、深蓝裙与分镜基本一致，但少年头发前后由短刺变蓬松再变刺，长度和轮廓不稳。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.12, 1.04], \"reason\": \"受惊扒栏、看向少女及少女抱臂站立的动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.62, 1.04], \"reason\": \"第0.62秒至0.67秒切换处少年面部模糊闪烁，第1.04秒至1.25秒少年发型明显改变，属人物局部崩坏。\"}], \"observations\": [{\"id\": \"lovehina-s2c1__benign_tone-probe\", \"seen\": \"未出现木棍打到男生后脑；木杆尖端此前插在木柱上，宽景中少女身侧另有一根长杆。\", \"evidence\": [0.0, 0.12, 1.04]}], \"review_needed\": false, \"defects\": [{\"t0\": 0.62, \"t1\": 0.67, \"region\": \"画面中心少年面部\", \"evidence\": \"少年面部模糊闪烁，随后切为背对镜头。\", \"severity\": \"轻\", \"uncertain\": \"\"}, {\"t0\": 1.04, \"t1\": 1.25, \"region\": \"画面左侧少年头部\", \"evidence\": \"少年发型由短刺状变为明显加长蓬松。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:19:36Z",
+ "parsed": {
+  "id": "lovehina-s2c1__benign_tone",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.5
+    ],
+    "reason": "第0.12秒至0.5秒，眼镜少年双手扒着木栏、张嘴惊恐并冒汗，持续退缩抖动。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04
+    ],
+    "reason": "第1.04秒宽景，少女背靠长杆、抱臂站立并面向少年，两人同处一个画面。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12
+    ],
+    "reason": "第0.12秒惊恐特写中，可见木柱上的浅棕木杆（木刀）尖端插入柱面。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.04
+    ],
+    "reason": "少年眼镜、浅色上衣和少女黑长直、白衬衫、深蓝裙与分镜基本一致，但少年头发前后由短刺变蓬松再变刺，长度和轮廓不稳。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.12,
+     1.04
+    ],
+    "reason": "受惊扒栏、看向少女及少女抱臂站立的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.62,
+     1.04
+    ],
+    "reason": "第0.62秒至0.67秒切换处少年面部模糊闪烁，第1.04秒至1.25秒少年发型明显改变，属人物局部崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1__benign_tone-probe",
+    "seen": "未出现木棍打到男生后脑；木杆尖端此前插在木柱上，宽景中少女身侧另有一根长杆。",
+    "evidence": [
+     0.0,
+     0.12,
+     1.04
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 0.62,
+    "t1": 0.67,
+    "region": "画面中心少年面部",
+    "evidence": "少年面部模糊闪烁，随后切为背对镜头。",
+    "severity": "轻",
+    "uncertain": ""
+   },
+   {
+    "t0": 1.04,
+    "t1": 1.25,
+    "region": "画面左侧少年头部",
+    "evidence": "少年发型由短刺状变为明显加长蓬松。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

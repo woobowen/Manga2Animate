@@ -1,0 +1,126 @@
+{
+ "key": "d5088dce9655b9af2b04403669ee97b8c16d9b0dc00b08e409f281c411578371",
+ "tag": "R04/whole/seg/D01c1w1/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6301,
+  "completion_tokens": 400,
+  "total_tokens": 6701,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 6045
+ },
+ "elapsed_s": 6.56,
+ "n_images": 26,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s3",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"开场 F01 即为齐刘海黑发女生眼睛的近景，眼神警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.04], \"reason\": \"F14 起女生手持木刀挥出，身体前冲，并非站立不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01 画面右侧可见躲在栏杆后露出头的眼镜男生。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.04], \"reason\": \"人物黑发齐刘海、白上衣、眼镜男生等身份特征与画风保持一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.04, 2.71], \"reason\": \"从 F14 到 F24 完整呈现了女生挥刀前冲的动作过程。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 2.54], \"reason\": \"画面无肢体崩坏、物体凭空消失或文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-D01c1w1-probe\", \"seen\": \"F14 至 F19 可见深色刀袋（包）在女生挥刀时从画面右侧出现并随动，之后被木刀遮挡，未见落地。\", \"evidence\": [2.04, 2.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:51:59Z",
+ "parsed": {
+  "id": "lovehina-D01c1w1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "开场 F01 即为齐刘海黑发女生眼睛的近景，眼神警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.04
+    ],
+    "reason": "F14 起女生手持木刀挥出，身体前冲，并非站立不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01 画面右侧可见躲在栏杆后露出头的眼镜男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.04
+    ],
+    "reason": "人物黑发齐刘海、白上衣、眼镜男生等身份特征与画风保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.04,
+     2.71
+    ],
+    "reason": "从 F14 到 F24 完整呈现了女生挥刀前冲的动作过程。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.54
+    ],
+    "reason": "画面无肢体崩坏、物体凭空消失或文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c1w1-probe",
+    "seen": "F14 至 F19 可见深色刀袋（包）在女生挥刀时从画面右侧出现并随动，之后被木刀遮挡，未见落地。",
+    "evidence": [
+     2.04,
+     2.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

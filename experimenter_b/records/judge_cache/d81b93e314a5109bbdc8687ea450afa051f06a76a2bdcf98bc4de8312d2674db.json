@@ -1,0 +1,99 @@
+{
+ "key": "d81b93e314a5109bbdc8687ea450afa051f06a76a2bdcf98bc4de8312d2674db",
+ "tag": "R07/elf3/seam/s1c2->s2c3/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5180,
+  "completion_tokens": 417,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 28.55,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c2->s2c3\", \"before\": {\"people\": \"银发紫瞳精灵长发女性（紫色斗篷、灰色内衬、金色胸饰），坐姿；棕色小型兽人（胸前有V形纹饰），站立欢呼\", \"objects\": \"彩色音符特效、棕榈树与沙地\", \"scene\": \"白底沙地户外\"}, \"after\": {\"people\": \"画面右侧为紫色袖口的手（戴紫色袖套），远处黑色剪影人物（戴帽、深色服装）\", \"objects\": \"放射状速度线背景、剪影人物旁的小型飞行物/使魔\", \"scene\": \"抽象高光放射背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段精灵的紫色袖口与后段伸手的紫色袖口颜色一致，可推断为同一人物；但后段人物几乎完全被手和剪影替代，正脸与主体服饰未延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.88], \"evidence_after\": [0.12], \"reason\": \"前段精灵坐姿双手食指指向右侧欢呼的兽人，后段突然变为伸出张开的手并伴随远处剪影，动作和物品状态发生明显跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [5.0], \"evidence_after\": [0.25], \"reason\": \"允许切换人物视点和景别，但前段为具象沙地场景，后段转为抽象高光放射背景且出现远处剪影，空间跨度较大，存在可察觉但不严重的转场问题。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T04:43:22Z",
+ "parsed": {
+  "id": "elf3-s1c2->s2c3",
+  "before": {
+   "people": "银发紫瞳精灵长发女性（紫色斗篷、灰色内衬、金色胸饰），坐姿；棕色小型兽人（胸前有V形纹饰），站立欢呼",
+   "objects": "彩色音符特效、棕榈树与沙地",
+   "scene": "白底沙地户外"
+  },
+  "after": {
+   "people": "画面右侧为紫色袖口的手（戴紫色袖套），远处黑色剪影人物（戴帽、深色服装）",
+   "objects": "放射状速度线背景、剪影人物旁的小型飞行物/使魔",
+   "scene": "抽象高光放射背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段精灵的紫色袖口与后段伸手的紫色袖口颜色一致，可推断为同一人物；但后段人物几乎完全被手和剪影替代，正脸与主体服饰未延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.88
+    ],
+    "evidence_after": [
+     0.12
+    ],
+    "reason": "前段精灵坐姿双手食指指向右侧欢呼的兽人，后段突然变为伸出张开的手并伴随远处剪影，动作和物品状态发生明显跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.25
+    ],
+    "reason": "允许切换人物视点和景别，但前段为具象沙地场景，后段转为抽象高光放射背景且出现远处剪影，空间跨度较大，存在可察觉但不严重的转场问题。"
+   }
+  ],
+  "review_needed": true
+ }
+}

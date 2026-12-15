@@ -1,0 +1,131 @@
+{
+ "key": "f63264a6d524d7a41dd809cb2ddfe25a4a00eb3a0d68e7461d57bf38adf2c2e0",
+ "tag": "R04/dispute/seg/s1c1/P2/J2/s10",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6906,
+  "completion_tokens": 450,
+  "total_tokens": 7356,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656
+  },
+  "prompt_cache_hit_tokens": 6656,
+  "prompt_cache_miss_tokens": 250
+ },
+ "elapsed_s": 13.1,
+ "n_images": 29,
+ "prompt_variant": "J2",
+ "sample_id": "s10",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s10",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.7917,
+   2.875,
+   2.9167,
+   3.0,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"开场画面中可见齐刘海黑发女生的眼部近景，目光警觉地看向一侧。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PARTIAL\", \"evidence\": [2.5, 2.75], \"reason\": \"女生手持木刀并举臂蓄势，但视频帧中未见明显的身体前冲或木刀挥出的完整动作。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 2.38], \"reason\": \"画面右侧可见戴眼镜的黑发男生躲在木制栏杆后探出头来。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.75], \"reason\": \"人物身份、齐刘海黑发、白衣深色袴的服饰以及画风均与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.5, 4.0], \"reason\": \"有举起木刀的蓄势动作，但未完整呈现前冲或挥刀击出的结果，动作停留在起始/过程状态。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.5, 4.0], \"reason\": \"人物肢体和面部无崩坏，但第2格画面中木刀从腰间凭空出现并维持悬空状态，且伴随大量速度线，物理关系略显突兀。\"}], \"observations\": [{\"id\": \"lovehina-s1c1-probe\", \"seen\": \"深色刀袋在画面右侧出现，但仅见其悬空状态，未看到落下的过程或最终去向。\", \"evidence\": [2.5, 3.04]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:49:24Z",
+ "parsed": {
+  "id": "lovehina-s1c1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "开场画面中可见齐刘海黑发女生的眼部近景，目光警觉地看向一侧。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     2.5,
+     2.75
+    ],
+    "reason": "女生手持木刀并举臂蓄势，但视频帧中未见明显的身体前冲或木刀挥出的完整动作。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "画面右侧可见戴眼镜的黑发男生躲在木制栏杆后探出头来。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "人物身份、齐刘海黑发、白衣深色袴的服饰以及画风均与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "有举起木刀的蓄势动作，但未完整呈现前冲或挥刀击出的结果，动作停留在起始/过程状态。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "人物肢体和面部无崩坏，但第2格画面中木刀从腰间凭空出现并维持悬空状态，且伴随大量速度线，物理关系略显突兀。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c1-probe",
+    "seen": "深色刀袋在画面右侧出现，但仅见其悬空状态，未看到落下的过程或最终去向。",
+    "evidence": [
+     2.5,
+     3.04
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,337 @@
+{
+  "kind": "frozen_run_plan",
+  "wave_id": "W03",
+  "story": "kick",
+  "cards": [
+    "D01",
+    "D05"
+  ],
+  "wave_cap_cny": 37.59,
+  "wave_cap_note": "11 jobs, seedance-2.0-mini 720p observed-billing estimate 37.4877 + 0.1",
+  "ledger_dir": "experimenter_b/ledger",
+  "output_dir": "private_data/runs/W03",
+  "records_dir": "experimenter_b/records/runs/W03",
+  "budget": {
+    "currency": "CNY",
+    "max_total_amount": 300,
+    "operations": {
+      "video": {
+        "max_amount": 200,
+        "max_concurrent": 3
+      }
+    }
+  },
+  "facts_version": 3,
+  "segment_inputs_sha256": "4504acc2c1a395ecfbd46696bc5cc812a63545e3a283d708dce7bb5a7fe5370d",
+  "deviations_from_D01": [
+    "split jobs: one segment storyboard (its panels, original labels) instead of the full storyboard",
+    "split jobs: script restricted to the segment's clips; characters and template unchanged",
+    "split jobs: duration per segment from story_facts (sum 15 s)"
+  ],
+  "execution_protocol": [
+    "wave 1: submit c1 of every position (concurrency <= 3); wait; download; media check; booked cost",
+    "inspect wave 1 frames for input or decoding problems before spending more; stop if any",
+    "wave 2: c2 of every position; wave 3: c3 of every position",
+    "never resubmit a SUBMITTED/SUBMIT_UNCERTAIN job; reconcile first; failures are kept and booked",
+    "a moderation-rejected task (not charged) may be resubmitted once under the same logical job"
+  ],
+  "jobs": [
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W03/kick/split/seg1/c1",
+      "position": 1,
+      "candidate": 1,
+      "generation_order": 1,
+      "prompt_file": "experimenter_b/plans/inputs/kick_seg1_prompt.txt",
+      "images": [
+        "private_data/inputs/kick/seg1_panels1-2.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "kick storyboard panels [1, 2]"
+      ],
+      "expected_input_hash": "e22ba638872c50bad4a3738a2d631efb7a415cabb04b55d0f7bf37c66d787352"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W03/kick/split/seg2/c1",
+      "position": 2,
+      "candidate": 1,
+      "generation_order": 1,
+      "prompt_file": "experimenter_b/plans/inputs/kick_seg2_prompt.txt",
+      "images": [
+        "private_data/inputs/kick/seg2_panels3-4.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "kick storyboard panels [3, 4]"
+      ],
+      "expected_input_hash": "d0b3d193c50780d7f0b7ff350c6b0ab7cf0023a1a7bb2200553231c88f396dd4"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W03/kick/split/seg3/c1",
+      "position": 3,
+      "candidate": 1,
+      "generation_order": 1,
+      "prompt_file": "experimenter_b/plans/inputs/kick_seg3_prompt.txt",
+      "images": [
+        "private_data/inputs/kick/seg3_panels5-6.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "kick storyboard panels [5, 6]"
+      ],
+      "expected_input_hash": "b71dac7e17445a3a5aea8cc726a17d7767113a72907d6370592aaf50133f2e6d"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W03/kick/split/seg1/c2",
+      "position": 1,
+      "candidate": 2,
+      "generation_order": 2,
+      "prompt_file": "experimenter_b/plans/inputs/kick_seg1_prompt.txt",
+      "images": [
+        "private_data/inputs/kick/seg1_panels1-2.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "kick storyboard panels [1, 2]"
+      ],
+      "expected_input_hash": "e22ba638872c50bad4a3738a2d631efb7a415cabb04b55d0f7bf37c66d787352"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W03/kick/split/seg2/c2",
+      "position": 2,
+      "candidate": 2,
+      "generation_order": 2,
+      "prompt_file": "experimenter_b/plans/inputs/kick_seg2_prompt.txt",
+      "images": [
+        "private_data/inputs/kick/seg2_panels3-4.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "kick storyboard panels [3, 4]"
+      ],
+      "expected_input_hash": "d0b3d193c50780d7f0b7ff350c6b0ab7cf0023a1a7bb2200553231c88f396dd4"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W03/kick/split/seg3/c2",
+      "position": 3,
+      "candidate": 2,
+      "generation_order": 2,
+      "prompt_file": "experimenter_b/plans/inputs/kick_seg3_prompt.txt",
+      "images": [
+        "private_data/inputs/kick/seg3_panels5-6.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "kick storyboard panels [5, 6]"
+      ],
+      "expected_input_hash": "b71dac7e17445a3a5aea8cc726a17d7767113a72907d6370592aaf50133f2e6d"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W03/kick/split/seg1/c3",
+      "position": 1,
+      "candidate": 3,
+      "generation_order": 3,
+      "prompt_file": "experimenter_b/plans/inputs/kick_seg1_prompt.txt",
+      "images": [
+        "private_data/inputs/kick/seg1_panels1-2.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "kick storyboard panels [1, 2]"
+      ],
+      "expected_input_hash": "e22ba638872c50bad4a3738a2d631efb7a415cabb04b55d0f7bf37c66d787352"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W03/kick/split/seg2/c3",
+      "position": 2,
+      "candidate": 3,
+      "generation_order": 3,
+      "prompt_file": "experimenter_b/plans/inputs/kick_seg2_prompt.txt",
+      "images": [
+        "private_data/inputs/kick/seg2_panels3-4.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "kick storyboard panels [3, 4]"
+      ],
+      "expected_input_hash": "d0b3d193c50780d7f0b7ff350c6b0ab7cf0023a1a7bb2200553231c88f396dd4"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W03/kick/split/seg3/c3",
+      "position": 3,
+      "candidate": 3,
+      "generation_order": 3,
+      "prompt_file": "experimenter_b/plans/inputs/kick_seg3_prompt.txt",
+      "images": [
+        "private_data/inputs/kick/seg3_panels5-6.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "kick storyboard panels [5, 6]"
+      ],
+      "expected_input_hash": "b71dac7e17445a3a5aea8cc726a17d7767113a72907d6370592aaf50133f2e6d"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D01",
+      "group": "whole__seedance-2.0-mini",
+      "logical_job_id": "W03/kick/whole/c1",
+      "position": 0,
+      "candidate": 1,
+      "generation_order": 1,
+      "prompt_file": "experimenter_b/plans/inputs/kick_whole_prompt.txt",
+      "images": [
+        "private_data/m2a_eval/kick/ours_gemini/storyboard.png"
+      ],
+      "duration": 15,
+      "source_panels": [
+        "kick storyboard panels 1-6"
+      ],
+      "expected_input_hash": "2aae85624e33adb6ae5861510ee2ef9da6299c9cd39751589635fc5d4c22808b"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D01",
+      "group": "whole__seedance-2.0-mini",
+      "logical_job_id": "W03/kick/whole/c2",
+      "position": 0,
+      "candidate": 2,
+      "generation_order": 2,
+      "prompt_file": "experimenter_b/plans/inputs/kick_whole_prompt.txt",
+      "images": [
+        "private_data/m2a_eval/kick/ours_gemini/storyboard.png"
+      ],
+      "duration": 15,
+      "source_panels": [
+        "kick storyboard panels 1-6"
+      ],
+      "expected_input_hash": "2aae85624e33adb6ae5861510ee2ef9da6299c9cd39751589635fc5d4c22808b"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+ "key": "5f2efde0d087506c50db354528edd09185cf1c2ca428df995151d1c00147da88",
+ "tag": "R07devctl/L1b/s1c3__benign_zoom/2.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3215,
+  "total_tokens": 3443,
+  "completion_tokens": 228,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2595
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 13.13,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__benign_zoom",
+  "t": 2.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.75, \"content\": \"框内为木柱/木质结构的一部分，无角色或道具\"}, {\"t\": 1.88, \"content\": \"同一木质结构与前一帧一致\"}, {\"t\": 2.0, \"content\": \"继续保持静止，无异常\"}, {\"t\": 2.12, \"content\": \"无明显变化\"}, {\"t\": 2.25, \"content\": \"仍为木柱结构\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 1.75, \"t1\": 2.25, \"region\": \"右中画面像素框 x 914–960，y 270–315\", \"evidence\": \"框内为木质栏杆/柱子的延续部分，在连续帧中保持稳定，无凭空出现、闪烁或形状异常，与分镜Panel 1中的木质结构相符。\", \"reason\": \"该区域为背景建筑结构的正常延续，属于机位与构图导致的背景细节差异，非错误。\"}",
+ "time_utc": "2026-12-13T03:21:26Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.75,
+    "content": "框内为木柱/木质结构的一部分，无角色或道具"
+   },
+   {
+    "t": 1.88,
+    "content": "同一木质结构与前一帧一致"
+   },
+   {
+    "t": 2.0,
+    "content": "继续保持静止，无异常"
+   },
+   {
+    "t": 2.12,
+    "content": "无明显变化"
+   },
+   {
+    "t": 2.25,
+    "content": "仍为木柱结构"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 1.75,
+  "t1": 2.25,
+  "region": "右中画面像素框 x 914–960，y 270–315",
+  "evidence": "框内为木质栏杆/柱子的延续部分，在连续帧中保持稳定，无凭空出现、闪烁或形状异常，与分镜Panel 1中的木质结构相符。",
+  "reason": "该区域为背景建筑结构的正常延续，属于机位与构图导致的背景细节差异，非错误。"
+ }
+}

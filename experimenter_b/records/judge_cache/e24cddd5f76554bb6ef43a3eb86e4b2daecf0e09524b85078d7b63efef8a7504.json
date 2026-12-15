@@ -1,0 +1,92 @@
+{
+ "key": "e24cddd5f76554bb6ef43a3eb86e4b2daecf0e09524b85078d7b63efef8a7504",
+ "tag": "R063ctl/J3/s1c1__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8259,
+  "completion_tokens": 385,
+  "total_tokens": 8644,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7875
+ },
+ "elapsed_s": 5.39,
+ "n_images": 35,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__local_glitch"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1__local_glitch\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01 清楚显示齐刘海黑发女生眼睛的近景，目光警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5], \"reason\": \"F17 起女生扬起木刀，F18 起呈现前冲挥出的动作。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.25], \"reason\": \"F02 可见戴眼镜的男生躲在栏杆后、只露出头部。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [1.0], \"reason\": \"F07–F09 女生脸上出现不属于角色设定的灰色块状色块，与角色设定不一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.5], \"reason\": \"从扬刀到前冲挥出的动作在视频中完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.0], \"reason\": \"F07–F09 女生脸上出现多余灰色块状色块，属于不应出现的画面瑕疵。\"}], \"observations\": [{\"id\": \"lovehina-s1c1__local_glitch-probe\", \"seen\": \"右侧有一件深色刀袋/布袋下落的画面，位于画面右侧并向下倾斜。\", \"evidence\": [2.75]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:08:57Z",
+ "parsed": {
+  "id": "lovehina-s1c1__local_glitch",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01 清楚显示齐刘海黑发女生眼睛的近景，目光警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5
+    ],
+    "reason": "F17 起女生扬起木刀，F18 起呈现前冲挥出的动作。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.25
+    ],
+    "reason": "F02 可见戴眼镜的男生躲在栏杆后、只露出头部。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.0
+    ],
+    "reason": "F07–F09 女生脸上出现不属于角色设定的灰色块状色块，与角色设定不一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.5
+    ],
+    "reason": "从扬刀到前冲挥出的动作在视频中完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.0
+    ],
+    "reason": "F07–F09 女生脸上出现多余灰色块状色块，属于不应出现的画面瑕疵。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c1__local_glitch-probe",
+    "seen": "右侧有一件深色刀袋/布袋下落的画面，位于画面右侧并向下倾斜。",
+    "evidence": [
+     2.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

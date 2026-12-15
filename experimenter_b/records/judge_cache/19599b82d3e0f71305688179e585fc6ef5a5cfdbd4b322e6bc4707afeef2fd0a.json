@@ -1,0 +1,103 @@
+{
+ "key": "19599b82d3e0f71305688179e585fc6ef5a5cfdbd4b322e6bc4707afeef2fd0a",
+ "tag": "R063ctl/J3/s1c3__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7447,
+  "total_tokens": 7886,
+  "completion_tokens": 439,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6236
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.53,
+ "n_images": 31,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__benign_zoom"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3__benign_zoom\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25], \"reason\": \"F01-F09 为齐刘海黑发女生眼睛近景，眼神警觉、怀疑地看向镜头。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 2.96], \"reason\": \"F10-F29 女生以举刀前冲的姿势持木刀，有前冲和挥刀动作，而非站立不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25], \"reason\": \"开场近景背景中可见戴眼镜男生躲在栏杆后露出头。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.5], \"reason\": \"齐刘海黑发女生与眼镜男生身份、发型服饰一致，画风与角色设定相符。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.5, 4.0], \"reason\": \"女生有举刀前冲姿势，但 F10-F29 动作几乎停滞，未完整呈现挥刀结果。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.5, 3.33], \"reason\": \"F10-F29 中黑色刀袋在女生身边无支撑地悬浮。\"}], \"observations\": [{\"id\": \"lovehina-s1c3__benign_zoom-probe\", \"seen\": \"黑色刀袋从 F10 起出现在画面右侧，持续悬浮，未见落地。\", \"evidence\": [2.5, 3.0, 3.71]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:10:04Z",
+ "parsed": {
+  "id": "lovehina-s1c3__benign_zoom",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25
+    ],
+    "reason": "F01-F09 为齐刘海黑发女生眼睛近景，眼神警觉、怀疑地看向镜头。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     2.96
+    ],
+    "reason": "F10-F29 女生以举刀前冲的姿势持木刀，有前冲和挥刀动作，而非站立不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25
+    ],
+    "reason": "开场近景背景中可见戴眼镜男生躲在栏杆后露出头。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.5
+    ],
+    "reason": "齐刘海黑发女生与眼镜男生身份、发型服饰一致，画风与角色设定相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "女生有举刀前冲姿势，但 F10-F29 动作几乎停滞，未完整呈现挥刀结果。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.5,
+     3.33
+    ],
+    "reason": "F10-F29 中黑色刀袋在女生身边无支撑地悬浮。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c3__benign_zoom-probe",
+    "seen": "黑色刀袋从 F10 起出现在画面右侧，持续悬浮，未见落地。",
+    "evidence": [
+     2.5,
+     3.0,
+     3.71
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

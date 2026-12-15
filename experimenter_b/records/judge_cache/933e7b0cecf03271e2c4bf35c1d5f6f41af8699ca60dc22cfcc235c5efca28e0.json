@@ -1,0 +1,100 @@
+{
+ "key": "933e7b0cecf03271e2c4bf35c1d5f6f41af8699ca60dc22cfcc235c5efca28e0",
+ "tag": "R07/elf3/seam/s1c3->s2c2/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 441,
+  "total_tokens": 5204,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 5.96,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s1c3->s2c2\",\n  \"before\": {\n    \"people\": \"银发尖耳精灵女性（紫紫色露背长裙），棕色小兽（有深色纹路）。\",\n    \"objects\": \"无特殊物品，精灵的双手举在胸前，小兽在跳动。\",\n    \"scene\": \"沙滩/热带环境，背景有棕榈叶。\"\n  },\n  \"after\": {\n    \"people\": \"紫衣精灵女性的手（前景），远处一个黑色剪影（人形和小型生物混合）。\",\n    \"objects\": \"无特殊物品。\",\n    \"scene\": \"强光放射背景，类似冲击波或爆炸的场景。\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": 0.5,\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"精灵的服饰颜色（紫色）和手部特征一致，但前段完整角色在跳跃中未直接出现，只是手部和远景剪影暗示同一角色。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": 0.5,\n      \"evidence_before\": [5.0],\n      \"evidence_after\": [0.0],\n      \"reason\": \"前段精灵双手在胸前指点，后段手高举张开，动作没有直接延续，存在跳跃。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": 0,\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段是明亮沙滩环境，后段为放射强光背景，空间完全改变，且前段中精灵和小兽位置与后段前景手和远景剪影构图不符。\"\n    }\n  ],\n  \"review_needed\": true\n}",
+ "time_utc": "2026-12-13T05:16:15Z",
+ "parsed": {
+  "id": "elf3-s1c3->s2c2",
+  "before": {
+   "people": "银发尖耳精灵女性（紫紫色露背长裙），棕色小兽（有深色纹路）。",
+   "objects": "无特殊物品，精灵的双手举在胸前，小兽在跳动。",
+   "scene": "沙滩/热带环境，背景有棕榈叶。"
+  },
+  "after": {
+   "people": "紫衣精灵女性的手（前景），远处一个黑色剪影（人形和小型生物混合）。",
+   "objects": "无特殊物品。",
+   "scene": "强光放射背景，类似冲击波或爆炸的场景。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 0.5,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "精灵的服饰颜色（紫色）和手部特征一致，但前段完整角色在跳跃中未直接出现，只是手部和远景剪影暗示同一角色。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 0.5,
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段精灵双手在胸前指点，后段手高举张开，动作没有直接延续，存在跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 0,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段是明亮沙滩环境，后段为放射强光背景，空间完全改变，且前段中精灵和小兽位置与后段前景手和远景剪影构图不符。"
+   }
+  ],
+  "review_needed": true
+ }
+}

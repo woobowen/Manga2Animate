@@ -1,0 +1,59 @@
+{
+ "key": "b58dee3f43fcd93a84c6dca7f55703937e0d35844154c38bfb9df35d19d532b0",
+ "tag": "R07/kick/SPEC/s1c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 669,
+  "completion_tokens": 328,
+  "total_tokens": 997,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 669
+ },
+ "elapsed_s": 2.5,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"第一个镜头：画面中央恰好有1个主要物体（旋转的圆柱），周围有弧形运动线和小碎片\", \"status\": \"CONSISTENT\", \"quote\": \"圆柱形物体：无持有人，1个，金属，灰色\", \"t0\": 0.0, \"t1\": 1.88}, {\"spec\": \"房间内恰好有3个人：中间1个女孩、左边1个男子、右边1个男子\", \"status\": \"CONSISTENT\", \"quote\": \"男子：短发，灰色西装，奔跑，表情紧张；女孩：黑色双马尾，米色连帽衫和深色裙子，站立，表情惊恐；男子：短发，灰色西装，蹲下抱头，表情恐惧\", \"t0\": 1.88, \"t1\": 4.12}, {\"spec\": \"下落物体：巨大的、有裂纹的圆柱形物体从右上方落下，周围有下落碎片\", \"status\": \"CONSISTENT\", \"quote\": \"大型圆柱结构：位于右上角，1个，金属，银灰色，表面有裂纹\", \"t0\": 1.88, \"t1\": 4.12}, {\"spec\": \"角色1（女孩）：黑色头发，梳成长双马尾\", \"status\": \"CONSISTENT\", \"quote\": \"女孩：黑色双马尾，米色连帽衫和深色裙子，站立，表情惊恐\", \"t0\": 1.88, \"t1\": 4.12}]}",
+ "time_utc": "2026-12-13T05:39:18Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "第一个镜头：画面中央恰好有1个主要物体（旋转的圆柱），周围有弧形运动线和小碎片",
+    "status": "CONSISTENT",
+    "quote": "圆柱形物体：无持有人，1个，金属，灰色",
+    "t0": 0.0,
+    "t1": 1.88
+   },
+   {
+    "spec": "房间内恰好有3个人：中间1个女孩、左边1个男子、右边1个男子",
+    "status": "CONSISTENT",
+    "quote": "男子：短发，灰色西装，奔跑，表情紧张；女孩：黑色双马尾，米色连帽衫和深色裙子，站立，表情惊恐；男子：短发，灰色西装，蹲下抱头，表情恐惧",
+    "t0": 1.88,
+    "t1": 4.12
+   },
+   {
+    "spec": "下落物体：巨大的、有裂纹的圆柱形物体从右上方落下，周围有下落碎片",
+    "status": "CONSISTENT",
+    "quote": "大型圆柱结构：位于右上角，1个，金属，银灰色，表面有裂纹",
+    "t0": 1.88,
+    "t1": 4.12
+   },
+   {
+    "spec": "角色1（女孩）：黑色头发，梳成长双马尾",
+    "status": "CONSISTENT",
+    "quote": "女孩：黑色双马尾，米色连帽衫和深色裙子，站立，表情惊恐",
+    "t0": 1.88,
+    "t1": 4.12
+   }
+  ]
+ }
+}

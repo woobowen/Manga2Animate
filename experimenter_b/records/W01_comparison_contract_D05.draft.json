@@ -1,0 +1,51 @@
+{
+  "kind": "comparison_contract_draft_not_result",
+  "based_on_template": "templates/comparison_contract.json",
+  "schema_version": "2.0",
+  "comparison_id": "W01-D05-single-vs-split",
+  "story_id": "lovehina (proposed, pending A)",
+  "story_id_note": "待实验者A选材并写事实表",
+  "experiment_id": "D05",
+  "comparison_type": "MATCHED_DIAGNOSTIC",
+  "comparison_type_fallback": "若拆分时必须改变图像输入形式，降级为 SYSTEM_ROUTE_COMPARISON",
+  "shared_source_panels": [],
+  "shared_required_events": [],
+  "shared_visual_settings": [
+    "720p",
+    "16:9",
+    "generate_audio=true",
+    "同一 bestScript.json 的人物描述"
+  ],
+  "generation_backend_and_version": "doubao-seedance-2-0-260128 (Volcengine Ark)",
+  "single_output_total_seconds": 15,
+  "multi_output_segment_seconds": [
+    8,
+    7
+  ],
+  "candidate_policy": "每个生成位置 K=2，同一请求提交两次，靠采样区分（接口无 seed）；生成顺序事先固定为 c1、c2",
+  "raw_candidate_pairing_rule": "单次 c1 对应拆分路径 (u1c1,u2c1)，单次 c2 对应 (u1c2,u2c2)；看结果前固定，用于原始候选的配对诊断",
+  "final_selection_rule": "单次：上游原生 Gemini 二选一（系统基线）。拆分：共享 q/e 评分下分别跑 独立挑 / 贪心 / DP（S02），原生规则选出的路径另作参考路径一并评分",
+  "same_k_is_not_same_number_of_paths": true,
+  "paths_note": "K=2 时单次只有 2 条可选成片，拆分 2 单元有 4 种组合；报告时写明",
+  "input_differences": [
+    "拆分单元的提示词只含本单元的片段与人物（单次含全剧本）",
+    "拆分单元参考图：分镜上一行/下一行（第1–3格/第4–6格），上下补白到1376×552（原行裁切宽高比3.58超过接口上限2.5）；单次用整张3×2分镜。图像输入形式不同，若A认为影响大则降级为 SYSTEM_ROUTE_COMPARISON",
+    "单次 15 秒一条，拆分 8+7 秒两条，接缝处为跨调用边界"
+  ],
+  "uncontrolled_factors": [
+    "采样随机性（无 seed）",
+    "模型对整图中其它格内容的串扰（方案a）"
+  ],
+  "evaluation_version": null,
+  "primary_check_ids": [],
+  "guardrail_check_ids": [],
+  "check_ids_note": "CONS-* 由A按素材选定；B负责记录跨输出边界位置",
+  "planned_budget_reference": "experimenter_b/records/W01_budget.draft.json",
+  "interpretation_limits": [
+    "一个故事、两条候选：只能定位现象，不能给稳定的失败率",
+    "人工 q/e 评分属于诊断条件，不是自动系统结果",
+    "DP 只对 q+λe 这个既定目标最优"
+  ],
+  "status": "NOT_RUN",
+  "planned_requests_reference": "records/W01_dryrun_lovehina/W01_dryrun_requests.json"
+}

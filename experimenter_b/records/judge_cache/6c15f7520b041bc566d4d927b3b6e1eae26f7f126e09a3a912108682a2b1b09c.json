@@ -1,0 +1,105 @@
+{
+ "key": "6c15f7520b041bc566d4d927b3b6e1eae26f7f126e09a3a912108682a2b1b09c",
+ "tag": "R07/kick/seam/s1c1->s2c3/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4881,
+  "completion_tokens": 443,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 36.93,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1->s2c3\", \"before\": {\"people\": \"黑发双马尾女孩，穿浅色高领外套，面部特写，睁大眼、冒汗，表情惊恐\", \"objects\": \"无可见物品（圆柱体已出画）\", \"scene\": \"背景为灰色虚化，无明确场景信息\"}, \"after\": {\"people\": \"同一黑发双马尾女孩，穿浅色高领外套，中景，张嘴惊恐；周围有飞散的矩形碎片\", \"objects\": \"飞散的矩形碎片（无归属，状态：散落中）\", \"scene\": \"白色放射线漫画集中线背景，无明确物理场景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧均为同一黑发双马尾女孩，浅色高领外套一致，无换装或发型变化。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为眼部特写表现惊恐，后段切至面部中景，表情延续但景别跳变；前段圆柱体已出画，后段未立即出现，属于允许的物体暂时出画，但表情强度与镜头距离变化可察觉。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段背景为灰色虚化，后段突然变为白色放射线集中线背景，空间背景不连续；动作延续切镜允许切至面部，但背景风格跳变明显，削弱转场连贯性。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:58:46Z",
+ "parsed": {
+  "id": "kick-s1c1->s2c3",
+  "before": {
+   "people": "黑发双马尾女孩，穿浅色高领外套，面部特写，睁大眼、冒汗，表情惊恐",
+   "objects": "无可见物品（圆柱体已出画）",
+   "scene": "背景为灰色虚化，无明确场景信息"
+  },
+  "after": {
+   "people": "同一黑发双马尾女孩，穿浅色高领外套，中景，张嘴惊恐；周围有飞散的矩形碎片",
+   "objects": "飞散的矩形碎片（无归属，状态：散落中）",
+   "scene": "白色放射线漫画集中线背景，无明确物理场景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧均为同一黑发双马尾女孩，浅色高领外套一致，无换装或发型变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为眼部特写表现惊恐，后段切至面部中景，表情延续但景别跳变；前段圆柱体已出画，后段未立即出现，属于允许的物体暂时出画，但表情强度与镜头距离变化可察觉。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段背景为灰色虚化，后段突然变为白色放射线集中线背景，空间背景不连续；动作延续切镜允许切至面部，但背景风格跳变明显，削弱转场连贯性。"
+   }
+  ],
+  "review_needed": false
+ }
+}

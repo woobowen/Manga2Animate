@@ -1,0 +1,109 @@
+{
+ "key": "3a8e1f1391b8ec09ee484d7dfd05c1f35521ed17445f0582d0ca98189a4c58e7",
+ "tag": "R063ctl/J4/s2c1__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7628,
+  "completion_tokens": 488,
+  "total_tokens": 8116,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7116
+ },
+ "elapsed_s": 5.27,
+ "n_images": 28,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__reverse",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1__reverse\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 3.38], \"reason\": \"在宽镜头中，男子在栏杆旁退缩，随后在特写中表现出惊恐。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"在一个宽镜头中，女子双臂交叉站立，面向栏杆旁的男子。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [3.38, 4.0], \"reason\": \"在男子惊恐的特写中，可见木棍尖端插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [3.12, 3.25], \"reason\": \"角色身份和服装匹配，但男子头发在F19和F20之间短暂从刺状变为平整又变回。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.38], \"reason\": \"退缩反应和木棍插柱均清晰呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.12, 3.25], \"reason\": \"F19-F20帧间男子发型突然变化；木棍出现并插柱属于预期事件，但发型跳变是异常。\"}], \"observations\": [{\"id\": \"lovehina-s2c1__reverse-probe\", \"seen\": \"木棍从左侧出现，并在约3.38秒时可见其尖端刺入木柱；未见小木棍击中后脑。\", \"evidence\": [3.12, 3.38]}], \"review_needed\": false, \"defects\": [{\"t0\": 3.12, \"t1\": 3.25, \"region\": \"中心\", \"evidence\": \"男子头发在F19由刺状变为平整，F20又变回刺状。\", \"severity\": \"轻\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:19:37Z",
+ "parsed": {
+  "id": "lovehina-s2c1__reverse",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     3.38
+    ],
+    "reason": "在宽镜头中，男子在栏杆旁退缩，随后在特写中表现出惊恐。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "在一个宽镜头中，女子双臂交叉站立，面向栏杆旁的男子。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     3.38,
+     4.0
+    ],
+    "reason": "在男子惊恐的特写中，可见木棍尖端插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     3.12,
+     3.25
+    ],
+    "reason": "角色身份和服装匹配，但男子头发在F19和F20之间短暂从刺状变为平整又变回。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.38
+    ],
+    "reason": "退缩反应和木棍插柱均清晰呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.12,
+     3.25
+    ],
+    "reason": "F19-F20帧间男子发型突然变化；木棍出现并插柱属于预期事件，但发型跳变是异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1__reverse-probe",
+    "seen": "木棍从左侧出现，并在约3.38秒时可见其尖端刺入木柱；未见小木棍击中后脑。",
+    "evidence": [
+     3.12,
+     3.38
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 3.12,
+    "t1": 3.25,
+    "region": "中心",
+    "evidence": "男子头发在F19由刺状变为平整，F20又变回刺状。",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

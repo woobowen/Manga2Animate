@@ -1,0 +1,113 @@
+{
+ "key": "72fc5c4583c1e8d17f040bb1b5bd537520b22b948ba5c6a93d0ed6741a015355",
+ "tag": "R02/segment/c1/seg3/P1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2904,
+  "completion_tokens": 393,
+  "total_tokens": 3297,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2904
+ },
+ "elapsed_s": 5.13,
+ "n_images": 10,
+ "meta": {
+  "step": "segments",
+  "video": "c1",
+  "segment": 3,
+  "plan": "P1",
+  "n_frames": 8,
+  "frame_times": [
+   8.0,
+   9.0,
+   10.0,
+   11.0,
+   12.0,
+   13.0,
+   14.0,
+   15.0
+  ],
+  "key_times": [
+   7.8333,
+   9.9583,
+   10.7917
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [8.0, 9.0, 10.0], \"reason\": \"F01至F03为同一黑发女生的近景，表情严肃、嘴巴张开，延续了警告的台词状态。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [12.0, 13.0, 14.0, 15.0], \"reason\": \"F05至F08中，她双手在胸前横握一根长形木刀/木棍类道具。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [8.0, 12.0], \"reason\": \"黑发齐刘海、白衬衫的女生身份、发型和服饰与设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [8.0, 15.0], \"reason\": \"从严肃警告到双手横持长形道具，动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [8.0, 15.0], \"reason\": \"无肢体或面部崩坏，无物体凭空出现消失，画面中无文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg3-probe\", \"seen\": \"F04至F08可见脸颊有红晕，但所有帧均未出现“実力”文字框；视频无英语音频信息可核对。\", \"evidence\": [11.0, 12.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:37:09Z",
+ "parsed": {
+  "id": "lovehina-c1-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     8.0,
+     9.0,
+     10.0
+    ],
+    "reason": "F01至F03为同一黑发女生的近景，表情严肃、嘴巴张开，延续了警告的台词状态。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     12.0,
+     13.0,
+     14.0,
+     15.0
+    ],
+    "reason": "F05至F08中，她双手在胸前横握一根长形木刀/木棍类道具。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.0,
+     12.0
+    ],
+    "reason": "黑发齐刘海、白衬衫的女生身份、发型和服饰与设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     8.0,
+     15.0
+    ],
+    "reason": "从严肃警告到双手横持长形道具，动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     8.0,
+     15.0
+    ],
+    "reason": "无肢体或面部崩坏，无物体凭空出现消失，画面中无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg3-probe",
+    "seen": "F04至F08可见脸颊有红晕，但所有帧均未出现“実力”文字框；视频无英语音频信息可核对。",
+    "evidence": [
+     11.0,
+     12.0
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

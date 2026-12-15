@@ -1,0 +1,71 @@
+{
+  "characters": [
+    {
+      "id": 1,
+      "description": "Young female; long straight black hair with blunt bangs; oval face shape, serious expression, small nose, large eyes with defined irises; wearing a light-colored traditional Japanese kimono top and dark hakama pants."
+    },
+    {
+      "id": 2,
+      "description": "Male; short messy black hair; wide eyes, shocked expression, wearing glasses, pointed nose; wearing a light-colored shirt."
+    }
+  ],
+  "clips": [
+    {
+      "id": 1,
+      "visual_analysis": "A split panel. On the left, an extreme close-up of Character[1]'s eyes and bangs looking sharply to the right. On the right, Character[2] is peeking over a wooden fence. There are two speech bubbles.",
+      "environment": "Daytime. A wooden walkway or porch area with a wooden railing on the right side. From the camera's perspective, Character[1]'s face dominates the left side, while the wooden structure and Character[2] are on the right side.",
+      "description": "Extreme close-up of Character[1]'s eyes on the left side of the screen, glaring towards the right. To the right, Character[2] is peeking over a wooden railing, his hands gripping the top edge, looking surprised. Character[1] says, 'む' and 'さっきの話 あながち冗談じゃないかも…？'.",
+      "characters_in_panel": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 2,
+      "visual_analysis": "Character[1] is shown in a dynamic action pose, holding a wooden sword. There are large sound effect texts and a speech bubble.",
+      "environment": "Daytime. A wooden floor area. The background is stylized with speed lines indicating sudden movement. From the camera's perspective, Character[1] is centered in the frame.",
+      "description": "Medium shot of Character[1] lunging forward on a wooden floor. She is holding a wooden sword (bokken) with both hands, raised above her head as if ready to strike. Her expression is fierce. She shouts, '曲者っ'.",
+      "characters_in_panel": [
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "visual_analysis": "Character[1] strikes down with the wooden sword, creating a massive dent in the wooden floor. Character[2] is seen in the background, terrified and hiding under the floorboards. There is a sound effect.",
+      "environment": "Daytime. A wooden room with floorboards. From the camera's perspective, the sword strike creates a large vertical fissure on the left side, while Character[2] is visible in a dark space beneath the floor on the right.",
+      "description": "Action shot of Character[1]'s wooden sword smashing violently into the floor on the left side of the screen. The impact shatters the wood. On the right, through the gap in the floorboards, Character[2] is seen looking up in absolute terror, sweat drops on his face.",
+      "characters_in_panel": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 4,
+      "visual_analysis": "Character[1] stands tall holding her wooden sword, looking down. Character[2] is in the foreground, looking up with a shocked expression. There are two speech bubbles.",
+      "environment": "Daytime. A wooden interior. From the camera's perspective, Character[1] is standing in the background on the right, while Character[2]'s face is in the bottom left foreground.",
+      "description": "Medium shot from a slightly low angle. Character[1] stands in the background, holding her wooden sword vertically with both hands, looking down sternly. In the foreground on the left, Character[2]'s face is visible, looking up with a panicked expression. Character[1] says, 'ナンパの次はのぞきか？ 浦島景太郎'. Character[2] stammers, 'ち ち ちがいます' and 'ひい'.",
+      "characters_in_panel": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 5,
+      "visual_analysis": "A close-up of Character[1]'s face. She looks very serious and intense. There are two speech bubbles.",
+      "environment": "Daytime. The background is a plain, light texture, focusing entirely on her face. From the camera's perspective, Character[1] is centered.",
+      "description": "Close-up of Character[1]'s face. She has a stern, unwavering expression. She says, '覚えておけ' and '私はなる先輩たちと違って お前のことは認めてない'.",
+      "characters_in_panel": [
+        1
+      ]
+    },
+    {
+      "id": 6,
+      "visual_analysis": "A close-up of Character[1]'s face with a slight blush on her cheeks, shown from the nose up. She is looking directly forward. There are two speech bubbles.",
+      "environment": "Daytime. The background is bright and slightly faded. From the camera's perspective, Character[1] is centered, resting her hand on the wooden sword.",
+      "description": "Close-up of Character[1] looking forward with a mix of seriousness and slight embarrassment (indicated by blush lines on her cheeks). Her hand is resting on the hilt of her wooden sword in the lower foreground. She says, '私に対して妙な真似をしたら…' and '実力でひなた荘からたたき出す'.",
+      "characters_in_panel": [
+        1
+      ]
+    }
+  ]
+}

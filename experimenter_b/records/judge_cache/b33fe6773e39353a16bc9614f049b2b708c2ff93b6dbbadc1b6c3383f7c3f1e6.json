@@ -1,0 +1,102 @@
+{
+ "key": "b33fe6773e39353a16bc9614f049b2b708c2ff93b6dbbadc1b6c3383f7c3f1e6",
+ "tag": "R05b/seam/s2c2->s3c1/S2/t3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "total_tokens": 4791,
+  "completion_tokens": 499,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 37.69,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t3",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-s2c2->s3c1\",\n  \"before\": {\n    \"people\": \"女生：黑色长直发齐刘海，身穿白色短袖上衣与深色百褶裙，双臂交叉；男生：黑色短发戴眼镜，穿白色上衣，仅露背影/侧脸\",\n    \"objects\": \"一根木质长棍，靠在女生肩后，归属女生\",\n    \"scene\": \"户外，蓝天白云，左侧有木质墙壁/门框\"\n  },\n  \"after\": {\n    \"people\": \"女生：黑色长直发齐刘海，身穿白色上衣，衣领可见\",\n    \"objects\": \"无（近景特写未出现木棍）\",\n    \"scene\": \"户外，蓝天白云\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"1\",\n      \"evidence_before\": [3.25, 4.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段女生为黑色长直发齐刘海、白色上衣；后段特写中女生发型、脸型、白色上衣衣领均一致，身份服饰延续自然。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"0.5\",\n      \"evidence_before\": [4.0],\n      \"evidence_after\": [0.0],\n      \"reason\": \"前段女生双臂交叉且肩后靠有木棍；后段切至面部特写，木棍和交叉双臂未入镜。切镜类型为对峙转特写，允许男生不入镜，但木棍的消失属于可察觉的道具状态跳变，未到明显矛盾程度。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"1\",\n      \"evidence_before\": [3.25, 4.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段为户外中景，后段为同场景女生面部特写；切镜类型为对峙转特写，允许换角度和淡去背景，蓝天白云背景一致，空间与转场逻辑合理。\"\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T14:08:21Z",
+ "parsed": {
+  "id": "lovehina-s2c2->s3c1",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，身穿白色短袖上衣与深色百褶裙，双臂交叉；男生：黑色短发戴眼镜，穿白色上衣，仅露背影/侧脸",
+   "objects": "一根木质长棍，靠在女生肩后，归属女生",
+   "scene": "户外，蓝天白云，左侧有木质墙壁/门框"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，身穿白色上衣，衣领可见",
+   "objects": "无（近景特写未出现木棍）",
+   "scene": "户外，蓝天白云"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生为黑色长直发齐刘海、白色上衣；后段特写中女生发型、脸型、白色上衣衣领均一致，身份服饰延续自然。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段女生双臂交叉且肩后靠有木棍；后段切至面部特写，木棍和交叉双臂未入镜。切镜类型为对峙转特写，允许男生不入镜，但木棍的消失属于可察觉的道具状态跳变，未到明显矛盾程度。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为户外中景，后段为同场景女生面部特写；切镜类型为对峙转特写，允许换角度和淡去背景，蓝天白云背景一致，空间与转场逻辑合理。"
+   }
+  ],
+  "review_needed": false
+ }
+}

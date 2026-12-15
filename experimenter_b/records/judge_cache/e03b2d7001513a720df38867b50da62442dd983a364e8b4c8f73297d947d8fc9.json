@@ -1,0 +1,54 @@
+{
+ "key": "e03b2d7001513a720df38867b50da62442dd983a364e8b4c8f73297d947d8fc9",
+ "tag": "R07/kick/L1b/s1c3/0.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1963,
+  "total_tokens": 2178,
+  "completion_tokens": 215,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 1414
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 9.06,
+ "n_images": 7,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "t": 0.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.0, \"content\": \"框内基本为空，仅有背景和运动弧线，无物体。\"}, {\"t\": 0.12, \"content\": \"框中央出现一个小灰色碎片/颗粒。\"}, {\"t\": 0.25, \"content\": \"框内出现2-3个灰色碎屑颗粒，位于弧线附近。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.0, \"t1\": 0.25, \"region\": \"中心约在下中，像素框 x 548–685，y 495–630\", \"evidence\": \"标记区域内的物体为飞散的灰色碎屑/颗粒，与分镜格1中围绕罐子的碎片运动轨迹一致，属于背景细节或运动模糊造成的合法差异。\", \"reason\": \"飞散颗粒为动画效果的合理组成部分，分镜中也有类似碎片，不构成持续矛盾或短时错误。\"}",
+ "time_utc": "2026-12-13T05:38:49Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.0,
+    "content": "框内基本为空，仅有背景和运动弧线，无物体。"
+   },
+   {
+    "t": 0.12,
+    "content": "框中央出现一个小灰色碎片/颗粒。"
+   },
+   {
+    "t": 0.25,
+    "content": "框内出现2-3个灰色碎屑颗粒，位于弧线附近。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.0,
+  "t1": 0.25,
+  "region": "中心约在下中，像素框 x 548–685，y 495–630",
+  "evidence": "标记区域内的物体为飞散的灰色碎屑/颗粒，与分镜格1中围绕罐子的碎片运动轨迹一致，属于背景细节或运动模糊造成的合法差异。",
+  "reason": "飞散颗粒为动画效果的合理组成部分，分镜中也有类似碎片，不构成持续矛盾或短时错误。"
+ }
+}

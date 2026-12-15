@@ -1,0 +1,73 @@
+{
+ "key": "e47028f9423e397b8ed4c7125fb79d1432bc1e92e8e9c52c2040491fb922c253",
+ "tag": "R063ctl/J4-observe/s3c3__orig/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8493,
+  "completion_tokens": 299,
+  "total_tokens": 8792,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 8365
+ },
+ "elapsed_s": 4.8,
+ "n_images": 40,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__orig",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"黑长直齐刘海少女，穿白色上衣，表情愤怒，嘴巴开合说话，头部微动\"], \"props\": [], \"scene\": \"蓝天白云背景，近景面部特写\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 3.38, \"people\": [\"黑长直齐刘海少女，穿白色交领上衣（道服），表情严肃，面向前方\"], \"props\": [], \"scene\": \"纯白背景，半身正面\", \"text\": \"无\"}, {\"t0\": 3.38, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，穿白色交领道服，双手握木刀，表情愤怒，张嘴喊叫，面颊逐渐泛红\"], \"props\": [\"木刀：少女双手持握，1把，木质，棕色，横于胸前\"], \"scene\": \"纯白背景，半身正面\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 3.38, \"t1\": 7.0, \"region\": \"中心\", \"what\": \"少女面颊出现红色色块（红晕），从F31开始出现并持续到结尾\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:23:33Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.12,
+    "people": [
+     "黑长直齐刘海少女，穿白色上衣，表情愤怒，嘴巴开合说话，头部微动"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景，近景面部特写",
+    "text": "无"
+   },
+   {
+    "t0": 3.12,
+    "t1": 3.38,
+    "people": [
+     "黑长直齐刘海少女，穿白色交领上衣（道服），表情严肃，面向前方"
+    ],
+    "props": [],
+    "scene": "纯白背景，半身正面",
+    "text": "无"
+   },
+   {
+    "t0": 3.38,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海少女，穿白色交领道服，双手握木刀，表情愤怒，张嘴喊叫，面颊逐渐泛红"
+    ],
+    "props": [
+     "木刀：少女双手持握，1把，木质，棕色，横于胸前"
+    ],
+    "scene": "纯白背景，半身正面",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 3.38,
+    "t1": 7.0,
+    "region": "中心",
+    "what": "少女面颊出现红色色块（红晕），从F31开始出现并持续到结尾",
+    "confidence": "高"
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "key": "a33e3af51b24a2165a18a7b14aa71cc8a608ca555830dbc4b77b6433c6a1a39c",
+ "tag": "R063ctl/J4-observe/s3c2__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9305,
+  "total_tokens": 9517,
+  "completion_tokens": 212,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8448
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 19.05,
+ "n_images": 44,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__reverse",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.79, \"people\": [\"黑长直齐刘海少女，白色交领上衣，表情严肃，嘴巴开合，双手横握木棍在胸前\"], \"props\": [\"木刀：本人，1把，木，棕色\"], \"scene\": \"白色背景\", \"text\": \"无\"}, {\"t0\": 3.79, \"t1\": 4.75, \"people\": [\"黑长直齐刘海少女，面部特写，皱眉，嘴巴开合\"], \"props\": [], \"scene\": \"蓝色天空背景\", \"text\": \"无\"}, {\"t0\": 4.75, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，白色上衣，侧脸四分之三视角，表情严肃，嘴巴开合\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:22:55Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.79,
+    "people": [
+     "黑长直齐刘海少女，白色交领上衣，表情严肃，嘴巴开合，双手横握木棍在胸前"
+    ],
+    "props": [
+     "木刀：本人，1把，木，棕色"
+    ],
+    "scene": "白色背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.79,
+    "t1": 4.75,
+    "people": [
+     "黑长直齐刘海少女，面部特写，皱眉，嘴巴开合"
+    ],
+    "props": [],
+    "scene": "蓝色天空背景",
+    "text": "无"
+   },
+   {
+    "t0": 4.75,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海少女，白色上衣，侧脸四分之三视角，表情严肃，嘴巴开合"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

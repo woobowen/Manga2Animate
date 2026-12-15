@@ -1,0 +1,125 @@
+{
+ "key": "d343e456a6277c0ff8d23a32a0df1360dfdbce6a656412a36382922b7d3225a5",
+ "tag": "R02b/J1/repeat3/c2/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6361,
+  "total_tokens": 6728,
+  "completion_tokens": 367,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5468
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.0,
+ "n_images": 27,
+ "meta": {
+  "kind": "segment",
+  "video": "c2",
+  "segment": 1,
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4583,
+   3.5833,
+   3.7083,
+   3.75,
+   3.7917
+  ],
+  "variant": "J1",
+  "rep": "repeat3"
+ },
+ "raw_text": "{\"id\": \"lovehina-c2-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"画面左侧可见齐刘海女生警觉的目光，右侧栏杆后可见戴眼镜的男生。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [3.08, 3.33, 3.79], \"reason\": \"女生手持木刀，从抬臂蓄力到向前挥出，动作完整发生。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [0.0, 3.08], \"reason\": \"男生戴的是带横梁的圆框眼镜，与漫画中简洁的圆形眼镜不一致；其余发型和服饰基本吻合。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.96, 3.79], \"reason\": \"女生从背对木刀到转身挥刀的过程在连续帧中完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 3.79], \"reason\": \"未见肢体或面部崩坏，刀袋的出现与消失符合分镜中的动态，画面中无文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-c2-seg1-probe\", \"seen\": \"深色刀袋在女生挥刀时从画面右侧落下，随后消失在画面外。\", \"evidence\": [2.96, 3.79]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:45:31Z",
+ "parsed": {
+  "id": "lovehina-c2-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "画面左侧可见齐刘海女生警觉的目光，右侧栏杆后可见戴眼镜的男生。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     3.08,
+     3.33,
+     3.79
+    ],
+    "reason": "女生手持木刀，从抬臂蓄力到向前挥出，动作完整发生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     3.08
+    ],
+    "reason": "男生戴的是带横梁的圆框眼镜，与漫画中简洁的圆形眼镜不一致；其余发型和服饰基本吻合。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.96,
+     3.79
+    ],
+    "reason": "女生从背对木刀到转身挥刀的过程在连续帧中完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.79
+    ],
+    "reason": "未见肢体或面部崩坏，刀袋的出现与消失符合分镜中的动态，画面中无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg1-probe",
+    "seen": "深色刀袋在女生挥刀时从画面右侧落下，随后消失在画面外。",
+    "evidence": [
+     2.96,
+     3.79
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "repeat3",
+ "facts_version": "2",
+ "backfilled": true
+}

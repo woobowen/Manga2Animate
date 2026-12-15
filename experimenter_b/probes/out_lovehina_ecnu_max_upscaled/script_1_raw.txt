@@ -1,0 +1,58 @@
+```json
+{
+  "characters": [
+    {
+      "id": 1,
+      "description": "Young female; long straight black hair with blunt bangs; oval face shape, serious expression, small nose, large eyes with defined irises; wearing a white haori with black trim over a dark top and dark hakama pants; wearing white tabi socks and sandals."
+    },
+    {
+      "id": 2,
+      "description": "Male; short messy black hair; wide eyes, shocked expression, wearing glasses, pointed nose; wearing a light-colored collared shirt."
+    }
+  ],
+  "clips": [
+    {
+      "id": 1,
+      "visual_analysis": "A horizontal panel showing an extreme close-up of Character[1]'s eyes and upper face on the left, and Character[2] peeking from behind a wooden structure in the background on the right. Speech bubbles are present.",
+      "environment": "Daytime. A wooden building, possibly an inn or traditional house, with wooden beams and slatted structures. The atmosphere is tense.",
+      "description": "Extreme close-up shot. Character[1] is positioned on the left side of the screen in the foreground, with only her eyes and bangs visible, looking sharply towards the right. In the background on the right side, Character[2] is peeking over a wooden railing, looking towards the left with a surprised expression. Dialogue: Character[1]: 'む' and 'さっきの話 あながち冗談じゃないかも…？'",
+      "characters_in_panel": [1, 2]
+    },
+    {
+      "id": 2,
+      "visual_analysis": "A vertical panel showing Character[1] in a dynamic pose, holding a wooden sword. Speech bubble and sound effects are present.",
+      "environment": "Daytime. A traditional Japanese room with tatami mats and sliding doors. The atmosphere is energetic.",
+      "description": "Medium shot. Character[1] is positioned in the center of the screen, facing forward but angled slightly to the left. She is kneeling on the floor, holding a wooden sword with both hands, raising its hilt upwards. She has a fierce expression. Dialogue: Character[1]: '曲者っ'",
+      "characters_in_panel": [1]
+    },
+    {
+      "id": 3,
+      "visual_analysis": "A vertical panel showing Character[2] hiding behind a wooden pillar, looking terrified. Speech bubble is present.",
+      "environment": "Daytime. A wooden hallway with a pillar and ceiling beams. The atmosphere is suspenseful.",
+      "description": "Medium shot. Character[2] is positioned on the right side of the screen, hiding behind a large vertical wooden pillar that occupies the left side of the frame. He is peeking out from the right side of the pillar, looking towards the left with wide eyes and a shocked expression. Dialogue: Character[2]: 'ち ち ちがいます'",
+      "characters_in_panel": [2]
+    },
+    {
+      "id": 4,
+      "visual_analysis": "A vertical panel showing Character[1] standing with a wooden sword in the top portion, and Character[2]'s shocked face in the bottom portion. Two speech bubbles are present.",
+      "environment": "Daytime. A traditional Japanese room with a wooden floor. The atmosphere is intense.",
+      "description": "Two-shot. In the upper section, Character[1] is positioned in the center, standing with a wooden sword resting on her shoulder, looking sternly towards the left. In the lower section, Character[2]'s face is visible in the bottom center, looking up towards the right with a distressed expression. Dialogue: Character[1]: 'ナンパの次はのぞきか？ 浦島景太郎' and Character[2]: 'ひい'",
+      "characters_in_panel": [1, 2]
+    },
+    {
+      "id": 5,
+      "visual_analysis": "A horizontal panel showing a close-up of Character[1]'s face. A speech bubble is present.",
+      "environment": "Daytime. A neutral background. The atmosphere is serious.",
+      "description": "Close-up shot. Character[1] is positioned in the center of the screen, facing forward with a cold, intense stare. Her bangs cast a slight shadow over her eyes. Dialogue: Character[1]: '私はなる先輩たちと違って お前のことは認めてない' and '覚えておけ'",
+      "characters_in_panel": [1]
+    },
+    {
+      "id": 6,
+      "visual_analysis": "A vertical panel showing Character[1] holding a wooden sword in a threatening manner. Two speech bubbles are present.",
+      "environment": "Daytime. A traditional Japanese room with tatami mats. The atmosphere is intimidating.",
+      "description": "Close-up shot. Character[1] is positioned in the center of the screen, holding the hilt of a wooden sword near her face. She has a slight blush on her cheeks but a very serious and menacing expression, looking directly forward. Dialogue: Character[1]: '私に対して妙な真似をしたら…' and '実力でひなた荘からたたき出す'",
+      "characters_in_panel": [1]
+    }
+  ]
+}
+```

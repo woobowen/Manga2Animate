@@ -1,0 +1,96 @@
+{
+ "key": "54bf4ba4a6abc5b3e633a2d9c066747861109fb5e29c8926c383bd7bda2cc890",
+ "tag": "R07/kick/seam/s1c1->s2c1/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "completion_tokens": 412,
+  "total_tokens": 4850,
+  "prompt_tokens_details": {
+   "cached_tokens": 4224
+  },
+  "prompt_cache_hit_tokens": 4224,
+  "prompt_cache_miss_tokens": 214
+ },
+ "elapsed_s": 9.26,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1->s2c1\", \"before\": {\"people\": \"黑发双马尾少女，穿着浅色立领外套，面部特写，表情极度惊恐、双眼圆睁、流汗\", \"objects\": \"无（圆柱体已出画）\", \"scene\": \"室内，背景模糊，仅有面部特写\"}, \"after\": {\"people\": \"同一黑发双马尾少女，穿着浅色立领外套，正面中景，表情惊恐、张嘴流汗\", \"objects\": \"画面中无圆柱体等危险物，仅有少女及背景的集中线\", \"scene\": \"室内，背景为放射状集中线效果\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"两侧均为同一黑发双马尾少女，穿着浅色立领外套，发型与服饰完全一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段为少女极度惊恐的面部特写，后段切至正面中景，动作情绪延续（惊恐），但镜头景别从极近特写跳至中景，有可察觉的差异，且前段圆柱体已出画、后段未出现，物品状态因允许物体出画而不扣分，但景别变化轻微影响连贯感。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"从面部特写切至正面中景，属于同一场景内的切镜，符合动作延续的转场逻辑，空间关系一致，无冲突。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:56:58Z",
+ "parsed": {
+  "id": "kick-s1c1->s2c1",
+  "before": {
+   "people": "黑发双马尾少女，穿着浅色立领外套，面部特写，表情极度惊恐、双眼圆睁、流汗",
+   "objects": "无（圆柱体已出画）",
+   "scene": "室内，背景模糊，仅有面部特写"
+  },
+  "after": {
+   "people": "同一黑发双马尾少女，穿着浅色立领外套，正面中景，表情惊恐、张嘴流汗",
+   "objects": "画面中无圆柱体等危险物，仅有少女及背景的集中线",
+   "scene": "室内，背景为放射状集中线效果"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "两侧均为同一黑发双马尾少女，穿着浅色立领外套，发型与服饰完全一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为少女极度惊恐的面部特写，后段切至正面中景，动作情绪延续（惊恐），但镜头景别从极近特写跳至中景，有可察觉的差异，且前段圆柱体已出画、后段未出现，物品状态因允许物体出画而不扣分，但景别变化轻微影响连贯感。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "从面部特写切至正面中景，属于同一场景内的切镜，符合动作延续的转场逻辑，空间关系一致，无冲突。"
+   }
+  ],
+  "review_needed": false
+ }
+}

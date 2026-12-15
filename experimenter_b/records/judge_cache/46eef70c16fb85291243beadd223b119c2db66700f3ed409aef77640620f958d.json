@@ -1,0 +1,138 @@
+{
+ "key": "46eef70c16fb85291243beadd223b119c2db66700f3ed409aef77640620f958d",
+ "tag": "R07/kick/seg/WHc2w2/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9341,
+  "completion_tokens": 335,
+  "total_tokens": 9676,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 9085
+ },
+ "elapsed_s": 4.8,
+ "n_images": 41,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   6.5,
+   6.75,
+   7.0833,
+   7.2083,
+   7.25,
+   7.3333,
+   7.4583,
+   7.5833,
+   7.7083,
+   7.75,
+   7.8333,
+   7.9167,
+   7.9583,
+   8.0417,
+   8.1667,
+   8.25,
+   8.2917,
+   8.4167,
+   8.5417,
+   8.6667,
+   8.7083,
+   8.75,
+   8.7917,
+   8.8333,
+   8.9167,
+   8.9583,
+   9.0833,
+   9.2083,
+   9.25,
+   9.3333,
+   9.4583,
+   9.5833,
+   9.625,
+   9.75,
+   9.875,
+   10.0,
+   10.125,
+   10.2083
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [6.5, 7.08, 7.46], \"reason\": \"双马尾女孩的近景中，眼睛睁大、嘴巴张开，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [8.42, 8.67, 9.08], \"reason\": \"出现眼睛大睁的特写镜头，表现有人察觉到了险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [6.5, 8.42], \"reason\": \"人物身份、发型和画风与原角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [6.5, 8.42], \"reason\": \"惊恐表情和察觉险情的眼神镜头均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [6.5, 8.42, 10.21], \"reason\": \"画面没有肢体或面部崩坏，也没有出现文字或字幕。\"}], \"observations\": [{\"id\": \"kick-WHc2w2-probe\", \"seen\": \"图像中没有出现画外喊声“危ない！！”的文字或赶来的人。\", \"evidence\": [6.5, 10.21]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:23:51Z",
+ "parsed": {
+  "id": "kick-WHc2w2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     6.5,
+     7.08,
+     7.46
+    ],
+    "reason": "双马尾女孩的近景中，眼睛睁大、嘴巴张开，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     8.42,
+     8.67,
+     9.08
+    ],
+    "reason": "出现眼睛大睁的特写镜头，表现有人察觉到了险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42
+    ],
+    "reason": "人物身份、发型和画风与原角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42
+    ],
+    "reason": "惊恐表情和察觉险情的眼神镜头均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42,
+     10.21
+    ],
+    "reason": "画面没有肢体或面部崩坏，也没有出现文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc2w2-probe",
+    "seen": "图像中没有出现画外喊声“危ない！！”的文字或赶来的人。",
+    "evidence": [
+     6.5,
+     10.21
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

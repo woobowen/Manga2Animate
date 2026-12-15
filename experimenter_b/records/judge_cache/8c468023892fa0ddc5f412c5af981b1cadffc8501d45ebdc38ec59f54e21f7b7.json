@@ -1,0 +1,61 @@
+{
+ "key": "8c468023892fa0ddc5f412c5af981b1cadffc8501d45ebdc38ec59f54e21f7b7",
+ "tag": "R063/L1/s2c1/1.00/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3094,
+  "total_tokens": 3359,
+  "completion_tokens": 265,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2581
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 14.2,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "t": 1.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.75, \"content\": \"俯视镜头，前景是黑发男子的后脑，背景是一名双手抱胸、手持木刀的女子。\"}, {\"t\": 0.88, \"content\": \"一根木棍从画面左侧出现，正砸中男子的后脑。\"}, {\"t\": 1.0, \"content\": \"木棍从左侧飞出画面，男子的头发因受击而变得凌乱。\"}, {\"t\": 1.12, \"content\": \"男子凌乱的头发持续存在，女子仍在背景中站立。\"}, {\"t\": 1.25, \"content\": \"画面稳定，男子保持受击后的凌乱发型。\"}], \"verdict\": \"LEGAL\", \"t0\": 0.75, \"t1\": 1.25, \"region\": \"画面中心\", \"evidence\": \"在0.88秒时，一根木棍从左侧飞入并击中前景角色，导致其头发在1.0秒时变乱。这符合分镜格（Panel 4）中描绘的被木刀击中的情节。\", \"reason\": \"木棍飞入和头发变乱是符合剧情设定的合法动画表现，并非生成错误。\"}",
+ "time_utc": "2026-12-12T16:06:47Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.75,
+    "content": "俯视镜头，前景是黑发男子的后脑，背景是一名双手抱胸、手持木刀的女子。"
+   },
+   {
+    "t": 0.88,
+    "content": "一根木棍从画面左侧出现，正砸中男子的后脑。"
+   },
+   {
+    "t": 1.0,
+    "content": "木棍从左侧飞出画面，男子的头发因受击而变得凌乱。"
+   },
+   {
+    "t": 1.12,
+    "content": "男子凌乱的头发持续存在，女子仍在背景中站立。"
+   },
+   {
+    "t": 1.25,
+    "content": "画面稳定，男子保持受击后的凌乱发型。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 0.75,
+  "t1": 1.25,
+  "region": "画面中心",
+  "evidence": "在0.88秒时，一根木棍从左侧飞入并击中前景角色，导致其头发在1.0秒时变乱。这符合分镜格（Panel 4）中描绘的被木刀击中的情节。",
+  "reason": "木棍飞入和头发变乱是符合剧情设定的合法动画表现，并非生成错误。"
+ }
+}

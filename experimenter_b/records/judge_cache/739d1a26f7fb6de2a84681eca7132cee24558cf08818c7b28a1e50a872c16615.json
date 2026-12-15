@@ -1,0 +1,98 @@
+{
+ "key": "739d1a26f7fb6de2a84681eca7132cee24558cf08818c7b28a1e50a872c16615",
+ "tag": "R05b/seam/s2c1->s3c2/S2/t2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "total_tokens": 4766,
+  "completion_tokens": 474,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 36.13,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t2",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1->s3c2\", \"before\": {\"people\": \"左侧男生：黑发、眼镜、白色短袖衬衫，背对镜头，双手扶木栏；右侧女生：黑色齐刘海长直发、白色短袖衬衫、深色百褶裙，双臂交叉，斜持木刀\", \"objects\": \"木刀1把（女生斜持），木栏杆（男生所扶）\", \"scene\": \"室外木制走廊/场地，蓝天白云，有屋檐或梁柱结构\"}, \"after\": {\"people\": \"女生：黑色齐刘海长直发、白色短袖衬衫，仅上半身入镜，表情说话中\", \"objects\": \"无可见道具\", \"scene\": \"蓝天白云背景，无地面结构\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25], \"evidence_after\": [0.5], \"reason\": \"两侧女生均为黑色齐刘海长发、白色短袖衬衫，发型与上衣一致；前段可见深色百褶裙，后段因近景仅上半身入镜属正常范围，无服饰冲突。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25], \"evidence_after\": [0.0], \"reason\": \"前段女生手臂交叉持木刀、木刀斜靠肩部，后段近景画面未包含手部与木刀，无法确认动作与道具的连续性；允许男生不入镜，但道具与动作信息缺失，存在可察觉的衔接信息缺失但不构成冲突。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25], \"evidence_after\": [0.0], \"reason\": \"切镜类型为对峙转特写，从背面视角男生望向远处女生，切至女生近景面部特写，空间关系可由特写镜头合理承接；背景由木制结构变为蓝天，属于可允许的淡去背景与换角度变化，方向与左右位置变化可由切镜解释。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:07:40Z",
+ "parsed": {
+  "id": "lovehina-s2c1->s3c2",
+  "before": {
+   "people": "左侧男生：黑发、眼镜、白色短袖衬衫，背对镜头，双手扶木栏；右侧女生：黑色齐刘海长直发、白色短袖衬衫、深色百褶裙，双臂交叉，斜持木刀",
+   "objects": "木刀1把（女生斜持），木栏杆（男生所扶）",
+   "scene": "室外木制走廊/场地，蓝天白云，有屋檐或梁柱结构"
+  },
+  "after": {
+   "people": "女生：黑色齐刘海长直发、白色短袖衬衫，仅上半身入镜，表情说话中",
+   "objects": "无可见道具",
+   "scene": "蓝天白云背景，无地面结构"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25
+    ],
+    "evidence_after": [
+     0.5
+    ],
+    "reason": "两侧女生均为黑色齐刘海长发、白色短袖衬衫，发型与上衣一致；前段可见深色百褶裙，后段因近景仅上半身入镜属正常范围，无服饰冲突。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段女生手臂交叉持木刀、木刀斜靠肩部，后段近景画面未包含手部与木刀，无法确认动作与道具的连续性；允许男生不入镜，但道具与动作信息缺失，存在可察觉的衔接信息缺失但不构成冲突。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "切镜类型为对峙转特写，从背面视角男生望向远处女生，切至女生近景面部特写，空间关系可由特写镜头合理承接；背景由木制结构变为蓝天，属于可允许的淡去背景与换角度变化，方向与左右位置变化可由切镜解释。"
+   }
+  ],
+  "review_needed": false
+ }
+}

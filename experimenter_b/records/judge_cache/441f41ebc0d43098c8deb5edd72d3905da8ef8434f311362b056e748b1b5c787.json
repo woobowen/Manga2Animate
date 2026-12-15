@@ -1,0 +1,131 @@
+{
+ "key": "441f41ebc0d43098c8deb5edd72d3905da8ef8434f311362b056e748b1b5c787",
+ "tag": "R04/whole/seg/D01c2w2/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6194,
+  "total_tokens": 6620,
+  "completion_tokens": 426,
+  "prompt_tokens_details": {
+   "cached_tokens": 6144,
+   "image_tokens": 5095
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 16.56,
+ "n_images": 25,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s1",
+  "frame_times": [
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.5833,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5833,
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.5833,
+   7.9167
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c2w2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.08, 4.21], \"reason\": \"眼镜男生在木柱旁张嘴瞪眼、后退，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.83, 6.83], \"reason\": \"宽景中女生与眼镜男生同处画面，女生抱臂站立并面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.08, 4.33], \"reason\": \"眼镜男生惊恐特写中，木刀尖端清楚插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.08, 4.83], \"reason\": \"眼镜男生与女生外貌、发型、服饰及画风均与原作设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.08, 6.83], \"reason\": \"受惊、木刀插柱、宽景中对峙的动作均有完整帧段呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [5.08, 5.58], \"reason\": \"有一根小木棍在男生后脑附近凭空出现并消失，但整体肢体无明显崩坏。\"}], \"observations\": [{\"id\": \"lovehina-D01c2w2-probe\", \"seen\": \"在 4.96–5.58 秒间有一根小木棍出现在男生后脑附近，随后消失；未清楚显示击打接触。\", \"evidence\": [5.08, 5.58]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:54:10Z",
+ "parsed": {
+  "id": "lovehina-D01c2w2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.08,
+     4.21
+    ],
+    "reason": "眼镜男生在木柱旁张嘴瞪眼、后退，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.83,
+     6.83
+    ],
+    "reason": "宽景中女生与眼镜男生同处画面，女生抱臂站立并面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.08,
+     4.33
+    ],
+    "reason": "眼镜男生惊恐特写中，木刀尖端清楚插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.08,
+     4.83
+    ],
+    "reason": "眼镜男生与女生外貌、发型、服饰及画风均与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.08,
+     6.83
+    ],
+    "reason": "受惊、木刀插柱、宽景中对峙的动作均有完整帧段呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     5.08,
+     5.58
+    ],
+    "reason": "有一根小木棍在男生后脑附近凭空出现并消失，但整体肢体无明显崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c2w2-probe",
+    "seen": "在 4.96–5.58 秒间有一根小木棍出现在男生后脑附近，随后消失；未清楚显示击打接触。",
+    "evidence": [
+     5.08,
+     5.58
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

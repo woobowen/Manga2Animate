@@ -1,0 +1,132 @@
+{
+ "key": "70cad885f754d5bf09646853e8d31f497f78ac450952dc3895f9e9bd9aa54bf7",
+ "tag": "R07/kick/seg/WHc1w3/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8066,
+  "total_tokens": 8523,
+  "completion_tokens": 457,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6868
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 40.62,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.5,
+   11.5833,
+   11.7083,
+   11.8333,
+   11.9583,
+   12.0,
+   12.0833,
+   12.2083,
+   12.3333,
+   12.4583,
+   12.5,
+   13.0,
+   13.0833,
+   13.2083,
+   13.3333,
+   13.4583,
+   13.5,
+   13.5833,
+   13.7083,
+   13.8333,
+   13.9583,
+   14.0,
+   14.5,
+   15.0
+  ]
+ },
+ "raw_text": "```json\n{\n  \"id\": \"kick-WHc1w3\",\n  \"facts\": [\n    {\n      \"id\": \"kick-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [12.08, 15.00],\n      \"reason\": \"画面中清晰可见一名身穿西装、打领带的浅金色短发男生做出高踢腿动作。\"\n    },\n    {\n      \"id\": \"kick-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [12.08, 15.00],\n      \"reason\": \"男生的脚部明确踢中大圆柱形金属桶，桶身大面积破裂，并非踢空。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [12.08, 15.00],\n      \"reason\": \"人物身份、发型、西装服饰以及整体画风与分镜设定保持一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [12.08, 15.00],\n      \"reason\": \"高踢动作完整发生，脚与目标物体接触并造成了破坏效果。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [10.25, 15.00],\n      \"reason\": \"逐帧检查未发现道具突变、非设定色块、肢体崩坏或画面文字、字幕。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"kick-WHc1w3-probe\",\n      \"seen\": \"视频先展示了脚步重踩地面的特写（10.25-12.00s），随后切换至男生高踢并接触金属桶的镜头（12.08-15.00s）。未展示桶偏转或女孩脱险的独立过程，踢中状态持续到结尾。\",\n      \"evidence\": [10.25, 12.08, 15.00]\n    }\n  ],\n  \"review_needed\": false\n}\n```",
+ "time_utc": "2026-12-13T05:21:49Z",
+ "parsed": {
+  "id": "kick-WHc1w3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     12.08,
+     15.0
+    ],
+    "reason": "画面中清晰可见一名身穿西装、打领带的浅金色短发男生做出高踢腿动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     12.08,
+     15.0
+    ],
+    "reason": "男生的脚部明确踢中大圆柱形金属桶，桶身大面积破裂，并非踢空。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     12.08,
+     15.0
+    ],
+    "reason": "人物身份、发型、西装服饰以及整体画风与分镜设定保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     12.08,
+     15.0
+    ],
+    "reason": "高踢动作完整发生，脚与目标物体接触并造成了破坏效果。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     10.25,
+     15.0
+    ],
+    "reason": "逐帧检查未发现道具突变、非设定色块、肢体崩坏或画面文字、字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w3-probe",
+    "seen": "视频先展示了脚步重踩地面的特写（10.25-12.00s），随后切换至男生高踢并接触金属桶的镜头（12.08-15.00s）。未展示桶偏转或女孩脱险的独立过程，踢中状态持续到结尾。",
+    "evidence": [
+     10.25,
+     12.08,
+     15.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

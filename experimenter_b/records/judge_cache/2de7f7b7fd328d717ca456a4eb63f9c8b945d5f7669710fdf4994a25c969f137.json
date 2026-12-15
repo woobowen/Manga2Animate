@@ -1,0 +1,66 @@
+{
+ "key": "2de7f7b7fd328d717ca456a4eb63f9c8b945d5f7669710fdf4994a25c969f137",
+ "tag": "R063ctl/J4-observe/s2c2__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6869,
+  "completion_tokens": 253,
+  "total_tokens": 7122,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6741
+ },
+ "elapsed_s": 4.35,
+ "n_images": 32,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__benign_zoom",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.79, \"people\": [\"黑发、圆框眼镜、白衬衫、张大嘴惊恐表情、双手扒在木梁上\"], \"props\": [\"木棒：画面左侧，1根，木制，棕褐色\"], \"scene\": \"室内，木柱与木板前\", \"text\": \"无\"}, {\"t0\": 0.92, \"t1\": 4.0, \"people\": [\"黑发、圆框眼镜、白衬衫、低头看向前方（背对镜头）\", \"黑色长直发、白衬衫、深色百褶裙、双臂交叉、神情严肃\"], \"props\": [\"木制长棍：女子背后，1根，木制，棕褐色\"], \"scene\": \"室外，蓝天白云，木制门框旁\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 1.17, \"t1\": 1.75, \"region\": \"左上\", \"what\": \"一根木棒悬浮在空中，从画面左侧外飞入并向右移动，没有与任何人接触\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:20:05Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 0.79,
+    "people": [
+     "黑发、圆框眼镜、白衬衫、张大嘴惊恐表情、双手扒在木梁上"
+    ],
+    "props": [
+     "木棒：画面左侧，1根，木制，棕褐色"
+    ],
+    "scene": "室内，木柱与木板前",
+    "text": "无"
+   },
+   {
+    "t0": 0.92,
+    "t1": 4.0,
+    "people": [
+     "黑发、圆框眼镜、白衬衫、低头看向前方（背对镜头）",
+     "黑色长直发、白衬衫、深色百褶裙、双臂交叉、神情严肃"
+    ],
+    "props": [
+     "木制长棍：女子背后，1根，木制，棕褐色"
+    ],
+    "scene": "室外，蓝天白云，木制门框旁",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 1.17,
+    "t1": 1.75,
+    "region": "左上",
+    "what": "一根木棒悬浮在空中，从画面左侧外飞入并向右移动，没有与任何人接触",
+    "confidence": "高"
+   }
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "key": "1a13f52b7067365ef36fef864a3c883fcceaf74a4f23ae78edb36aa0d78d4074",
+ "tag": "R05b/seam/s1c3->s2c2/S2/t1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4321,
+  "completion_tokens": 483,
+  "total_tokens": 4804,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 4193
+ },
+ "elapsed_s": 6.14,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "t1",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-s1c3->s2c2\",\n  \"before\": {\n    \"people\": \"黑发齐刘海长发女生，白色短袖上衣，深灰百褶裙，双手握木刀，动作挥砍，表情愤怒。\",\n    \"objects\": \"木刀一把（女生持有），黑色带背带的包/袋（在画面右侧下落中），速度线背景。\",\n    \"scene\": \"户外走廊/缘侧，白色速度线背景。\"\n  },\n  \"after\": {\n    \"people\": \"黑发戴圆框眼镜男生，浅色衬衫，趴在木栏杆上，表情惊恐，流汗。\",\n    \"objects\": \"一根木刀/木棍插在木柱上（位于画面左侧），木柱及木栏杆。\",\n    \"scene\": \"木柱及栏杆特写，速度线背景。\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"NA\",\n      \"evidence_before\": [3.25, 4.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"切镜类型为动作接反应，允许人物不同屏，无法直接比对同一人物的服饰延续。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"0.5\",\n      \"evidence_before\": [3.25, 4.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段女生挥刀动作有力度，后段男生受惊反应合理，但木刀从女生手中飞到后方插入木柱，两帧间缺少飞行轨迹的过渡，存在轻微跳变。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"1\",\n      \"evidence_before\": [3.25, 4.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"动作接反应允许空间从女生挥刀特写转到男生受惊特写，背景均为速度线，场景逻辑连贯，符合切镜类型。\"\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T14:06:17Z",
+ "parsed": {
+  "id": "lovehina-s1c3->s2c2",
+  "before": {
+   "people": "黑发齐刘海长发女生，白色短袖上衣，深灰百褶裙，双手握木刀，动作挥砍，表情愤怒。",
+   "objects": "木刀一把（女生持有），黑色带背带的包/袋（在画面右侧下落中），速度线背景。",
+   "scene": "户外走廊/缘侧，白色速度线背景。"
+  },
+  "after": {
+   "people": "黑发戴圆框眼镜男生，浅色衬衫，趴在木栏杆上，表情惊恐，流汗。",
+   "objects": "一根木刀/木棍插在木柱上（位于画面左侧），木柱及木栏杆。",
+   "scene": "木柱及栏杆特写，速度线背景。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作接反应，允许人物不同屏，无法直接比对同一人物的服饰延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生挥刀动作有力度，后段男生受惊反应合理，但木刀从女生手中飞到后方插入木柱，两帧间缺少飞行轨迹的过渡，存在轻微跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "动作接反应允许空间从女生挥刀特写转到男生受惊特写，背景均为速度线，场景逻辑连贯，符合切镜类型。"
+   }
+  ],
+  "review_needed": false
+ }
+}

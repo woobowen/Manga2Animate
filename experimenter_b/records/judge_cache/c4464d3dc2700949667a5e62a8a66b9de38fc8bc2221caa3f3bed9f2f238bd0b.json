@@ -1,0 +1,103 @@
+{
+ "key": "c4464d3dc2700949667a5e62a8a66b9de38fc8bc2221caa3f3bed9f2f238bd0b",
+ "tag": "R05b/seam/s1c2->s2c1/S2/t3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4321,
+  "total_tokens": 4806,
+  "completion_tokens": 485,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 40.6,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "t3",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2->s2c1\", \"before\": {\"people\": \"黑发齐刘海、白上衣、深色袴的女生；黑发、圆眼镜、白衬衫的男生（远景/背景）\", \"objects\": \"女生双手各持一把木刀（上举、下持），身旁有一个黑色长条盒/袋\", \"scene\": \"带木柱、木扶手的日式走廊，背景有速度线\"}, \"after\": {\"people\": \"黑发、圆眼镜、白衬衫的男生（近景）；黑发齐刘海、白上衣、深色袴的女生（远景）\", \"objects\": \"男生的手撑在木梁上；一根木刀插在木柱上；女生腋下夹着一根木刀\", \"scene\": \"日式走廊的木柱、木梁，背景蓝天白云，速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.12, 0.75], \"reason\": \"两侧女生均为黑发齐刘海、白上衣、深色袴；男生均为黑发、圆眼镜、白衬衫，服饰发型一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双手各持一把木刀、身旁有黑色长条盒/袋；后段木刀插在木柱上、女生腋下夹一根木刀、盒子消失，两把木刀状态与前段无法对应。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为动作接反应，允许速度线转木柱特写且不要求人物同屏，但前段女生在走廊内、后段男生在木柱外侧，背景转为蓝天白云，空间方向缺乏足够衔接线索。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T14:05:17Z",
+ "parsed": {
+  "id": "lovehina-s1c2->s2c1",
+  "before": {
+   "people": "黑发齐刘海、白上衣、深色袴的女生；黑发、圆眼镜、白衬衫的男生（远景/背景）",
+   "objects": "女生双手各持一把木刀（上举、下持），身旁有一个黑色长条盒/袋",
+   "scene": "带木柱、木扶手的日式走廊，背景有速度线"
+  },
+  "after": {
+   "people": "黑发、圆眼镜、白衬衫的男生（近景）；黑发齐刘海、白上衣、深色袴的女生（远景）",
+   "objects": "男生的手撑在木梁上；一根木刀插在木柱上；女生腋下夹着一根木刀",
+   "scene": "日式走廊的木柱、木梁，背景蓝天白云，速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.12,
+     0.75
+    ],
+    "reason": "两侧女生均为黑发齐刘海、白上衣、深色袴；男生均为黑发、圆眼镜、白衬衫，服饰发型一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双手各持一把木刀、身旁有黑色长条盒/袋；后段木刀插在木柱上、女生腋下夹一根木刀、盒子消失，两把木刀状态与前段无法对应。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作接反应，允许速度线转木柱特写且不要求人物同屏，但前段女生在走廊内、后段男生在木柱外侧，背景转为蓝天白云，空间方向缺乏足够衔接线索。"
+   }
+  ],
+  "review_needed": true
+ }
+}

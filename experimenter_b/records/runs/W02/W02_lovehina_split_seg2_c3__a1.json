@@ -1,0 +1,77 @@
+{
+  "kind": "run_record",
+  "schema_version": "2.0",
+  "run_id": "W02:W02/lovehina/split/seg2/c3#a1",
+  "experiment_id": "D05",
+  "group": "split3__seedance-2.0-mini",
+  "logical_job_id": "W02/lovehina/split/seg2/c3",
+  "attempt_id": "W02/lovehina/split/seg2/c3#a1",
+  "provider_job_id": "cgt-20261212212834-hs7xi",
+  "operation": "video_generation",
+  "model_and_version": "doubao-seedance-2-0-mini-260615",
+  "input_hash": "43104fbf3bd882c21e01fbe408a46f0a2f79577c13a9829e4b59e47a7c74edce",
+  "configuration_hash": "43104fbf3bd882c21e01fbe408a46f0a2f79577c13a9829e4b59e47a7c74edce",
+  "conditioned_on": [],
+  "source_panels": [
+    "lovehina storyboard panels [3, 4]"
+  ],
+  "reference_assets": [
+    "private_data/inputs/lovehina/seg2_panels3-4.png"
+  ],
+  "prompt_file": "experimenter_b/plans/inputs/lovehina_seg2_prompt.txt",
+  "generation_setting": "SINGLE_OUTPUT",
+  "evaluation_node": "EVAL-S",
+  "comparison_contract_id": null,
+  "outputs": [
+    "private_data/runs/W02/W02_lovehina_split_seg2_c3__a1.mp4"
+  ],
+  "output_hashes": [
+    "f941f752215f46fa56c4aab605bec08b053ec564ad2e156199f9c6a8871c640e"
+  ],
+  "media": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "nb_frames": 97,
+    "duration_s": 4.064,
+    "has_audio": true
+  },
+  "media_check": {
+    "status": "OK",
+    "problems": []
+  },
+  "provider_echo": {
+    "seed": 95928,
+    "resolution": "720p",
+    "ratio": "16:9",
+    "duration": 4,
+    "framespersecond": 24,
+    "generate_audio": true,
+    "service_tier": "default",
+    "created_at": 1797082119,
+    "updated_at": 1797082241
+  },
+  "timing": {
+    "created_at": 1797082119,
+    "updated_at": 1797082241,
+    "recorded_at": "2026-12-12T13:35:44+00:00"
+  },
+  "billing_units": 87300,
+  "actual_amount": 2.0079,
+  "cost_status": "ACTUAL",
+  "currency": "CNY",
+  "failure_reason": null,
+  "execution_status": "SUCCEEDED",
+  "result_audit_status": "NOT_REVIEWED",
+  "candidate_or_selected_output": "raw_candidate",
+  "observed_evidence": [],
+  "fact_verdicts": [],
+  "error_event_ids": [],
+  "consistency_ids": [],
+  "verdict_allowed_values": [
+    "CORRECT",
+    "INCORRECT",
+    "UNKNOWN",
+    "NOT_REQUIRED"
+  ]
+}

@@ -1,0 +1,129 @@
+{
+ "key": "55bd41d03afa47b93e217f7e5b2c9a593787a24fc30d83a3eb3569ae4f67901c",
+ "tag": "R07/kick/seg/s3c1/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6844,
+  "total_tokens": 7287,
+  "completion_tokens": 443,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5716
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.53,
+ "n_images": 28,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c1\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.75, 2.0], \"reason\": \"画面中出现一名浅棕色头发、穿白衬衫和深色西装外套并系领带的男生，做出高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.0, 2.12], \"reason\": \"从约2.0秒起可见他的鞋底接触大圆柱形物体表面，接触处出现裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [1.75, 2.0], \"reason\": \"男生西装、领带、领带方向和浅色头发与设定基本一致，但男生与分镜格的画风、五官比例有偏差，局部显得简化。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.75, 2.0], \"reason\": \"从脚步落地到高踢并触碰圆柱，动作表现完整。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.75, 2.0, 2.12], \"reason\": \"第25帧起画面左侧出现嘈杂漫画拟声字样，属于文字；圆柱裂纹和踢击接触持续多帧，位置基本稳定，暂无肢体崩坏。\"}], \"observations\": [{\"id\": \"kick-s3c1-probe\", \"seen\": \"脚步在0秒至1.75秒间由悬空落到地面，落地后发生多次碰撞；约1.75秒起男生进入高踢，约2.0秒鞋底接触到圆柱；之后未见圆柱明显偏转，也未见女孩脱险画面。\", \"evidence\": [0.0, 1.75, 2.0, 2.12]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:21:53Z",
+ "parsed": {
+  "id": "kick-s3c1",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     2.0
+    ],
+    "reason": "画面中出现一名浅棕色头发、穿白衬衫和深色西装外套并系领带的男生，做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0,
+     2.12
+    ],
+    "reason": "从约2.0秒起可见他的鞋底接触大圆柱形物体表面，接触处出现裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.75,
+     2.0
+    ],
+    "reason": "男生西装、领带、领带方向和浅色头发与设定基本一致，但男生与分镜格的画风、五官比例有偏差，局部显得简化。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.75,
+     2.0
+    ],
+    "reason": "从脚步落地到高踢并触碰圆柱，动作表现完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.75,
+     2.0,
+     2.12
+    ],
+    "reason": "第25帧起画面左侧出现嘈杂漫画拟声字样，属于文字；圆柱裂纹和踢击接触持续多帧，位置基本稳定，暂无肢体崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c1-probe",
+    "seen": "脚步在0秒至1.75秒间由悬空落到地面，落地后发生多次碰撞；约1.75秒起男生进入高踢，约2.0秒鞋底接触到圆柱；之后未见圆柱明显偏转，也未见女孩脱险画面。",
+    "evidence": [
+     0.0,
+     1.75,
+     2.0,
+     2.12
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

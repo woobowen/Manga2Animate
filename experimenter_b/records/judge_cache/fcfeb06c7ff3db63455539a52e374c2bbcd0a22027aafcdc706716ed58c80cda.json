@@ -1,0 +1,98 @@
+{
+ "key": "fcfeb06c7ff3db63455539a52e374c2bbcd0a22027aafcdc706716ed58c80cda",
+ "tag": "R07/elf3/seam/s1c3->s2c2/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 456,
+  "total_tokens": 5219,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 7.23,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "```json\n{\n  \"id\": \"elf3-s1c3->s2c2\",\n  \"before\": {\n    \"people\": \"银发尖耳女性（紫瞳，紫色露肩长裙，处于坐姿，双手食指指尖相对）；棕色小怪兽（站立姿势，双爪举起，周围有音符）\",\n    \"objects\": \"画面背景有棕榈树干，地面有沙迹\",\n    \"scene\": \"户外/海岛/沙滩（棕榈树旁）\"\n  },\n  \"after\": {\n    \"people\": \"银发女性（未露脸，仅展示穿着紫色长袖的手臂和伸出的手）\",\n    \"objects\": \"远处有一只生物的剪影\",\n    \"scene\": \"带有集中线的高亮/爆发背景（非写实场景）\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": 1,\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"后段开头的手臂服饰（紫底黑边袖口）与前段银发女性的服饰特征一致，符合人物切换的视点变化。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": 0.5,\n      \"evidence_before\": [5.0],\n      \"evidence_after\": [0.0],\n      \"reason\": \"前段结尾女性双手在胸前指点，后段开头变为单手前伸；虽然作为视点切换可以理解，但接缝处缺乏动作过渡帧。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": 0.5,\n      \"evidence_before\": [5.0],\n      \"evidence_after\": [0.0],\n      \"reason\": \"前段为普通户外背景，后段突变为高对比的爆发特效背景。这虽然是漫画中为了表现“惊讶/反应”的常见手法，但空间视觉跳跃感明显。\"\n    }\n  ],\n  \"review_needed\": false\n}\n```",
+ "time_utc": "2026-12-13T05:16:15Z",
+ "parsed": {
+  "id": "elf3-s1c3->s2c2",
+  "before": {
+   "people": "银发尖耳女性（紫瞳，紫色露肩长裙，处于坐姿，双手食指指尖相对）；棕色小怪兽（站立姿势，双爪举起，周围有音符）",
+   "objects": "画面背景有棕榈树干，地面有沙迹",
+   "scene": "户外/海岛/沙滩（棕榈树旁）"
+  },
+  "after": {
+   "people": "银发女性（未露脸，仅展示穿着紫色长袖的手臂和伸出的手）",
+   "objects": "远处有一只生物的剪影",
+   "scene": "带有集中线的高亮/爆发背景（非写实场景）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 1,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "后段开头的手臂服饰（紫底黑边袖口）与前段银发女性的服饰特征一致，符合人物切换的视点变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 0.5,
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段结尾女性双手在胸前指点，后段开头变为单手前伸；虽然作为视点切换可以理解，但接缝处缺乏动作过渡帧。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 0.5,
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为普通户外背景，后段突变为高对比的爆发特效背景。这虽然是漫画中为了表现“惊讶/反应”的常见手法，但空间视觉跳跃感明显。"
+   }
+  ],
+  "review_needed": false
+ }
+}

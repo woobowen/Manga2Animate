@@ -1,0 +1,118 @@
+{
+ "key": "5741e18863fba74f24103824cdf593f8981ed9ced9a47dda5566dcd2d19fe214",
+ "tag": "R063/J4/s2c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8731,
+  "completion_tokens": 610,
+  "total_tokens": 9341,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 8219
+ },
+ "elapsed_s": 5.82,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "stage": "compare"
+ },
+ "raw_text": "```json\n{\n  \"id\": \"lovehina-s2c2\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 0.12, 0.79],\n      \"reason\": \"眼镜男生在木柱旁张大嘴、流汗、双手扒住木箱边缘，表现出明显的受惊退缩。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.92, 1.04, 1.29],\n      \"reason\": \"较宽镜头中女生与眼镜男生同处一个画面，女生站立抱臂面向男生。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 0.12, 0.79],\n      \"reason\": \"男生惊恐特写的左侧木柱上可见一把木刀的刀尖插在木柱上。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 0.92],\n      \"reason\": \"人物身份、发型服饰和画风与原作角色设定一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 0.92, 4.0],\n      \"reason\": \"受惊与对峙的动作完整发生，男生受惊退缩，女生站立抱臂面向他。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0\",\n      \"evidence\": [1.17, 1.42, 1.75, 2.25],\n      \"reason\": \"画面左侧有一根木棍凭空出现并向下方移动，随后消失，属于道具凭空出现/消失问题。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-s2c2-probe\",\n      \"seen\": \"观察记录提到一根小木棍在男孩头部附近出现并移动，后续帧消失；未看到木棍实际接触男生后脑。\",\n      \"evidence\": [1.17, 1.42, 1.75, 2.25]\n    }\n  ],\n  \"review_needed\": false,\n  \"defects\": [\n    {\n      \"t0\": 1.17,\n      \"t1\": 2.25,\n      \"region\": \"左中\",\n      \"evidence\": \"一根木棍出现在男孩头部附近并向下方移动，随后在画面中消失。\",\n      \"severity\": \"中\",\n      \"uncertain\": \"\"\n    }\n  ]\n}\n```",
+ "time_utc": "2026-12-12T16:01:39Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.79
+    ],
+    "reason": "眼镜男生在木柱旁张大嘴、流汗、双手扒住木箱边缘，表现出明显的受惊退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     1.04,
+     1.29
+    ],
+    "reason": "较宽镜头中女生与眼镜男生同处一个画面，女生站立抱臂面向男生。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.79
+    ],
+    "reason": "男生惊恐特写的左侧木柱上可见一把木刀的刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "人物身份、发型服饰和画风与原作角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92,
+     4.0
+    ],
+    "reason": "受惊与对峙的动作完整发生，男生受惊退缩，女生站立抱臂面向他。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     1.17,
+     1.42,
+     1.75,
+     2.25
+    ],
+    "reason": "画面左侧有一根木棍凭空出现并向下方移动，随后消失，属于道具凭空出现/消失问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "观察记录提到一根小木棍在男孩头部附近出现并移动，后续帧消失；未看到木棍实际接触男生后脑。",
+    "evidence": [
+     1.17,
+     1.42,
+     1.75,
+     2.25
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 1.17,
+    "t1": 2.25,
+    "region": "左中",
+    "evidence": "一根木棍出现在男孩头部附近并向下方移动，随后在画面中消失。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

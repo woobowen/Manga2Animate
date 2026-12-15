@@ -1,0 +1,47 @@
+{
+ "key": "cc18bd9cf5a0370bfd1167b838f56b9bda861f7390bd19a6f980750418002f36",
+ "tag": "R07/elf3/L1b/s1c2/5.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1971,
+  "completion_tokens": 209,
+  "total_tokens": 2180,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 1843
+ },
+ "elapsed_s": 4.21,
+ "n_images": 7,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "t": 5.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 4.75, \"content\": \"框内为浅色空白背景，左上角有少量绿色棕榈叶边缘，无角色或道具。\"}, {\"t\": 4.88, \"content\": \"框内仍为浅色空白背景，左上角棕榈叶边缘位置和形状不变，无新增物体。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 4.75, \"t1\": 5.25, \"region\": \"右上区域 x 868–1097, y 45–135\", \"evidence\": \"标记框内仅为空白天空背景和左上角的棕榈叶边缘，未见任何角色、道具或异常色块；前后帧内容稳定，无凭空出现或消失的物体。\", \"reason\": \"框内属于背景细节差异，不包含分镜中缺失或矛盾的物体，符合合法差异（背景/构图）的判断。\"}",
+ "time_utc": "2026-12-13T05:44:43Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 4.75,
+    "content": "框内为浅色空白背景，左上角有少量绿色棕榈叶边缘，无角色或道具。"
+   },
+   {
+    "t": 4.88,
+    "content": "框内仍为浅色空白背景，左上角棕榈叶边缘位置和形状不变，无新增物体。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 4.75,
+  "t1": 5.25,
+  "region": "右上区域 x 868–1097, y 45–135",
+  "evidence": "标记框内仅为空白天空背景和左上角的棕榈叶边缘，未见任何角色、道具或异常色块；前后帧内容稳定，无凭空出现或消失的物体。",
+  "reason": "框内属于背景细节差异，不包含分镜中缺失或矛盾的物体，符合合法差异（背景/构图）的判断。"
+ }
+}

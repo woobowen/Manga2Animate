@@ -1,0 +1,99 @@
+{
+ "key": "d52a7e5502f0699995cba43109eeb913900a995833808515ad735720d9ca51a2",
+ "tag": "R07/elf3/seam/s2c2->s3c1/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5160,
+  "completion_tokens": 393,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.04,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2->s3c1\", \"before\": {\"people\": \"精灵女性，银色长发，尖耳，戴红色耳坠，穿深紫色衣领；面部特写，处于极度惊讶状态\", \"objects\": \"无\", \"scene\": \"白色背景，暗示在室外高处观察\"}, \"after\": {\"people\": \"黑发男性（Kazuhiko），蓝色束腰长袍，白色内衬，深色裤子，手持长剑奔跑；多只绿色及棕色变异生物（类似鳄鱼）从后方追逐\", \"objects\": \"长剑（男性持有，处于出鞘挥动状态）\", \"scene\": \"室外泥土地面，背景有大量扬起的沙尘\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"反应转揭示的切镜类型，前后镜头分别聚焦于不同人物，不适用人物及服饰延续检查。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段为精灵的惊讶反应，后段切至另一人物的奔跑动作，动作主体不同且无连续性要求，该项不适用。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段结尾通过表情特写传达出“看到令人震惊的事物”的悬念，后段开头立刻揭示正在被怪物追逐的场面，符合“反应转揭示”的逻辑，空间由高处观察点切至追逐现场，衔接自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:17:44Z",
+ "parsed": {
+  "id": "elf3-s2c2->s3c1",
+  "before": {
+   "people": "精灵女性，银色长发，尖耳，戴红色耳坠，穿深紫色衣领；面部特写，处于极度惊讶状态",
+   "objects": "无",
+   "scene": "白色背景，暗示在室外高处观察"
+  },
+  "after": {
+   "people": "黑发男性（Kazuhiko），蓝色束腰长袍，白色内衬，深色裤子，手持长剑奔跑；多只绿色及棕色变异生物（类似鳄鱼）从后方追逐",
+   "objects": "长剑（男性持有，处于出鞘挥动状态）",
+   "scene": "室外泥土地面，背景有大量扬起的沙尘"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "反应转揭示的切镜类型，前后镜头分别聚焦于不同人物，不适用人物及服饰延续检查。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为精灵的惊讶反应，后段切至另一人物的奔跑动作，动作主体不同且无连续性要求，该项不适用。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段结尾通过表情特写传达出“看到令人震惊的事物”的悬念，后段开头立刻揭示正在被怪物追逐的场面，符合“反应转揭示”的逻辑，空间由高处观察点切至追逐现场，衔接自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

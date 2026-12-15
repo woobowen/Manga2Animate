@@ -1,0 +1,50 @@
+{
+ "key": "5cc60964bbd61b23f4a95ee8b7b8adcaa46345510c0608559e9b5d20942997a6",
+ "tag": "R07dev/L1b/s2c3/0.25/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2830,
+  "total_tokens": 3068,
+  "completion_tokens": 238,
+  "prompt_tokens_details": {
+   "cached_tokens": 2816,
+   "image_tokens": 2237
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 15.11,
+ "n_images": 11,
+ "prompt_variant": "L1b",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "t": 0.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.12, \"content\": \"框内为木柱的浅棕色表面，可见一条竖直线（木纹或划痕）和少量细小黑点，无其他物体\"}, {\"t\": 0.25, \"content\": \"框内出现木屑或小碎片，位于木柱表面上，随后变形消失\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.0, \"t1\": 0.5, \"region\": \"左上区域，像素框 x 137–228，y 90–135\", \"evidence\": \"框内为木柱表面的木纹和飞溅的木屑，视频中木刀插入木柱产生的木屑飞散细节在分镜中未表现细腻，但木刀、木柱等物品和结构均一致，无凭空出现或消失的物体，无持续矛盾或短时错误\", \"reason\": \"木屑飞散属于动态效果和漫画与动画表现差异，机位、构图、道具和人物均与分镜一致，属于合法差异\"}",
+ "time_utc": "2026-12-13T03:20:03Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.12,
+    "content": "框内为木柱的浅棕色表面，可见一条竖直线（木纹或划痕）和少量细小黑点，无其他物体"
+   },
+   {
+    "t": 0.25,
+    "content": "框内出现木屑或小碎片，位于木柱表面上，随后变形消失"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.0,
+  "t1": 0.5,
+  "region": "左上区域，像素框 x 137–228，y 90–135",
+  "evidence": "框内为木柱表面的木纹和飞溅的木屑，视频中木刀插入木柱产生的木屑飞散细节在分镜中未表现细腻，但木刀、木柱等物品和结构均一致，无凭空出现或消失的物体，无持续矛盾或短时错误",
+  "reason": "木屑飞散属于动态效果和漫画与动画表现差异，机位、构图、道具和人物均与分镜一致，属于合法差异"
+ }
+}

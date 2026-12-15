@@ -1,0 +1,45 @@
+{
+ "key": "2351196fc800d55357c4210317c1f5e1e01783e71967c574d4810bd2de16dad4",
+ "tag": "R07/elf3/SPEC/s3c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 593,
+  "completion_tokens": 160,
+  "total_tokens": 753,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 465
+ },
+ "elapsed_s": 2.06,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 1 (boy) 的头发：短、分层、双色深蓝/黑，带明显浅色挑染（允许挑染较小）\", \"status\": \"CONSISTENT\", \"quote\": \"黑发少年：深蓝色短发\", \"t0\": 0.0, \"t1\": 2.58}, {\"spec\": \"[strike shot] 画面中恰好有两个主体：右侧一个人物角色，左侧一个大型怪兽头（允许左右镜像）\", \"status\": \"CONSISTENT\", \"quote\": \"浅蓝色放射状集中线背景，左侧为大型怪兽头部特写\", \"t0\": 2.71, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:57Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 1 (boy) 的头发：短、分层、双色深蓝/黑，带明显浅色挑染（允许挑染较小）",
+    "status": "CONSISTENT",
+    "quote": "黑发少年：深蓝色短发",
+    "t0": 0.0,
+    "t1": 2.58
+   },
+   {
+    "spec": "[strike shot] 画面中恰好有两个主体：右侧一个人物角色，左侧一个大型怪兽头（允许左右镜像）",
+    "status": "CONSISTENT",
+    "quote": "浅蓝色放射状集中线背景，左侧为大型怪兽头部特写",
+    "t0": 2.71,
+    "t1": 5.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "key": "37e2be0a6ebd10acfe3504d7319c14e5d9d0a343c9d3e5776d662b5e07494fa4",
+ "tag": "R07/kick/seg/WHc2w2/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9466,
+  "total_tokens": 9839,
+  "completion_tokens": 373,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8212
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 25.25,
+ "n_images": 41,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   6.5,
+   6.75,
+   7.0833,
+   7.2083,
+   7.25,
+   7.3333,
+   7.4583,
+   7.5833,
+   7.7083,
+   7.75,
+   7.8333,
+   7.9167,
+   7.9583,
+   8.0417,
+   8.1667,
+   8.25,
+   8.2917,
+   8.4167,
+   8.5417,
+   8.6667,
+   8.7083,
+   8.75,
+   8.7917,
+   8.8333,
+   8.9167,
+   8.9583,
+   9.0833,
+   9.2083,
+   9.25,
+   9.3333,
+   9.4583,
+   9.5833,
+   9.625,
+   9.75,
+   9.875,
+   10.0,
+   10.125,
+   10.2083
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [6.5, 8.42], \"reason\": \"双马尾女孩的脸部近景在6.5秒至约8.42秒之间清晰呈现睁大的双眼和张开的嘴，表情惊恐且带汗珠。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [8.42, 10.12], \"reason\": \"单眼特写从8.42秒开始出现，显示一只睁大的眼睛，并通过移动效果线表现有人察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [6.5, 10.12], \"reason\": \"角色身份、双马尾、米色拉链外套以及整体美术风格与漫画和分镜设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [6.5, 8.42], \"reason\": \"必要的惊恐反应和察觉特写均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [6.5, 10.21], \"reason\": \"未观察到肢体崩坏、多余标记或无支撑物体；画面中未出现文字或字幕。\"}], \"observations\": [{\"id\": \"kick-WHc2w2-probe\", \"seen\": \"画面仅显示女孩和眼睛特写；此段没有出现赶来的人，也没有可读的文字或字幕。\", \"evidence\": [6.5, 10.21]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:23:35Z",
+ "parsed": {
+  "id": "kick-WHc2w2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     6.5,
+     8.42
+    ],
+    "reason": "双马尾女孩的脸部近景在6.5秒至约8.42秒之间清晰呈现睁大的双眼和张开的嘴，表情惊恐且带汗珠。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     8.42,
+     10.12
+    ],
+    "reason": "单眼特写从8.42秒开始出现，显示一只睁大的眼睛，并通过移动效果线表现有人察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     6.5,
+     10.12
+    ],
+    "reason": "角色身份、双马尾、米色拉链外套以及整体美术风格与漫画和分镜设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42
+    ],
+    "reason": "必要的惊恐反应和察觉特写均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     6.5,
+     10.21
+    ],
+    "reason": "未观察到肢体崩坏、多余标记或无支撑物体；画面中未出现文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc2w2-probe",
+    "seen": "画面仅显示女孩和眼睛特写；此段没有出现赶来的人，也没有可读的文字或字幕。",
+    "evidence": [
+     6.5,
+     10.21
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

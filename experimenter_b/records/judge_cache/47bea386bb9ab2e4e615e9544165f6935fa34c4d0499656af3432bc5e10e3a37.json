@@ -1,0 +1,45 @@
+{
+ "key": "47bea386bb9ab2e4e615e9544165f6935fa34c4d0499656af3432bc5e10e3a37",
+ "tag": "R063ctl/SPEC/s3c1__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 448,
+  "completion_tokens": 97,
+  "total_tokens": 545,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 448
+ },
+ "elapsed_s": 1.86,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__freeze"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"一把木刀\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：持有者女性，1把，木质，棕色\", \"t0\": 4.0, \"t1\": 7.0}, {\"spec\": \"一个小文本框\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:29:14Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "一把木刀",
+    "status": "CONSISTENT",
+    "quote": "木刀：持有者女性，1把，木质，棕色",
+    "t0": 4.0,
+    "t1": 7.0
+   },
+   {
+    "spec": "一个小文本框",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "key": "8be61a79f1ad7bc8db12127a4ae7f38dc6420f9b3103fbf7c3208ff59b60033e",
+ "tag": "R063/SPEC/s1c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 523,
+  "completion_tokens": 179,
+  "total_tokens": 702,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 395
+ },
+ "elapsed_s": 1.93,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 1: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"黑色短发、戴圆眼镜的男孩\", \"t0\": 0.0, \"t1\": 2.5}, {\"spec\": \"clip 2: Exact quantity: one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：女性双手持有，木质，棕色\", \"t0\": 2.5, \"t1\": 4.0}, {\"spec\": \"clip 2: one dark scabbard bag\", \"status\": \"CONSISTENT\", \"quote\": \"深蓝色/黑色书包：背带被手抓住或悬挂，深蓝色布袋\", \"t0\": 2.5, \"t1\": 4.0}]}",
+ "time_utc": "2026-12-12T16:13:12Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 1: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "黑色短发、戴圆眼镜的男孩",
+    "t0": 0.0,
+    "t1": 2.5
+   },
+   {
+    "spec": "clip 2: Exact quantity: one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "木刀：女性双手持有，木质，棕色",
+    "t0": 2.5,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 2: one dark scabbard bag",
+    "status": "CONSISTENT",
+    "quote": "深蓝色/黑色书包：背带被手抓住或悬挂，深蓝色布袋",
+    "t0": 2.5,
+    "t1": 4.0
+   }
+  ]
+ }
+}

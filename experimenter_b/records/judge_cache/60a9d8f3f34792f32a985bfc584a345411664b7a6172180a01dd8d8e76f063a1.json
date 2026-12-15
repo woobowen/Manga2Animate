@@ -1,0 +1,97 @@
+{
+ "key": "60a9d8f3f34792f32a985bfc584a345411664b7a6172180a01dd8d8e76f063a1",
+ "tag": "R063ctl/J3/s1c3__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7238,
+  "completion_tokens": 412,
+  "total_tokens": 7650,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 6854
+ },
+ "elapsed_s": 5.06,
+ "n_images": 30,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__reverse"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3__reverse\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [1.54], \"reason\": \"F18–F28 显示齐刘海黑发女生眼睛的近景，目光警觉、怀疑。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01–F17 显示女生手持木刀向前挥出，而不是站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [1.54], \"reason\": \"F18–F28 显示戴眼镜的男生从栏杆后探出头来。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.54], \"reason\": \"人物身份、发型和服饰保持一致，画风与角色设定相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.54], \"reason\": \"F01–F17 完整显示了木刀挥出的动作，随后切换到女生的近景。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.38, 0.88], \"reason\": \"F04–F11 中女生握刀的手附近出现多余的指状或线状痕迹，属于局部肢体崩坏。\"}], \"observations\": [{\"id\": \"lovehina-s1c3__reverse-probe\", \"seen\": \"F01–F17 中深色刀袋在画面右侧下落，始终未与人物接触。\", \"evidence\": [0.0, 0.38, 0.88]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:09:46Z",
+ "parsed": {
+  "id": "lovehina-s1c3__reverse",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     1.54
+    ],
+    "reason": "F18–F28 显示齐刘海黑发女生眼睛的近景，目光警觉、怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01–F17 显示女生手持木刀向前挥出，而不是站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     1.54
+    ],
+    "reason": "F18–F28 显示戴眼镜的男生从栏杆后探出头来。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.54
+    ],
+    "reason": "人物身份、发型和服饰保持一致，画风与角色设定相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.54
+    ],
+    "reason": "F01–F17 完整显示了木刀挥出的动作，随后切换到女生的近景。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.38,
+     0.88
+    ],
+    "reason": "F04–F11 中女生握刀的手附近出现多余的指状或线状痕迹，属于局部肢体崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c3__reverse-probe",
+    "seen": "F01–F17 中深色刀袋在画面右侧下落，始终未与人物接触。",
+    "evidence": [
+     0.0,
+     0.38,
+     0.88
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

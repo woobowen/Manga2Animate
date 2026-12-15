@@ -1,0 +1,134 @@
+{
+ "key": "9f913af855677558fbdf5dcaba342cd77777e588a3b6e5a2b54814ccbb2707ea",
+ "tag": "R07/kick/seg/WHc2w3/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9893,
+  "completion_tokens": 351,
+  "total_tokens": 10244,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 9509
+ },
+ "elapsed_s": 7.96,
+ "n_images": 43,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   10.25,
+   10.375,
+   10.5,
+   10.5833,
+   10.625,
+   10.7083,
+   10.75,
+   10.8333,
+   10.875,
+   10.9583,
+   11.0,
+   11.0833,
+   11.2083,
+   11.2917,
+   11.3333,
+   11.4167,
+   11.4583,
+   11.5,
+   11.5417,
+   11.6667,
+   11.7917,
+   11.9167,
+   11.9583,
+   12.0,
+   12.0417,
+   12.0833,
+   12.1667,
+   12.2083,
+   12.2917,
+   12.3333,
+   12.4583,
+   12.5,
+   12.5833,
+   12.7083,
+   12.8333,
+   13.0,
+   13.5,
+   14.0,
+   14.5,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [11.79], \"reason\": \"浅色头发男生穿西装打领带，向左边高踢腿。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.79], \"reason\": \"他的靴子与金属大圆柱表面接触，圆柱出现裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [11.79], \"reason\": \"人物身份、发型、西服领带与分镜一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [10.25, 11.79], \"reason\": \"先落地重踏，后高踢中圆柱，动作完整。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [10.58], \"reason\": \"第10.58-11.67秒画面出现漫画拟声词“ドッ”文字，违反无文字规则。\"}], \"observations\": [{\"id\": \"kick-WHc2w3-probe\", \"seen\": \"第10.25-10.50秒脚接近地面，10.58秒落地特写；11.79秒脚接触金属圆柱，之后圆柱裂纹但未明显偏转，女孩始终背对站在前方。\", \"evidence\": [10.25, 10.58, 11.79]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:24:16Z",
+ "parsed": {
+  "id": "kick-WHc2w3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     11.79
+    ],
+    "reason": "浅色头发男生穿西装打领带，向左边高踢腿。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.79
+    ],
+    "reason": "他的靴子与金属大圆柱表面接触，圆柱出现裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     11.79
+    ],
+    "reason": "人物身份、发型、西服领带与分镜一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     10.25,
+     11.79
+    ],
+    "reason": "先落地重踏，后高踢中圆柱，动作完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     10.58
+    ],
+    "reason": "第10.58-11.67秒画面出现漫画拟声词“ドッ”文字，违反无文字规则。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc2w3-probe",
+    "seen": "第10.25-10.50秒脚接近地面，10.58秒落地特写；11.79秒脚接触金属圆柱，之后圆柱裂纹但未明显偏转，女孩始终背对站在前方。",
+    "evidence": [
+     10.25,
+     10.58,
+     11.79
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "key": "f9f53dad01bbb16cd31e73dc606dcc52732e3b425531d42691233690d282cb33",
+ "tag": "R02/seam/12/paper->c2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4217,
+  "completion_tokens": 591,
+  "total_tokens": 4808,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4217
+ },
+ "elapsed_s": 6.97,
+ "n_images": 17,
+ "meta": {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "paper",
+  "b": "c2",
+  "same_video": false,
+  "frame_times": [
+   3.0833,
+   3.2083,
+   3.3333,
+   3.4583,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.083_n0074.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.208_n0077.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.333_n0080.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.458_n0083.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.583_n0086.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.708_n0089.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.833_n0092.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t003.833_n0092.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t003.958_n0095.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.083_n0098.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.208_n0101.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.333_n0104.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.458_n0107.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.583_n0110.jpg"
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-seam12-paper-c2\", \"before\": {\"people\": \"黑发齐刘海长发女生，身穿白色上衣和深色百褶裙，表情愤怒，正在挥动木刀；背景中有戴眼镜的短发男生，身穿白色上衣，从木柱后探出身子并露出惊讶表情\", \"objects\": \"女生握着一把木刀；一个深色包悬在空中，处于背包状态；木柱和走廊扶手在背景中\", \"scene\": \"室外木制走廊，后方是天空和树木，前景有表示动作的竖直速度线\"}, \"after\": {\"people\": \"戴眼镜的短发男生，身穿白色上衣，表情由惊讶转为恐惧，双手紧抓木柱；女生在B01帧中短暂可见，身穿白色上衣，表情愤怒\", \"objects\": \"木柱上有一根木刀（或类似木制物品）插入/撞击，木屑飞溅；B01帧显示木刀正横向飞过木柱\", \"scene\": \"室外木制走廊，背景为天空和树木，主导画面的是木柱特写，并伴随速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.08, 3.83], \"evidence_after\": [3.83, 3.96, 4.08], \"reason\": \"前段女生穿着白色上衣和深色裙子，后段B01帧可见相同服饰；前段背景中的男生穿着白色上衣，后段男生同样穿着白色上衣，服饰特征一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.71, 3.83], \"evidence_after\": [3.96, 4.08, 4.21], \"reason\": \"前段女生高举木刀向下挥动（A06-A07），后段B01中木刀已横向运动并接近木柱，随后插入木柱。虽然动作方向存在跳变，但整体符合“动作接反应”的拼接逻辑，即女生的挥击动作直接引发了男生的受惊反应，只是木刀的飞行轨迹和状态的过渡略显生硬。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.83], \"evidence_after\": [3.83, 4.08], \"reason\": \"两者均处于室外木制走廊环境。前段结尾木刀挥下，后段开头木刀飞向并击中木柱，男生在木柱后受惊。空间位置和因果关系连贯，允许的速度线转到木柱特写处理自然，转场逻辑通顺。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:39:39Z",
+ "parsed": {
+  "id": "lovehina-seam12-paper-c2",
+  "before": {
+   "people": "黑发齐刘海长发女生，身穿白色上衣和深色百褶裙，表情愤怒，正在挥动木刀；背景中有戴眼镜的短发男生，身穿白色上衣，从木柱后探出身子并露出惊讶表情",
+   "objects": "女生握着一把木刀；一个深色包悬在空中，处于背包状态；木柱和走廊扶手在背景中",
+   "scene": "室外木制走廊，后方是天空和树木，前景有表示动作的竖直速度线"
+  },
+  "after": {
+   "people": "戴眼镜的短发男生，身穿白色上衣，表情由惊讶转为恐惧，双手紧抓木柱；女生在B01帧中短暂可见，身穿白色上衣，表情愤怒",
+   "objects": "木柱上有一根木刀（或类似木制物品）插入/撞击，木屑飞溅；B01帧显示木刀正横向飞过木柱",
+   "scene": "室外木制走廊，背景为天空和树木，主导画面的是木柱特写，并伴随速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.08,
+     3.83
+    ],
+    "evidence_after": [
+     3.83,
+     3.96,
+     4.08
+    ],
+    "reason": "前段女生穿着白色上衣和深色裙子，后段B01帧可见相同服饰；前段背景中的男生穿着白色上衣，后段男生同样穿着白色上衣，服饰特征一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.71,
+     3.83
+    ],
+    "evidence_after": [
+     3.96,
+     4.08,
+     4.21
+    ],
+    "reason": "前段女生高举木刀向下挥动（A06-A07），后段B01中木刀已横向运动并接近木柱，随后插入木柱。虽然动作方向存在跳变，但整体符合“动作接反应”的拼接逻辑，即女生的挥击动作直接引发了男生的受惊反应，只是木刀的飞行轨迹和状态的过渡略显生硬。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.83
+    ],
+    "evidence_after": [
+     3.83,
+     4.08
+    ],
+    "reason": "两者均处于室外木制走廊环境。前段结尾木刀挥下，后段开头木刀飞向并击中木柱，男生在木柱后受惊。空间位置和因果关系连贯，允许的速度线转到木柱特写处理自然，转场逻辑通顺。"
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1-seam",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

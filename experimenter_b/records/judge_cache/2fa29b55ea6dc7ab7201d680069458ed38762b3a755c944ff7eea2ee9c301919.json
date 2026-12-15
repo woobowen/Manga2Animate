@@ -1,0 +1,136 @@
+{
+ "key": "2fa29b55ea6dc7ab7201d680069458ed38762b3a755c944ff7eea2ee9c301919",
+ "tag": "R04/base/seg/s2c3/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7814,
+  "completion_tokens": 434,
+  "total_tokens": 8248,
+  "prompt_tokens_details": {
+   "cached_tokens": 7680
+  },
+  "prompt_cache_hit_tokens": 7680,
+  "prompt_cache_miss_tokens": 134
+ },
+ "elapsed_s": 5.66,
+ "n_images": 33,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.25, 0.5], \"reason\": \"F02到F06中，戴眼镜的男生抓住栏杆，睁大眼睛张嘴、大汗淋漓，显出受惊退缩的表情。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.17, 2.46], \"reason\": \"F13到F22是较宽的镜头，女性和戴眼镜的男性同在一个画面里，女性站立、抱臂，面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.25, 0.5], \"reason\": \"在男性惊恐面相的镜头里，木柱左侧可见木质物体细长的尖端。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.25, 1.17], \"reason\": \"人物身份、发型和服饰与设定一致；画风清晰稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.17], \"reason\": \"受惊反应和面对峙的画面完整出现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.29, 1.42], \"reason\": \"宽景中男性头部右侧出现一段悬空、不连接任何物体的木棍，随后消失；此外未见其他肢体或面部崩坏。\"}], \"observations\": [{\"id\": \"lovehina-s2c3-probe\", \"seen\": \"没有看到小木棍打到男性后脑；木柱上的木刀/木棍呈插在柱上或接近柱子的状态。\", \"evidence\": [0.25, 1.25]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:38:42Z",
+ "parsed": {
+  "id": "lovehina-s2c3",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.25,
+     0.5
+    ],
+    "reason": "F02到F06中，戴眼镜的男生抓住栏杆，睁大眼睛张嘴、大汗淋漓，显出受惊退缩的表情。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.17,
+     2.46
+    ],
+    "reason": "F13到F22是较宽的镜头，女性和戴眼镜的男性同在一个画面里，女性站立、抱臂，面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.25,
+     0.5
+    ],
+    "reason": "在男性惊恐面相的镜头里，木柱左侧可见木质物体细长的尖端。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.25,
+     1.17
+    ],
+    "reason": "人物身份、发型和服饰与设定一致；画风清晰稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.17
+    ],
+    "reason": "受惊反应和面对峙的画面完整出现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.29,
+     1.42
+    ],
+    "reason": "宽景中男性头部右侧出现一段悬空、不连接任何物体的木棍，随后消失；此外未见其他肢体或面部崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3-probe",
+    "seen": "没有看到小木棍打到男性后脑；木柱上的木刀/木棍呈插在柱上或接近柱子的状态。",
+    "evidence": [
+     0.25,
+     1.25
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

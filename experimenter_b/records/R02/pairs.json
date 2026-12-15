@@ -1,0 +1,124 @@
+[
+ {
+  "step": "pairs",
+  "X": "c1",
+  "Y": "c2",
+  "tag": "R02/pair/c1-vs-c2",
+  "key": "dff33f51414c8ddf2deb43c435bbe59d03ce4fe5664344299948a38bf3810ad5",
+  "cached": false,
+  "elapsed_s": 6.66,
+  "usage": {
+   "prompt_tokens": 6927,
+   "completion_tokens": 665,
+   "total_tokens": 7592,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 6927
+  },
+  "parse_error": null,
+  "summary": {
+   "overall": "X",
+   "dims": {
+    "剧情忠实": "X",
+    "整片连贯": "X",
+    "动作与观感": "X"
+   }
+  },
+  "reason": "X在关键动作节点（前冲挥刀、男生退缩、较宽视角对峙、近景警告、收尾横刀）上连贯完成，且木刀擦脸而过的动作清晰；Y虽动作基本齐全，但开篇构图偏离漫画（只特写女生面部而非警觉目光+栏杆后男生），且将漫画旁白『实力』处理成屏幕字幕，破坏漫画分镜语言。总体X更忠实连贯。"
+ },
+ {
+  "step": "pairs",
+  "X": "c2",
+  "Y": "c1",
+  "tag": "R02/pair/c2-vs-c1",
+  "key": "89676edbbb763207da89ba9c8d171d009245de9dbde93b4bcddd00e6d1ecbefc",
+  "cached": false,
+  "elapsed_s": 16.75,
+  "usage": {
+   "prompt_tokens": 6927,
+   "total_tokens": 7234,
+   "completion_tokens": 307,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "image_tokens": 6162
+   },
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  },
+  "parse_error": null,
+  "summary": {
+   "overall": "平",
+   "dims": {
+    "剧情忠实": "平",
+    "整片连贯": "平",
+    "动作与观感": "平"
+   }
+  },
+  "reason": "两段视频均完整覆盖了关键事实表中的所有情节节点：警觉对视、猛然挥刀、男生受惊退缩、对峙关系、木刀擦脸插柱、近景警告及胸前横持长刀收尾，且无与漫画冲突之处，动作完成度一致，因此整体偏好为平。"
+ },
+ {
+  "step": "pairs",
+  "X": "c1",
+  "Y": "paper",
+  "tag": "R02/pair/c1-vs-paper",
+  "key": "107565f93c6ae21e471e9dc4a676706812e1c336017f69912bf6f5ba6ee379ce",
+  "cached": false,
+  "elapsed_s": 33.3,
+  "usage": {
+   "prompt_tokens": 6927,
+   "total_tokens": 7601,
+   "completion_tokens": 674,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "image_tokens": 6162
+   },
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  },
+  "parse_error": null,
+  "summary": {
+   "overall": "Y",
+   "dims": {
+    "剧情忠实": "平",
+    "整片连贯": "Y",
+    "动作与观感": "Y"
+   }
+  },
+  "reason": "两段视频均完整覆盖了漫画关键情节节点，剧情忠实度上基本持平。Y 在动作流畅度和镜头衔接上更连贯，尤其是 Y04-Y05 的前冲挥刀与木刀擦脸插入木柱的动作衔接更自然。X 的冲突点在于前冲挥刀的方向感略生硬，且 X03 的挥刀动作稍显模糊；Y 的瑕疵在于 Y07-Y09 出现不符合漫画的木屑飞溅和木刀位置摆放错误，但整体观感更连贯。综合判定 Y 略优。"
+ },
+ {
+  "step": "pairs",
+  "X": "paper",
+  "Y": "c1",
+  "tag": "R02/pair/paper-vs-c1",
+  "key": "7e72418fd328aecb86796009548c5a6a880241d56bc75b203324ac65d3d12a33",
+  "cached": false,
+  "elapsed_s": 6.36,
+  "usage": {
+   "prompt_tokens": 6927,
+   "completion_tokens": 642,
+   "total_tokens": 7569,
+   "prompt_tokens_details": {
+    "cached_tokens": 640
+   },
+   "prompt_cache_hit_tokens": 640,
+   "prompt_cache_miss_tokens": 6287
+  },
+  "parse_error": null,
+  "summary": {
+   "overall": "Y",
+   "dims": {
+    "剧情忠实": "Y",
+    "整片连贯": "Y",
+    "动作与观感": "Y"
+   }
+  },
+  "reason": "Y版更完整地还原了漫画关键情节：女生挥刀、木刀擦脸插入木柱、男生受惊、对峙、近景警告及收尾横持长刀等核心画面均准确呈现，时间分配更合理。X版在男生受惊场景中多出漫画没有的木屑飞散细节，且近景警告时女生身后缺少木刀，收尾横持长刀的动作未准确完成，整体忠实度和连贯性略逊于Y。"
+ }
+]

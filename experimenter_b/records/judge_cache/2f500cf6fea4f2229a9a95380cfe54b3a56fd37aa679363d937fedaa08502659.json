@@ -1,0 +1,60 @@
+{
+ "key": "2f500cf6fea4f2229a9a95380cfe54b3a56fd37aa679363d937fedaa08502659",
+ "tag": "R07/elf3/J4-observe/s1c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6666,
+  "total_tokens": 6875,
+  "completion_tokens": 209,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5952
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 10.49,
+ "n_images": 31,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.88, \"people\": [\"黑发带浅色挑染的少年，蓝白相间立领服装，微笑，轻微转头和面部表情变化\"], \"props\": [\"无可见道具\"], \"scene\": \"纯白背景\", \"text\": \"无\"}, {\"t0\": 3.0, \"t1\": 5.0, \"people\": [\"银白长发精灵耳的女性，紫色长袍，表情平静，右手食指指向右侧，左手食指抬起\", \"棕色毛茸茸的小型生物，站立，张嘴笑，双手举起随音乐摆动\"], \"props\": [\"漂浮的彩色音符（橙色、绿色、紫色、蓝色），非实体道具；小型生物腰间有蓝灰色带扣（1个，材质不确定）\"], \"scene\": \"海滩边，有棕榈树干和树叶，沙地\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:40:47Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.88,
+    "people": [
+     "黑发带浅色挑染的少年，蓝白相间立领服装，微笑，轻微转头和面部表情变化"
+    ],
+    "props": [
+     "无可见道具"
+    ],
+    "scene": "纯白背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.0,
+    "t1": 5.0,
+    "people": [
+     "银白长发精灵耳的女性，紫色长袍，表情平静，右手食指指向右侧，左手食指抬起",
+     "棕色毛茸茸的小型生物，站立，张嘴笑，双手举起随音乐摆动"
+    ],
+    "props": [
+     "漂浮的彩色音符（橙色、绿色、紫色、蓝色），非实体道具；小型生物腰间有蓝灰色带扣（1个，材质不确定）"
+    ],
+    "scene": "海滩边，有棕榈树干和树叶，沙地",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "key": "87ecfdd25b710eccfb46798f10ddf574dc248a37cd741623640109a70eca7cb7",
+ "tag": "R07/elf3/seg/s1c1/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8465,
+  "completion_tokens": 447,
+  "total_tokens": 8912,
+  "prompt_tokens_details": {
+   "cached_tokens": 8320
+  },
+  "prompt_cache_hit_tokens": 8320,
+  "prompt_cache_miss_tokens": 145
+ },
+ "elapsed_s": 5.05,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.0833,
+   2.2083,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.25,
+   3.7083,
+   3.75,
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.25,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s1c1\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S1-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 2.46],\n      \"reason\": \"开场帧（t=0.00s起）展示深蓝色头发男孩微笑的近景。\"\n    },\n    {\n      \"id\": \"elf3-S1-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.58, 5.0],\n      \"reason\": \"t=2.58s至结尾出现银白长发、尖耳朵的女孩。\"\n    },\n    {\n      \"id\": \"elf3-S1-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.58, 5.0],\n      \"reason\": \"银白长发尖耳女孩右侧有一只棕色小动物。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 2.58],\n      \"reason\": \"人物身份、发型服饰与角色设定一致，画风稳定。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 5.0],\n      \"reason\": \"男孩微笑、女孩指小动物、小动物跳舞的动作均完整呈现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 5.0],\n      \"reason\": \"无肢体/面部崩坏，无物体凭空出现消失，画面无文字或字幕。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-s1c1-probe\",\n      \"seen\": \"小动物单脚抬起跳舞且周围有音符，女孩用手指着它。\",\n      \"evidence\": [2.58, 5.0]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:10:52Z",
+ "parsed": {
+  "id": "elf3-s1c1",
+  "facts": [
+   {
+    "id": "elf3-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.46
+    ],
+    "reason": "开场帧（t=0.00s起）展示深蓝色头发男孩微笑的近景。"
+   },
+   {
+    "id": "elf3-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.58,
+     5.0
+    ],
+    "reason": "t=2.58s至结尾出现银白长发、尖耳朵的女孩。"
+   },
+   {
+    "id": "elf3-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     2.58,
+     5.0
+    ],
+    "reason": "银白长发尖耳女孩右侧有一只棕色小动物。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.58
+    ],
+    "reason": "人物身份、发型服饰与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "男孩微笑、女孩指小动物、小动物跳舞的动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "无肢体/面部崩坏，无物体凭空出现消失，画面无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s1c1-probe",
+    "seen": "小动物单脚抬起跳舞且周围有音符，女孩用手指着它。",
+    "evidence": [
+     2.58,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

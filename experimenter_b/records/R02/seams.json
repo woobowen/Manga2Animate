@@ -1,0 +1,2083 @@
+[
+ {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "c1",
+  "b": "c1",
+  "same_video": true,
+  "frame_times": [
+   1.9583,
+   2.0833,
+   2.2083,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t001.958_n0047.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.083_n0050.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.208_n0053.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.333_n0056.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.458_n0059.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.583_n0062.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.708_n0065.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t002.750_n0066.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t002.875_n0069.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.000_n0072.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.125_n0075.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.250_n0078.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.375_n0081.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.500_n0084.jpg"
+  ],
+  "tag": "R02/seam/12/c1->c1",
+  "key": "87d5be78b0b90fa53e44006b880cdac025a2aa10af9102f18f7670c3a03d7664",
+  "cached": false,
+  "elapsed_s": 40.7,
+  "usage": {
+   "prompt_tokens": 4217,
+   "total_tokens": 4849,
+   "completion_tokens": 632,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "image_tokens": 3633
+   },
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 1.0,
+   "items": {
+    "score": 1.0,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 1.0,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.08,
+     2.71
+    ],
+    "evidence_after": [
+     2.75,
+     3.0,
+     3.5
+    ],
+    "reason": "前段女生黑色长直发齐刘海、白色交领上衣、深灰百褶裙；后段末帧女生仍为同一发型和同一套白上衣深灰裙，男生圆框眼镜、白衬衫也延续，无服装或身份跳变。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     2.08,
+     2.46,
+     2.71
+    ],
+    "evidence_after": [
+     2.75,
+     2.88,
+     3.25
+    ],
+    "reason": "前段女生挥动木刀/竹剑完成劈击动作，后段男生受惊并看到木刀/竹剑钉入木柱，动作因果（攻击→受惊/命中）连续，木刀/竹剑作为同一件武器状态延续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.08
+    ],
+    "evidence_after": [
+     2.75,
+     3.5
+    ],
+    "reason": "前段为走廊/缘侧，女生在走廊空间挥击，后段仍是同一木制走廊/缘侧，男生在同一栏杆处受惊；切镜类型为动作接反应，速度线转木柱特写属于允许变化，空间逻辑自然。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "c1",
+  "b": "c2",
+  "same_video": false,
+  "frame_times": [
+   1.9583,
+   2.0833,
+   2.2083,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t001.958_n0047.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.083_n0050.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.208_n0053.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.333_n0056.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.458_n0059.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.583_n0062.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.708_n0065.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t003.833_n0092.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t003.958_n0095.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.083_n0098.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.208_n0101.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.333_n0104.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.458_n0107.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.583_n0110.jpg"
+  ],
+  "tag": "R02/seam/12/c1->c2",
+  "key": "c1cbd33f321021fd9c2219384ab4120098555ae55d3192e9af966abf9c17b263",
+  "cached": false,
+  "elapsed_s": 31.97,
+  "usage": {
+   "prompt_tokens": 4217,
+   "total_tokens": 4726,
+   "completion_tokens": 509,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "image_tokens": 3633
+   },
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 1.0,
+   "items": {
+    "score": 1.0,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 1.0,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.71
+    ],
+    "evidence_after": [
+     3.83,
+     4.58
+    ],
+    "reason": "两侧的女生均为黑发齐刘海长发、白上衣、深色袴裙；两侧的男生均为黑发、圆框眼镜、白衬衫，服饰与发型均无变化，衔接自然。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     2.46,
+     2.71
+    ],
+    "evidence_after": [
+     3.83,
+     4.08
+    ],
+    "reason": "前段女生正在用力挥刀（木刀），提包已经被甩出；后段 B01 显示刀身飞向镜头，B02-B07 显示男生躲在木柱后受惊，刀尖钉入木柱。挥刀动作与反应的动作状态连贯。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.71
+    ],
+    "evidence_after": [
+     4.08,
+     4.58
+    ],
+    "reason": "前段末尾女生从前景向背景的男生方向挥出木刀，后段通过木柱的特写与男生 startled 的反应，完成了从动作到结果的转场，空间感合理，符合动作接反应的切镜逻辑。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "c1",
+  "b": "paper",
+  "same_video": false,
+  "frame_times": [
+   1.9583,
+   2.0833,
+   2.2083,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t001.958_n0047.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.083_n0050.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.208_n0053.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.333_n0056.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.458_n0059.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.583_n0062.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.708_n0065.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t003.875_n0093.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.000_n0096.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.125_n0099.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.250_n0102.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.375_n0105.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.500_n0108.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.625_n0111.jpg"
+  ],
+  "tag": "R02/seam/12/c1->paper",
+  "key": "fc60b9532bdde07f7b346e2d992079cc6a9f7096e8ffd8ad1c2e9d0330d92b71",
+  "cached": false,
+  "elapsed_s": 6.96,
+  "usage": {
+   "prompt_tokens": 4217,
+   "completion_tokens": 582,
+   "total_tokens": 4799,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 4217
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 0.6667,
+   "items": {
+    "score": 0.6667,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 0.5,
+     "空间与转场逻辑": 0.5
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     2.08,
+     2.58
+    ],
+    "evidence_after": [
+     4.0,
+     4.62
+    ],
+    "reason": "两侧均出现戴眼镜的男生，发型、眼镜、白色衬衫一致；女生黑发齐刘海特征一致，且转场允许人物不同屏、允许速度线转木柱特写。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     2.33,
+     2.71
+    ],
+    "evidence_after": [
+     3.88,
+     4.12
+    ],
+    "reason": "前段结尾女生正挥动木剑，后段开头木剑嵌入木柱，动作时间线可接。但后段木剑尖嵌在木柱中，木质剑刃似乎穿透木柱，与正常钝木剑的物理状态略有不符；且前段剑被包带缠绕，后段未见包出现在木柱旁。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     1.96,
+     2.71
+    ],
+    "evidence_after": [
+     3.88,
+     4.0
+    ],
+    "reason": "前段结尾女生在开阔天台挥剑，后段开头木剑击中男生面前的木柱。但前段男生在天台栏杆后，后段木柱旁边背景云层位置大幅变化，木柱位于画面左前，前段栏杆为横向排列，空间布局存在轻微跳变；不过属于动作接反应允许的场景切换。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "c2",
+  "b": "c1",
+  "same_video": false,
+  "frame_times": [
+   3.0417,
+   3.1667,
+   3.2917,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.7917,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.042_n0073.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.167_n0076.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.292_n0079.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.417_n0082.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.542_n0085.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.667_n0088.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.792_n0091.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t002.750_n0066.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t002.875_n0069.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.000_n0072.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.125_n0075.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.250_n0078.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.375_n0081.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.500_n0084.jpg"
+  ],
+  "tag": "R02/seam/12/c2->c1",
+  "key": "7a70ab7b131401bb7e5381ac450b928b1f09408fc7538230f52d7b2066778c52",
+  "cached": false,
+  "elapsed_s": 8.74,
+  "usage": {
+   "prompt_tokens": 4217,
+   "completion_tokens": 417,
+   "total_tokens": 4634,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 4217
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 1.0,
+   "items": {
+    "score": 1.0,
+    "values": {
+     "动作和物品状态": 1.0,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [
+     "人物及服饰延续"
+    ],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     3.04,
+     3.79
+    ],
+    "evidence_after": [
+     2.75,
+     3.5
+    ],
+    "reason": "前段为女生，后段为男生，属反打反应镜头，人物不同屏不构成延续性问题。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.04,
+     3.79
+    ],
+    "evidence_after": [
+     2.88,
+     2.75
+    ],
+    "reason": "前段女生手持木刀作势挥击，后段紧接着木刀已飞入并刺在木柱上，男生受惊表情承接了女生的突然行动，动作因果自然。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.79
+    ],
+    "evidence_after": [
+     2.75,
+     3.5
+    ],
+    "reason": "切镜类型为动作接反应，前段速度线背景可转到后段木柱特写，后段男生位于走廊看向木柱方向，空间方向与转场逻辑合理。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "c2",
+  "b": "c2",
+  "same_video": true,
+  "frame_times": [
+   3.0417,
+   3.1667,
+   3.2917,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.7917,
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.042_n0073.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.167_n0076.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.292_n0079.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.417_n0082.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.542_n0085.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.667_n0088.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.792_n0091.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t003.833_n0092.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t003.958_n0095.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.083_n0098.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.208_n0101.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.333_n0104.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.458_n0107.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.583_n0110.jpg"
+  ],
+  "tag": "R02/seam/12/c2->c2",
+  "key": "8955be7e48e7c1e17ea7160af8a87c4f26bac99c990f1c05794776502bac965b",
+  "cached": false,
+  "elapsed_s": 34.24,
+  "usage": {
+   "prompt_tokens": 4217,
+   "total_tokens": 4782,
+   "completion_tokens": 565,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "image_tokens": 3633
+   },
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 1.0,
+   "items": {
+    "score": 1.0,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 1.0,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.04,
+     3.79
+    ],
+    "evidence_after": [
+     3.83,
+     4.58
+    ],
+    "reason": "前段女生的黑发齐刘海、白色道服上衣、深灰百褶裙、黑带与后段B01的女生造型一致；后段男生黑发、圆框眼镜、白衬衫也与前段远景中的男生服饰相符，无冲突。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.79
+    ],
+    "evidence_after": [
+     3.83,
+     4.08
+    ],
+    "reason": "前段结尾女生举起木刀、蓄力向前，旁侧刀袋飞舞；后段开头B01展示女生挥刀动作，B03木刀已击中木柱并产生木屑飞溅，紧接着男生受惊，动作因果衔接自然，木刀从挥出到命中连续。女生的突然行动与男生受惊反应在时间逻辑上成立。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.04,
+     3.79
+    ],
+    "evidence_after": [
+     3.83,
+     4.58
+    ],
+    "reason": "切镜类型为动作接反应，允许速度线转到木柱特写、不要求人物同屏。前段以速度线渲染冲刺，后段切至木柱与男生受惊特写，场景从走廊局部过渡到木柱与蓝天绿树背景，属于合理的动作-反应反打，左右方向变化在允许范围内，无空间跳变。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "c2",
+  "b": "paper",
+  "same_video": false,
+  "frame_times": [
+   3.0417,
+   3.1667,
+   3.2917,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.7917,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.042_n0073.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.167_n0076.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.292_n0079.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.417_n0082.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.542_n0085.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.667_n0088.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.792_n0091.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t003.875_n0093.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.000_n0096.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.125_n0099.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.250_n0102.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.375_n0105.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.500_n0108.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.625_n0111.jpg"
+  ],
+  "tag": "R02/seam/12/c2->paper",
+  "key": "0887eb345b71b9abffcf316d7e9a27889b54c81976f68355cf78cdd95fa40872",
+  "cached": false,
+  "elapsed_s": 7.03,
+  "usage": {
+   "prompt_tokens": 4217,
+   "completion_tokens": 597,
+   "total_tokens": 4814,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 4217
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物及服饰延续": 0.5,
+     "动作和物品状态": 1.0,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     3.04
+    ],
+    "evidence_after": [
+     3.88,
+     4.0
+    ],
+    "reason": "前段主要动作主体是黑发少女（白上衣、深色裙），后段 B01 有少女脸部特写，确认是同一人物；但后段的反应主体切换为戴眼镜的黑发少年，前段结尾少年仅作为背景出现，主导人物从少女变为少年的反应，对“动作接反应”的剪辑意图来说可以接受，但人物主导权有明显切换。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.04,
+     3.79
+    ],
+    "evidence_after": [
+     4.0,
+     4.12
+    ],
+    "reason": "前段少女高举木刀下劈，后段木刀末端嵌在木柱上并造成木柱开裂，完美承接了“挥刀劈下”的动作结果，物体的物理状态（木刀嵌入、木屑飞溅）自然对应，没有矛盾。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.04,
+     3.79
+    ],
+    "evidence_after": [
+     3.88,
+     4.0
+    ],
+    "reason": "前段背景为速度线，后段切入木柱特写和少年受惊反应，符合“动作接反应”的切镜类型，且允许速度线转为木柱特写、不要求人物同屏；空间上从少女挥刀的动作空间切到受惊反应的空间，逻辑合理。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "paper",
+  "b": "c1",
+  "same_video": false,
+  "frame_times": [
+   3.0833,
+   3.2083,
+   3.3333,
+   3.4583,
+   3.5833,
+   3.7083,
+   3.8333,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.083_n0074.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.208_n0077.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.333_n0080.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.458_n0083.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.583_n0086.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.708_n0089.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.833_n0092.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t002.750_n0066.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t002.875_n0069.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.000_n0072.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.125_n0075.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.250_n0078.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.375_n0081.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.500_n0084.jpg"
+  ],
+  "tag": "R02/seam/12/paper->c1",
+  "key": "a5fd8c510cbe03b30cc9eb712a7942983798f2ac96a9b3079a326aeb2174206f",
+  "cached": false,
+  "elapsed_s": 8.13,
+  "usage": {
+   "prompt_tokens": 4217,
+   "completion_tokens": 456,
+   "total_tokens": 4673,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 4217
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 1.0,
+   "items": {
+    "score": 1.0,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 1.0,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.08,
+     3.83
+    ],
+    "evidence_after": [
+     2.75,
+     3.5
+    ],
+    "reason": "前段女生黑发齐刘海、白衣深色裙，后段男生黑发眼镜、白上衣，各自服饰发型在两侧连续；切镜类型为动作接反应，允许不同人物不同屏，服饰无冲突。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.71,
+     3.83
+    ],
+    "evidence_after": [
+     2.75,
+     3.0
+    ],
+    "reason": "前段女生举刀劈下，后段木刀以高速扎入木柱并引发男生受惊，动作因果连续；木刀材质和颜色一致，飞散书包在前段结束前已离开主要动作区，后段未出现不构成矛盾。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.83
+    ],
+    "evidence_after": [
+     2.75,
+     3.0
+    ],
+    "reason": "前段动作特写后切到后段木柱受击特写，空间由女生挥刀处转到男生所在木柱，动作接反应允许视线和背景切换；木柱、木栏杆和户外走廊场景表明同一空间内的反应镜头，转场自然。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "paper",
+  "b": "c2",
+  "same_video": false,
+  "frame_times": [
+   3.0833,
+   3.2083,
+   3.3333,
+   3.4583,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.083_n0074.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.208_n0077.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.333_n0080.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.458_n0083.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.583_n0086.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.708_n0089.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.833_n0092.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t003.833_n0092.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t003.958_n0095.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.083_n0098.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.208_n0101.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.333_n0104.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.458_n0107.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.583_n0110.jpg"
+  ],
+  "tag": "R02/seam/12/paper->c2",
+  "key": "f9f53dad01bbb16cd31e73dc606dcc52732e3b425531d42691233690d282cb33",
+  "cached": false,
+  "elapsed_s": 6.97,
+  "usage": {
+   "prompt_tokens": 4217,
+   "completion_tokens": 591,
+   "total_tokens": 4808,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 4217
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 0.5,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.08,
+     3.83
+    ],
+    "evidence_after": [
+     3.83,
+     3.96,
+     4.08
+    ],
+    "reason": "前段女生穿着白色上衣和深色裙子，后段B01帧可见相同服饰；前段背景中的男生穿着白色上衣，后段男生同样穿着白色上衣，服饰特征一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.71,
+     3.83
+    ],
+    "evidence_after": [
+     3.96,
+     4.08,
+     4.21
+    ],
+    "reason": "前段女生高举木刀向下挥动（A06-A07），后段B01中木刀已横向运动并接近木柱，随后插入木柱。虽然动作方向存在跳变，但整体符合“动作接反应”的拼接逻辑，即女生的挥击动作直接引发了男生的受惊反应，只是木刀的飞行轨迹和状态的过渡略显生硬。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.83
+    ],
+    "evidence_after": [
+     3.83,
+     4.08
+    ],
+    "reason": "两者均处于室外木制走廊环境。前段结尾木刀挥下，后段开头木刀飞向并击中木柱，男生在木柱后受惊。空间位置和因果关系连贯，允许的速度线转到木柱特写处理自然，转场逻辑通顺。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "paper",
+  "b": "paper",
+  "same_video": true,
+  "frame_times": [
+   3.0833,
+   3.2083,
+   3.3333,
+   3.4583,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.083_n0074.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.208_n0077.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.333_n0080.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.458_n0083.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.583_n0086.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.708_n0089.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg1/S_tail_0.75s_8fps/t003.833_n0092.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t003.875_n0093.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.000_n0096.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.125_n0099.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.250_n0102.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.375_n0105.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.500_n0108.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.625_n0111.jpg"
+  ],
+  "tag": "R02/seam/12/paper->paper",
+  "key": "280b564e054b9bbd98c0e6e32cf987bf40776872f5ffc99e630140459d75e4dd",
+  "cached": false,
+  "elapsed_s": 10.19,
+  "usage": {
+   "prompt_tokens": 4217,
+   "completion_tokens": 589,
+   "total_tokens": 4806,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 4217
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 0.6667,
+   "items": {
+    "score": 0.6667,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 0.5,
+     "空间与转场逻辑": 0.5
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.71,
+     3.83
+    ],
+    "evidence_after": [
+     4.0,
+     4.62
+    ],
+    "reason": "前后段中的女生（黑发齐刘海、白色上衣、深色袴裙）和男生（黑发、圆眼镜、白色上衣）的造型和服饰完全一致，符合动作接反应的表现形式。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.58,
+     3.71,
+     3.83
+    ],
+    "evidence_after": [
+     3.88,
+     4.0,
+     4.12
+    ],
+    "reason": "前段女生高举木刀的动作与后段插在木柱上的木刀在因果逻辑上可以衔接（挥砍导致木刀插在柱子上），但前段木刀在女生手中，后段直接变为插在柱子上，且后段女生已双臂交叉站立，中间缺少木刀脱手和女生收势的过渡帧，存在可察觉的跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     3.83
+    ],
+    "evidence_after": [
+     3.88,
+     4.0
+    ],
+    "reason": "前段结尾特写女生持刀和速度线，后段开头特写木柱和男生反应，符合动作接反应的切镜逻辑，但前段女生与男生处于同一走廊空间，后段空间突然转为木柱特写，且后段女生又出现在右侧背景，空间关系存在轻微不连贯。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 2,
+  "a": "c1",
+  "b": "c1",
+  "same_video": true,
+  "frame_times": [
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.2083,
+   7.3333,
+   7.4583,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t006.708_n0161.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t006.833_n0164.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t006.958_n0167.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.083_n0170.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.208_n0173.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.333_n0176.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.458_n0179.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.500_n0180.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.625_n0183.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.750_n0186.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.875_n0189.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t008.000_n0192.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t008.125_n0195.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t008.250_n0198.jpg"
+  ],
+  "tag": "R02/seam/23/c1->c1",
+  "key": "498e27f618f6c7884d2d74c1cb5b45ccdb81ca5d00eb955157667b787c645627",
+  "cached": false,
+  "elapsed_s": 26.27,
+  "usage": {
+   "prompt_tokens": 4188,
+   "total_tokens": 4655,
+   "completion_tokens": 467,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "image_tokens": 3609
+   },
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 0.5,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前后段女生均为黑色长直发、齐刘海、白色上衣，发型与服饰一致；反打特写允许男生不入镜，无矛盾。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前段女生双臂抱胸、肩扛木刀；后段特写中女生已开口说话，且木刀位置仍可见于肩侧，但抱胸动作在近景中不可见，动作衔接存在轻微可察觉的变化。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "切镜类型为对峙转特写，从全景/中景切至女生面部特写，空间方向合理，背景由完整户外景淡化为天空背景，符合允许的变化。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 2,
+  "a": "c1",
+  "b": "c2",
+  "same_video": false,
+  "frame_times": [
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.2083,
+   7.3333,
+   7.4583,
+   7.9583,
+   8.0833,
+   8.2083,
+   8.3333,
+   8.4583,
+   8.5833,
+   8.7083
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t006.708_n0161.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t006.833_n0164.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t006.958_n0167.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.083_n0170.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.208_n0173.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.333_n0176.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.458_n0179.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t007.958_n0191.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.083_n0194.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.208_n0197.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.333_n0200.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.458_n0203.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.583_n0206.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.708_n0209.jpg"
+  ],
+  "tag": "R02/seam/23/c1->c2",
+  "key": "2428e623d5ce7f6a7b8e4796b090c4320555fd936d88d96b990210fb8b1496ce",
+  "cached": false,
+  "elapsed_s": 26.48,
+  "usage": {
+   "prompt_tokens": 4188,
+   "total_tokens": 4738,
+   "completion_tokens": 550,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "image_tokens": 3609
+   },
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 0.5,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "前段女生为黑色长直发齐刘海、白色上衣、深灰百褶裙；后段特写中女生同为黑色长直发齐刘海、白色上衣，发型与上衣完全一致，百褶裙虽未入镜但符合特写构图允许的裁切，身份服饰延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "前段女生双臂交叉、木刀横于肩后，呈对峙抱臂姿态；后段女生双手在身前横握木刀，握持方式与手臂姿态明显改变。切镜类型为对峙转特写，允许角度变化，但木刀由肩后变为身前双手紧握，属于可察觉的动作/持物状态跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "前段为男女对峙中景，后段切至女生面部特写，符合“对峙转特写”的切镜逻辑；背景由蓝天绿树淡化为灰白，属于允许的背景淡去变化，空间方向可因反打调整，转场逻辑自然。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 2,
+  "a": "c1",
+  "b": "paper",
+  "same_video": false,
+  "frame_times": [
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.2083,
+   7.3333,
+   7.4583,
+   8.75,
+   8.875,
+   9.0,
+   9.125,
+   9.25,
+   9.375,
+   9.5
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t006.708_n0161.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t006.833_n0164.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t006.958_n0167.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.083_n0170.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.208_n0173.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.333_n0176.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.458_n0179.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t008.750_n0210.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t008.875_n0213.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.000_n0216.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.125_n0219.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.250_n0222.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.375_n0225.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.500_n0228.jpg"
+  ],
+  "tag": "R02/seam/23/c1->paper",
+  "key": "80faf8f643a74b3fd4289d88f6149065f2263609d9149cd239ce7cab182cbb30",
+  "cached": false,
+  "elapsed_s": 6.33,
+  "usage": {
+   "prompt_tokens": 4188,
+   "completion_tokens": 496,
+   "total_tokens": 4684,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 4188
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 0.5,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     8.75,
+     9.5
+    ],
+    "reason": "前后两侧女生均为黑长直齐刘海、白色上衣，瞳色与眉形一致，男生因允许变化不入镜不扣分。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     8.75,
+     9.5
+    ],
+    "reason": "前段奈留双臂抱胸、木刀斜擦背后；后段近景变为双手握木刀于胸前。对峙转特写时持刀动作发生切换，有可察觉但不严重的动作跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     8.75,
+     9.5
+    ],
+    "reason": "切镜类型为对峙转特写，后段是女生近景、背景淡去，符合允许换角度和淡去背景的变化；前段同处白天室外蓝天白云，转场逻辑自然。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 2,
+  "a": "c2",
+  "b": "c1",
+  "same_video": false,
+  "frame_times": [
+   7.1667,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.7917,
+   7.9167,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.167_n0172.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.292_n0175.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.417_n0178.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.542_n0181.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.667_n0184.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.792_n0187.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.917_n0190.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.500_n0180.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.625_n0183.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.750_n0186.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.875_n0189.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t008.000_n0192.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t008.125_n0195.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t008.250_n0198.jpg"
+  ],
+  "tag": "R02/seam/23/c2->c1",
+  "key": "f8aedb69d527a04268be513dc2823f03015eb6a1704a1e3ddc2a1a6636f2b1e4",
+  "cached": false,
+  "elapsed_s": 6.93,
+  "usage": {
+   "prompt_tokens": 4188,
+   "completion_tokens": 532,
+   "total_tokens": 4720,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 4188
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 0.6667,
+   "items": {
+    "score": 0.6667,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 0.5,
+     "空间与转场逻辑": 0.5
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": true
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前段A01-A07和后段B01-B07中的女生均为黑色长直发齐刘海、白色上衣，发型和上半身服饰一致；男生在前段可见白上衣、眼镜、黑色短发，后段按允许男生不入镜，不扣分。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前段女生双臂交叉、木刀斜挎在背后，后段女生双手握木刀举于身前，木刀由背后斜挎变为手持；对峙转特写允许换角度和淡去背景，但木刀状态有明显跳变，属可察觉但不严重的问题。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前段为男生背对女生、女生面对男生的对峙空间，后段切为女生近景特写，符合“对峙转特写”的切镜类型；背景由淡白木结构变为蓝天白云，属允许的淡去背景，但木刀从背后变到手中使空间动作逻辑有轻微不连续。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 2,
+  "a": "c2",
+  "b": "c2",
+  "same_video": true,
+  "frame_times": [
+   7.1667,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.7917,
+   7.9167,
+   7.9583,
+   8.0833,
+   8.2083,
+   8.3333,
+   8.4583,
+   8.5833,
+   8.7083
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.167_n0172.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.292_n0175.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.417_n0178.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.542_n0181.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.667_n0184.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.792_n0187.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.917_n0190.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t007.958_n0191.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.083_n0194.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.208_n0197.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.333_n0200.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.458_n0203.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.583_n0206.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.708_n0209.jpg"
+  ],
+  "tag": "R02/seam/23/c2->c2",
+  "key": "7c0209c30cc7f6b19b16ebf80ba8e945490df47f5b4be44ccdb87d2033367aff",
+  "cached": false,
+  "elapsed_s": 6.69,
+  "usage": {
+   "prompt_tokens": 4188,
+   "completion_tokens": 476,
+   "total_tokens": 4664,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 4188
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 0.5,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "前后两段中的女生均为黑色长直发齐刘海，身穿白色衬衫，身份与服饰完全一致，男生按允许变化不入镜。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "前段结尾女生双臂交叉、木刀横扛肩后；后段特写中女生嘴部张开正在说话，且木刀出现在画面左侧/肩前位置，动作姿态从静立交叉变为开口说话，存在可察觉的轻微跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     7.92
+    ],
+    "evidence_after": [
+     7.96
+    ],
+    "reason": "切镜类型为对峙转特写，前段结尾已推至女生面部特写，后段开头延续同一特写角度，背景由室外建筑淡化为浅色天空，符合允许的换角度和淡去背景，转场自然。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 2,
+  "a": "c2",
+  "b": "paper",
+  "same_video": false,
+  "frame_times": [
+   7.1667,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.7917,
+   7.9167,
+   8.75,
+   8.875,
+   9.0,
+   9.125,
+   9.25,
+   9.375,
+   9.5
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.167_n0172.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.292_n0175.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.417_n0178.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.542_n0181.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.667_n0184.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.792_n0187.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.917_n0190.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t008.750_n0210.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t008.875_n0213.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.000_n0216.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.125_n0219.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.250_n0222.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.375_n0225.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.500_n0228.jpg"
+  ],
+  "tag": "R02/seam/23/c2->paper",
+  "key": "5fced89d7c73eed4bba19cb941e525371b16951a46a8c8c8acca5c4e0a21b9b9",
+  "cached": false,
+  "elapsed_s": 6.19,
+  "usage": {
+   "prompt_tokens": 4188,
+   "completion_tokens": 456,
+   "total_tokens": 4644,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 4188
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 0.6667,
+   "items": {
+    "score": 0.6667,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 0.5,
+     "空间与转场逻辑": 0.5
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     8.75,
+     9.5
+    ],
+    "reason": "前段结尾和后段开头均为同一女生，黑色齐刘海长直发、白色上衣等特征一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     8.75,
+     9.5
+    ],
+    "reason": "前段女生抱臂、木刀斜在身后，后段变为双手握木刀且仅见近景，切镜类型允许转特写，但握刀动作在拼接处有可察觉的变化。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     8.75,
+     9.5
+    ],
+    "reason": "前段有男生和木柱在画面中，后段仅剩女生近景且背景变为蓝天白云，属于允许的角度和背景变化，但整体空间从对峙全景跳至特写，衔接略显突兀。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 2,
+  "a": "paper",
+  "b": "c1",
+  "same_video": false,
+  "frame_times": [
+   7.9583,
+   8.0833,
+   8.2083,
+   8.3333,
+   8.4583,
+   8.5833,
+   8.7083,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t007.958_n0191.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.083_n0194.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.208_n0197.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.333_n0200.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.458_n0203.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.583_n0206.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.708_n0209.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.500_n0180.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.625_n0183.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.750_n0186.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.875_n0189.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t008.000_n0192.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t008.125_n0195.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t008.250_n0198.jpg"
+  ],
+  "tag": "R02/seam/23/paper->c1",
+  "key": "3ede1b614ade2a68527ad011c264ab789ed838b9798b7b00a6127e7f501fb100",
+  "cached": false,
+  "elapsed_s": 5.93,
+  "usage": {
+   "prompt_tokens": 4188,
+   "completion_tokens": 462,
+   "total_tokens": 4650,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 4188
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 0.5,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     7.96,
+     8.71
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "两侧女生均为黑色长直发齐刘海、白色上衣，近景可见相同衣领，身份与服饰一致；男生按允许不入镜。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     7.96,
+     8.71
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前段结尾女生是双臂交叉的站姿，后段特写中双臂交叉状态不可见；木刀在前段位于右肩上方，后段以刀柄/鞘形式出现在左肩，位置和状态有可察觉但不严重的跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     7.96,
+     8.71
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "切镜类型为对峙转特写，允许换角度和淡去背景；后段为女生近景，淡去背景，符合转场逻辑。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 2,
+  "a": "paper",
+  "b": "c2",
+  "same_video": false,
+  "frame_times": [
+   7.9583,
+   8.0833,
+   8.2083,
+   8.3333,
+   8.4583,
+   8.5833,
+   8.7083,
+   7.9583,
+   8.0833,
+   8.2083,
+   8.3333,
+   8.4583,
+   8.5833,
+   8.7083
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t007.958_n0191.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.083_n0194.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.208_n0197.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.333_n0200.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.458_n0203.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.583_n0206.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.708_n0209.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t007.958_n0191.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.083_n0194.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.208_n0197.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.333_n0200.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.458_n0203.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.583_n0206.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.708_n0209.jpg"
+  ],
+  "tag": "R02/seam/23/paper->c2",
+  "key": "559565899bca0ee63aaa23e3057789f17c842b81c0cb3a9ebe54fd3163e07879",
+  "cached": false,
+  "elapsed_s": 49.71,
+  "usage": {
+   "prompt_tokens": 4188,
+   "total_tokens": 4838,
+   "completion_tokens": 650,
+   "prompt_tokens_details": {
+    "cached_tokens": 0,
+    "image_tokens": 3609
+   },
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 0.5,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     7.96,
+     8.08,
+     8.21,
+     8.33,
+     8.46,
+     8.58,
+     8.71
+    ],
+    "evidence_after": [
+     7.96,
+     8.08,
+     8.21,
+     8.33,
+     8.46,
+     8.58,
+     8.71
+    ],
+    "reason": "前段结尾（t=7.96–8.71s）可见女生黑色长直发齐刘海、白色上衣、深蓝百褶裙，后段开头（t=7.96–8.71s）近景女生同样为黑色长直发齐刘海、白色上衣，发型与面部特征一致，服饰上半部可对应，切换为近景特写下部裙装不入镜属合理。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     7.96,
+     8.71
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "前段结尾女生双臂交叉抱胸站立、木刀扛在肩上；后段开头变为近景、木刀斜靠于肩/前景，同时女生双臂未出现在画面中，无法确认其是否仍保持交叉抱胸；从全身对峙到近景特写，姿势状态有可察觉但不严重的跳变，没有明确矛盾。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     7.96,
+     8.71
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "前段结尾为男生背对女生、女生面朝镜头的对峙全景，后段开头为女生近景特写，符合给定的“对峙转特写”切镜类型；后段背景淡去、男生不入镜均为允许变化，未见空间或转场逻辑冲突。"
+   }
+  ]
+ },
+ {
+  "step": "seams",
+  "from_seg": 2,
+  "a": "paper",
+  "b": "paper",
+  "same_video": true,
+  "frame_times": [
+   7.9583,
+   8.0833,
+   8.2083,
+   8.3333,
+   8.4583,
+   8.5833,
+   8.7083,
+   8.75,
+   8.875,
+   9.0,
+   9.125,
+   9.25,
+   9.375,
+   9.5
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t007.958_n0191.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.083_n0194.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.208_n0197.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.333_n0200.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.458_n0203.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.583_n0206.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_tail_0.75s_8fps/t008.708_n0209.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t008.750_n0210.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t008.875_n0213.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.000_n0216.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.125_n0219.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.250_n0222.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.375_n0225.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.500_n0228.jpg"
+  ],
+  "tag": "R02/seam/23/paper->paper",
+  "key": "0be25da5337b3f5b611c013ac1ca88ab14b4fdba584ff5990904cf7d0857565f",
+  "cached": false,
+  "elapsed_s": 10.51,
+  "usage": {
+   "prompt_tokens": 4188,
+   "completion_tokens": 516,
+   "total_tokens": 4704,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 4188
+  },
+  "parse_error": null,
+  "summary": {
+   "e": 1.0,
+   "items": {
+    "score": 1.0,
+    "values": {
+     "人物及服饰延续": 1.0,
+     "动作和物品状态": 1.0,
+     "空间与转场逻辑": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "located_ratio": 1.0,
+   "review_needed": false
+  },
+  "raw_items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     7.96,
+     8.71
+    ],
+    "evidence_after": [
+     8.75,
+     9.5
+    ],
+    "reason": "前后段女生均为黑长直齐刘海、白色和服式上衣，身份与服饰特征一致，符合“对峙中的女生与近景说话者身份服饰一致”的检查要求。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     7.96,
+     8.71
+    ],
+    "evidence_after": [
+     8.75,
+     9.5
+    ],
+    "reason": "前段断木枝落下、男生冒汗，女生双臂交叉；后段女生面部特写，左下角仍见长木刀握柄，物品归属和整体状态延续，无冲突。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     7.96,
+     8.71
+    ],
+    "evidence_after": [
+     8.75,
+     9.5
+    ],
+    "reason": "切镜类型为对峙转特写，前段结尾为女生中景，后段开头为女生近景，背景由室外木质结构淡化为蓝天，符合允许的变化（可换角度、淡去背景、男生可不入镜），空间与转场逻辑自然。"
+   }
+  ]
+ }
+]

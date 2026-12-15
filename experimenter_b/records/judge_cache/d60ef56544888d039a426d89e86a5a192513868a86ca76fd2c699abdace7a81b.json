@@ -1,0 +1,68 @@
+{
+ "key": "d60ef56544888d039a426d89e86a5a192513868a86ca76fd2c699abdace7a81b",
+ "tag": "R07/kick/SPEC/s1c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 873,
+  "total_tokens": 1229,
+  "completion_tokens": 356,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 10.67,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"第一个镜头：画面中央恰好可见一个主体物体（旋转圆柱体），周围有弧形运动线和碎石\", \"status\": \"CONSISTENT\", \"quote\": \"灰色金属圆柱体，1个，金属，灰色，表面带有从外侧向中心汇聚的弧形速度线，四周漂浮着碎石\", \"t0\": 0.0, \"t1\": 1.5}, {\"spec\": \"第一个镜头：除主物体外允许出现碎石；音效文字可以缺失\", \"status\": \"CONSISTENT\", \"quote\": \"无\", \"t0\": 0.0, \"t1\": 1.5}, {\"spec\": \"房间内恰好可见三个人：中间一名女孩，左侧一名男子，右侧一名男子（允许镜头裁切导致未观察到，不算冲突）\", \"status\": \"CONSISTENT\", \"quote\": \"左侧成年男子……；中间女孩……；右下成年男子……\", \"t0\": 1.5, \"t1\": 3.62}, {\"spec\": \"一个巨大的、有裂纹的圆柱形物体从右上方落下，周围有下落碎石（方向可镜像）\", \"status\": \"CONSISTENT\", \"quote\": \"右侧一个巨大的破旧灰色金属圆柱，地面有阴影\", \"t0\": 1.5, \"t1\": 3.62}, {\"spec\": \"角色1（女孩）：黑色长发双马尾（允许头发部分被遮挡）\", \"status\": \"CONSISTENT\", \"quote\": \"中间女孩，黑色双马尾\", \"t0\": 1.5, \"t1\": 3.62}]}",
+ "time_utc": "2026-12-13T05:39:31Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "第一个镜头：画面中央恰好可见一个主体物体（旋转圆柱体），周围有弧形运动线和碎石",
+    "status": "CONSISTENT",
+    "quote": "灰色金属圆柱体，1个，金属，灰色，表面带有从外侧向中心汇聚的弧形速度线，四周漂浮着碎石",
+    "t0": 0.0,
+    "t1": 1.5
+   },
+   {
+    "spec": "第一个镜头：除主物体外允许出现碎石；音效文字可以缺失",
+    "status": "CONSISTENT",
+    "quote": "无",
+    "t0": 0.0,
+    "t1": 1.5
+   },
+   {
+    "spec": "房间内恰好可见三个人：中间一名女孩，左侧一名男子，右侧一名男子（允许镜头裁切导致未观察到，不算冲突）",
+    "status": "CONSISTENT",
+    "quote": "左侧成年男子……；中间女孩……；右下成年男子……",
+    "t0": 1.5,
+    "t1": 3.62
+   },
+   {
+    "spec": "一个巨大的、有裂纹的圆柱形物体从右上方落下，周围有下落碎石（方向可镜像）",
+    "status": "CONSISTENT",
+    "quote": "右侧一个巨大的破旧灰色金属圆柱，地面有阴影",
+    "t0": 1.5,
+    "t1": 3.62
+   },
+   {
+    "spec": "角色1（女孩）：黑色长发双马尾（允许头发部分被遮挡）",
+    "status": "CONSISTENT",
+    "quote": "中间女孩，黑色双马尾",
+    "t0": 1.5,
+    "t1": 3.62
+   }
+  ]
+ }
+}

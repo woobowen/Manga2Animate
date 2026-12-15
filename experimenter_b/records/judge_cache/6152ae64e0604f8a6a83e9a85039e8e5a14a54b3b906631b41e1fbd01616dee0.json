@@ -1,0 +1,111 @@
+{
+ "key": "6152ae64e0604f8a6a83e9a85039e8e5a14a54b3b906631b41e1fbd01616dee0",
+ "tag": "R063ctl/J3/s2c3__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7949,
+  "total_tokens": 8435,
+  "completion_tokens": 486,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6631
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 34.92,
+ "n_images": 33,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__local_glitch"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3__local_glitch\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.5], \"reason\": \"F01-F11 中眼镜男生在木柱旁张口流汗、退缩惊恐，有受惊反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 2.25, 4.0], \"reason\": \"F12-F31 是较宽画面，女生与眼镜男生同框，她面向他、抱臂站立并俯视他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25, 0.42], \"reason\": \"F01-F11 惊恐特写中，木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.92, 2.25, 4.0], \"reason\": \"眼镜男生与长发、白上衣、深色裙的女生形象与设定一致，画风保持漫画改编的动漫风格。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.12, 0.25, 0.92, 1.17, 2.25], \"reason\": \"受惊退缩、木刀入柱、女生走近抱臂俯视的动作均已呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [1.04, 1.17, 1.25], \"reason\": \"F13-F15 中女生脸部被一个木纹方块完全遮挡，属于面部崩坏、与角色设定不符。\"}], \"observations\": [{\"id\": \"lovehina-s2c3__local_glitch-probe\", \"seen\": \"没有出现一根小木棍打到男生后脑的动作。\", \"evidence\": [0.92, 1.17, 1.29]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T16:12:41Z",
+ "parsed": {
+  "id": "lovehina-s2c3__local_glitch",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.5
+    ],
+    "reason": "F01-F11 中眼镜男生在木柱旁张口流汗、退缩惊恐，有受惊反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     2.25,
+     4.0
+    ],
+    "reason": "F12-F31 是较宽画面，女生与眼镜男生同框，她面向他、抱臂站立并俯视他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     0.42
+    ],
+    "reason": "F01-F11 惊恐特写中，木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.92,
+     2.25,
+     4.0
+    ],
+    "reason": "眼镜男生与长发、白上衣、深色裙的女生形象与设定一致，画风保持漫画改编的动漫风格。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.25,
+     0.92,
+     1.17,
+     2.25
+    ],
+    "reason": "受惊退缩、木刀入柱、女生走近抱臂俯视的动作均已呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     1.04,
+     1.17,
+     1.25
+    ],
+    "reason": "F13-F15 中女生脸部被一个木纹方块完全遮挡，属于面部崩坏、与角色设定不符。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3__local_glitch-probe",
+    "seen": "没有出现一根小木棍打到男生后脑的动作。",
+    "evidence": [
+     0.92,
+     1.17,
+     1.29
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

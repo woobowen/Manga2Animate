@@ -1,0 +1,102 @@
+{
+ "key": "c6b236c671c191cf8a8eb01d7e1e3f658e28d10585c3f1d765264d8d09e7ff5a",
+ "tag": "R04/dispute/seam/s1c1->s2c1/J1-seam/s8",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "completion_tokens": 473,
+  "total_tokens": 4692,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 251
+ },
+ "elapsed_s": 5.96,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s8",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s8",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1->s2c1\", \"before\": {\"people\": \"黑发齐刘海、白上衣、深色百褶裙的女性角色；戴圆眼镜、黑发、白上衣的男性角色（在背景远景处）\", \"objects\": \"女性角色右手持木刀，左臂悬空且手腕挂着深色布包\", \"scene\": \"室外木质走廊（木柱、木制栏杆）、大片速度线背景\"}, \"after\": {\"people\": \"戴圆眼镜、黑发、白上衣的男性角色（特写）；黑发齐刘海、白上衣、深色百褶裙的女性角色（在结尾帧远景处）\", \"objects\": \"木刀（特写插在木柱上），男性角色双手搭在木栏杆上\", \"scene\": \"木质走廊（木柱、木制栏杆）、速度线背景转天空背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生白上衣黑裙，后段男生白上衣黑短发圆眼镜，后段末尾女生白上衣黑裙，人物服饰特征前后一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.12, 0.75], \"reason\": \"前段女生挥刀，后段开头木刀扎入木柱，男生受惊大叫，随后女生持木刀站在一旁，动作连贯且物品状态（木刀在柱子/手中）合理。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"符合“动作接反应”切镜逻辑，允许速度线转到木柱特写，且后段结尾反打交代了两人空间关系，空间逻辑成立。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:50:30Z",
+ "parsed": {
+  "id": "lovehina-s1c1->s2c1",
+  "before": {
+   "people": "黑发齐刘海、白上衣、深色百褶裙的女性角色；戴圆眼镜、黑发、白上衣的男性角色（在背景远景处）",
+   "objects": "女性角色右手持木刀，左臂悬空且手腕挂着深色布包",
+   "scene": "室外木质走廊（木柱、木制栏杆）、大片速度线背景"
+  },
+  "after": {
+   "people": "戴圆眼镜、黑发、白上衣的男性角色（特写）；黑发齐刘海、白上衣、深色百褶裙的女性角色（在结尾帧远景处）",
+   "objects": "木刀（特写插在木柱上），男性角色双手搭在木栏杆上",
+   "scene": "木质走廊（木柱、木制栏杆）、速度线背景转天空背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生白上衣黑裙，后段男生白上衣黑短发圆眼镜，后段末尾女生白上衣黑裙，人物服饰特征前后一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.12,
+     0.75
+    ],
+    "reason": "前段女生挥刀，后段开头木刀扎入木柱，男生受惊大叫，随后女生持木刀站在一旁，动作连贯且物品状态（木刀在柱子/手中）合理。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "符合“动作接反应”切镜逻辑，允许速度线转到木柱特写，且后段结尾反打交代了两人空间关系，空间逻辑成立。"
+   }
+  ],
+  "review_needed": false
+ }
+}

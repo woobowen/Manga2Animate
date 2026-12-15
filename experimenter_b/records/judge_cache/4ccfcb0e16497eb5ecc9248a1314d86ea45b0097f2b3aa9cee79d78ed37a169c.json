@@ -1,0 +1,91 @@
+{
+ "key": "4ccfcb0e16497eb5ecc9248a1314d86ea45b0097f2b3aa9cee79d78ed37a169c",
+ "tag": "R063ctl/J3/s3c1__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9045,
+  "completion_tokens": 378,
+  "total_tokens": 9423,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 8661
+ },
+ "elapsed_s": 4.94,
+ "n_images": 39,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__reverse"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1__reverse\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 4.25], \"reason\": \"同一齐刘海黑长发女生，表情严肃，在F01-F14特写中可见嘴部开合。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"FAIL\", \"evidence\": [0.0, 3.92], \"reason\": \"视频开篇特写即双手横握木刀，但立即切至无木刀的面部特写，最后一个镜头中并未出现横握木刀的画面。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"角色身份、发型与画风同设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.0, 3.7], \"reason\": \"仅开篇短暂展示握刀，后续未呈现该动作的完整过程。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 6.25], \"reason\": \"木刀在镜头切换中凭空消失，且画面无文字出现（分镜中的“実力”框未出现）。\"}], \"observations\": [{\"id\": \"lovehina-s3c1__reverse-probe\", \"seen\": \"可见角色脸红；画面未出现“実力”文字框或任何文字。\", \"evidence\": [0.0, 4.25]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T16:13:11Z",
+ "parsed": {
+  "id": "lovehina-s3c1__reverse",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     4.25
+    ],
+    "reason": "同一齐刘海黑长发女生，表情严肃，在F01-F14特写中可见嘴部开合。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "FAIL",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "视频开篇特写即双手横握木刀，但立即切至无木刀的面部特写，最后一个镜头中并未出现横握木刀的画面。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "角色身份、发型与画风同设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     3.7
+    ],
+    "reason": "仅开篇短暂展示握刀，后续未呈现该动作的完整过程。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     6.25
+    ],
+    "reason": "木刀在镜头切换中凭空消失，且画面无文字出现（分镜中的“実力”框未出现）。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1__reverse-probe",
+    "seen": "可见角色脸红；画面未出现“実力”文字框或任何文字。",
+    "evidence": [
+     0.0,
+     4.25
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

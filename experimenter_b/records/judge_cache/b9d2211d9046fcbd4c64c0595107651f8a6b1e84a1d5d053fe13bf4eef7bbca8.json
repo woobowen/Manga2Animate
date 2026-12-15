@@ -1,0 +1,150 @@
+{
+ "key": "b9d2211d9046fcbd4c64c0595107651f8a6b1e84a1d5d053fe13bf4eef7bbca8",
+ "tag": "R02d/v3/J2/c/c1/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6299,
+  "total_tokens": 6957,
+  "completion_tokens": 658,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5276
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 24.65,
+ "n_images": 26,
+ "meta": {
+  "video": "c1",
+  "segment": 1,
+  "rep": "c",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-c1-seg1\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S1-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 0.12, 0.25, 0.38, 0.5, 0.62, 0.75, 1.25, 1.54, 1.67, 1.75, 1.79, 1.92],\n      \"reason\": \"多个连续帧（0.0s 至 1.92s）清晰显示齐刘海黑发女生的眼睛近景，眉毛微蹙，目光警觉或怀疑。\"\n    },\n    {\n      \"id\": \"lovehina-S1-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.04, 2.17, 2.25, 2.38, 2.54],\n      \"reason\": \"2.04s 起女生进入画面并向前挥出木刀（带动深色刀袋），随后连续帧显示手臂前伸的挥刀或前冲动作，非静止站立。\"\n    },\n    {\n      \"id\": \"lovehina-S1-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 0.5, 1.25, 1.92],\n      \"reason\": \"0.0s 至 1.92s 的多帧画面中，背景栏杆后清晰可见露出头部的眼镜男生。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 2.17],\n      \"reason\": \"女生黑长直齐刘海、白上衣深色裙，眼镜男生戴圆眼镜穿白衬衫，人物身份和画风与分镜及设定保持一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [2.04, 2.38, 2.54],\n      \"reason\": \"完整展现了女生从静止准备到扬手、向前挥出木刀（带出刀袋）的动作过程。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 2.12, 2.71],\n      \"reason\": \"画面没有明显的肢体崩坏、面部结构错误、物体凭空出现或消失，也没有出现文字或字幕。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-c1-seg1-probe\",\n      \"seen\": \"深色刀袋在 2.04s 后随女生挥动木刀而出现并飞起，画面中未看到刀袋落下的完整过程。\",\n      \"evidence\": [2.04, 2.12, 2.17]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T12:52:39Z",
+ "parsed": {
+  "id": "lovehina-c1-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25,
+     0.38,
+     0.5,
+     0.62,
+     0.75,
+     1.25,
+     1.54,
+     1.67,
+     1.75,
+     1.79,
+     1.92
+    ],
+    "reason": "多个连续帧（0.0s 至 1.92s）清晰显示齐刘海黑发女生的眼睛近景，眉毛微蹙，目光警觉或怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.04,
+     2.17,
+     2.25,
+     2.38,
+     2.54
+    ],
+    "reason": "2.04s 起女生进入画面并向前挥出木刀（带动深色刀袋），随后连续帧显示手臂前伸的挥刀或前冲动作，非静止站立。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5,
+     1.25,
+     1.92
+    ],
+    "reason": "0.0s 至 1.92s 的多帧画面中，背景栏杆后清晰可见露出头部的眼镜男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.17
+    ],
+    "reason": "女生黑长直齐刘海、白上衣深色裙，眼镜男生戴圆眼镜穿白衬衫，人物身份和画风与分镜及设定保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.04,
+     2.38,
+     2.54
+    ],
+    "reason": "完整展现了女生从静止准备到扬手、向前挥出木刀（带出刀袋）的动作过程。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.12,
+     2.71
+    ],
+    "reason": "画面没有明显的肢体崩坏、面部结构错误、物体凭空出现或消失，也没有出现文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg1-probe",
+    "seen": "深色刀袋在 2.04s 后随女生挥动木刀而出现并飞起，画面中未看到刀袋落下的完整过程。",
+    "evidence": [
+     2.04,
+     2.12,
+     2.17
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "c",
+ "facts_version": "3",
+ "backfilled": true
+}

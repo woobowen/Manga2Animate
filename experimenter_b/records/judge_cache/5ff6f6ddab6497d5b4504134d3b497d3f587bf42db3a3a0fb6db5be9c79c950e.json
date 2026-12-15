@@ -1,0 +1,118 @@
+{
+ "key": "5ff6f6ddab6497d5b4504134d3b497d3f587bf42db3a3a0fb6db5be9c79c950e",
+ "tag": "R02/segment/c1/seg2/P1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2389,
+  "total_tokens": 2826,
+  "completion_tokens": 437,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 1639
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.22,
+ "n_images": 7,
+ "meta": {
+  "step": "segments",
+  "video": "c1",
+  "segment": 2,
+  "plan": "P1",
+  "n_frames": 5,
+  "frame_times": [
+   3.25,
+   4.25,
+   5.25,
+   6.25,
+   7.25
+  ],
+  "key_times": [
+   3.0417,
+   3.5833,
+   7.375
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [3.25], \"reason\": \"帧 3.25 秒：眼镜男生扒着木柱，瞪大眼、张嘴流汗，呈现受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.25, 5.25, 7.25], \"reason\": \"帧 4.25–7.25 秒：较宽视角下女生抱臂站在木刀旁，男生背对镜头面对她，呈质问与慌张对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [3.25], \"reason\": \"帧 3.25 秒：木刀插在男生脸旁的木柱上，刀尖没入柱面，未击中男生。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.25, 4.25], \"reason\": \"人物身份、眼镜男生与黑发女生发型服饰、画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.25, 4.25], \"reason\": \"受惊后仰与对峙动作完整发生，无缺失。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [3.25, 4.25, 7.25], \"reason\": \"无肢体或面部崩坏，无物体凭空出现消失，画面无文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg2-probe\", \"seen\": \"未出现木棍打到男生后脑；仅见木刀插在柱上。\", \"evidence\": [3.25]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:37:09Z",
+ "parsed": {
+  "id": "lovehina-c1-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     3.25
+    ],
+    "reason": "帧 3.25 秒：眼镜男生扒着木柱，瞪大眼、张嘴流汗，呈现受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.25,
+     5.25,
+     7.25
+    ],
+    "reason": "帧 4.25–7.25 秒：较宽视角下女生抱臂站在木刀旁，男生背对镜头面对她，呈质问与慌张对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     3.25
+    ],
+    "reason": "帧 3.25 秒：木刀插在男生脸旁的木柱上，刀尖没入柱面，未击中男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.25,
+     4.25
+    ],
+    "reason": "人物身份、眼镜男生与黑发女生发型服饰、画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.25,
+     4.25
+    ],
+    "reason": "受惊后仰与对峙动作完整发生，无缺失。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     3.25,
+     4.25,
+     7.25
+    ],
+    "reason": "无肢体或面部崩坏，无物体凭空出现消失，画面无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg2-probe",
+    "seen": "未出现木棍打到男生后脑；仅见木刀插在柱上。",
+    "evidence": [
+     3.25
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

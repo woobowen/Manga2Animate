@@ -1,0 +1,62 @@
+{
+ "key": "72a0b58f28cf6d1bccfd1ac0f3f7bcf7c9e268add71e94d758d5d249c36b852d",
+ "tag": "R07devctl/L1b/s3c2__orig/3.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3260,
+  "total_tokens": 3588,
+  "completion_tokens": 328,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2641
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 17.05,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__orig",
+  "t": 3.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.75, \"content\": \"框内是黑发人物的右耳，肤色，耳廓和内部阴影可见，在后续帧轮廓稳定。\"}, {\"t\": 2.88, \"content\": \"右耳持续存在，形状与前一帧一致。\"}, {\"t\": 3.0, \"content\": \"右耳持续存在，形状与前一帧一致。\"}, {\"t\": 3.12, \"content\": \"右耳持续存在，形状与前一帧一致。\"}, {\"t\": 3.25, \"content\": \"同一区域变为白底，耳朵完全消失。\"}], \"verdict\": \"DEFECT\", \"type\": \"短时错误\", \"t0\": 2.75, \"t1\": 3.25, \"region\": \"右中（像素框 x 1142–1234，y 225–405）\", \"evidence\": \"t=2.75s–3.12s框内可见黑发人物右耳；t=3.25s切至全身白底构图后该区域变为纯白，无耳朵。\", \"reason\": \"框内右耳在3.25秒随分镜切换（对应分镜Panel 6）进入白底全身构图。分镜Panel 6中人物同样为白底，没有耳朵特写，因此此处是蒙太奇切换导致的合法消失，并非内容缺失或错误；可疑窗口检测器只是把跨镜头的画面变化当成了异常，这是合法差异。\"}",
+ "time_utc": "2026-12-13T03:23:17Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.75,
+    "content": "框内是黑发人物的右耳，肤色，耳廓和内部阴影可见，在后续帧轮廓稳定。"
+   },
+   {
+    "t": 2.88,
+    "content": "右耳持续存在，形状与前一帧一致。"
+   },
+   {
+    "t": 3.0,
+    "content": "右耳持续存在，形状与前一帧一致。"
+   },
+   {
+    "t": 3.12,
+    "content": "右耳持续存在，形状与前一帧一致。"
+   },
+   {
+    "t": 3.25,
+    "content": "同一区域变为白底，耳朵完全消失。"
+   }
+  ],
+  "verdict": "DEFECT",
+  "type": "短时错误",
+  "t0": 2.75,
+  "t1": 3.25,
+  "region": "右中（像素框 x 1142–1234，y 225–405）",
+  "evidence": "t=2.75s–3.12s框内可见黑发人物右耳；t=3.25s切至全身白底构图后该区域变为纯白，无耳朵。",
+  "reason": "框内右耳在3.25秒随分镜切换（对应分镜Panel 6）进入白底全身构图。分镜Panel 6中人物同样为白底，没有耳朵特写，因此此处是蒙太奇切换导致的合法消失，并非内容缺失或错误；可疑窗口检测器只是把跨镜头的画面变化当成了异常，这是合法差异。"
+ }
+}

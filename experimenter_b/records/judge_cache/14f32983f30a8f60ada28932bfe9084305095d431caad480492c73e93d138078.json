@@ -1,0 +1,58 @@
+{
+ "key": "14f32983f30a8f60ada28932bfe9084305095d431caad480492c73e93d138078",
+ "tag": "R063ctl/L1/s2c2__local_glitch/2.50/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3084,
+  "completion_tokens": 279,
+  "total_tokens": 3363,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3084
+ },
+ "elapsed_s": 4.28,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__local_glitch",
+  "t": 2.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.75, \"content\": \"天空、木墙、两个人和一根飞舞的木棍，画面正常。\"}, {\"t\": 2.25, \"content\": \"画面正常，木棍悬浮在空中。\"}, {\"t\": 2.38, \"content\": \"画面左上方突然出现一大块白色矩形色块（约在x 420-630，y 0-155），盖住天空和部分头发/木棍。\"}, {\"t\": 2.5, \"content\": \"白色矩形色块仍然存在。\"}, {\"t\": 2.62, \"content\": \"白色矩形色块消失，画面恢复正常。\"}], \"verdict\": \"DEFECT\", \"t0\": 2.38, \"t1\": 2.62, \"region\": \"左中偏上（约x 420-630，y 0-155）\", \"evidence\": \"在2.38s和2.5s的帧中，左上方天空区域出现异常的白色矩形块，覆盖了面部/木棍，在2.62s消失。\", \"reason\": \"该白色矩形块是突然出现又消失的纯色图形，不符合动画场景中的任何理性变化（如云层、物体或角色），也与分镜格内容不符。\"}",
+ "time_utc": "2026-12-12T16:26:54Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.75,
+    "content": "天空、木墙、两个人和一根飞舞的木棍，画面正常。"
+   },
+   {
+    "t": 2.25,
+    "content": "画面正常，木棍悬浮在空中。"
+   },
+   {
+    "t": 2.38,
+    "content": "画面左上方突然出现一大块白色矩形色块（约在x 420-630，y 0-155），盖住天空和部分头发/木棍。"
+   },
+   {
+    "t": 2.5,
+    "content": "白色矩形色块仍然存在。"
+   },
+   {
+    "t": 2.62,
+    "content": "白色矩形色块消失，画面恢复正常。"
+   }
+  ],
+  "verdict": "DEFECT",
+  "t0": 2.38,
+  "t1": 2.62,
+  "region": "左中偏上（约x 420-630，y 0-155）",
+  "evidence": "在2.38s和2.5s的帧中，左上方天空区域出现异常的白色矩形块，覆盖了面部/木棍，在2.62s消失。",
+  "reason": "该白色矩形块是突然出现又消失的纯色图形，不符合动画场景中的任何理性变化（如云层、物体或角色），也与分镜格内容不符。"
+ }
+}

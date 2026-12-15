@@ -1,0 +1,25 @@
+{
+  "model_requested": "ecnu-max",
+  "model_reported": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 2597,
+    "total_tokens": 3847,
+    "completion_tokens": 1250,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1195
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_s": 67.5,
+  "deviations_from_upstream": [
+    "text model ecnu-max (upstream: Gemini, thinking HIGH)",
+    "panels cropped by hand (upstream: MAGI)",
+    "transcript typed by hand, speakers unknown (upstream: MAGI OCR)"
+  ],
+  "json_valid": true,
+  "n_clips": 6
+}

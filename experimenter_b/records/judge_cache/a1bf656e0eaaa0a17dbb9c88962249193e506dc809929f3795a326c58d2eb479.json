@@ -1,0 +1,131 @@
+{
+ "key": "a1bf656e0eaaa0a17dbb9c88962249193e506dc809929f3795a326c58d2eb479",
+ "tag": "R07/elf3/seg/WHc2w2/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9210,
+  "completion_tokens": 322,
+  "total_tokens": 9532,
+  "prompt_tokens_details": {
+   "cached_tokens": 8960
+  },
+  "prompt_cache_hit_tokens": 8960,
+  "prompt_cache_miss_tokens": 250
+ },
+ "elapsed_s": 6.49,
+ "n_images": 37,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.5833,
+   5.7083,
+   5.75,
+   5.8333,
+   5.9583,
+   6.0833,
+   6.2083,
+   6.25,
+   6.3333,
+   6.4583,
+   6.75,
+   7.1667,
+   7.25,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.75,
+   7.7917,
+   7.9167,
+   8.0417,
+   8.1667,
+   8.25,
+   8.75,
+   9.25,
+   9.75,
+   10.25,
+   10.4583
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.5, 5.25], \"reason\": \"男子张开手掌挥手招呼的动作在画面中完整呈现。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [7.67, 8.04], \"reason\": \"近景中尖耳女孩睁大双眼、张嘴并有汗滴，表现出惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [7.67, 8.25], \"reason\": \"人物身份、尖耳特征和画风与原作设定保持一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.15, 7.67], \"reason\": \"招手与惊愕反应的动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [10.46], \"reason\": \"F35出现与原漫画页不同的多只怪物和烟雾，画面内容与分镜格不符。\"}], \"observations\": [{\"id\": \"elf3-WHc2w2-probe\", \"seen\": \"远处山丘上有一个黑色带角人物剪影。\", \"evidence\": [4.5, 6.33]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:29:50Z",
+ "parsed": {
+  "id": "elf3-WHc2w2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.5,
+     5.25
+    ],
+    "reason": "男子张开手掌挥手招呼的动作在画面中完整呈现。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     7.67,
+     8.04
+    ],
+    "reason": "近景中尖耳女孩睁大双眼、张嘴并有汗滴，表现出惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     7.67,
+     8.25
+    ],
+    "reason": "人物身份、尖耳特征和画风与原作设定保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.15,
+     7.67
+    ],
+    "reason": "招手与惊愕反应的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     10.46
+    ],
+    "reason": "F35出现与原漫画页不同的多只怪物和烟雾，画面内容与分镜格不符。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc2w2-probe",
+    "seen": "远处山丘上有一个黑色带角人物剪影。",
+    "evidence": [
+     4.5,
+     6.33
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

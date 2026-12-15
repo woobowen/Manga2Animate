@@ -1,0 +1,138 @@
+{
+ "key": "3b1dd7d40999256fcc444489c20d5363bc230e0a33030dce0cdef5a6977b100c",
+ "tag": "R07/elf3/seg/WHc2w3/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8697,
+  "total_tokens": 9043,
+  "completion_tokens": 346,
+  "prompt_tokens_details": {
+   "cached_tokens": 8448,
+   "image_tokens": 7589
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 16.97,
+ "n_images": 35,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   10.5,
+   10.75,
+   11.25,
+   11.75,
+   11.875,
+   12.0,
+   12.125,
+   12.25,
+   12.375,
+   12.5,
+   12.625,
+   12.75,
+   13.0417,
+   13.1667,
+   13.25,
+   13.2917,
+   13.4167,
+   13.5417,
+   13.6667,
+   13.75,
+   13.7917,
+   13.9167,
+   14.0417,
+   14.1667,
+   14.25,
+   14.2917,
+   14.4167,
+   14.5417,
+   14.6667,
+   14.75,
+   14.7917,
+   14.9167,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [10.5], \"reason\": \"F01 显示男孩在前方奔跑，身后有一群张着嘴的怪物。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [13.67], \"reason\": \"F19 显示一只眼睛呈叉形的生物。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [13.67], \"reason\": \"F19 及后续帧显示男孩在被打倒的生物旁边，跃起并挥剑。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [10.5, 13.67], \"reason\": \"男孩的发型、服饰与漫画一致，画风匹配。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [10.5, 13.67], \"reason\": \"奔跑与挥剑动作完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [10.5, 13.67], \"reason\": \"无肢体崩坏、物体凭空出现消失或文字字幕。\"}], \"observations\": [{\"id\": \"elf3-WHc2w3-probe\", \"seen\": \"可见约 6 只怪物在追赶男孩。\", \"evidence\": [10.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:31:08Z",
+ "parsed": {
+  "id": "elf3-WHc2w3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     10.5
+    ],
+    "reason": "F01 显示男孩在前方奔跑，身后有一群张着嘴的怪物。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     13.67
+    ],
+    "reason": "F19 显示一只眼睛呈叉形的生物。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     13.67
+    ],
+    "reason": "F19 及后续帧显示男孩在被打倒的生物旁边，跃起并挥剑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     10.5,
+     13.67
+    ],
+    "reason": "男孩的发型、服饰与漫画一致，画风匹配。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     10.5,
+     13.67
+    ],
+    "reason": "奔跑与挥剑动作完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     10.5,
+     13.67
+    ],
+    "reason": "无肢体崩坏、物体凭空出现消失或文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc2w3-probe",
+    "seen": "可见约 6 只怪物在追赶男孩。",
+    "evidence": [
+     10.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

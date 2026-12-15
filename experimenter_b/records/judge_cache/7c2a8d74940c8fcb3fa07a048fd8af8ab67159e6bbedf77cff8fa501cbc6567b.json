@@ -1,0 +1,127 @@
+{
+ "key": "7c2a8d74940c8fcb3fa07a048fd8af8ab67159e6bbedf77cff8fa501cbc6567b",
+ "tag": "R04/whole/seg/D01c1w1/P2/J2/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6301,
+  "completion_tokens": 421,
+  "total_tokens": 6722,
+  "prompt_tokens_details": {
+   "cached_tokens": 6144
+  },
+  "prompt_cache_hit_tokens": 6144,
+  "prompt_cache_miss_tokens": 157
+ },
+ "elapsed_s": 6.67,
+ "n_images": 26,
+ "prompt_variant": "J2",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s4",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"开场帧显示齐刘海黑发女生的面部近景，眼神警觉地向右看。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.04, 2.5], \"reason\": \"女生握木刀从举臂到向前挥出，动作连贯，并非站立不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"画面右侧栏杆后可见戴眼镜的男生探头张望。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.04], \"reason\": \"女生齐刘海黑发、白上衣深色袴，眼镜男生形象与画风均与原作一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.04, 2.5], \"reason\": \"女生从举刀蓄力到挥砍的动作完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.54, 2.71], \"reason\": \"挥刀后段F22可见女生右手及刀柄延伸出画，F24手臂被裁切，存在局部肢体出画问题。\"}], \"observations\": [{\"id\": \"lovehina-D01c1w1-probe\", \"seen\": \"深色刀袋从F14开始从右侧进入画面，随挥刀动作向右上方移动，F17-F20可见刀袋逐渐移出画面右侧。\", \"evidence\": [2.04, 2.42]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:52:06Z",
+ "parsed": {
+  "id": "lovehina-D01c1w1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "开场帧显示齐刘海黑发女生的面部近景，眼神警觉地向右看。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.04,
+     2.5
+    ],
+    "reason": "女生握木刀从举臂到向前挥出，动作连贯，并非站立不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "画面右侧栏杆后可见戴眼镜的男生探头张望。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.04
+    ],
+    "reason": "女生齐刘海黑发、白上衣深色袴，眼镜男生形象与画风均与原作一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.04,
+     2.5
+    ],
+    "reason": "女生从举刀蓄力到挥砍的动作完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.54,
+     2.71
+    ],
+    "reason": "挥刀后段F22可见女生右手及刀柄延伸出画，F24手臂被裁切，存在局部肢体出画问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c1w1-probe",
+    "seen": "深色刀袋从F14开始从右侧进入画面，随挥刀动作向右上方移动，F17-F20可见刀袋逐渐移出画面右侧。",
+    "evidence": [
+     2.04,
+     2.42
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

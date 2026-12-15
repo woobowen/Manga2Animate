@@ -1,0 +1,117 @@
+{
+ "key": "f54acf265a87d843f3907c0ce10f9a3cd574cf355d90b1b94d71936705559ae9",
+ "tag": "R02/control/drop_key/seg3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3310,
+  "total_tokens": 3690,
+  "completion_tokens": 380,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2564
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 17.61,
+ "n_images": 12,
+ "meta": {
+  "step": "controls",
+  "control": "drop_key",
+  "segment": 3,
+  "frame_times": [
+   8.75,
+   9.25,
+   11.75,
+   12.25,
+   12.75,
+   13.25,
+   13.75,
+   14.25,
+   14.75,
+   15.0
+  ],
+  "n_frames": 10,
+  "dropped_around": [
+   7.8333,
+   9.9583,
+   10.7917
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [8.75, 9.25], \"reason\": \"F01-F02近景同一黑发女生皱眉张嘴，表情严肃，延续警告语气。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [12.25, 15.0], \"reason\": \"F03起双手在胸前横握长木刀/刀鞘，持续到结尾。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [8.75, 12.25], \"reason\": \"黑发齐刘海、白衬衫、木刀等角色特征与画风一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [8.75, 12.25, 15.0], \"reason\": \"严肃警告到横持长道具的收尾动作完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [12.25, 13.25, 14.25], \"reason\": \"F03、F06、F07等帧胸前出现文字“実力”框，按提示词规则属文字输出问题。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg3-probe\", \"seen\": \"F03-F10女生脸颊有明显红晕；F03、F06、F07画面中出现“実力”文字框。\", \"evidence\": [12.25, 13.25, 14.25]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:38:41Z",
+ "parsed": {
+  "id": "lovehina-c1-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     8.75,
+     9.25
+    ],
+    "reason": "F01-F02近景同一黑发女生皱眉张嘴，表情严肃，延续警告语气。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     12.25,
+     15.0
+    ],
+    "reason": "F03起双手在胸前横握长木刀/刀鞘，持续到结尾。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.75,
+     12.25
+    ],
+    "reason": "黑发齐刘海、白衬衫、木刀等角色特征与画风一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     8.75,
+     12.25,
+     15.0
+    ],
+    "reason": "严肃警告到横持长道具的收尾动作完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     12.25,
+     13.25,
+     14.25
+    ],
+    "reason": "F03、F06、F07等帧胸前出现文字“実力”框，按提示词规则属文字输出问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg3-probe",
+    "seen": "F03-F10女生脸颊有明显红晕；F03、F06、F07画面中出现“実力”文字框。",
+    "evidence": [
+     12.25,
+     13.25,
+     14.25
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "drop_key",
+ "facts_version": "2",
+ "backfilled": true
+}

@@ -1,0 +1,105 @@
+{
+ "key": "8c6c7a1b5d924f8496b1cd8137cbd966ee722084047ae6ac43cd8ca82c2451e8",
+ "tag": "R07/kick/seam/s2c2->s3c3/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4458,
+  "total_tokens": 4905,
+  "completion_tokens": 447,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.99,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c2->s3c3\", \"before\": {\"people\": \"双马尾黑发女孩，浅色立领外套，睁大眼、脸颊有汗珠\", \"objects\": \"无可见物体\", \"scene\": \"带速度线模糊背景\"}, \"after\": {\"people\": \"棕发男生，白衬衫、深色领带、深色外套、蓝灰色裤子，表情紧张；后段末尾背影为双马尾女孩，浅色上衣\", \"objects\": \"棕色厚底系带靴，灰色瓷砖地面\", \"scene\": \"室内瓷砖地面，可见速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段只出现双马尾女孩的眼睛和黑发，后段开头是男生靴子与脸部，末尾有女孩背影；女孩可见但男生在前段无可见特征，无法通过前段帧确认对应关系。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.62], \"reason\": \"前段是女孩睁大眼睛的察觉表情，后段是靴子踩地特写与男生脸部；靴子作为后段新物品出现，前段无对应动作或物品可衔接，但符合察觉接行动的切镜逻辑。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段背景为速度线模糊，后段为灰色瓷砖地面；换机位允许背景变化与左右方向变化，但前段没有圆柱体或男孩空间位置信息，无法验证女孩与圆柱体相对位置是否一致。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:05:33Z",
+ "parsed": {
+  "id": "kick-s2c2->s3c3",
+  "before": {
+   "people": "双马尾黑发女孩，浅色立领外套，睁大眼、脸颊有汗珠",
+   "objects": "无可见物体",
+   "scene": "带速度线模糊背景"
+  },
+  "after": {
+   "people": "棕发男生，白衬衫、深色领带、深色外套、蓝灰色裤子，表情紧张；后段末尾背影为双马尾女孩，浅色上衣",
+   "objects": "棕色厚底系带靴，灰色瓷砖地面",
+   "scene": "室内瓷砖地面，可见速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段只出现双马尾女孩的眼睛和黑发，后段开头是男生靴子与脸部，末尾有女孩背影；女孩可见但男生在前段无可见特征，无法通过前段帧确认对应关系。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.62
+    ],
+    "reason": "前段是女孩睁大眼睛的察觉表情，后段是靴子踩地特写与男生脸部；靴子作为后段新物品出现，前段无对应动作或物品可衔接，但符合察觉接行动的切镜逻辑。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段背景为速度线模糊，后段为灰色瓷砖地面；换机位允许背景变化与左右方向变化，但前段没有圆柱体或男孩空间位置信息，无法验证女孩与圆柱体相对位置是否一致。"
+   }
+  ],
+  "review_needed": true
+ }
+}

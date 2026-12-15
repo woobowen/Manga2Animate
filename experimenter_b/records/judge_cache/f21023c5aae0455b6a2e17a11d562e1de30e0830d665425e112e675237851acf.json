@@ -1,0 +1,117 @@
+{
+ "key": "f21023c5aae0455b6a2e17a11d562e1de30e0830d665425e112e675237851acf",
+ "tag": "R07/elf3/J4/s3c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8508,
+  "completion_tokens": 595,
+  "total_tokens": 9103,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7996
+ },
+ "elapsed_s": 6.43,
+ "n_images": 30,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3"
+ },
+ "raw_text": "{\"id\": \"elf3-s3c3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.0, 2.38], \"reason\": \"F06至F15中，男孩在前方奔跑，身后有多只张着大嘴的绿色恐龙型生物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.88, 5.0], \"reason\": \"F19起，画面左侧的生物眼睛已变成叉形标记（×），处于被打倒状态。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PARTIAL\", \"evidence\": [2.88, 3.0], \"reason\": \"被打倒的生物出现时，男孩仅在F19-F20短暂呈现抬腿跃起的姿态，未见明显的挥剑动作。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.5, 4.0], \"reason\": \"男孩服饰发型一致，但F16-F28中男孩右手握着的银色金属剑在画面中消失，仅剩一把棕色长弓，道具与设定不符。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.88, 3.0], \"reason\": \"男孩仅在F19-F20有跃起动作，未展现出完整的挥剑攻击动作。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.5, 5.0], \"reason\": \"F16起男孩手中的银色金属剑凭空消失，出现一把棕色长弓，且F19-F28画面下方出现一只形状异常、无支撑的灰色爪状手。\"}], \"observations\": [{\"id\": \"elf3-s3c3-probe\", \"seen\": \"画面中出现5只以上绿色恐龙型生物追赶男孩，其中左侧一只生物眼睛变为叉形，男孩在它旁边做跃起姿态。\", \"evidence\": [0.75, 3.0]}], \"review_needed\": true, \"defects\": [{\"t0\": 2.5, \"t1\": 5.0, \"region\": \"男孩右手\", \"evidence\": \"男孩手中应握着的银色金属剑在F16后消失，变为一把棕色长弓。\", \"severity\": \"重\", \"uncertain\": \"\"}, {\"t0\": 3.75, \"t1\": 5.0, \"region\": \"画面下方\", \"evidence\": \"画面下方出现一只向上伸出的灰色爪状手，位置和形状异常。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-13T05:43:03Z",
+ "parsed": {
+  "id": "elf3-s3c3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.0,
+     2.38
+    ],
+    "reason": "F06至F15中，男孩在前方奔跑，身后有多只张着大嘴的绿色恐龙型生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     5.0
+    ],
+    "reason": "F19起，画面左侧的生物眼睛已变成叉形标记（×），处于被打倒状态。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PARTIAL",
+    "evidence": [
+     2.88,
+     3.0
+    ],
+    "reason": "被打倒的生物出现时，男孩仅在F19-F20短暂呈现抬腿跃起的姿态，未见明显的挥剑动作。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "男孩服饰发型一致，但F16-F28中男孩右手握着的银色金属剑在画面中消失，仅剩一把棕色长弓，道具与设定不符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.88,
+     3.0
+    ],
+    "reason": "男孩仅在F19-F20有跃起动作，未展现出完整的挥剑攻击动作。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.5,
+     5.0
+    ],
+    "reason": "F16起男孩手中的银色金属剑凭空消失，出现一把棕色长弓，且F19-F28画面下方出现一只形状异常、无支撑的灰色爪状手。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c3-probe",
+    "seen": "画面中出现5只以上绿色恐龙型生物追赶男孩，其中左侧一只生物眼睛变为叉形，男孩在它旁边做跃起姿态。",
+    "evidence": [
+     0.75,
+     3.0
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 2.5,
+    "t1": 5.0,
+    "region": "男孩右手",
+    "evidence": "男孩手中应握着的银色金属剑在F16后消失，变为一把棕色长弓。",
+    "severity": "重",
+    "uncertain": ""
+   },
+   {
+    "t0": 3.75,
+    "t1": 5.0,
+    "region": "画面下方",
+    "evidence": "画面下方出现一只向上伸出的灰色爪状手，位置和形状异常。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

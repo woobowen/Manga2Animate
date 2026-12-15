@@ -1,0 +1,131 @@
+{
+ "key": "d319915b63e815a25b0d4beec4031b6d0657e6f50e3c83fc19db0d027f7b99fd",
+ "tag": "R07/kick/seg/s2c3/P2/J2/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8525,
+  "completion_tokens": 341,
+  "total_tokens": 8866,
+  "prompt_tokens_details": {
+   "cached_tokens": 8320
+  },
+  "prompt_cache_hit_tokens": 8320,
+  "prompt_cache_miss_tokens": 205
+ },
+ "elapsed_s": 5.87,
+ "n_images": 37,
+ "prompt_variant": "J2",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.0417,
+   3.125,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.5417,
+   4.6667,
+   4.75,
+   4.7917,
+   4.9167,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c3\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25], \"reason\": \"女孩面部特写中眼睛睁大、嘴巴张开，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [2.75, 3.17], \"reason\": \"从2.75秒起出现睁大眼睛的极近特写，表现人物察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.75], \"reason\": \"双马尾女孩形象与漫画一致，睁眼特写的画风和角色设定吻合。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 2.75], \"reason\": \"惊恐表情与睁眼特写镜头都完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 3.17], \"reason\": \"人物面部与眼睛结构无崩坏，无文字或字幕，物体未凭空出现或消失。\"}], \"observations\": [{\"id\": \"kick-s2c3-probe\", \"seen\": \"本段只呈现女孩的惊恐表情与睁眼特写，画面中无赶来的人，也没有任何文字提示。\", \"evidence\": [0.0, 2.75]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:55:10Z",
+ "parsed": {
+  "id": "kick-s2c3",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25
+    ],
+    "reason": "女孩面部特写中眼睛睁大、嘴巴张开，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.17
+    ],
+    "reason": "从2.75秒起出现睁大眼睛的极近特写，表现人物察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "双马尾女孩形象与漫画一致，睁眼特写的画风和角色设定吻合。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "惊恐表情与睁眼特写镜头都完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.17
+    ],
+    "reason": "人物面部与眼睛结构无崩坏，无文字或字幕，物体未凭空出现或消失。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c3-probe",
+    "seen": "本段只呈现女孩的惊恐表情与睁眼特写，画面中无赶来的人，也没有任何文字提示。",
+    "evidence": [
+     0.0,
+     2.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

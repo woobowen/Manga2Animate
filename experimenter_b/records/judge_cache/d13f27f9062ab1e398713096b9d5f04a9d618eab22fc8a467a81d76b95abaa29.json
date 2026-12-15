@@ -1,0 +1,58 @@
+{
+ "key": "d13f27f9062ab1e398713096b9d5f04a9d618eab22fc8a467a81d76b95abaa29",
+ "tag": "R063ctl/J4-observe/s3c1__orig/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6869,
+  "total_tokens": 7013,
+  "completion_tokens": 144,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6144
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 43.08,
+ "n_images": 32,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__orig",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"黑长直齐刘海少女，白色上衣，表情愤怒，嘴部开合说话\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，白色道服，脸颊泛红，表情坚定，双手握刀\"], \"props\": [\"少女、1、木质、棕色木刀\"], \"scene\": \"纯白背景\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:21:45Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.12,
+    "people": [
+     "黑长直齐刘海少女，白色上衣，表情愤怒，嘴部开合说话"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.12,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海少女，白色道服，脸颊泛红，表情坚定，双手握刀"
+    ],
+    "props": [
+     "少女、1、木质、棕色木刀"
+    ],
+    "scene": "纯白背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

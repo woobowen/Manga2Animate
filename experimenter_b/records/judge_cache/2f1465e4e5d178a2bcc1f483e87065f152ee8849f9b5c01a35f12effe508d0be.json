@@ -1,0 +1,101 @@
+{
+ "key": "2f1465e4e5d178a2bcc1f483e87065f152ee8849f9b5c01a35f12effe508d0be",
+ "tag": "R07/kick/SPEC/s3c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 834,
+  "completion_tokens": 536,
+  "total_tokens": 1370,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 706
+ },
+ "elapsed_s": 3.3,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"角色2：短而尖的浅色头发\", \"status\": \"CONSISTENT\", \"quote\": \"男性，短金棕色刺猬头\", \"t0\": 0.75, \"t1\": 2.08}, {\"spec\": \"角色2：穿着浅色系扣衬衫\", \"status\": \"CONSISTENT\", \"quote\": \"浅蓝色衬衫\", \"t0\": 0.75, \"t1\": 2.08}, {\"spec\": \"角色2：系深色领带\", \"status\": \"CONSISTENT\", \"quote\": \"系深蓝色领带\", \"t0\": 0.75, \"t1\": 2.08}, {\"spec\": \"角色2：穿深色西装外套\", \"status\": \"CONSISTENT\", \"quote\": \"穿深灰色西装\", \"t0\": 0.75, \"t1\": 2.08}, {\"spec\": \"角色2：穿深色长裤\", \"status\": \"CONSISTENT\", \"quote\": \"深灰蓝色裤腿\", \"t0\": 0.0, \"t1\": 0.75}, {\"spec\": \"角色2：穿结实的徒步风格鞋\", \"status\": \"CONSISTENT\", \"quote\": \"穿着棕色登山靴的脚\", \"t0\": 0.0, \"t1\": 0.75}, {\"spec\": \"冲击镜头：恰好三个主要实体可见——左侧大型圆柱形物体、右侧踢腿中的男子、下方中央的女孩\", \"status\": \"NOT_OBSERVED\", \"quote\": \"金属桶：被踢对象，1个，金属，银灰色，表面带裂纹\", \"t0\": 2.42, \"t1\": 5.0}, {\"spec\": \"左侧大型圆柱形物体\", \"status\": \"CONSISTENT\", \"quote\": \"金属桶在画面左侧\", \"t0\": 2.42, \"t1\": 5.0}, {\"spec\": \"右侧踢腿中的男子\", \"status\": \"CONSISTENT\", \"quote\": \"右腿高踢向左侧\", \"t0\": 2.42, \"t1\": 5.0}, {\"spec\": \"下方中央的女孩\", \"status\": \"NOT_OBSERVED\", \"quote\": \"前景下方为双马尾黑发女性背影\", \"t0\": 2.42, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:39:48Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "角色2：短而尖的浅色头发",
+    "status": "CONSISTENT",
+    "quote": "男性，短金棕色刺猬头",
+    "t0": 0.75,
+    "t1": 2.08
+   },
+   {
+    "spec": "角色2：穿着浅色系扣衬衫",
+    "status": "CONSISTENT",
+    "quote": "浅蓝色衬衫",
+    "t0": 0.75,
+    "t1": 2.08
+   },
+   {
+    "spec": "角色2：系深色领带",
+    "status": "CONSISTENT",
+    "quote": "系深蓝色领带",
+    "t0": 0.75,
+    "t1": 2.08
+   },
+   {
+    "spec": "角色2：穿深色西装外套",
+    "status": "CONSISTENT",
+    "quote": "穿深灰色西装",
+    "t0": 0.75,
+    "t1": 2.08
+   },
+   {
+    "spec": "角色2：穿深色长裤",
+    "status": "CONSISTENT",
+    "quote": "深灰蓝色裤腿",
+    "t0": 0.0,
+    "t1": 0.75
+   },
+   {
+    "spec": "角色2：穿结实的徒步风格鞋",
+    "status": "CONSISTENT",
+    "quote": "穿着棕色登山靴的脚",
+    "t0": 0.0,
+    "t1": 0.75
+   },
+   {
+    "spec": "冲击镜头：恰好三个主要实体可见——左侧大型圆柱形物体、右侧踢腿中的男子、下方中央的女孩",
+    "status": "NOT_OBSERVED",
+    "quote": "金属桶：被踢对象，1个，金属，银灰色，表面带裂纹",
+    "t0": 2.42,
+    "t1": 5.0
+   },
+   {
+    "spec": "左侧大型圆柱形物体",
+    "status": "CONSISTENT",
+    "quote": "金属桶在画面左侧",
+    "t0": 2.42,
+    "t1": 5.0
+   },
+   {
+    "spec": "右侧踢腿中的男子",
+    "status": "CONSISTENT",
+    "quote": "右腿高踢向左侧",
+    "t0": 2.42,
+    "t1": 5.0
+   },
+   {
+    "spec": "下方中央的女孩",
+    "status": "NOT_OBSERVED",
+    "quote": "前景下方为双马尾黑发女性背影",
+    "t0": 2.42,
+    "t1": 5.0
+   }
+  ]
+ }
+}

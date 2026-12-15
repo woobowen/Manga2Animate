@@ -1,0 +1,107 @@
+{
+ "key": "5f3fed864d4732394302d3413bbc51ff5b46a4fa155caa558201f3040f6ba0b3",
+ "tag": "R063ctl/J3/s2c1__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8351,
+  "total_tokens": 8927,
+  "completion_tokens": 576,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7015
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 43.76,
+ "n_images": 35,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__missing_action"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1__missing_action\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 1.37, 3.37], \"reason\": \"从0.12秒起的各个镜头里，戴眼镜的男生都趴在木栏杆上，双眼圆睁、张嘴冒汗，显出惊恐退缩的样子；0.88秒、2.38秒、3.88秒等帧还反复确认了同一个姿态。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"FAIL\", \"evidence\": [0.12, 4.0], \"reason\": \"整段视频只呈现柱上木刀与眼镜男生的特写，没有任何一帧能同时容纳女生与男生、让她站着面向他，分镜格4所示的同框宽景完全不存在。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.75, 1.5, 2.25, 3.0, 3.75], \"reason\": \"在惊恐特写镜头里，画面左侧的粗木柱上清楚插着一根木刀刀尖（如0.75秒、1.5秒、2.25秒等帧）。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [0.12, 4.0], \"reason\": \"戴眼镜的男生外形与角色设定一致，但全段未出现女生，分镜格4中女生与男生同框的画面缺失，只完成了一半。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.12, 4.0], \"reason\": \"男生受惊后退的动作完整呈现，但宽景中女生与男生对峙的节拍完全没发生，应有两个镜头只呈现了一个。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.12, 4.0], \"reason\": \"逐帧检查并未发现道具数量突变、色块乱入、肢体崩坏或画面出现文字字幕、支撑悬浮等问题。\"}], \"observations\": [{\"id\": \"lovehina-s2c1__missing_action-probe\", \"seen\": \"视频中只出现插在木柱上震动的一根木刀和一个男生的上半身；没有出现小木棍，也没有木棍打到男生后脑的动作或接触。\", \"evidence\": [0.75, 2.25, 3.75]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T16:11:00Z",
+ "parsed": {
+  "id": "lovehina-s2c1__missing_action",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     1.37,
+     3.37
+    ],
+    "reason": "从0.12秒起的各个镜头里，戴眼镜的男生都趴在木栏杆上，双眼圆睁、张嘴冒汗，显出惊恐退缩的样子；0.88秒、2.38秒、3.88秒等帧还反复确认了同一个姿态。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "FAIL",
+    "evidence": [
+     0.12,
+     4.0
+    ],
+    "reason": "整段视频只呈现柱上木刀与眼镜男生的特写，没有任何一帧能同时容纳女生与男生、让她站着面向他，分镜格4所示的同框宽景完全不存在。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     1.5,
+     2.25,
+     3.0,
+     3.75
+    ],
+    "reason": "在惊恐特写镜头里，画面左侧的粗木柱上清楚插着一根木刀刀尖（如0.75秒、1.5秒、2.25秒等帧）。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     0.12,
+     4.0
+    ],
+    "reason": "戴眼镜的男生外形与角色设定一致，但全段未出现女生，分镜格4中女生与男生同框的画面缺失，只完成了一半。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.12,
+     4.0
+    ],
+    "reason": "男生受惊后退的动作完整呈现，但宽景中女生与男生对峙的节拍完全没发生，应有两个镜头只呈现了一个。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.12,
+     4.0
+    ],
+    "reason": "逐帧检查并未发现道具数量突变、色块乱入、肢体崩坏或画面出现文字字幕、支撑悬浮等问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1__missing_action-probe",
+    "seen": "视频中只出现插在木柱上震动的一根木刀和一个男生的上半身；没有出现小木棍，也没有木棍打到男生后脑的动作或接触。",
+    "evidence": [
+     0.75,
+     2.25,
+     3.75
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "key": "7244d98620b4080f6b46d74b1b5f70ff3ab44988d23550d6f6ae409a45574da4",
+ "tag": "R04/base/seam/s1c2->s2c1/J1-seam/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "completion_tokens": 429,
+  "total_tokens": 4648,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4219
+ },
+ "elapsed_s": 7.29,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2->s2c1\", \"before\": {\"people\": \"黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙、深色腰带；戴圆框眼镜的短发男生\", \"objects\": \"女生双手持木刀（上下各一把？实际是双手握一把木刀举过头顶），身旁有一个深色长条状刀鞘/袋子\", \"scene\": \"日式木制走廊/室外，背景有速度线\"}, \"after\": {\"people\": \"戴圆框眼镜的短发男生，穿白色短袖上衣；黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙\", \"objects\": \"木刀插入木柱，男生双手扶在木栏杆上，女生抱着木刀\", \"scene\": \"日式木制走廊/室外，背景有速度线，后转为天空\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.5, 0.75], \"reason\": \"两侧女生和男生均保持黑发、白色上衣、深色裙/裤的服饰特征，未出现矛盾。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.12], \"reason\": \"前段结尾女生举刀下劈的动作，通过后段木刀插入木柱的镜头自然承接，动作因果关系成立。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为动作接反应，前段女生的攻击动作接后段男生受惊反应，空间逻辑合理。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:41:56Z",
+ "parsed": {
+  "id": "lovehina-s1c2->s2c1",
+  "before": {
+   "people": "黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙、深色腰带；戴圆框眼镜的短发男生",
+   "objects": "女生双手持木刀（上下各一把？实际是双手握一把木刀举过头顶），身旁有一个深色长条状刀鞘/袋子",
+   "scene": "日式木制走廊/室外，背景有速度线"
+  },
+  "after": {
+   "people": "戴圆框眼镜的短发男生，穿白色短袖上衣；黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙",
+   "objects": "木刀插入木柱，男生双手扶在木栏杆上，女生抱着木刀",
+   "scene": "日式木制走廊/室外，背景有速度线，后转为天空"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.5,
+     0.75
+    ],
+    "reason": "两侧女生和男生均保持黑发、白色上衣、深色裙/裤的服饰特征，未出现矛盾。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.12
+    ],
+    "reason": "前段结尾女生举刀下劈的动作，通过后段木刀插入木柱的镜头自然承接，动作因果关系成立。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作接反应，前段女生的攻击动作接后段男生受惊反应，空间逻辑合理。"
+   }
+  ],
+  "review_needed": false
+ }
+}

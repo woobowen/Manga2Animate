@@ -1,0 +1,133 @@
+{
+ "key": "0616f420c761a3e74a2416dce8fc840862a94a02a70f8b4d9c50042590fd64b1",
+ "tag": "R04/whole/seg/D01c2w2/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6194,
+  "completion_tokens": 484,
+  "total_tokens": 6678,
+  "prompt_tokens_details": {
+   "cached_tokens": 6016
+  },
+  "prompt_cache_hit_tokens": 6016,
+  "prompt_cache_miss_tokens": 178
+ },
+ "elapsed_s": 5.55,
+ "n_images": 25,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "frame_times": [
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.5833,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5833,
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.5833,
+   7.9167
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c2w2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [3.96, 4.21, 4.58], \"reason\": \"F02 至 F04 帧中，眼镜男生在木柱旁双目圆睁、张嘴显露惊恐并紧抓木栏，表现出受惊退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.71, 5.08, 6.58], \"reason\": \"F08 帧起，较宽镜头中女生与眼镜男生同处一个画面，女生站立抱臂面向男生。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.21, 4.33, 4.58], \"reason\": \"在男生惊恐特写中，F03 至 F05 帧可见木刀刀尖插在木柱上并溅出木屑。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.96, 4.71], \"reason\": \"人物身份、发型服装符合设定，画风与原作基本一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.08, 4.71, 5.08], \"reason\": \"受惊反应与女生抱臂对峙的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [4.71, 6.71], \"reason\": \"F08 帧起可见柱旁凭空出现旋转的木棍，F18 帧起木棍消失；男生在 F19 抬手时手臂凭空出现，存在局部物体穿帮。\"}], \"observations\": [{\"id\": \"lovehina-D01c2w2-probe\", \"seen\": \"视频中有小木棍在男生后脑附近旋转，后凭空消失，并未明确接触后脑。\", \"evidence\": [4.71, 4.83, 5.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:54:16Z",
+ "parsed": {
+  "id": "lovehina-D01c2w2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     3.96,
+     4.21,
+     4.58
+    ],
+    "reason": "F02 至 F04 帧中，眼镜男生在木柱旁双目圆睁、张嘴显露惊恐并紧抓木栏，表现出受惊退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.71,
+     5.08,
+     6.58
+    ],
+    "reason": "F08 帧起，较宽镜头中女生与眼镜男生同处一个画面，女生站立抱臂面向男生。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.21,
+     4.33,
+     4.58
+    ],
+    "reason": "在男生惊恐特写中，F03 至 F05 帧可见木刀刀尖插在木柱上并溅出木屑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.96,
+     4.71
+    ],
+    "reason": "人物身份、发型服装符合设定，画风与原作基本一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.08,
+     4.71,
+     5.08
+    ],
+    "reason": "受惊反应与女生抱臂对峙的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.71,
+     6.71
+    ],
+    "reason": "F08 帧起可见柱旁凭空出现旋转的木棍，F18 帧起木棍消失；男生在 F19 抬手时手臂凭空出现，存在局部物体穿帮。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c2w2-probe",
+    "seen": "视频中有小木棍在男生后脑附近旋转，后凭空消失，并未明确接触后脑。",
+    "evidence": [
+     4.71,
+     4.83,
+     5.08
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

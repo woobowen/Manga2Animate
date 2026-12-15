@@ -1,0 +1,102 @@
+{
+ "key": "3da490813f45b1f352d14926217a6375d2e68c0f3bc800a87258991d6f67fc38",
+ "tag": "R07/elf3/seam/s2c1->s3c1/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 379,
+  "total_tokens": 5146,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4767
+ },
+ "elapsed_s": 5.75,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1->s3c1\", \"before\": {\"people\": \"精灵女性，银色长发，尖耳，紫色眼瞳，穿深紫色衣领，表情极度惊讶，睁大双眼、张嘴、流汗\", \"objects\": \"无\", \"scene\": \"背景模糊，看似森林环境\"}, \"after\": {\"people\": \"黑发男性，蓝色眼睛，穿蓝色与白色相间的长袍、黑色长裤、蓝色靴子，手持长剑，呈奔跑姿态，表情兴奋\", \"objects\": \"长剑（男性持有）、棕色剑鞘（男性腰间）\", \"scene\": \"沙质地面，背景有大量烟尘，数只绿色和棕色的怪兽在追赶\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"反应转揭示，前后分镜聚焦于不同人物，人物及服饰不延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段是静止的惊讶表情，后段揭示的是追逐场面，符合切镜意图，没有状态冲突。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"反应转揭示，从人物惊讶反应切至她所看到的追逐场面，空间逻辑合理。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:16:26Z",
+ "parsed": {
+  "id": "elf3-s2c1->s3c1",
+  "before": {
+   "people": "精灵女性，银色长发，尖耳，紫色眼瞳，穿深紫色衣领，表情极度惊讶，睁大双眼、张嘴、流汗",
+   "objects": "无",
+   "scene": "背景模糊，看似森林环境"
+  },
+  "after": {
+   "people": "黑发男性，蓝色眼睛，穿蓝色与白色相间的长袍、黑色长裤、蓝色靴子，手持长剑，呈奔跑姿态，表情兴奋",
+   "objects": "长剑（男性持有）、棕色剑鞘（男性腰间）",
+   "scene": "沙质地面，背景有大量烟尘，数只绿色和棕色的怪兽在追赶"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "反应转揭示，前后分镜聚焦于不同人物，人物及服饰不延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段是静止的惊讶表情，后段揭示的是追逐场面，符合切镜意图，没有状态冲突。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "反应转揭示，从人物惊讶反应切至她所看到的追逐场面，空间逻辑合理。"
+   }
+  ],
+  "review_needed": false
+ }
+}

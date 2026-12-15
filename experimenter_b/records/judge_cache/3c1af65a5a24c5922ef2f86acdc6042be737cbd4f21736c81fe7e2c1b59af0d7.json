@@ -1,0 +1,141 @@
+{
+ "key": "3c1af65a5a24c5922ef2f86acdc6042be737cbd4f21736c81fe7e2c1b59af0d7",
+ "tag": "R04/whole/seg/D01c2w3/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9529,
+  "total_tokens": 9926,
+  "completion_tokens": 397,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8324
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 42.41,
+ "n_images": 42,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c2w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "frame_times": [
+   7.9583,
+   8.2083,
+   8.4167,
+   8.5417,
+   8.6667,
+   8.7083,
+   8.7917,
+   8.9167,
+   9.0417,
+   9.1667,
+   9.2083,
+   9.2917,
+   9.4167,
+   9.7083,
+   9.9167,
+   10.0417,
+   10.1667,
+   10.2083,
+   10.2917,
+   10.4167,
+   10.5417,
+   10.6667,
+   10.7083,
+   10.7917,
+   10.8333,
+   10.9167,
+   10.9583,
+   11.0833,
+   11.2083,
+   11.3333,
+   11.4583,
+   11.5833,
+   11.7083,
+   12.2083,
+   12.7083,
+   13.2083,
+   13.7083,
+   14.2083,
+   14.7083,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c2w3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [8.21, 9.04, 10.54], \"reason\": \"近景画面中是同一位齐刘海黑长发女生，表情严肃，F02/F09/F21 中可见嘴部张开，有说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.21, 12.21, 15.0], \"reason\": \"最后镜头中她双手在胸前横握一根木刀/长形道具，F29 起持续到 F40 可见。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [7.96, 11.21], \"reason\": \"齐刘海黑长发、严肃表情、白色上衣与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [8.21, 11.21], \"reason\": \"近景说话动作有表现，最后镜头双手横握木刀的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [11.21, 15.0], \"reason\": \"画面中出现了“実力”文字框，违反了不画文字的约定，属于输出格式问题；肢体未明显崩坏。\"}], \"observations\": [{\"id\": \"lovehina-D01c2w3-probe\", \"seen\": \"最后镜头中角色脸颊可见红晕，且画面里出现了“実力”文字框。\", \"evidence\": [11.21, 15.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:54:58Z",
+ "parsed": {
+  "id": "lovehina-D01c2w3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     8.21,
+     9.04,
+     10.54
+    ],
+    "reason": "近景画面中是同一位齐刘海黑长发女生，表情严肃，F02/F09/F21 中可见嘴部张开，有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.21,
+     12.21,
+     15.0
+    ],
+    "reason": "最后镜头中她双手在胸前横握一根木刀/长形道具，F29 起持续到 F40 可见。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     7.96,
+     11.21
+    ],
+    "reason": "齐刘海黑长发、严肃表情、白色上衣与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     8.21,
+     11.21
+    ],
+    "reason": "近景说话动作有表现，最后镜头双手横握木刀的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     11.21,
+     15.0
+    ],
+    "reason": "画面中出现了“実力”文字框，违反了不画文字的约定，属于输出格式问题；肢体未明显崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c2w3-probe",
+    "seen": "最后镜头中角色脸颊可见红晕，且画面里出现了“実力”文字框。",
+    "evidence": [
+     11.21,
+     15.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

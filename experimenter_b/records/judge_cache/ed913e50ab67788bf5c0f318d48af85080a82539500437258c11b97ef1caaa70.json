@@ -1,0 +1,102 @@
+{
+ "key": "ed913e50ab67788bf5c0f318d48af85080a82539500437258c11b97ef1caaa70",
+ "tag": "R063ctl/J4/s3c1__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9781,
+  "completion_tokens": 525,
+  "total_tokens": 10306,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 9269
+ },
+ "elapsed_s": 5.17,
+ "n_images": 39,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__reverse",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1__reverse\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.25, 4.29], \"reason\": \"多帧近景显示同一位齐刘海黑长发女生，表情严肃皱眉，嘴部有张开说话的连续动作（如0.00s、2.25s、4.29s）。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"FAIL\", \"evidence\": [7.0], \"reason\": \"最后一个镜头（7.00s）为脸部特写，画面中未见双手在胸前横握长形木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.92], \"reason\": \"人物身份、黑长直齐刘海发型、白色交领上衣及画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0\", \"evidence\": [0.0, 7.0], \"reason\": \"视频中前半段有握木刀动作，但最后一个镜头并未出现双手横握木刀的收尾动作。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [4.17, 4.25], \"reason\": \"3.75s处切成蓝天白云背景后木刀消失，但4.17s-4.25s嘴巴附近出现类似刀鞘/木刀的细长横向物体，存在道具凭空出现又消失的问题。\"}], \"observations\": [{\"id\": \"lovehina-s3c1__reverse-probe\", \"seen\": \"所有帧均未出现“実力”文字框；0.00s-3.67s少女脸颊泛红，之后切换为蓝天白云背景。\", \"evidence\": [0.0, 3.67, 3.75]}], \"review_needed\": true, \"defects\": [{\"t0\": 4.17, \"t1\": 4.25, \"region\": \"少女嘴部附近\", \"evidence\": \"嘴巴前出现一段细长的棕色物体，随后又消失。\", \"severity\": \"中\", \"uncertain\": \"该物体疑似木刀或刀鞘，可能因动作快速被遮挡，需加密该时段帧确认。\"}]}",
+ "time_utc": "2026-12-12T16:22:08Z",
+ "parsed": {
+  "id": "lovehina-s3c1__reverse",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.25,
+     4.29
+    ],
+    "reason": "多帧近景显示同一位齐刘海黑长发女生，表情严肃皱眉，嘴部有张开说话的连续动作（如0.00s、2.25s、4.29s）。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "FAIL",
+    "evidence": [
+     7.0
+    ],
+    "reason": "最后一个镜头（7.00s）为脸部特写，画面中未见双手在胸前横握长形木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "人物身份、黑长直齐刘海发型、白色交领上衣及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0",
+    "evidence": [
+     0.0,
+     7.0
+    ],
+    "reason": "视频中前半段有握木刀动作，但最后一个镜头并未出现双手横握木刀的收尾动作。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.17,
+     4.25
+    ],
+    "reason": "3.75s处切成蓝天白云背景后木刀消失，但4.17s-4.25s嘴巴附近出现类似刀鞘/木刀的细长横向物体，存在道具凭空出现又消失的问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1__reverse-probe",
+    "seen": "所有帧均未出现“実力”文字框；0.00s-3.67s少女脸颊泛红，之后切换为蓝天白云背景。",
+    "evidence": [
+     0.0,
+     3.67,
+     3.75
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 4.17,
+    "t1": 4.25,
+    "region": "少女嘴部附近",
+    "evidence": "嘴巴前出现一段细长的棕色物体，随后又消失。",
+    "severity": "中",
+    "uncertain": "该物体疑似木刀或刀鞘，可能因动作快速被遮挡，需加密该时段帧确认。"
+   }
+  ]
+ }
+}

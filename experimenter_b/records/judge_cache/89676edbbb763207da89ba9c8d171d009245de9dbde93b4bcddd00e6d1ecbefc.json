@@ -1,0 +1,68 @@
+{
+ "key": "89676edbbb763207da89ba9c8d171d009245de9dbde93b4bcddd00e6d1ecbefc",
+ "tag": "R02/pair/c2-vs-c1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6927,
+  "total_tokens": 7234,
+  "completion_tokens": 307,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 6162
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 16.75,
+ "n_images": 31,
+ "meta": {
+  "step": "pairs",
+  "X": "c2",
+  "Y": "c1"
+ },
+ "raw_text": "{\"X\": {\"missing\": [], \"conflicts\": [], \"actions\": [\"t=2.5-3.5s：女生前冲挥出木刀的动作完整\", \"t=4.5s：木刀插在木柱上的擦脸而过镜头完整\", \"t=11.5-14.5s：女生胸前横持长形道具的收尾动作完整\"], \"missing\": []}, \"Y\": {\"missing\": [], \"conflicts\": [], \"actions\": [\"t=2.5-3.5s：女生前冲挥出木刀的动作完整\", \"t=3.5s：木刀插在木柱上的擦脸而过镜头完整\", \"t=11.5-14.5s：女生胸前横持长形道具的收尾动作完整\"], \"missing\": []}, \"dims\": {\"剧情忠实\": \"平\", \"整片连贯\": \"平\", \"动作与观感\": \"平\"}, \"overall\": \"平\", \"decisive_times\": {\"X\": [14.5], \"Y\": [14.5]}, \"reason\": \"两段视频均完整覆盖了关键事实表中的所有情节节点：警觉对视、猛然挥刀、男生受惊退缩、对峙关系、木刀擦脸插柱、近景警告及胸前横持长刀收尾，且无与漫画冲突之处，动作完成度一致，因此整体偏好为平。\"}",
+ "time_utc": "2026-12-12T12:41:15Z",
+ "parsed": {
+  "X": {
+   "missing": [],
+   "conflicts": [],
+   "actions": [
+    "t=2.5-3.5s：女生前冲挥出木刀的动作完整",
+    "t=4.5s：木刀插在木柱上的擦脸而过镜头完整",
+    "t=11.5-14.5s：女生胸前横持长形道具的收尾动作完整"
+   ]
+  },
+  "Y": {
+   "missing": [],
+   "conflicts": [],
+   "actions": [
+    "t=2.5-3.5s：女生前冲挥出木刀的动作完整",
+    "t=3.5s：木刀插在木柱上的擦脸而过镜头完整",
+    "t=11.5-14.5s：女生胸前横持长形道具的收尾动作完整"
+   ]
+  },
+  "dims": {
+   "剧情忠实": "平",
+   "整片连贯": "平",
+   "动作与观感": "平"
+  },
+  "overall": "平",
+  "decisive_times": {
+   "X": [
+    14.5
+   ],
+   "Y": [
+    14.5
+   ]
+  },
+  "reason": "两段视频均完整覆盖了关键事实表中的所有情节节点：警觉对视、猛然挥刀、男生受惊退缩、对峙关系、木刀擦脸插柱、近景警告及胸前横持长刀收尾，且无与漫画冲突之处，动作完成度一致，因此整体偏好为平。"
+ },
+ "prompt_variant": "J1-pair",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

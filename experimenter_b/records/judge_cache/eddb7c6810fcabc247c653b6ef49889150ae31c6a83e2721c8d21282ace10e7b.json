@@ -1,0 +1,105 @@
+{
+ "key": "eddb7c6810fcabc247c653b6ef49889150ae31c6a83e2721c8d21282ace10e7b",
+ "tag": "R07/elf3/seam/s1c1->s2c3/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5198,
+  "completion_tokens": 435,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 33.7,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c1->s2c3\", \"before\": {\"people\": \"银发紫瞳精灵女性，紫白配色长袍，坐姿；小动物（类似袋熊），棕色毛发，站立欢呼\", \"objects\": \"棕榈树及其叶片、沙滩背景、动物头顶的音符符号\", \"scene\": \"热带海岛沙滩\"}, \"after\": {\"people\": \"精灵女性（仅手部可见，紫白配色长袖）；远处有一个戴帽子的穿大衣小人影\", \"objects\": \"棕榈树叶片、强烈的放射线背景（表现震惊效果）\", \"scene\": \"海滩边缘（棕榈叶暗示同一位置附近）\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": 0.5, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段可见银发精灵女性完整形象，后段只展示了穿着相同紫白服饰的手部，虽然服饰颜色一致，但无法确认面部特征和整体形象的延续性。\"}, {\"name\": \"动作和物品状态\", \"score\": 0, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段精灵处于平静、略带疑惑的坐姿指向状态，后段突然变为一只手伸向放射线光影中的剪影，动作和情绪状态发生了剧烈跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": 0.5, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段背景是平视的沙滩和棕榈树根部，后段左上角仍有棕榈叶暗示场景可能未变，但背景变为强烈的视觉特效放射线，视觉逻辑有明显突变。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T04:45:54Z",
+ "parsed": {
+  "id": "elf3-s1c1->s2c3",
+  "before": {
+   "people": "银发紫瞳精灵女性，紫白配色长袍，坐姿；小动物（类似袋熊），棕色毛发，站立欢呼",
+   "objects": "棕榈树及其叶片、沙滩背景、动物头顶的音符符号",
+   "scene": "热带海岛沙滩"
+  },
+  "after": {
+   "people": "精灵女性（仅手部可见，紫白配色长袖）；远处有一个戴帽子的穿大衣小人影",
+   "objects": "棕榈树叶片、强烈的放射线背景（表现震惊效果）",
+   "scene": "海滩边缘（棕榈叶暗示同一位置附近）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 0.5,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段可见银发精灵女性完整形象，后段只展示了穿着相同紫白服饰的手部，虽然服饰颜色一致，但无法确认面部特征和整体形象的延续性。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 0,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段精灵处于平静、略带疑惑的坐姿指向状态，后段突然变为一只手伸向放射线光影中的剪影，动作和情绪状态发生了剧烈跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 0.5,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段背景是平视的沙滩和棕榈树根部，后段左上角仍有棕榈叶暗示场景可能未变，但背景变为强烈的视觉特效放射线，视觉逻辑有明显突变。"
+   }
+  ],
+  "review_needed": true
+ }
+}

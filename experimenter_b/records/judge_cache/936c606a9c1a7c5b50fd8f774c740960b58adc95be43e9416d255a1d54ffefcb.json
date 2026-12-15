@@ -1,0 +1,138 @@
+{
+ "key": "936c606a9c1a7c5b50fd8f774c740960b58adc95be43e9416d255a1d54ffefcb",
+ "tag": "R05b/seg/s2c1/P2/J3/t1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7736,
+  "completion_tokens": 417,
+  "total_tokens": 8153,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 7480
+ },
+ "elapsed_s": 6.54,
+ "n_images": 32,
+ "prompt_variant": "J3",
+ "sample_id": "t1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "t1",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.1667,
+   0.25,
+   0.2917,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.75,
+   2.25,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\":\"lovehina-s2c1\",\"facts\":[{\"id\":\"lovehina-S2-F1\",\"status\":\"PASS\",\"evidence\":[0.25,0.5],\"reason\":\"F03-F08可见眼镜男生面对木柱、表情惊恐、身体后退的姿态。\"},{\"id\":\"lovehina-S2-F2\",\"status\":\"PASS\",\"evidence\":[0.79,1.25],\"reason\":\"F13-F15宽景中女生与眼镜男生同框，双手抱臂面向他站立。\"},{\"id\":\"lovehina-S2-F3\",\"status\":\"UNKNOWN\",\"evidence\":[0.25,0.62],\"reason\":\"惊恐特写F02-F10中可见木柱上的木刀刀尖，但木刀是否与柱面接触或被镜头裁掉无法确认，需0.12-0.62秒加密帧核对刀尖与木柱的完整接触关系。\"}],\"items\":[{\"name\":\"人物与画风\",\"score\":\"1\",\"evidence\":[0.25,0.79],\"reason\":\"人物身份、黑发眼镜、女生白上衣深色裙及漫画风与设定一致。\"},{\"name\":\"动作完成\",\"score\":\"1\",\"evidence\":[0.25,0.79],\"reason\":\"受惊退缩和女生抱臂俯视的动作均完整发生。\"},{\"name\":\"画面完整性\",\"score\":\"0.5\",\"evidence\":[0.79,0.92,1.04],\"reason\":\"F13-F15中木刀刀尖穿入男生后脑/头发，呈无支撑穿体状态。\"}],\"observations\":[{\"id\":\"lovehina-s2c1-probe\",\"seen\":\"F01木刀插在木柱上并呈震动状；F13-F15木刀刀尖接触男生后脑后，后续F16-F30男生头部未见异常，但刀仍插在背景中。\",\"evidence\":[0.0,0.79,1.04,1.17]}],\"review_needed\":false}",
+ "time_utc": "2026-12-12T14:00:53Z",
+ "parsed": {
+  "id": "lovehina-s2c1",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.25,
+     0.5
+    ],
+    "reason": "F03-F08可见眼镜男生面对木柱、表情惊恐、身体后退的姿态。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.79,
+     1.25
+    ],
+    "reason": "F13-F15宽景中女生与眼镜男生同框，双手抱臂面向他站立。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "UNKNOWN",
+    "evidence": [
+     0.25,
+     0.62
+    ],
+    "reason": "惊恐特写F02-F10中可见木柱上的木刀刀尖，但木刀是否与柱面接触或被镜头裁掉无法确认，需0.12-0.62秒加密帧核对刀尖与木柱的完整接触关系。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.25,
+     0.79
+    ],
+    "reason": "人物身份、黑发眼镜、女生白上衣深色裙及漫画风与设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.25,
+     0.79
+    ],
+    "reason": "受惊退缩和女生抱臂俯视的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.79,
+     0.92,
+     1.04
+    ],
+    "reason": "F13-F15中木刀刀尖穿入男生后脑/头发，呈无支撑穿体状态。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1-probe",
+    "seen": "F01木刀插在木柱上并呈震动状；F13-F15木刀刀尖接触男生后脑后，后续F16-F30男生头部未见异常，但刀仍插在背景中。",
+    "evidence": [
+     0.0,
+     0.79,
+     1.04,
+     1.17
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

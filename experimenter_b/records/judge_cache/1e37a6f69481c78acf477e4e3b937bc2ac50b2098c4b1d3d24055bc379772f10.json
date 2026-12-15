@@ -1,0 +1,113 @@
+{
+ "key": "1e37a6f69481c78acf477e4e3b937bc2ac50b2098c4b1d3d24055bc379772f10",
+ "tag": "R063/J4/s2c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8384,
+  "total_tokens": 8913,
+  "completion_tokens": 529,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6631
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 41.03,
+ "n_images": 33,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12], \"reason\": \"戴眼镜的男生在木梁旁张嘴、瞪大眼睛，身体前倾，显得受惊后退。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 1.17], \"reason\": \"宽镜头中女生抱臂站立，面向戴眼镜的男生，两人同处蓝天下的木制走廊。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.12, 0.38], \"reason\": \"男生惊恐特写中，左侧木柱上插着一把木刀，刀尖周围有裂痕和木屑。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"角色身份、发型、眼镜、服装与设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [1.04, 1.17], \"reason\": \"受惊反应和宽景对峙已发生，但木刀从柱上消失并出现在女生身后或肩上的过程被切断，缺少过渡。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.04, 1.17], \"reason\": \"F14中柱上的木刀突然消失，同时女生背后多出一根长棍或木刀，存在道具凭空出现和消失的问题。\"}], \"observations\": [{\"id\": \"lovehina-s2c3-probe\", \"seen\": \"视频中没有看到小木棍打到男生后脑，只有柱上插着震动的木刀和男生惊恐的表情。\", \"evidence\": [0.0, 0.79]}], \"review_needed\": false, \"defects\": [{\"t0\": 1.04, \"t1\": 1.17, \"region\": \"木柱右侧与女生身后\", \"evidence\": \"F13柱上的木刀仍在，F14之后该木刀消失，同时女生肩后出现长木刀。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:02:40Z",
+ "parsed": {
+  "id": "lovehina-s2c3",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12
+    ],
+    "reason": "戴眼镜的男生在木梁旁张嘴、瞪大眼睛，身体前倾，显得受惊后退。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     1.17
+    ],
+    "reason": "宽镜头中女生抱臂站立，面向戴眼镜的男生，两人同处蓝天下的木制走廊。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.38
+    ],
+    "reason": "男生惊恐特写中，左侧木柱上插着一把木刀，刀尖周围有裂痕和木屑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "角色身份、发型、眼镜、服装与设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.04,
+     1.17
+    ],
+    "reason": "受惊反应和宽景对峙已发生，但木刀从柱上消失并出现在女生身后或肩上的过程被切断，缺少过渡。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.04,
+     1.17
+    ],
+    "reason": "F14中柱上的木刀突然消失，同时女生背后多出一根长棍或木刀，存在道具凭空出现和消失的问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3-probe",
+    "seen": "视频中没有看到小木棍打到男生后脑，只有柱上插着震动的木刀和男生惊恐的表情。",
+    "evidence": [
+     0.0,
+     0.79
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 1.04,
+    "t1": 1.17,
+    "region": "木柱右侧与女生身后",
+    "evidence": "F13柱上的木刀仍在，F14之后该木刀消失，同时女生肩后出现长木刀。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "key": "75fea6ca7af1b51271739669d455812c0e2b78b4b1fabe3a231361aee70fb375",
+ "tag": "R061/escalate/seg/s2c1/P3_4fps_dense12/J3/e2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10781,
+  "completion_tokens": 408,
+  "total_tokens": 11189,
+  "prompt_tokens_details": {
+   "cached_tokens": 1408
+  },
+  "prompt_cache_hit_tokens": 1408,
+  "prompt_cache_miss_tokens": 9373
+ },
+ "elapsed_s": 7.61,
+ "n_images": 47,
+ "prompt_variant": "J3",
+ "sample_id": "e2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P3_4fps_dense12",
+  "sample": "e2",
+  "frame_times": [
+   0.0,
+   0.0833,
+   0.125,
+   0.1667,
+   0.25,
+   0.3333,
+   0.375,
+   0.4167,
+   0.5,
+   0.5833,
+   0.625,
+   0.6667,
+   0.75,
+   0.8333,
+   0.875,
+   0.9167,
+   1.0,
+   1.0833,
+   1.125,
+   1.1667,
+   1.375,
+   1.625,
+   1.875,
+   2.125,
+   2.375,
+   2.5,
+   2.5833,
+   2.625,
+   2.6667,
+   2.75,
+   2.8333,
+   2.875,
+   2.9167,
+   3.0,
+   3.0833,
+   3.125,
+   3.1667,
+   3.25,
+   3.3333,
+   3.375,
+   3.4167,
+   3.5,
+   3.625,
+   3.875,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.67], \"reason\": \"眼镜男生在木柱旁张大嘴、满头大汗，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.75, 2.12], \"reason\": \"宽景中女生抱臂站在男生前方，两人同处一个画面。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.08, 0.38], \"reason\": \"男生惊恐特写中，可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 4.0], \"reason\": \"人物身份、眼镜与发型服饰、画风均与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 4.0], \"reason\": \"受惊退缩、对峙及木刀插柱等动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [0.83, 0.88], \"reason\": \"F14–F16 男生后脑凭空多出一根木棍，随后消失，属道具突兀出现。\"}], \"observations\": [{\"id\": \"lovehina-s2c1-probe\", \"seen\": \"F14–F16 男生后脑出现一根木棍，但未显示击打过程；原漫画中无此内容。\", \"evidence\": [0.83, 0.88]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T15:37:48Z",
+ "parsed": {
+  "id": "lovehina-s2c1",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.67
+    ],
+    "reason": "眼镜男生在木柱旁张大嘴、满头大汗，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     2.12
+    ],
+    "reason": "宽景中女生抱臂站在男生前方，两人同处一个画面。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.08,
+     0.38
+    ],
+    "reason": "男生惊恐特写中，可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.0
+    ],
+    "reason": "人物身份、眼镜与发型服饰、画风均与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.0
+    ],
+    "reason": "受惊退缩、对峙及木刀插柱等动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     0.83,
+     0.88
+    ],
+    "reason": "F14–F16 男生后脑凭空多出一根木棍，随后消失，属道具突兀出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1-probe",
+    "seen": "F14–F16 男生后脑出现一根木棍，但未显示击打过程；原漫画中无此内容。",
+    "evidence": [
+     0.83,
+     0.88
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

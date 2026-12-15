@@ -1,0 +1,192 @@
+{
+ "raw_candidates": [
+  {
+   "id": "s1c1",
+   "file": "W02_lovehina_split_seg1_c1__a1.mp4",
+   "sha256": "07be442a602bd52c47354a16ad4f7a21520f33f889763b6016161d67c298948e",
+   "task": "cgt-20261212211518-y05j1",
+   "seed": 48858,
+   "cost": 2.0079,
+   "frames": 97,
+   "gen_seconds": 126
+  },
+  {
+   "id": "s1c2",
+   "file": "W02_lovehina_split_seg1_c2__a1.mp4",
+   "sha256": "5c2a6832a21a5199b66f388d31de889b8155f4fb4132b2397a8134ce7a565401",
+   "task": "cgt-20261212212116-0q86g",
+   "seed": 18940,
+   "cost": 2.0079,
+   "frames": 97,
+   "gen_seconds": 121
+  },
+  {
+   "id": "s1c3",
+   "file": "W02_lovehina_split_seg1_c3__a1.mp4",
+   "sha256": "75aebd847ebb0009174c7b30a1a665e1a62da2345a4a1be50c0530b96d27c62e",
+   "task": "cgt-20261212212654-dr7v5",
+   "seed": 51888,
+   "cost": 2.0079,
+   "frames": 97,
+   "gen_seconds": 153
+  },
+  {
+   "id": "s2c1",
+   "file": "W02_lovehina_split_seg2_c1__a1.mp4",
+   "sha256": "ce216747ee2daf712b63b3ea0c3c56cadd301baea77c39ab4964202f91c51666",
+   "task": "cgt-20261212211641-be38i",
+   "seed": 51331,
+   "cost": 2.0079,
+   "frames": 97,
+   "gen_seconds": 124
+  },
+  {
+   "id": "s2c2",
+   "file": "W02_lovehina_split_seg2_c2__a1.mp4",
+   "sha256": "e93ea0ed9d129431cfb9d4457a104c623d7f81c874e4551c7dd5322a080f30b6",
+   "task": "cgt-20261212212231-t5y80",
+   "seed": 33551,
+   "cost": 2.0079,
+   "frames": 97,
+   "gen_seconds": 149
+  },
+  {
+   "id": "s2c3",
+   "file": "W02_lovehina_split_seg2_c3__a1.mp4",
+   "sha256": "f941f752215f46fa56c4aab605bec08b053ec564ad2e156199f9c6a8871c640e",
+   "task": "cgt-20261212212834-hs7xi",
+   "seed": 95928,
+   "cost": 2.0079,
+   "frames": 97,
+   "gen_seconds": 122
+  },
+  {
+   "id": "s3c1",
+   "file": "W02_lovehina_split_seg3_c1__a1.mp4",
+   "sha256": "036e99b8fff6c2ce3c3ddb443ad7a628803d80fe6222c4bddc04c02a87b80309",
+   "task": "cgt-20261212211742-2yk5h",
+   "seed": 61922,
+   "cost": 3.4983,
+   "frames": 169,
+   "gen_seconds": 106
+  },
+  {
+   "id": "s3c2",
+   "file": "W02_lovehina_split_seg3_c2__a1.mp4",
+   "sha256": "f0650da557c97685af78cf63c933d5a47f1ac2e0a2846444611533720909995a",
+   "task": "cgt-20261212212328-egpe6",
+   "seed": 30522,
+   "cost": 3.4983,
+   "frames": 169,
+   "gen_seconds": 121
+  },
+  {
+   "id": "s3c3",
+   "file": "W02_lovehina_split_seg3_c3__a1.mp4",
+   "sha256": "a54e2aace0917aaab1c5db3d9973ddd3450fcae023a9d35d8ba0560a6916fa43",
+   "task": "cgt-20261212212936-j8yyd",
+   "seed": 58083,
+   "cost": 3.4983,
+   "frames": 169,
+   "gen_seconds": 136
+  }
+ ],
+ "spliced": [
+  {
+   "name": "path_111__s1c1_s2c1_s3c1",
+   "path": [
+    "s1c1",
+    "s2c1",
+    "s3c1"
+   ],
+   "file": "compare/path_111__s1c1_s2c1_s3c1.mp4",
+   "sha256": "e73f84095b04314cf177f3112ddab5d395e504ce65fa046868476680532a5d2c",
+   "seams_s": [
+    4.0417,
+    8.0833
+   ],
+   "verify": {
+    "ok": true,
+    "output_frames": 363,
+    "expected_frames": 363,
+    "seams": [
+     {
+      "seam_frame": 97,
+      "before_diff": 0.0006,
+      "after_diff": 0.0005,
+      "ok": true
+     },
+     {
+      "seam_frame": 194,
+      "before_diff": 0.0003,
+      "after_diff": 0.0001,
+      "ok": true
+     }
+    ]
+   },
+   "frames": 363,
+   "duration": 15.125,
+   "static_ratio": 0.577,
+   "audio_active": 0.755,
+   "seam_audio_jump_db": [
+    5.14,
+    4.8
+   ],
+   "methods": [
+    "first"
+   ]
+  },
+  {
+   "name": "path_211__s1c2_s2c1_s3c1",
+   "path": [
+    "s1c2",
+    "s2c1",
+    "s3c1"
+   ],
+   "file": "compare/path_211__s1c2_s2c1_s3c1.mp4",
+   "sha256": "34ffe100d9255a78c449614d859a21441890fffe2d3d4277abd7aafde2046081",
+   "seams_s": [
+    4.0417,
+    8.0833
+   ],
+   "verify": {
+    "ok": true,
+    "output_frames": 363,
+    "expected_frames": 363,
+    "seams": [
+     {
+      "seam_frame": 97,
+      "before_diff": 0.0007,
+      "after_diff": 0.0005,
+      "ok": true
+     },
+     {
+      "seam_frame": 194,
+      "before_diff": 0.0003,
+      "after_diff": 0.0001,
+      "ok": true
+     }
+    ]
+   },
+   "frames": 363,
+   "duration": 15.125,
+   "static_ratio": 0.7311,
+   "audio_active": 0.7417,
+   "seam_audio_jump_db": [
+    3.27,
+    4.8
+   ],
+   "methods": [
+    "independent",
+    "greedy",
+    "dp"
+   ]
+  }
+ ],
+ "whole_pick": "D01c1",
+ "side_by_side": [
+  "compare/sbs_whole_vs_splitDP.mp4",
+  "compare/sbs_first_vs_splitDP.mp4"
+ ],
+ "note": "side-by-side previews are silent; listen to the individual files"
+}

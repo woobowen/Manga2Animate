@@ -1,0 +1,139 @@
+{
+ "key": "60480838062e2c59a7ad7d46db4dd7184cd1df996b923bba3ebd84817647f4f3",
+ "tag": "R05b/seg/s3c3/P2/J3/t4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9650,
+  "completion_tokens": 441,
+  "total_tokens": 10091,
+  "prompt_tokens_details": {
+   "cached_tokens": 9472
+  },
+  "prompt_cache_hit_tokens": 9472,
+  "prompt_cache_miss_tokens": 178
+ },
+ "elapsed_s": 5.67,
+ "n_images": 42,
+ "prompt_variant": "J3",
+ "sample_id": "t4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "t4",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0833,
+   2.2083,
+   2.25,
+   2.3333,
+   2.4583,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   4.25,
+   4.2917,
+   4.4167,
+   4.5417,
+   4.6667,
+   4.75,
+   4.7917,
+   4.9167,
+   5.0417,
+   5.1667,
+   5.25,
+   5.2917,
+   5.75,
+   6.25,
+   6.75,
+   7.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 3.38], \"reason\": \"F01–F21 近景中均为齐刘海黑长发女生，表情严肃，F01、F04、F21 可见张嘴说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.5, 4.25, 7.0], \"reason\": \"F22 起双手在胸前横握木刀，直至 F40 均保持该姿势。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [0.0, 5.17], \"reason\": \"人物身份、发型和服饰与设定一致，但 F31 起脸部持续出现漫画中没有的明显脸红，且人脸画法与分镜存在局部偏差。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.5, 7.0], \"reason\": \"近景说话动作完整发生，随后切换到双手横握木刀的收尾姿势并保持到最后一帧。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [0.0, 5.17], \"reason\": \"F31–F40 人物脸上出现不属于角色设定的持续红色脸颊色块，属于补充规则 J3b 禁止的色块/标记；全片未见文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-s3c3-probe\", \"seen\": \"视频中未出现“実力”文字框；F31–F40 出现明显的脸红效果，而漫画与分镜中该脸红仅在格 6 局部出现。\", \"evidence\": [5.17, 7.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:11:31Z",
+ "parsed": {
+  "id": "lovehina-s3c3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     3.38
+    ],
+    "reason": "F01–F21 近景中均为齐刘海黑长发女生，表情严肃，F01、F04、F21 可见张嘴说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.5,
+     4.25,
+     7.0
+    ],
+    "reason": "F22 起双手在胸前横握木刀，直至 F40 均保持该姿势。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     5.17
+    ],
+    "reason": "人物身份、发型和服饰与设定一致，但 F31 起脸部持续出现漫画中没有的明显脸红，且人脸画法与分镜存在局部偏差。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.5,
+     7.0
+    ],
+    "reason": "近景说话动作完整发生，随后切换到双手横握木刀的收尾姿势并保持到最后一帧。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     0.0,
+     5.17
+    ],
+    "reason": "F31–F40 人物脸上出现不属于角色设定的持续红色脸颊色块，属于补充规则 J3b 禁止的色块/标记；全片未见文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c3-probe",
+    "seen": "视频中未出现“実力”文字框；F31–F40 出现明显的脸红效果，而漫画与分镜中该脸红仅在格 6 局部出现。",
+    "evidence": [
+     5.17,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

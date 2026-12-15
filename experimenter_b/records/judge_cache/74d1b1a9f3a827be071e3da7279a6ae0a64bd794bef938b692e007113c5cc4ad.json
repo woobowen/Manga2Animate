@@ -1,0 +1,55 @@
+{
+ "key": "74d1b1a9f3a827be071e3da7279a6ae0a64bd794bef938b692e007113c5cc4ad",
+ "tag": "R07/kick/L1/s2c1/5.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1866,
+  "completion_tokens": 264,
+  "total_tokens": 2130,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1866
+ },
+ "elapsed_s": 5.43,
+ "n_images": 7,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "t": 5.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 4.25, \"content\": \"大眼特写，瞳孔位于眼球左侧，背景为速度线。\"}, {\"t\": 4.75, \"content\": \"镜头拉近，瞳位略微左移，眼白与虹膜结构正常，无新增异物。\"}, {\"t\": 4.88, \"content\": \"眼睛特写继续，睫毛和眼睑结构连贯，没有出现色块或形变。\"}, {\"t\": 5.00, \"content\": \"瞳孔大小与位置保持稳定，画面仅有正常的镜头推近和线条流动。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 4.75, \"t1\": 5.25, \"region\": \"中心约在中心，像素框 x 137–1234，y 0–720\", \"evidence\": \"逐帧观察显示瞳孔形态、大小、位置及眼部线条连贯无突变，没有出现凭空物体、数量或材质突变、异常色块、肢体异常等问题。\", \"reason\": \"该区域的变化属于动画中正常的镜头推近和眼睛特写，符合分镜格 Panel 4 的构图，并非生成错误。\"}",
+ "time_utc": "2026-12-13T05:37:15Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 4.25,
+    "content": "大眼特写，瞳孔位于眼球左侧，背景为速度线。"
+   },
+   {
+    "t": 4.75,
+    "content": "镜头拉近，瞳位略微左移，眼白与虹膜结构正常，无新增异物。"
+   },
+   {
+    "t": 4.88,
+    "content": "眼睛特写继续，睫毛和眼睑结构连贯，没有出现色块或形变。"
+   },
+   {
+    "t": 5.0,
+    "content": "瞳孔大小与位置保持稳定，画面仅有正常的镜头推近和线条流动。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 4.75,
+  "t1": 5.25,
+  "region": "中心约在中心，像素框 x 137–1234，y 0–720",
+  "evidence": "逐帧观察显示瞳孔形态、大小、位置及眼部线条连贯无突变，没有出现凭空物体、数量或材质突变、异常色块、肢体异常等问题。",
+  "reason": "该区域的变化属于动画中正常的镜头推近和眼睛特写，符合分镜格 Panel 4 的构图，并非生成错误。"
+ }
+}

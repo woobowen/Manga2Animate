@@ -1,0 +1,46 @@
+{
+ "key": "0a9b2528610bd35c1a277e22a44d1314649da1d75495d0af6f60455e2b31a74d",
+ "tag": "R063ctl/J4-observe/s3c2__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 12147,
+  "total_tokens": 12232,
+  "completion_tokens": 85,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 11136
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.43,
+ "n_images": 58,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__missing_action",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 7.0, \"people\": [\"黑色长直发、齐刘海，肤色白皙，穿白色衬衫（衣领可见），张口说话，表情愤怒，面向画面右前方\"], \"props\": [], \"scene\": \"蓝天白云，天空背景\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:23:21Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 7.0,
+    "people": [
+     "黑色长直发、齐刘海，肤色白皙，穿白色衬衫（衣领可见），张口说话，表情愤怒，面向画面右前方"
+    ],
+    "props": [],
+    "scene": "蓝天白云，天空背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

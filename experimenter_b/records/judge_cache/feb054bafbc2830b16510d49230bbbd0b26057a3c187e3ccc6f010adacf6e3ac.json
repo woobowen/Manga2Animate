@@ -1,0 +1,101 @@
+{
+ "key": "feb054bafbc2830b16510d49230bbbd0b26057a3c187e3ccc6f010adacf6e3ac",
+ "tag": "R063ctl/SPEC/s2c2__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 589,
+  "completion_tokens": 540,
+  "total_tokens": 1129,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 461
+ },
+ "elapsed_s": 2.5,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__freeze"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 3: 一根木制柱子\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一个水平木制边缘\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一把木剑的尖端\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"少年：黑色短发，戴圆框眼镜，白色衬衫，惊恐表情，嘴巴张开，双手抓住前方木制边缘\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 3: 惊恐表情，眼睛瞪大成点状，有汗滴\", \"status\": \"CONSISTENT\", \"quote\": \"少年：黑色短发，戴圆框眼镜，白色衬衫，惊恐表情，嘴巴张开，双手抓住前方木制边缘\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 4: 一把木剑\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一根小棍\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"少年：黑色短发，戴圆框眼镜，白色衬衫，头部背对镜头\", \"t0\": 0.92, \"t1\": 4.0}, {\"spec\": \"clip 4: 刺猬头竖起\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一根小棍击中后脑勺\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:29:01Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: 一根木制柱子",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一个水平木制边缘",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一把木剑的尖端",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "少年：黑色短发，戴圆框眼镜，白色衬衫，惊恐表情，嘴巴张开，双手抓住前方木制边缘",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: 惊恐表情，眼睛瞪大成点状，有汗滴",
+    "status": "CONSISTENT",
+    "quote": "少年：黑色短发，戴圆框眼镜，白色衬衫，惊恐表情，嘴巴张开，双手抓住前方木制边缘",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 4: 一把木剑",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一根小棍",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "少年：黑色短发，戴圆框眼镜，白色衬衫，头部背对镜头",
+    "t0": 0.92,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: 刺猬头竖起",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一根小棍击中后脑勺",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

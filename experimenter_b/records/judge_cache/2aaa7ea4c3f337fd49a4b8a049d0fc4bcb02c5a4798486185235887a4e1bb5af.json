@@ -1,0 +1,101 @@
+{
+ "key": "2aaa7ea4c3f337fd49a4b8a049d0fc4bcb02c5a4798486185235887a4e1bb5af",
+ "tag": "R04/base/seam/s2c3->s3c1/J1-seam/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 468,
+  "total_tokens": 4658,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 222
+ },
+ "elapsed_s": 5.82,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3->s3c1\", \"before\": {\"people\": \"左侧女性：黑色长直发、齐刘海，白色上衣、深色百褶裙，双臂交叉，肩后横扛一根木刀；右侧男性：黑色短发、戴眼镜、白色上衣，背对镜头，双手扶在木栏上。\", \"objects\": \"木刀（归女性，横扛在肩）；木栏/木制建筑结构（场景中的静态物体）。\", \"scene\": \"户外木制走廊/阳台，晴朗蓝天。\"}, \"after\": {\"people\": \"女性：黑色长直发、齐刘海，白色上衣，近景，表情严肃，嘴巴张开。\", \"objects\": \"画面内无可见的其他重要物件，拍摄角度下木刀未入镜。\", \"scene\": \"户外，晴朗蓝天，背景淡化。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾女性为黑色长直发齐刘海、白色上衣；后段开头特写中的女性发型和白色上衣完全一致，身份服饰延续自然。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女性双臂交叉、肩扛木刀；后段为面部特写，木刀未入镜，属于特写镜头下的正常范围。男性按允许规则可不入镜，无矛盾。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"对峙镜头切到人物面部特写，符合“对峙转特写”的切镜类型。背景淡去、男生不入镜均为允许变化，空间转场逻辑可以接上。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:47:38Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c1",
+  "before": {
+   "people": "左侧女性：黑色长直发、齐刘海，白色上衣、深色百褶裙，双臂交叉，肩后横扛一根木刀；右侧男性：黑色短发、戴眼镜、白色上衣，背对镜头，双手扶在木栏上。",
+   "objects": "木刀（归女性，横扛在肩）；木栏/木制建筑结构（场景中的静态物体）。",
+   "scene": "户外木制走廊/阳台，晴朗蓝天。"
+  },
+  "after": {
+   "people": "女性：黑色长直发、齐刘海，白色上衣，近景，表情严肃，嘴巴张开。",
+   "objects": "画面内无可见的其他重要物件，拍摄角度下木刀未入镜。",
+   "scene": "户外，晴朗蓝天，背景淡化。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾女性为黑色长直发齐刘海、白色上衣；后段开头特写中的女性发型和白色上衣完全一致，身份服饰延续自然。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女性双臂交叉、肩扛木刀；后段为面部特写，木刀未入镜，属于特写镜头下的正常范围。男性按允许规则可不入镜，无矛盾。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "对峙镜头切到人物面部特写，符合“对峙转特写”的切镜类型。背景淡去、男生不入镜均为允许变化，空间转场逻辑可以接上。"
+   }
+  ],
+  "review_needed": false
+ }
+}

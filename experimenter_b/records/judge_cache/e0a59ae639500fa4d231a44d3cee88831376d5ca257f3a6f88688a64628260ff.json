@@ -1,0 +1,56 @@
+{
+ "key": "e0a59ae639500fa4d231a44d3cee88831376d5ca257f3a6f88688a64628260ff",
+ "tag": "R063ctl/J4-observe/s3c2__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8899,
+  "total_tokens": 9057,
+  "completion_tokens": 158,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8064
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 34.92,
+ "n_images": 42,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__benign_zoom",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"黑长直齐刘海少女，浅色衣领，表情从愤怒到开口说话又回到严肃，头部有细微动作变化\"], \"props\": [], \"scene\": \"蓝天白云背景下的半身特写\", \"text\": \"无\"}, {\"t0\": 3.25, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，白色交领道服，表情严肃愤怒，双手平举握住木刀，脸颊泛红\"], \"props\": [\"少女双手持一把木色木刀（含刀鞘），横置于胸前\"]}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:22:54Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.12,
+    "people": [
+     "黑长直齐刘海少女，浅色衣领，表情从愤怒到开口说话又回到严肃，头部有细微动作变化"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景下的半身特写",
+    "text": "无"
+   },
+   {
+    "t0": 3.25,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海少女，白色交领道服，表情严肃愤怒，双手平举握住木刀，脸颊泛红"
+    ],
+    "props": [
+     "少女双手持一把木色木刀（含刀鞘），横置于胸前"
+    ]
+   }
+  ],
+  "anomalies": []
+ }
+}

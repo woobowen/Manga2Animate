@@ -1,0 +1,135 @@
+{
+ "key": "aacb338e1c1e521a6d6847012e8f3c1f3baac641e23a42a84aaa71b3cafcf48b",
+ "tag": "R07/kick/seg/s1c1/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8318,
+  "total_tokens": 8678,
+  "completion_tokens": 360,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7252
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.39,
+ "n_images": 36,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [4.12, 5.0], \"reason\": \"特写中女孩双眼睁大向上看，视线朝右上方。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.0, 4.0], \"reason\": \"画右上方有巨大圆柱体倾斜，处于下落/砸落姿态。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.0, 4.5], \"reason\": \"双马尾女孩发型服饰与设定一致，但下方仅能见眼部大特写，路人简化明显。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"罐体翻滚与女孩抬头惊恐均完整呈现，巨柱下落也可见。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"无肢体崩坏、物体凭空出现消失，画面中无文字或字幕。\"}], \"observations\": [{\"id\": \"kick-s1c1-probe\", \"seen\": \"前景小罐在空中持续翻滚，中景女孩视线同时向上望，巨柱在侧上方，未见由镜头推近造成的下落误判。\", \"evidence\": [0.75, 1.38, 2.5, 4.38]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:52:18Z",
+ "parsed": {
+  "id": "kick-s1c1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     4.12,
+     5.0
+    ],
+    "reason": "特写中女孩双眼睁大向上看，视线朝右上方。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0,
+     4.0
+    ],
+    "reason": "画右上方有巨大圆柱体倾斜，处于下落/砸落姿态。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.0,
+     4.5
+    ],
+    "reason": "双马尾女孩发型服饰与设定一致，但下方仅能见眼部大特写，路人简化明显。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "罐体翻滚与女孩抬头惊恐均完整呈现，巨柱下落也可见。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "无肢体崩坏、物体凭空出现消失，画面中无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c1-probe",
+    "seen": "前景小罐在空中持续翻滚，中景女孩视线同时向上望，巨柱在侧上方，未见由镜头推近造成的下落误判。",
+    "evidence": [
+     0.75,
+     1.38,
+     2.5,
+     4.38
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "key": "751aef902a886b28f9c2412a7ec47414cb4a2033407be4530f47f131f7337274",
+ "tag": "R07/kick/seam/s1c1->s2c2/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4901,
+  "completion_tokens": 463,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 32.61,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1->s2c2\", \"before\": {\"people\": \"黑发双马尾女孩，浅卡其色立领拉链外套，仅眼部特写，瞳孔放大、额头冒汗，惊恐\", \"objects\": \"无可见，落下的圆柱体已在面部特写中出画\", \"scene\": \"极近眼部特写，背景虚化灰白\"}, \"after\": {\"people\": \"同一黑发双马尾女孩，浅卡其色立领拉链外套，正面中景，张嘴惊恐、冒汗；背景含两名奔跑的西装男子\", \"objects\": \"未知矩形碎片/纸片围在女孩周围，右侧背景有开裂的大型圆柱体\", \"scene\": \"开阔室内，白色条纹速度线背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"双帧均显示双马尾、浅卡其色立领拉链外套的同一女孩，发型、服饰与面部特征一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为眼部惊恐特写，圆柱体已暂时出画；后段切至惊恐表情中景，符合允许物体出画的设定，但前段缺圆柱体下落状态、后段多出未知矩形飘浮碎片，存在轻微不连贯。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"动作延续（惊恐反应）方向合理，且允许切至面部；但前段极近特写转后段中景并显露出背景中的圆柱体与奔跑男子，空间信息有可察觉的跳变。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:58:02Z",
+ "parsed": {
+  "id": "kick-s1c1->s2c2",
+  "before": {
+   "people": "黑发双马尾女孩，浅卡其色立领拉链外套，仅眼部特写，瞳孔放大、额头冒汗，惊恐",
+   "objects": "无可见，落下的圆柱体已在面部特写中出画",
+   "scene": "极近眼部特写，背景虚化灰白"
+  },
+  "after": {
+   "people": "同一黑发双马尾女孩，浅卡其色立领拉链外套，正面中景，张嘴惊恐、冒汗；背景含两名奔跑的西装男子",
+   "objects": "未知矩形碎片/纸片围在女孩周围，右侧背景有开裂的大型圆柱体",
+   "scene": "开阔室内，白色条纹速度线背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "双帧均显示双马尾、浅卡其色立领拉链外套的同一女孩，发型、服饰与面部特征一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为眼部惊恐特写，圆柱体已暂时出画；后段切至惊恐表情中景，符合允许物体出画的设定，但前段缺圆柱体下落状态、后段多出未知矩形飘浮碎片，存在轻微不连贯。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "动作延续（惊恐反应）方向合理，且允许切至面部；但前段极近特写转后段中景并显露出背景中的圆柱体与奔跑男子，空间信息有可察觉的跳变。"
+   }
+  ],
+  "review_needed": false
+ }
+}

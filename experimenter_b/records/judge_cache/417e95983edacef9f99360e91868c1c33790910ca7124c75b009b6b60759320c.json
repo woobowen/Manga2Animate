@@ -1,0 +1,104 @@
+{
+ "key": "417e95983edacef9f99360e91868c1c33790910ca7124c75b009b6b60759320c",
+ "tag": "R07/kick/seam/s2c1->s3c1/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4458,
+  "total_tokens": 4860,
+  "completion_tokens": 402,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 17.22,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c1->s3c1\", \"before\": {\"people\": \"双马尾女孩，浅米色拉链运动服，睁大双眼、流汗、惊讶表情\", \"objects\": \"无可见物品\", \"scene\": \"灰色放射状漫画速度线背景\"}, \"after\": {\"people\": \"无可见人物面部，仅见穿深灰牛仔裤、棕黄色系带登山靴的腿部\", \"objects\": \"棕黄色系带登山靴、深灰牛仔裤\", \"scene\": \"铺有浅灰方形地砖的平地\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"UNKNOWN\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段仅可见女孩面部与米色运动服，后段仅可见登山靴与牛仔裤，没有露出可对应的发型、五官或服饰细节，无法确认是否为同一人。\"}, {\"name\": \"动作和物品状态\", \"score\": \"UNKNOWN\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为静止的惊讶表情，后段为脚踩地的动作，两者动作类型不同且无直接因果关系，无法判断状态是否连续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为抽象速度线背景，后段为地砖地面，背景完全变化；但切镜类型为“察觉接行动”，从惊讶特写切到脚步准备动作符合漫画式省帧逻辑，只是缺乏空间锚点。\"}]}",
+ "time_utc": "2026-12-13T05:02:53Z",
+ "parsed": {
+  "id": "kick-s2c1->s3c1",
+  "before": {
+   "people": "双马尾女孩，浅米色拉链运动服，睁大双眼、流汗、惊讶表情",
+   "objects": "无可见物品",
+   "scene": "灰色放射状漫画速度线背景"
+  },
+  "after": {
+   "people": "无可见人物面部，仅见穿深灰牛仔裤、棕黄色系带登山靴的腿部",
+   "objects": "棕黄色系带登山靴、深灰牛仔裤",
+   "scene": "铺有浅灰方形地砖的平地"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段仅可见女孩面部与米色运动服，后段仅可见登山靴与牛仔裤，没有露出可对应的发型、五官或服饰细节，无法确认是否为同一人。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为静止的惊讶表情，后段为脚踩地的动作，两者动作类型不同且无直接因果关系，无法判断状态是否连续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为抽象速度线背景，后段为地砖地面，背景完全变化；但切镜类型为“察觉接行动”，从惊讶特写切到脚步准备动作符合漫画式省帧逻辑，只是缺乏空间锚点。"
+   }
+  ]
+ }
+}

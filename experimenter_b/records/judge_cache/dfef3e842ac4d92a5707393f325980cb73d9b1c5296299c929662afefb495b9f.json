@@ -1,0 +1,105 @@
+{
+ "key": "dfef3e842ac4d92a5707393f325980cb73d9b1c5296299c929662afefb495b9f",
+ "tag": "R07/elf3/seam/s2c3->s3c3/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5182,
+  "completion_tokens": 415,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 24.55,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3->s3c3\", \"before\": {\"people\": \"银白长发精灵女性，紫瞳、尖耳，穿紫色边缘深色服装，表情震惊、流汗、张嘴\", \"objects\": \"无可见物品\", \"scene\": \"极端面部特写，背景空白\"}, \"after\": {\"people\": \"深蓝短发男性，蓝瞳，穿蓝白相间束腰外衣、深色裤、靴子，双手持剑奔跑\", \"objects\": \"长剑（男性手持）、身后巨大烟尘、隐约可见的多个蜥蜴状生物/怪物\", \"scene\": \"户外泥土地面，背景大片烟尘和蓝天\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"反应转揭示切镜，前后画面为不同人物（前为精灵女性，后为男性），不适用人物延续性检查。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后主体不同，前段为对话反应中的静态震惊表情，后段为奔跑动作及持剑，物品状态无法直接对比。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾精灵女性露出极度震惊表情，后段开头立即切换到男性被怪物追逐的奔跑场面，符合“惊讶之后揭示追逐场面”的切镜意图，空间从特写切换到户外全景自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:43:46Z",
+ "parsed": {
+  "id": "elf3-s2c3->s3c3",
+  "before": {
+   "people": "银白长发精灵女性，紫瞳、尖耳，穿紫色边缘深色服装，表情震惊、流汗、张嘴",
+   "objects": "无可见物品",
+   "scene": "极端面部特写，背景空白"
+  },
+  "after": {
+   "people": "深蓝短发男性，蓝瞳，穿蓝白相间束腰外衣、深色裤、靴子，双手持剑奔跑",
+   "objects": "长剑（男性手持）、身后巨大烟尘、隐约可见的多个蜥蜴状生物/怪物",
+   "scene": "户外泥土地面，背景大片烟尘和蓝天"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "反应转揭示切镜，前后画面为不同人物（前为精灵女性，后为男性），不适用人物延续性检查。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后主体不同，前段为对话反应中的静态震惊表情，后段为奔跑动作及持剑，物品状态无法直接对比。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾精灵女性露出极度震惊表情，后段开头立即切换到男性被怪物追逐的奔跑场面，符合“惊讶之后揭示追逐场面”的切镜意图，空间从特写切换到户外全景自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

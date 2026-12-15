@@ -1,0 +1,101 @@
+{
+ "key": "92c74fd1bbdf636fc03f515b27dfe4edf3014c9a1b0ee02034a5d42442a7c212",
+ "tag": "R063ctl/J4/s3c1__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7893,
+  "completion_tokens": 446,
+  "total_tokens": 8339,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7381
+ },
+ "elapsed_s": 4.7,
+ "n_images": 31,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__local_glitch",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1__local_glitch\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.88], \"reason\": \"近景中为齐刘海黑长发女生，表情严肃/愤怒，0.0-2.88秒嘴部开合有说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.38, 7.0], \"reason\": \"最后镜头中她双手在胸前横握一根棕色木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"人物身份、齐刘海黑长发、白色道服上衣与设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.38], \"reason\": \"前段说话动作完整发生，后段双手横握木刀姿势持续到结尾。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [4.12, 4.5], \"reason\": \"4.12-4.5秒木刀右侧凭空出现木质分叉结构遮挡嘴部，属道具异常。\"}], \"observations\": [{\"id\": \"lovehina-s3c1__local_glitch-probe\", \"seen\": \"后段脸颊有红晕；画面中未见“実力”文字框或字幕。\", \"evidence\": [3.12, 7.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 4.12, \"t1\": 4.5, \"region\": \"右中/嘴部前方\", \"evidence\": \"木刀右侧突然多出一段木质分叉结构并遮挡嘴部，随后消失。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:22:16Z",
+ "parsed": {
+  "id": "lovehina-s3c1__local_glitch",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.88
+    ],
+    "reason": "近景中为齐刘海黑长发女生，表情严肃/愤怒，0.0-2.88秒嘴部开合有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.38,
+     7.0
+    ],
+    "reason": "最后镜头中她双手在胸前横握一根棕色木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "人物身份、齐刘海黑长发、白色道服上衣与设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.38
+    ],
+    "reason": "前段说话动作完整发生，后段双手横握木刀姿势持续到结尾。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     4.12,
+     4.5
+    ],
+    "reason": "4.12-4.5秒木刀右侧凭空出现木质分叉结构遮挡嘴部，属道具异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1__local_glitch-probe",
+    "seen": "后段脸颊有红晕；画面中未见“実力”文字框或字幕。",
+    "evidence": [
+     3.12,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 4.12,
+    "t1": 4.5,
+    "region": "右中/嘴部前方",
+    "evidence": "木刀右侧突然多出一段木质分叉结构并遮挡嘴部，随后消失。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

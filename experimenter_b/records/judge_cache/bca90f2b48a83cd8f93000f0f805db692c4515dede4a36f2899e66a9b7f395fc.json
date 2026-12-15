@@ -1,0 +1,102 @@
+{
+ "key": "bca90f2b48a83cd8f93000f0f805db692c4515dede4a36f2899e66a9b7f395fc",
+ "tag": "R07/kick/seam/s2c2->s3c3/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4458,
+  "completion_tokens": 445,
+  "total_tokens": 4903,
+  "prompt_tokens_details": {
+   "cached_tokens": 4224
+  },
+  "prompt_cache_hit_tokens": 4224,
+  "prompt_cache_miss_tokens": 234
+ },
+ "elapsed_s": 7.91,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c2->s3c3\", \"before\": {\"people\": \"双马尾黑发少女（穿浅色运动外套，神情紧张出汗，处于察觉危险的状态）\", \"objects\": \"无明确归属物，背景速度线强化紧张感\", \"scene\": \"抽象速度线背景，无具体环境参照\"}, \"after\": {\"people\": \"短发黄褐色头发男生（穿深灰西装、白衬衫、深色领带，表情愤怒，正在踢击）；双马尾少女（背影，位于画面下方，蓝白运动外套）\", \"objects\": \"棕色厚底工装靴（男生脚上，踢击状）；金属圆柱体/垃圾桶（被踢中，表面凹陷）；淡蓝灰网格地砖地面\", \"scene\": \"室内走廊/地面，灰色瓷砖地面，有速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段仅为少女眼部特写，后段新出场男生与少女背影，缺乏可直接对应的同一人物服饰延续证据。\"}, {\"name\": \"动作和物品状态\", \"score\": \"UNKNOWN\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段少女睁大眼、出汗的察觉动作与后段男生踢击、少女背影之间缺少直接动作衔接帧，无法确认是否为同一人的行动。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"UNKNOWN\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为抽象速度线背景，无具体空间参照；后段为瓷砖地面及圆柱体，两者缺乏可对比的空间位置关系，且少女与圆柱体的相对位置无法判定。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:05:16Z",
+ "parsed": {
+  "id": "kick-s2c2->s3c3",
+  "before": {
+   "people": "双马尾黑发少女（穿浅色运动外套，神情紧张出汗，处于察觉危险的状态）",
+   "objects": "无明确归属物，背景速度线强化紧张感",
+   "scene": "抽象速度线背景，无具体环境参照"
+  },
+  "after": {
+   "people": "短发黄褐色头发男生（穿深灰西装、白衬衫、深色领带，表情愤怒，正在踢击）；双马尾少女（背影，位于画面下方，蓝白运动外套）",
+   "objects": "棕色厚底工装靴（男生脚上，踢击状）；金属圆柱体/垃圾桶（被踢中，表面凹陷）；淡蓝灰网格地砖地面",
+   "scene": "室内走廊/地面，灰色瓷砖地面，有速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段仅为少女眼部特写，后段新出场男生与少女背影，缺乏可直接对应的同一人物服饰延续证据。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段少女睁大眼、出汗的察觉动作与后段男生踢击、少女背影之间缺少直接动作衔接帧，无法确认是否为同一人的行动。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为抽象速度线背景，无具体空间参照；后段为瓷砖地面及圆柱体，两者缺乏可对比的空间位置关系，且少女与圆柱体的相对位置无法判定。"
+   }
+  ],
+  "review_needed": true
+ }
+}

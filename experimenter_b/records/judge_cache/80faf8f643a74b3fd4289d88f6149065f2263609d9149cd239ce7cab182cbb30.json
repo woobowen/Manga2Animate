@@ -1,0 +1,121 @@
+{
+ "key": "80faf8f643a74b3fd4289d88f6149065f2263609d9149cd239ce7cab182cbb30",
+ "tag": "R02/seam/23/c1->paper",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4188,
+  "completion_tokens": 496,
+  "total_tokens": 4684,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4188
+ },
+ "elapsed_s": 6.33,
+ "n_images": 17,
+ "meta": {
+  "step": "seams",
+  "from_seg": 2,
+  "a": "c1",
+  "b": "paper",
+  "same_video": false,
+  "frame_times": [
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.2083,
+   7.3333,
+   7.4583,
+   8.75,
+   8.875,
+   9.0,
+   9.125,
+   9.25,
+   9.375,
+   9.5
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t006.708_n0161.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t006.833_n0164.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t006.958_n0167.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.083_n0170.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.208_n0173.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.333_n0176.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_tail_0.75s_8fps/t007.458_n0179.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t008.750_n0210.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t008.875_n0213.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.000_n0216.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.125_n0219.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.250_n0222.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.375_n0225.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg3/S_head_0.75s_8fps/t009.500_n0228.jpg"
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-seam23-c1-paper\", \"before\": {\"people\": \"左侧为成濑川奈留：黑长直齐刘海、白色短袖上衣、深蓝/黑色百褶裙，双臂抱胸，木刀斜擦腰后；右侧男生：黑色短刺发、眼镜、浅灰白色衬衫，手抓木制横杆，表情惊惶流汗\", \"objects\": \"木刀（归奈留，横擦于背后）；木制横杆/木梁（归场景，男生扶靠）\", \"scene\": \"蓝天白云、木制建筑外廊，白天室外\"}, \"after\": {\"people\": \"成濑川奈留：黑长直齐刘海、白色上衣、深色下装，近景；近景可见其双手握木刀\", \"objects\": \"木刀（归奈留，双手握持，刀镡朝前）\", \"scene\": \"蓝天白云，背景淡化，白天室外\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [6.71, 7.46], \"evidence_after\": [8.75, 9.5], \"reason\": \"前后两侧女生均为黑长直齐刘海、白色上衣，瞳色与眉形一致，男生因允许变化不入镜不扣分。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [6.71, 7.46], \"evidence_after\": [8.75, 9.5], \"reason\": \"前段奈留双臂抱胸、木刀斜擦背后；后段近景变为双手握木刀于胸前。对峙转特写时持刀动作发生切换，有可察觉但不严重的动作跳跃。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [6.71, 7.46], \"evidence_after\": [8.75, 9.5], \"reason\": \"切镜类型为对峙转特写，后段是女生近景、背景淡去，符合允许换角度和淡去背景的变化；前段同处白天室外蓝天白云，转场逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:39:55Z",
+ "parsed": {
+  "id": "lovehina-seam23-c1-paper",
+  "before": {
+   "people": "左侧为成濑川奈留：黑长直齐刘海、白色短袖上衣、深蓝/黑色百褶裙，双臂抱胸，木刀斜擦腰后；右侧男生：黑色短刺发、眼镜、浅灰白色衬衫，手抓木制横杆，表情惊惶流汗",
+   "objects": "木刀（归奈留，横擦于背后）；木制横杆/木梁（归场景，男生扶靠）",
+   "scene": "蓝天白云、木制建筑外廊，白天室外"
+  },
+  "after": {
+   "people": "成濑川奈留：黑长直齐刘海、白色上衣、深色下装，近景；近景可见其双手握木刀",
+   "objects": "木刀（归奈留，双手握持，刀镡朝前）",
+   "scene": "蓝天白云，背景淡化，白天室外"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     8.75,
+     9.5
+    ],
+    "reason": "前后两侧女生均为黑长直齐刘海、白色上衣，瞳色与眉形一致，男生因允许变化不入镜不扣分。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     8.75,
+     9.5
+    ],
+    "reason": "前段奈留双臂抱胸、木刀斜擦背后；后段近景变为双手握木刀于胸前。对峙转特写时持刀动作发生切换，有可察觉但不严重的动作跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     8.75,
+     9.5
+    ],
+    "reason": "切镜类型为对峙转特写，后段是女生近景、背景淡去，符合允许换角度和淡去背景的变化；前段同处白天室外蓝天白云，转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1-seam",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

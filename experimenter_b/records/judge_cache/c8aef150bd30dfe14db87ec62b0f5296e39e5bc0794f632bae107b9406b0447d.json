@@ -1,0 +1,140 @@
+{
+ "key": "c8aef150bd30dfe14db87ec62b0f5296e39e5bc0794f632bae107b9406b0447d",
+ "tag": "R07/kick/seg/WHc2w2/P2/J3/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9466,
+  "total_tokens": 9819,
+  "completion_tokens": 353,
+  "prompt_tokens_details": {
+   "cached_tokens": 9216,
+   "image_tokens": 8212
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 11.8,
+ "n_images": 41,
+ "prompt_variant": "J3",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "whole",
+  "frame_times": [
+   6.5,
+   6.75,
+   7.0833,
+   7.2083,
+   7.25,
+   7.3333,
+   7.4583,
+   7.5833,
+   7.7083,
+   7.75,
+   7.8333,
+   7.9167,
+   7.9583,
+   8.0417,
+   8.1667,
+   8.25,
+   8.2917,
+   8.4167,
+   8.5417,
+   8.6667,
+   8.7083,
+   8.75,
+   8.7917,
+   8.8333,
+   8.9167,
+   8.9583,
+   9.0833,
+   9.2083,
+   9.25,
+   9.3333,
+   9.4583,
+   9.5833,
+   9.625,
+   9.75,
+   9.875,
+   10.0,
+   10.125,
+   10.2083
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [6.5, 7.08, 8.42], \"reason\": \"F01至F17显示双马尾女孩睁大眼睛、张嘴的惊恐近景。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [8.54, 9.21, 10.0], \"reason\": \"F18起出现一只睁大眼睛的极近特写，持续到F36。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [6.5, 8.54], \"reason\": \"女孩与眼睛特写人物身份、发型服饰及画风与原设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [6.5, 8.42, 8.54], \"reason\": \"惊恐表情近景与眼睛特写两个动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [10.12, 10.21], \"reason\": \"F37-F38地板镜头中前景无明显交代的脚和阴影进入画面，物体凭空出现。\"}], \"observations\": [{\"id\": \"kick-WHc2w2-probe\", \"seen\": \"画面中未出现赶来的人，无文字字幕；画外喊声无法从图像判断。\", \"evidence\": [10.12]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:23:47Z",
+ "parsed": {
+  "id": "kick-WHc2w2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     6.5,
+     7.08,
+     8.42
+    ],
+    "reason": "F01至F17显示双马尾女孩睁大眼睛、张嘴的惊恐近景。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     8.54,
+     9.21,
+     10.0
+    ],
+    "reason": "F18起出现一只睁大眼睛的极近特写，持续到F36。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.54
+    ],
+    "reason": "女孩与眼睛特写人物身份、发型服饰及画风与原设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42,
+     8.54
+    ],
+    "reason": "惊恐表情近景与眼睛特写两个动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     10.12,
+     10.21
+    ],
+    "reason": "F37-F38地板镜头中前景无明显交代的脚和阴影进入画面，物体凭空出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc2w2-probe",
+    "seen": "画面中未出现赶来的人，无文字字幕；画外喊声无法从图像判断。",
+    "evidence": [
+     10.12
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

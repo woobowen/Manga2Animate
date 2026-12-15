@@ -1,0 +1,52 @@
+{
+ "key": "884879a5452e340b2bed2afd438d3e4031bd42058db9d528b8257e0da2ecc6b9",
+ "tag": "R07/kick/J4-observe/s2c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7275,
+  "completion_tokens": 145,
+  "total_tokens": 7420,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 7147
+ },
+ "elapsed_s": 4.63,
+ "n_images": 34,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.75, \"people\": [\"黑发双马尾少女，穿灰绿色高领拉链上衣，表情惊恐，张嘴抬头\"], \"props\": [], \"scene\": \"浅色背景带放射状速度线，四周漂浮深灰色长方形块\", \"text\": \"无\"}, {\"t0\": 2.75, \"t1\": 5.0, \"people\": [\"黑发少女侧脸特写，睁大眼睛，脸颊有汗滴\"], \"props\": [], \"scene\": \"深灰色斜向速度线背景\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:34:36Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.75,
+    "people": [
+     "黑发双马尾少女，穿灰绿色高领拉链上衣，表情惊恐，张嘴抬头"
+    ],
+    "props": [],
+    "scene": "浅色背景带放射状速度线，四周漂浮深灰色长方形块",
+    "text": "无"
+   },
+   {
+    "t0": 2.75,
+    "t1": 5.0,
+    "people": [
+     "黑发少女侧脸特写，睁大眼睛，脸颊有汗滴"
+    ],
+    "props": [],
+    "scene": "深灰色斜向速度线背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

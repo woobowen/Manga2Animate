@@ -1,0 +1,62 @@
+{
+ "key": "32cd287a6e2df86867e6148f77dd5b318972b3e38a05c34e5bf6419949e3bdf6",
+ "tag": "R07dev/L1b/s1c3/2.50/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3225,
+  "total_tokens": 3522,
+  "completion_tokens": 297,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "image_tokens": 2610
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 11.88,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "t": 2.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.25, \"content\": \"框内是木制走廊柱子和蓝天背景，无其他物体。\"}, {\"t\": 2.38, \"content\": \"同一根木柱和蓝天，未出现新物体。\"}, {\"t\": 2.5, \"content\": \"镜头切换为动态分镜，框内出现深色包（剑道护具袋）的局部。\"}, {\"t\": 2.62, \"content\": \"框内被速度线占据，包的下缘出现在框底部。\"}, {\"t\": 2.75, \"content\": \"框内全为白底黑色速度线，无实体物。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 2.25, \"t1\": 2.75, \"region\": \"中心约在右上，像素框 x 868–1005，y 90–180\", \"evidence\": \"2.25s-2.38s框内只有木柱和天空，2.50s起为全新动态分镜，框内短暂出现包和速度线，与分镜Panel 1/Panel 2内容均无持续矛盾。\", \"reason\": \"该区域内容变化属于镜头切换/构图变化导致的合法差异，未发现多出道具、材质不同或短时错误。\"}",
+ "time_utc": "2026-12-13T03:19:24Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.25,
+    "content": "框内是木制走廊柱子和蓝天背景，无其他物体。"
+   },
+   {
+    "t": 2.38,
+    "content": "同一根木柱和蓝天，未出现新物体。"
+   },
+   {
+    "t": 2.5,
+    "content": "镜头切换为动态分镜，框内出现深色包（剑道护具袋）的局部。"
+   },
+   {
+    "t": 2.62,
+    "content": "框内被速度线占据，包的下缘出现在框底部。"
+   },
+   {
+    "t": 2.75,
+    "content": "框内全为白底黑色速度线，无实体物。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 2.25,
+  "t1": 2.75,
+  "region": "中心约在右上，像素框 x 868–1005，y 90–180",
+  "evidence": "2.25s-2.38s框内只有木柱和天空，2.50s起为全新动态分镜，框内短暂出现包和速度线，与分镜Panel 1/Panel 2内容均无持续矛盾。",
+  "reason": "该区域内容变化属于镜头切换/构图变化导致的合法差异，未发现多出道具、材质不同或短时错误。"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "key": "afc7ff97b6214e6ad92ae5ec93e7d32a6fd4d6b963ca369c7d3239179f216231",
+ "tag": "R07/elf3/seam/s2c1->s3c1/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5188,
+  "completion_tokens": 421,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 15.93,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1->s3c1\", \"before\": {\"people\": \"银发紫瞳精灵女性，戴黑色发带，穿紫黑色服饰，表情极度惊讶（瞳孔缩小、流汗）\", \"objects\": \"无\", \"scene\": \"模糊的室内/背景\"}, \"after\": {\"people\": \"黑发男性冒险者，穿蓝白相间服饰配胸甲，手持长剑，表情自信；多只绿色/棕色爬行类怪物\", \"objects\": \"长剑（男性持有）、剑鞘（男性佩戴）\", \"scene\": \"开阔沙地，背景有大量烟雾/尘土和蓝天\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为银发精灵女性，后段为黑发男性，人物完全更换；虽然切镜类型为反应转揭示，但视觉上无延续感。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女性处于静止惊讶状态，后段男性处于奔跑战斗状态；因切镜类型为揭示新场景，动作状态跳变属预期内，但不构成自然衔接。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为极近特写，后段直接切至全景追逐场面；符合‘反应转揭示’的逻辑（揭示令其惊讶的对象），但景别跳跃巨大且缺乏空间过渡。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:16:38Z",
+ "parsed": {
+  "id": "elf3-s2c1->s3c1",
+  "before": {
+   "people": "银发紫瞳精灵女性，戴黑色发带，穿紫黑色服饰，表情极度惊讶（瞳孔缩小、流汗）",
+   "objects": "无",
+   "scene": "模糊的室内/背景"
+  },
+  "after": {
+   "people": "黑发男性冒险者，穿蓝白相间服饰配胸甲，手持长剑，表情自信；多只绿色/棕色爬行类怪物",
+   "objects": "长剑（男性持有）、剑鞘（男性佩戴）",
+   "scene": "开阔沙地，背景有大量烟雾/尘土和蓝天"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为银发精灵女性，后段为黑发男性，人物完全更换；虽然切镜类型为反应转揭示，但视觉上无延续感。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女性处于静止惊讶状态，后段男性处于奔跑战斗状态；因切镜类型为揭示新场景，动作状态跳变属预期内，但不构成自然衔接。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为极近特写，后段直接切至全景追逐场面；符合‘反应转揭示’的逻辑（揭示令其惊讶的对象），但景别跳跃巨大且缺乏空间过渡。"
+   }
+  ],
+  "review_needed": false
+ }
+}

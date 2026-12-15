@@ -1,0 +1,47 @@
+{
+ "key": "3e8cf2fa25c8469aa8160f2e71a5bdb76a0422cc6e26c3a32c187e03ca4ad581",
+ "tag": "R063ctl/J4-observe/s1c1__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 5448,
+  "total_tokens": 5580,
+  "completion_tokens": 132,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 4800
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 25.84,
+ "n_images": 25,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__missing_action",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 4.0, \"people\": [\"左侧近景女性：黑色齐刘海长直发，面无表情、眼神向右侧看，保持静止\", \"右后方男性：黑色短发，戴圆框眼镜，穿白色短袖衬衫和深色长裤，趴/靠在木栏杆上，表情从平静变为张嘴惊讶，身体基本静止\"], \"props\": [], \"scene\": \"日间，木制缘侧/走廊与木栏杆，背景为天空和树木\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:16:27Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 4.0,
+    "people": [
+     "左侧近景女性：黑色齐刘海长直发，面无表情、眼神向右侧看，保持静止",
+     "右后方男性：黑色短发，戴圆框眼镜，穿白色短袖衬衫和深色长裤，趴/靠在木栏杆上，表情从平静变为张嘴惊讶，身体基本静止"
+    ],
+    "props": [],
+    "scene": "日间，木制缘侧/走廊与木栏杆，背景为天空和树木",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

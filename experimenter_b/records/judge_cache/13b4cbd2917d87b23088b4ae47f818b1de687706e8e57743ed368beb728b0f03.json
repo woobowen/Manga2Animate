@@ -1,0 +1,133 @@
+{
+ "key": "13b4cbd2917d87b23088b4ae47f818b1de687706e8e57743ed368beb728b0f03",
+ "tag": "R04/base/seg/s3c1/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7901,
+  "total_tokens": 8287,
+  "completion_tokens": 386,
+  "prompt_tokens_details": {
+   "cached_tokens": 7680,
+   "image_tokens": 6788
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 49.88,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s5",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.75,
+   5.25,
+   5.75,
+   6.25,
+   6.75,
+   7.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25, 0.75], \"reason\": \"特写画面显示同一名齐刘海黑长发少女，眉头紧锁表情严肃，嘴部多次张开闭合，呈现说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.62, 3.75, 4.0], \"reason\": \"最终镜头中她双手在胸前横握一根带护手的木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"角色为齐刘海黑长发少女，穿着白色道服，画风与原漫画设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.62, 3.62], \"reason\": \"先呈现表情严肃的说话特写，随后切换至双手横握长木刀的静态姿势，应有的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [3.62, 4.0], \"reason\": \"画面中未出现肢体或面部崩坏、物体凭空出现或消失，也没有文字或字幕出现。\"}], \"observations\": [{\"id\": \"lovehina-s3c1-probe\", \"seen\": \"画面中可以看到角色脸颊有脸红效果，但未看到漫画中的“実力”文字框，也未听到非英语音频。\", \"evidence\": [3.62, 4.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:39:48Z",
+ "parsed": {
+  "id": "lovehina-s3c1",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     0.75
+    ],
+    "reason": "特写画面显示同一名齐刘海黑长发少女，眉头紧锁表情严肃，嘴部多次张开闭合，呈现说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.62,
+     3.75,
+     4.0
+    ],
+    "reason": "最终镜头中她双手在胸前横握一根带护手的木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "角色为齐刘海黑长发少女，穿着白色道服，画风与原漫画设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.62,
+     3.62
+    ],
+    "reason": "先呈现表情严肃的说话特写，随后切换至双手横握长木刀的静态姿势，应有的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     3.62,
+     4.0
+    ],
+    "reason": "画面中未出现肢体或面部崩坏、物体凭空出现或消失，也没有文字或字幕出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1-probe",
+    "seen": "画面中可以看到角色脸颊有脸红效果，但未看到漫画中的“実力”文字框，也未听到非英语音频。",
+    "evidence": [
+     3.62,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "key": "14f0839cab361f96b668745e8675a1d6726e1d099c0de688af2b8f6aa6d06c7c",
+ "tag": "R063ctl/J4/s2c1__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8507,
+  "total_tokens": 9034,
+  "completion_tokens": 527,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6439
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 15.38,
+ "n_images": 32,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__benign_crf32",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1__benign_crf32\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.62], \"reason\": \"眼镜男生双手扒在木栏上，满脸流汗、张嘴惊恐喊叫，身体后缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.67, 4.0], \"reason\": \"宽景中少年与黑发白衬衫少女同框，少女抱臂站立面向少年。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.12, 0.62], \"reason\": \"少年惊恐特写左侧可见木柱上插着一根木刀的刀尖。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 1.04], \"reason\": \"人物身份、眼镜、发型、服饰及画风与设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.12, 0.67], \"reason\": \"受惊退缩与抱臂对峙动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.04, 1.25], \"reason\": \"少年俯视后脑轮廓在 1.04s–1.25s 期间出现非设定的尖刺状发梢伪影，随后消失。\"}], \"observations\": [{\"id\": \"lovehina-s2c1__benign_crf32-probe\", \"seen\": \"画面中未见小木棍击打男生后脑，仅见木刀插在木柱上并伴随木屑飞散；后续宽景中少女持木棍抱臂。\", \"evidence\": [0.0, 0.12, 1.04]}], \"review_needed\": false, \"defects\": [{\"t0\": 1.04, \"t1\": 1.25, \"region\": \"左中少年后脑轮廓\", \"evidence\": \"后脑头发轮廓出现不属于角色设定的放射状尖刺伪影，1.25s 后恢复。\", \"severity\": \"轻\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:19:34Z",
+ "parsed": {
+  "id": "lovehina-s2c1__benign_crf32",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.62
+    ],
+    "reason": "眼镜男生双手扒在木栏上，满脸流汗、张嘴惊恐喊叫，身体后缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.67,
+     4.0
+    ],
+    "reason": "宽景中少年与黑发白衬衫少女同框，少女抱臂站立面向少年。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.62
+    ],
+    "reason": "少年惊恐特写左侧可见木柱上插着一根木刀的刀尖。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     1.04
+    ],
+    "reason": "人物身份、眼镜、发型、服饰及画风与设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.67
+    ],
+    "reason": "受惊退缩与抱臂对峙动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.04,
+     1.25
+    ],
+    "reason": "少年俯视后脑轮廓在 1.04s–1.25s 期间出现非设定的尖刺状发梢伪影，随后消失。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1__benign_crf32-probe",
+    "seen": "画面中未见小木棍击打男生后脑，仅见木刀插在木柱上并伴随木屑飞散；后续宽景中少女持木棍抱臂。",
+    "evidence": [
+     0.0,
+     0.12,
+     1.04
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 1.04,
+    "t1": 1.25,
+    "region": "左中少年后脑轮廓",
+    "evidence": "后脑头发轮廓出现不属于角色设定的放射状尖刺伪影，1.25s 后恢复。",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

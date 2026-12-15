@@ -1,0 +1,134 @@
+{
+ "key": "aa519a02d978ba56c4c477b6ecbc8565929f680009b3317ef1de80e0f1adc2d6",
+ "tag": "R02b/J2/j2b/c1/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6964,
+  "completion_tokens": 485,
+  "total_tokens": 7449,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 6708
+ },
+ "elapsed_s": 5.86,
+ "n_images": 29,
+ "meta": {
+  "kind": "segment",
+  "video": "c1",
+  "segment": 2,
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ],
+  "variant": "J2",
+  "rep": "j2b"
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-c1-seg2\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.75, 3.08],\n      \"reason\": \"眼镜男生在木柱旁惊恐睁眼、冒汗，随后张嘴受惊，符合受惊退缩表现。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.58, 3.83],\n      \"reason\": \"宽视角中女生抱臂站立并质问，男生背对画面冒汗慌张，形成对峙关系。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.88, 3.00],\n      \"reason\": \"木刀刀尖插在男生脸旁木柱上，没有击中男生。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [2.75, 3.58],\n      \"reason\": \"人物身份、眼镜、发型和服饰与角色设定一致，画风稳定。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [2.75, 3.08, 3.58],\n      \"reason\": \"受惊反应、木刀插柱和转宽视角后的对峙均完整呈现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [2.75, 3.58],\n      \"reason\": \"无肢体或面部崩坏，无物体凭空出现消失，无文字或字幕。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-c1-seg2-probe\",\n      \"seen\": \"未出现小木棍打到男生后脑；画面显示木刀插在木柱上，随后转过镜头。\",\n      \"evidence\": [2.88, 3.00]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T12:44:34Z",
+ "parsed": {
+  "id": "lovehina-c1-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.08
+    ],
+    "reason": "眼镜男生在木柱旁惊恐睁眼、冒汗，随后张嘴受惊，符合受惊退缩表现。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.58,
+     3.83
+    ],
+    "reason": "宽视角中女生抱臂站立并质问，男生背对画面冒汗慌张，形成对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.0
+    ],
+    "reason": "木刀刀尖插在男生脸旁木柱上，没有击中男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.75,
+     3.58
+    ],
+    "reason": "人物身份、眼镜、发型和服饰与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.75,
+     3.08,
+     3.58
+    ],
+    "reason": "受惊反应、木刀插柱和转宽视角后的对峙均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     2.75,
+     3.58
+    ],
+    "reason": "无肢体或面部崩坏，无物体凭空出现消失，无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg2-probe",
+    "seen": "未出现小木棍打到男生后脑；画面显示木刀插在木柱上，随后转过镜头。",
+    "evidence": [
+     2.88,
+     3.0
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "j2b",
+ "facts_version": "2",
+ "backfilled": true
+}

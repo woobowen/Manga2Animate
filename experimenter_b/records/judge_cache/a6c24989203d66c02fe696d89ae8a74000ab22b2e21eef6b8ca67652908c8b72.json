@@ -1,0 +1,104 @@
+{
+ "key": "a6c24989203d66c02fe696d89ae8a74000ab22b2e21eef6b8ca67652908c8b72",
+ "tag": "R05b/seam/s2c3->s3c3/S2/t1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "total_tokens": 4712,
+  "completion_tokens": 420,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 24.69,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t1",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3->s3c3\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣，深灰色百褶裙，双臂交叉，木刀斜背在身后；男生：黑色短发戴眼镜，白色上衣，背对镜头，手扶木栏。\", \"objects\": \"木刀：一把，属于女生，斜背在身后；木栏：男生前方。\", \"scene\": \"户外木质走廊，天空背景。\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣，近景面部特写，张嘴说话。\", \"objects\": \"无可见道具。\", \"scene\": \"天空背景，淡去其他环境。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后段女生均为黑色长直发齐刘海、白色上衣，发型与服饰一致，身份可对应。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双臂交叉、木刀斜背在身后；后段切为面部特写，木刀与交叉手臂均不可见，无法确认道具状态是否延续，但未出现矛盾。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"对峙转特写，允许换角度和淡去背景，后段女生面部特写与天空背景自然承接前段同场景人物。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:09:24Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c3",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，白色上衣，深灰色百褶裙，双臂交叉，木刀斜背在身后；男生：黑色短发戴眼镜，白色上衣，背对镜头，手扶木栏。",
+   "objects": "木刀：一把，属于女生，斜背在身后；木栏：男生前方。",
+   "scene": "户外木质走廊，天空背景。"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，白色上衣，近景面部特写，张嘴说话。",
+   "objects": "无可见道具。",
+   "scene": "天空背景，淡去其他环境。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段女生均为黑色长直发齐刘海、白色上衣，发型与服饰一致，身份可对应。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双臂交叉、木刀斜背在身后；后段切为面部特写，木刀与交叉手臂均不可见，无法确认道具状态是否延续，但未出现矛盾。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "对峙转特写，允许换角度和淡去背景，后段女生面部特写与天空背景自然承接前段同场景人物。"
+   }
+  ],
+  "review_needed": false
+ }
+}

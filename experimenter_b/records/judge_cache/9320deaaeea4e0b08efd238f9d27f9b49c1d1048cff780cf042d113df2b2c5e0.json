@@ -1,0 +1,43 @@
+{
+ "key": "9320deaaeea4e0b08efd238f9d27f9b49c1d1048cff780cf042d113df2b2c5e0",
+ "tag": "R07devctl/L1b/s1c2__benign_crf32/0.25/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2793,
+  "completion_tokens": 254,
+  "total_tokens": 3047,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 2665
+ },
+ "elapsed_s": 5.27,
+ "n_images": 11,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__benign_crf32",
+  "t": 0.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.0, \"content\": \"框内为左侧女子黑发边缘、浅棕色皮肤（脸颊/颈部）、汗滴，以及背景的绿色树丛、木制栏杆柱和浅蓝色天空；0.00s至0.50s之间树丛轮廓、栏杆柱位置、发丝边缘均保持稳定，无出现/消失/变色。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.0, \"t1\": 0.5, \"region\": \"中心约在下中，像素框 x 502–685，y 405–675\", \"evidence\": \"框内内容为分镜Panel 1中相同场景的局部：左侧女子头发/颈部和右侧木制走廊背景的树丛、栏杆、天空均连续存在，仅因视频与分镜的构图裁切差异导致框区对应位置不完全一致。\", \"reason\": \"框内物体与分镜格Panel 1对应背景和人物边缘一致，无多出道具、无凭空出现/消失、无材质或数量矛盾，属于机位/构图裁切造成的合法差异。\"}",
+ "time_utc": "2026-12-13T03:21:01Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.0,
+    "content": "框内为左侧女子黑发边缘、浅棕色皮肤（脸颊/颈部）、汗滴，以及背景的绿色树丛、木制栏杆柱和浅蓝色天空；0.00s至0.50s之间树丛轮廓、栏杆柱位置、发丝边缘均保持稳定，无出现/消失/变色。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.0,
+  "t1": 0.5,
+  "region": "中心约在下中，像素框 x 502–685，y 405–675",
+  "evidence": "框内内容为分镜Panel 1中相同场景的局部：左侧女子头发/颈部和右侧木制走廊背景的树丛、栏杆、天空均连续存在，仅因视频与分镜的构图裁切差异导致框区对应位置不完全一致。",
+  "reason": "框内物体与分镜格Panel 1对应背景和人物边缘一致，无多出道具、无凭空出现/消失、无材质或数量矛盾，属于机位/构图裁切造成的合法差异。"
+ }
+}

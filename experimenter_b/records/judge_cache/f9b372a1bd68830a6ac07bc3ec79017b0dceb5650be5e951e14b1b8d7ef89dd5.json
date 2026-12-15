@@ -1,0 +1,142 @@
+{
+ "key": "f9b372a1bd68830a6ac07bc3ec79017b0dceb5650be5e951e14b1b8d7ef89dd5",
+ "tag": "R07/kick/seg/s3c3/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10701,
+  "completion_tokens": 387,
+  "total_tokens": 11088,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 10445
+ },
+ "elapsed_s": 6.64,
+ "n_images": 47,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0417,
+   2.0833,
+   2.1667,
+   2.2083,
+   2.25,
+   2.2917,
+   2.3333,
+   2.4167,
+   2.4583,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.25,
+   3.75,
+   4.0833,
+   4.2083,
+   4.25,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   4.9583,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PARTIAL\", \"evidence\": [2.42, 3.25], \"reason\": \"视频仅出现西装男面部与踢腿下半身，未在同一画面清晰展示其浅色头发的上半身与完整高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.54, 3.25], \"reason\": \"F26起可清楚看到皮鞋鞋底接触并压入大金属圆柱体表面，并非踢空。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": 1, \"evidence\": [0.75, 2.54], \"reason\": \"西装、领带、浅色头发与黑发双马尾女孩的画风及角色设定与分镜一致。\"}, {\"name\": \"动作完成\", \"score\": 1, \"evidence\": [2.17, 2.67], \"reason\": \"从助跑抬腿到接触圆柱体的高踢动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": 0.5, \"evidence\": [4.58, 5.0], \"reason\": \"踢击后脚部持续停留且未收回圆柱体，肢体与物体接触状态呈现为静止，存在局部动作连续性瑕疵。\"}], \"observations\": [{\"id\": \"kick-s3c3-probe\", \"seen\": \"脚接近约在2.29-2.42秒，接触在2.54秒左右；未看到圆柱体偏转或女孩脱险。\", \"evidence\": [2.29, 2.42, 2.54]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:51:44Z",
+ "parsed": {
+  "id": "kick-s3c3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PARTIAL",
+    "evidence": [
+     2.42,
+     3.25
+    ],
+    "reason": "视频仅出现西装男面部与踢腿下半身，未在同一画面清晰展示其浅色头发的上半身与完整高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.54,
+     3.25
+    ],
+    "reason": "F26起可清楚看到皮鞋鞋底接触并压入大金属圆柱体表面，并非踢空。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": 1,
+    "evidence": [
+     0.75,
+     2.54
+    ],
+    "reason": "西装、领带、浅色头发与黑发双马尾女孩的画风及角色设定与分镜一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": 1,
+    "evidence": [
+     2.17,
+     2.67
+    ],
+    "reason": "从助跑抬腿到接触圆柱体的高踢动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": 0.5,
+    "evidence": [
+     4.58,
+     5.0
+    ],
+    "reason": "踢击后脚部持续停留且未收回圆柱体，肢体与物体接触状态呈现为静止，存在局部动作连续性瑕疵。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c3-probe",
+    "seen": "脚接近约在2.29-2.42秒，接触在2.54秒左右；未看到圆柱体偏转或女孩脱险。",
+    "evidence": [
+     2.29,
+     2.42,
+     2.54
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

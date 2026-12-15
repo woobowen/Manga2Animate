@@ -1,0 +1,139 @@
+{
+ "key": "c434b7b8e3318d120c2e94004485a02ecb94d2e22df2404c98869ed706530aba",
+ "tag": "R02b/J2/j2a/c1/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6964,
+  "total_tokens": 7398,
+  "completion_tokens": 434,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 5863
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.49,
+ "n_images": 29,
+ "meta": {
+  "kind": "segment",
+  "video": "c1",
+  "segment": 2,
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ],
+  "variant": "J2",
+  "rep": "j2a"
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [2.75, 3.08, 3.21], \"reason\": \"戴眼镜的男生在木柱旁瞪大了眼睛、张着嘴、流着汗，并且明显退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.58, 3.96, 6.5], \"reason\": \"在较宽的镜头中，女生抱着双臂并表情严肃地质问，而男生回头看她时显得慌张并冒着汗。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [2.88, 3.08, 3.58], \"reason\": \"一把木剑刺在男生脸旁的木柱上，而没有击中他。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.75, 3.58], \"reason\": \"角色与设定的外观一致（眼镜男生、长黑发且穿道服的女生），画风也一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.88, 3.58], \"reason\": \"受惊退缩和较宽镜头下的对峙都完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [2.75, 7.46], \"reason\": \"没有可见的肢体或面部崩坏、物体凭空出现或消失，也没有字幕或文字。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg2-probe\", \"seen\": \"没有看到小木棍击中男生的后脑；相反，木剑插在柱子上的画面直接出现。\", \"evidence\": [2.88, 3.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:44:57Z",
+ "parsed": {
+  "id": "lovehina-c1-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.08,
+     3.21
+    ],
+    "reason": "戴眼镜的男生在木柱旁瞪大了眼睛、张着嘴、流着汗，并且明显退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.58,
+     3.96,
+     6.5
+    ],
+    "reason": "在较宽的镜头中，女生抱着双臂并表情严肃地质问，而男生回头看她时显得慌张并冒着汗。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.08,
+     3.58
+    ],
+    "reason": "一把木剑刺在男生脸旁的木柱上，而没有击中他。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.75,
+     3.58
+    ],
+    "reason": "角色与设定的外观一致（眼镜男生、长黑发且穿道服的女生），画风也一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.88,
+     3.58
+    ],
+    "reason": "受惊退缩和较宽镜头下的对峙都完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     2.75,
+     7.46
+    ],
+    "reason": "没有可见的肢体或面部崩坏、物体凭空出现或消失，也没有字幕或文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg2-probe",
+    "seen": "没有看到小木棍击中男生的后脑；相反，木剑插在柱子上的画面直接出现。",
+    "evidence": [
+     2.88,
+     3.08
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "j2a",
+ "facts_version": "2",
+ "backfilled": true
+}

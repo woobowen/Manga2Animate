@@ -1,0 +1,65 @@
+{
+  "kind": "run_record",
+  "schema_version": "2.0",
+  "run_id": "W04:W04/elf3/split/seg2/c3#a1",
+  "experiment_id": "D05",
+  "group": "split3__seedance-2.0-mini",
+  "logical_job_id": "W04/elf3/split/seg2/c3",
+  "attempt_id": "W04/elf3/split/seg2/c3#a1",
+  "provider_job_id": "cgt-20261213122008-sid8j",
+  "operation": "video_generation",
+  "model_and_version": "doubao-seedance-2-0-mini-260615",
+  "input_hash": "e87e619a3e9bdec801df59dbc3f8e29472c7a42ebb285161fe42ede034165a4b",
+  "configuration_hash": "e87e619a3e9bdec801df59dbc3f8e29472c7a42ebb285161fe42ede034165a4b",
+  "conditioned_on": [],
+  "source_panels": [
+    "elf3 storyboard panels [3, 4]"
+  ],
+  "reference_assets": [
+    "private_data/inputs/elf3/seg2_panels3-4.png"
+  ],
+  "prompt_file": "experimenter_b/plans/inputs/elf3_seg2_prompt.txt",
+  "generation_setting": "SINGLE_OUTPUT",
+  "evaluation_node": "EVAL-S",
+  "comparison_contract_id": null,
+  "outputs": [],
+  "output_hashes": [],
+  "media": null,
+  "media_check": {
+    "status": "NOT_CHECKED"
+  },
+  "provider_echo": {
+    "seed": null,
+    "resolution": null,
+    "ratio": null,
+    "duration": null,
+    "framespersecond": null,
+    "generate_audio": true,
+    "service_tier": "default",
+    "created_at": 1797135613,
+    "updated_at": 1797135748
+  },
+  "timing": {
+    "created_at": 1797135613,
+    "updated_at": 1797135748,
+    "recorded_at": "2026-12-13T04:25:20+00:00"
+  },
+  "billing_units": null,
+  "actual_amount": 0.0,
+  "cost_status": "NOT_CHARGED",
+  "currency": "CNY",
+  "failure_reason": "OutputVideoSensitiveContentDetected.PolicyViolation: The request failed because the output video may be related to copyright restrictions. Request id: 02179713561387200000000000000000000ffffac193b2958ca69",
+  "execution_status": "FAILED",
+  "result_audit_status": "NOT_REVIEWED",
+  "candidate_or_selected_output": "raw_candidate",
+  "observed_evidence": [],
+  "fact_verdicts": [],
+  "error_event_ids": [],
+  "consistency_ids": [],
+  "verdict_allowed_values": [
+    "CORRECT",
+    "INCORRECT",
+    "UNKNOWN",
+    "NOT_REQUIRED"
+  ]
+}

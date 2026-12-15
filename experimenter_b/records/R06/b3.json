@@ -1,0 +1,310 @@
+{
+ "r_hat": 0.0821,
+ "r_by_position": {
+  "0": 0.1427,
+  "1": 0.0658,
+  "2": 0.0377
+ },
+ "r_samples": {
+  "0": 216,
+  "1": 216,
+  "2": 216
+ },
+ "orders": 216,
+ "policies": {
+  "fixed_k1": {
+   "orders": 216,
+   "mean_spent": 7.514,
+   "p10_spent": 7.5141,
+   "p90_spent": 7.5141,
+   "mean_generated": 3.0,
+   "qualified_rate": 1.0,
+   "mean_S": 84.444,
+   "mean_rounds": 1.0,
+   "mean_q_evals": 3.0,
+   "mean_e_evals": 2.0,
+   "mean_S_eval": 86.664,
+   "p10_S_eval": 80.832,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 6.8,
+   "unused_seconds_share": 0.0
+  },
+  "fixed_k2": {
+   "orders": 216,
+   "mean_spent": 15.028,
+   "p10_spent": 15.0282,
+   "p90_spent": 15.0282,
+   "mean_generated": 6.0,
+   "qualified_rate": 1.0,
+   "mean_S": 87.036,
+   "mean_rounds": 2.0,
+   "mean_q_evals": 6.0,
+   "mean_e_evals": 8.0,
+   "mean_S_eval": 85.09,
+   "p10_S_eval": 79.998,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 14.6,
+   "unused_seconds_share": 0.5
+  },
+  "fixed_k3": {
+   "orders": 216,
+   "mean_spent": 22.542,
+   "p10_spent": 22.5423,
+   "p90_spent": 22.5423,
+   "mean_generated": 9.0,
+   "qualified_rate": 1.0,
+   "mean_S": 88.888,
+   "mean_rounds": 3.0,
+   "mean_q_evals": 9.0,
+   "mean_e_evals": 18.0,
+   "mean_S_eval": 84.998,
+   "p10_S_eval": 84.998,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 23.4,
+   "unused_seconds_share": 0.667
+  },
+  "satisfice": {
+   "orders": 216,
+   "mean_spent": 7.514,
+   "p10_spent": 7.5141,
+   "p90_spent": 7.5141,
+   "mean_generated": 3.0,
+   "qualified_rate": 1.0,
+   "mean_S": 84.444,
+   "mean_rounds": 1.0,
+   "mean_q_evals": 3.0,
+   "mean_e_evals": 2.0,
+   "mean_S_eval": 86.664,
+   "p10_S_eval": 80.832,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 6.8,
+   "unused_seconds_share": 0.0
+  },
+  "lowest_q": {
+   "orders": 216,
+   "mean_spent": 7.514,
+   "p10_spent": 7.5141,
+   "p90_spent": 7.5141,
+   "mean_generated": 3.0,
+   "qualified_rate": 1.0,
+   "mean_S": 84.444,
+   "mean_rounds": 1.0,
+   "mean_q_evals": 3.0,
+   "mean_e_evals": 2.0,
+   "mean_S_eval": 86.664,
+   "p10_S_eval": 80.832,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 6.8,
+   "unused_seconds_share": 0.0
+  },
+  "middle_first": {
+   "orders": 216,
+   "mean_spent": 7.514,
+   "p10_spent": 7.5141,
+   "p90_spent": 7.5141,
+   "mean_generated": 3.0,
+   "qualified_rate": 1.0,
+   "mean_S": 84.444,
+   "mean_rounds": 1.0,
+   "mean_q_evals": 3.0,
+   "mean_e_evals": 2.0,
+   "mean_S_eval": 86.664,
+   "p10_S_eval": 80.832,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 6.8,
+   "unused_seconds_share": 0.0
+  },
+  "upper_bound_r0.0821_b0.5": {
+   "orders": 216,
+   "mean_spent": 7.514,
+   "p10_spent": 7.5141,
+   "p90_spent": 7.5141,
+   "mean_generated": 3.0,
+   "qualified_rate": 1.0,
+   "mean_S": 84.444,
+   "mean_rounds": 1.0,
+   "mean_q_evals": 3.0,
+   "mean_e_evals": 2.0,
+   "mean_S_eval": 86.664,
+   "p10_S_eval": 80.832,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 6.8,
+   "unused_seconds_share": 0.0
+  },
+  "upper_bound_r0.0821_b1.0": {
+   "orders": 216,
+   "mean_spent": 7.514,
+   "p10_spent": 7.5141,
+   "p90_spent": 7.5141,
+   "mean_generated": 3.0,
+   "qualified_rate": 1.0,
+   "mean_S": 84.444,
+   "mean_rounds": 1.0,
+   "mean_q_evals": 3.0,
+   "mean_e_evals": 2.0,
+   "mean_S_eval": 86.664,
+   "p10_S_eval": 80.832,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 6.8,
+   "unused_seconds_share": 0.0
+  },
+  "upper_bound_r0.0821_b2.0": {
+   "orders": 216,
+   "mean_spent": 7.737,
+   "p10_spent": 7.5141,
+   "p90_spent": 9.522,
+   "mean_generated": 3.111,
+   "qualified_rate": 1.0,
+   "mean_S": 84.907,
+   "mean_rounds": 1.111,
+   "mean_q_evals": 3.111,
+   "mean_e_evals": 2.222,
+   "mean_S_eval": 86.495,
+   "p10_S_eval": 80.832,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 7.2,
+   "unused_seconds_share": 0.023
+  },
+  "upper_bound_r0.0821_b5.0": {
+   "orders": 216,
+   "mean_spent": 13.538,
+   "p10_spent": 11.5299,
+   "p90_spent": 15.5457,
+   "mean_generated": 6.0,
+   "qualified_rate": 1.0,
+   "mean_S": 88.888,
+   "mean_rounds": 4.0,
+   "mean_q_evals": 6.0,
+   "mean_e_evals": 9.0,
+   "mean_S_eval": 83.332,
+   "p10_S_eval": 79.998,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 19.0,
+   "unused_seconds_share": 0.436
+  },
+  "ei_b0.5": {
+   "orders": 216,
+   "mean_spent": 7.514,
+   "p10_spent": 7.5141,
+   "p90_spent": 7.5141,
+   "mean_generated": 3.0,
+   "qualified_rate": 1.0,
+   "mean_S": 84.444,
+   "mean_rounds": 1.0,
+   "mean_q_evals": 3.0,
+   "mean_e_evals": 2.0,
+   "mean_S_eval": 86.664,
+   "p10_S_eval": 80.832,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 6.8,
+   "unused_seconds_share": 0.0
+  },
+  "ei_b1.0": {
+   "orders": 216,
+   "mean_spent": 8.183,
+   "p10_spent": 7.5141,
+   "p90_spent": 9.522,
+   "mean_generated": 3.333,
+   "qualified_rate": 1.0,
+   "mean_S": 85.504,
+   "mean_rounds": 1.333,
+   "mean_q_evals": 3.333,
+   "mean_e_evals": 2.556,
+   "mean_S_eval": 86.711,
+   "p10_S_eval": 80.832,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 8.1,
+   "unused_seconds_share": 0.067
+  },
+  "ei_b2.0": {
+   "orders": 216,
+   "mean_spent": 10.266,
+   "p10_spent": 7.5141,
+   "p90_spent": 13.5378,
+   "mean_generated": 4.37,
+   "qualified_rate": 1.0,
+   "mean_S": 88.065,
+   "mean_rounds": 2.37,
+   "mean_q_evals": 4.37,
+   "mean_e_evals": 4.296,
+   "mean_S_eval": 84.505,
+   "p10_S_eval": 79.998,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 12.1,
+   "unused_seconds_share": 0.234
+  },
+  "ei_b5.0": {
+   "orders": 216,
+   "mean_spent": 10.637,
+   "p10_spent": 7.5141,
+   "p90_spent": 13.5378,
+   "mean_generated": 4.556,
+   "qualified_rate": 1.0,
+   "mean_S": 88.333,
+   "mean_rounds": 2.556,
+   "mean_q_evals": 4.556,
+   "mean_e_evals": 4.667,
+   "mean_S_eval": 83.887,
+   "p10_S_eval": 79.998,
+   "status": {
+    "QUALIFIED": 216,
+    "PENDING_REVIEW": 0,
+    "NO_QUALIFIED": 0
+   },
+   "est_minutes": 12.8,
+   "unused_seconds_share": 0.263
+  }
+ }
+}

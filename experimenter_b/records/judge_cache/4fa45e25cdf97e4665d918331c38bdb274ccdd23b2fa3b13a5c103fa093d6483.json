@@ -1,0 +1,41 @@
+{
+ "key": "4fa45e25cdf97e4665d918331c38bdb274ccdd23b2fa3b13a5c103fa093d6483",
+ "tag": "R07devctl/L1b/s2c3__benign_zoom/1.50/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3272,
+  "completion_tokens": 134,
+  "total_tokens": 3406,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 3144
+ },
+ "elapsed_s": 4.1,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__benign_zoom",
+  "t": 1.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.25, \"content\": \"右中区域：木柱斜后方有一根木刀（或棍状物），呈斜向穿过画面\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 1.25, \"t1\": 1.75, \"region\": \"右中，木柱与人物头部附近\"}, \"evidence\": \"漫画分镜Panel 4中木刀位于角色头部后方，动画中木刀位于木柱后方，木刀的位置和呈现角度受机位、景别影响，属于合法差异\"}",
+ "time_utc": "2026-12-13T03:22:47Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.25,
+    "content": "右中区域：木柱斜后方有一根木刀（或棍状物），呈斜向穿过画面"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 1.25,
+  "t1": 1.75,
+  "region": "右中，木柱与人物头部附近"
+ }
+}

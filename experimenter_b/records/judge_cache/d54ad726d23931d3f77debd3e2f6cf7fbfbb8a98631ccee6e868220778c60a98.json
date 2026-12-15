@@ -1,0 +1,82 @@
+{
+ "key": "d54ad726d23931d3f77debd3e2f6cf7fbfbb8a98631ccee6e868220778c60a98",
+ "tag": "R07/kick/SPEC/s3c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 721,
+  "total_tokens": 1116,
+  "completion_tokens": 395,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 6.46,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 2 (kicker) has short, spiky light-colored hair\", \"status\": \"CONTRADICT\", \"quote\": \"男子：棕色短发\", \"t0\": 1.71, \"t1\": 2.08}, {\"spec\": \"Character 2 wears a light-colored button-up shirt\", \"status\": \"CONSISTENT\", \"quote\": \"白衬衫\", \"t0\": 1.71, \"t1\": 2.08}, {\"spec\": \"Character 2 wears a dark necktie\", \"status\": \"CONSISTENT\", \"quote\": \"深蓝领带\", \"t0\": 1.71, \"t1\": 2.08}, {\"spec\": \"Character 2 wears a dark suit jacket\", \"status\": \"CONSISTENT\", \"quote\": \"黑色西装外套\", \"t0\": 1.71, \"t1\": 2.08}, {\"spec\": \"Character 2 wears dark trousers\", \"status\": \"CONSISTENT\", \"quote\": \"深灰蓝色裤子\", \"t0\": 0.0, \"t1\": 1.71}, {\"spec\": \"Character 2 wears sturdy hiking-style shoes\", \"status\": \"CONSISTENT\", \"quote\": \"棕黄相间厚底登山靴\", \"t0\": 0.0, \"t1\": 1.71}, {\"spec\": \"Impact shot shows exactly three main entities: a large cylindrical object on the left, a man mid-kick on the right, and a girl in the bottom center\", \"status\": \"CONSISTENT\", \"quote\": \"金属罐：画面左侧、1个、金属、银灰色，表面有裂纹\", \"t0\": 2.08, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:39:46Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 2 (kicker) has short, spiky light-colored hair",
+    "status": "CONTRADICT",
+    "quote": "男子：棕色短发",
+    "t0": 1.71,
+    "t1": 2.08
+   },
+   {
+    "spec": "Character 2 wears a light-colored button-up shirt",
+    "status": "CONSISTENT",
+    "quote": "白衬衫",
+    "t0": 1.71,
+    "t1": 2.08
+   },
+   {
+    "spec": "Character 2 wears a dark necktie",
+    "status": "CONSISTENT",
+    "quote": "深蓝领带",
+    "t0": 1.71,
+    "t1": 2.08
+   },
+   {
+    "spec": "Character 2 wears a dark suit jacket",
+    "status": "CONSISTENT",
+    "quote": "黑色西装外套",
+    "t0": 1.71,
+    "t1": 2.08
+   },
+   {
+    "spec": "Character 2 wears dark trousers",
+    "status": "CONSISTENT",
+    "quote": "深灰蓝色裤子",
+    "t0": 0.0,
+    "t1": 1.71
+   },
+   {
+    "spec": "Character 2 wears sturdy hiking-style shoes",
+    "status": "CONSISTENT",
+    "quote": "棕黄相间厚底登山靴",
+    "t0": 0.0,
+    "t1": 1.71
+   },
+   {
+    "spec": "Impact shot shows exactly three main entities: a large cylindrical object on the left, a man mid-kick on the right, and a girl in the bottom center",
+    "status": "CONSISTENT",
+    "quote": "金属罐：画面左侧、1个、金属、银灰色，表面有裂纹",
+    "t0": 2.08,
+    "t1": 5.0
+   }
+  ]
+ }
+}

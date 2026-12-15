@@ -1,0 +1,128 @@
+{
+ "key": "87d5be78b0b90fa53e44006b880cdac025a2aa10af9102f18f7670c3a03d7664",
+ "tag": "R02/seam/12/c1->c1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4217,
+  "total_tokens": 4849,
+  "completion_tokens": 632,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 40.7,
+ "n_images": 17,
+ "meta": {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "c1",
+  "b": "c1",
+  "same_video": true,
+  "frame_times": [
+   1.9583,
+   2.0833,
+   2.2083,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t001.958_n0047.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.083_n0050.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.208_n0053.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.333_n0056.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.458_n0059.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.583_n0062.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.708_n0065.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t002.750_n0066.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t002.875_n0069.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.000_n0072.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.125_n0075.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.250_n0078.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.375_n0081.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg2/S_head_0.75s_8fps/t003.500_n0084.jpg"
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-seam12-c1-c1\", \"before\": {\"people\": \"左侧近景女生：黑色长直发齐刘海，白色交领上衣、深灰百褶裙；右后方男生：黑色短碎发、戴圆框眼镜，白衬衫、深色长裤\", \"objects\": \"女生挥动木刀（竹剑），木刀处于右侧挥击轨迹上，另有一个深色长形书包/包带，属于女生或在其附近；木制栏杆、木柱属于走廊场景\", \"scene\": \"日间木制走廊/缘侧，远处可见树木与建筑\"}, \"after\": {\"people\": \"男生：黑色短碎发、圆框眼镜，白衬衫、深色衣物，双手扒住木制栏杆，表情由紧张转为受惊；后段末帧可见女生：黑色长直发齐刘海，白色交领上衣、深灰百褶裙，双手抱臂站立\", \"objects\": \"一根木刀/竹剑从画面左侧斜插入木柱，木柱上出现冲击裂痕/火花，木刀/竹剑属于女生，仍在其控制或攻击轨迹上；木制栏杆和木柱属于走廊场景\", \"scene\": \"日间木制走廊/缘侧，背景可见蓝天白云、远处树丛\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [1.96, 2.08, 2.71], \"evidence_after\": [2.75, 3.0, 3.5], \"reason\": \"前段女生黑色长直发齐刘海、白色交领上衣、深灰百褶裙；后段末帧女生仍为同一发型和同一套白上衣深灰裙，男生圆框眼镜、白衬衫也延续，无服装或身份跳变。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [2.08, 2.46, 2.71], \"evidence_after\": [2.75, 2.88, 3.25], \"reason\": \"前段女生挥动木刀/竹剑完成劈击动作，后段男生受惊并看到木刀/竹剑钉入木柱，动作因果（攻击→受惊/命中）连续，木刀/竹剑作为同一件武器状态延续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [1.96, 2.08], \"evidence_after\": [2.75, 3.5], \"reason\": \"前段为走廊/缘侧，女生在走廊空间挥击，后段仍是同一木制走廊/缘侧，男生在同一栏杆处受惊；切镜类型为动作接反应，速度线转木柱特写属于允许变化，空间逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:39:32Z",
+ "parsed": {
+  "id": "lovehina-seam12-c1-c1",
+  "before": {
+   "people": "左侧近景女生：黑色长直发齐刘海，白色交领上衣、深灰百褶裙；右后方男生：黑色短碎发、戴圆框眼镜，白衬衫、深色长裤",
+   "objects": "女生挥动木刀（竹剑），木刀处于右侧挥击轨迹上，另有一个深色长形书包/包带，属于女生或在其附近；木制栏杆、木柱属于走廊场景",
+   "scene": "日间木制走廊/缘侧，远处可见树木与建筑"
+  },
+  "after": {
+   "people": "男生：黑色短碎发、圆框眼镜，白衬衫、深色衣物，双手扒住木制栏杆，表情由紧张转为受惊；后段末帧可见女生：黑色长直发齐刘海，白色交领上衣、深灰百褶裙，双手抱臂站立",
+   "objects": "一根木刀/竹剑从画面左侧斜插入木柱，木柱上出现冲击裂痕/火花，木刀/竹剑属于女生，仍在其控制或攻击轨迹上；木制栏杆和木柱属于走廊场景",
+   "scene": "日间木制走廊/缘侧，背景可见蓝天白云、远处树丛"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.08,
+     2.71
+    ],
+    "evidence_after": [
+     2.75,
+     3.0,
+     3.5
+    ],
+    "reason": "前段女生黑色长直发齐刘海、白色交领上衣、深灰百褶裙；后段末帧女生仍为同一发型和同一套白上衣深灰裙，男生圆框眼镜、白衬衫也延续，无服装或身份跳变。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     2.08,
+     2.46,
+     2.71
+    ],
+    "evidence_after": [
+     2.75,
+     2.88,
+     3.25
+    ],
+    "reason": "前段女生挥动木刀/竹剑完成劈击动作，后段男生受惊并看到木刀/竹剑钉入木柱，动作因果（攻击→受惊/命中）连续，木刀/竹剑作为同一件武器状态延续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.08
+    ],
+    "evidence_after": [
+     2.75,
+     3.5
+    ],
+    "reason": "前段为走廊/缘侧，女生在走廊空间挥击，后段仍是同一木制走廊/缘侧，男生在同一栏杆处受惊；切镜类型为动作接反应，速度线转木柱特写属于允许变化，空间逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1-seam",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

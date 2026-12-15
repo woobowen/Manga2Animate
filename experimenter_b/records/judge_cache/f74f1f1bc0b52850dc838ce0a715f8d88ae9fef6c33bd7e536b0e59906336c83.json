@@ -1,0 +1,54 @@
+{
+ "key": "f74f1f1bc0b52850dc838ce0a715f8d88ae9fef6c33bd7e536b0e59906336c83",
+ "tag": "R063ctl/SPEC/s1c2__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 525,
+  "total_tokens": 705,
+  "completion_tokens": 180,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 5.86,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__benign_crf32"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 1: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"戴圆框眼镜\", \"t0\": 0.0, \"t1\": 2.42}, {\"spec\": \"clip 2: one wooden sword\", \"status\": \"CONTRADICT\", \"quote\": \"日本刀：女性手持，1把，金属刀刃，棕色刀柄，金色刀镡\", \"t0\": 2.54, \"t1\": 4.0}, {\"spec\": \"clip 2: one dark scabbard bag\", \"status\": \"NOT_OBSERVED\", \"quote\": \"右上方有黑色模糊物体（疑似刀鞘或布料）\", \"t0\": 2.54, \"t1\": 4.0}]}",
+ "time_utc": "2026-12-12T16:28:31Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 1: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "戴圆框眼镜",
+    "t0": 0.0,
+    "t1": 2.42
+   },
+   {
+    "spec": "clip 2: one wooden sword",
+    "status": "CONTRADICT",
+    "quote": "日本刀：女性手持，1把，金属刀刃，棕色刀柄，金色刀镡",
+    "t0": 2.54,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 2: one dark scabbard bag",
+    "status": "NOT_OBSERVED",
+    "quote": "右上方有黑色模糊物体（疑似刀鞘或布料）",
+    "t0": 2.54,
+    "t1": 4.0
+   }
+  ]
+ }
+}

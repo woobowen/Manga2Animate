@@ -1,0 +1,136 @@
+{
+ "key": "054c68dfaf903b8c78664d96ecf022311e212f54f4affc7dcb6d4e3b50d489e9",
+ "tag": "R07/elf3/seg/s2c1/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9487,
+  "completion_tokens": 383,
+  "total_tokens": 9870,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 9231
+ },
+ "elapsed_s": 5.33,
+ "n_images": 39,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.0833,
+   1.2083,
+   1.25,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.25,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4167,
+   3.4583,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.96, 3.92], \"reason\": \"从开头到约3.9秒，画面持续显示一只张开的手掌（五指分开），做出挥手招呼的动作。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.92, 4.17, 4.75], \"reason\": \"尖耳女孩近景特写中双眼睁大、嘴巴张开，脸颊有汗珠，呈现惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.92], \"reason\": \"女孩的银白发、尖耳、紫色衣领与漫画设定一致，画风稳定且无明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.92], \"reason\": \"挥手招呼动作持续完整，随后切换到女孩惊愕反应，两个动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 4.75], \"reason\": \"画面无肢体或面部崩坏，无物体凭空出现或消失，无额外文字或字幕。\"}], \"observations\": [{\"id\": \"elf3-s2c1-probe\", \"seen\": \"远处山丘上有一高一低两个黑色剪影，呈站立状态，符合分镜中远山剪影的设定。\", \"evidence\": [0.0, 3.92]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:12:00Z",
+ "parsed": {
+  "id": "elf3-s2c1",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.96,
+     3.92
+    ],
+    "reason": "从开头到约3.9秒，画面持续显示一只张开的手掌（五指分开），做出挥手招呼的动作。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.92,
+     4.17,
+     4.75
+    ],
+    "reason": "尖耳女孩近景特写中双眼睁大、嘴巴张开，脸颊有汗珠，呈现惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "女孩的银白发、尖耳、紫色衣领与漫画设定一致，画风稳定且无明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "挥手招呼动作持续完整，随后切换到女孩惊愕反应，两个动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.75
+    ],
+    "reason": "画面无肢体或面部崩坏，无物体凭空出现或消失，无额外文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c1-probe",
+    "seen": "远处山丘上有一高一低两个黑色剪影，呈站立状态，符合分镜中远山剪影的设定。",
+    "evidence": [
+     0.0,
+     3.92
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

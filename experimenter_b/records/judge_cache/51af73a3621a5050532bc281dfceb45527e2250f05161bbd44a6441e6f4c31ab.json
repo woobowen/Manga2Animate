@@ -1,0 +1,63 @@
+{
+ "key": "51af73a3621a5050532bc281dfceb45527e2250f05161bbd44a6441e6f4c31ab",
+ "tag": "R063ctl/J4-observe/s3c2__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8899,
+  "completion_tokens": 211,
+  "total_tokens": 9110,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 8771
+ },
+ "elapsed_s": 4.08,
+ "n_images": 42,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__local_glitch",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"黑长直齐刘海少女，穿白色上衣，表情由愤怒变为平视，嘴部开合\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 3.25, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，穿白色交领上衣，双手握木刀，表情愤怒，脸颊泛红，嘴部开合\"], \"props\": [\"少女双手：1把木刀，棕色，木质\"], \"scene\": \"纯白背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.5, \"t1\": 2.75, \"region\": \"左中\", \"what\": \"画面左侧出现黑色矩形色块遮挡人物面部，至2.88秒消失\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:23:04Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.12,
+    "people": [
+     "黑长直齐刘海少女，穿白色上衣，表情由愤怒变为平视，嘴部开合"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.25,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海少女，穿白色交领上衣，双手握木刀，表情愤怒，脸颊泛红，嘴部开合"
+    ],
+    "props": [
+     "少女双手：1把木刀，棕色，木质"
+    ],
+    "scene": "纯白背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 2.5,
+    "t1": 2.75,
+    "region": "左中",
+    "what": "画面左侧出现黑色矩形色块遮挡人物面部，至2.88秒消失",
+    "confidence": "高"
+   }
+  ]
+ }
+}

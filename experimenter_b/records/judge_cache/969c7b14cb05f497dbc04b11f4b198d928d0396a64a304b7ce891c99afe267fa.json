@@ -1,0 +1,102 @@
+{
+ "key": "969c7b14cb05f497dbc04b11f4b198d928d0396a64a304b7ce891c99afe267fa",
+ "tag": "R02b/J1/repeat2/seam23/c2->c1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4188,
+  "completion_tokens": 454,
+  "total_tokens": 4642,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 220
+ },
+ "elapsed_s": 6.78,
+ "n_images": 17,
+ "meta": {
+  "kind": "seam",
+  "from_seg": 2,
+  "a": "c2",
+  "b": "c1",
+  "variant": "J1",
+  "rep": "repeat2",
+  "frame_times": [
+   7.1667,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.7917,
+   7.9167,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-seam23-c2-c1\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，白色衬衫、深蓝百褶裙，双臂交叉，肩后斜挎木刀；男生（景深前景）：黑色短发戴眼镜，白衬衫，面向女生。\", \"objects\": \"木刀（女生所有，斜背在肩后）；木制建筑结构（男生一侧）。\", \"scene\": \"户外，天空为白色/浅色，木制建筑结构位于画面左侧。\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色衬衫，肩后斜挎木刀，面部特写。\", \"objects\": \"木刀（女生所有，斜背在肩后）。\", \"scene\": \"户外，背景为蓝天白云，淡去处理。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [7.17, 7.92], \"evidence_after\": [7.5, 8.25], \"reason\": \"女生在两侧均为黑色长直发齐刘海、白色衬衫，服饰与发型完全一致；男生在接缝后不入镜，属于允许的变化。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [7.92], \"evidence_after\": [7.5], \"reason\": \"前段结尾女生已进入面部特写，木刀斜背在肩后；后段开头延续同一特写角度，木刀位置不变，动作状态自然衔接。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [7.17, 7.92], \"evidence_after\": [7.5, 8.25], \"reason\": \"切镜类型为对峙转特写，前段从对峙全景推至女生面部特写，后段直接延续该特写，背景由浅色淡去为蓝天白云，属于允许的背景变化，空间与转场逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:48:10Z",
+ "parsed": {
+  "id": "lovehina-seam23-c2-c1",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，白色衬衫、深蓝百褶裙，双臂交叉，肩后斜挎木刀；男生（景深前景）：黑色短发戴眼镜，白衬衫，面向女生。",
+   "objects": "木刀（女生所有，斜背在肩后）；木制建筑结构（男生一侧）。",
+   "scene": "户外，天空为白色/浅色，木制建筑结构位于画面左侧。"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，白色衬衫，肩后斜挎木刀，面部特写。",
+   "objects": "木刀（女生所有，斜背在肩后）。",
+   "scene": "户外，背景为蓝天白云，淡去处理。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "女生在两侧均为黑色长直发齐刘海、白色衬衫，服饰与发型完全一致；男生在接缝后不入镜，属于允许的变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     7.92
+    ],
+    "evidence_after": [
+     7.5
+    ],
+    "reason": "前段结尾女生已进入面部特写，木刀斜背在肩后；后段开头延续同一特写角度，木刀位置不变，动作状态自然衔接。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "切镜类型为对峙转特写，前段从对峙全景推至女生面部特写，后段直接延续该特写，背景由浅色淡去为蓝天白云，属于允许的背景变化，空间与转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1-seam",
+ "sample_id": "repeat2",
+ "facts_version": "2",
+ "backfilled": true
+}

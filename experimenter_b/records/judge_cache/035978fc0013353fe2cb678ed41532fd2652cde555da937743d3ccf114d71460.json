@@ -1,0 +1,138 @@
+{
+ "key": "035978fc0013353fe2cb678ed41532fd2652cde555da937743d3ccf114d71460",
+ "tag": "R07/kick/seg/s1c3/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9458,
+  "completion_tokens": 402,
+  "total_tokens": 9860,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 9202
+ },
+ "elapsed_s": 7.36,
+ "n_images": 41,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.0,
+   1.125,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.25,
+   2.75,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.7083,
+   3.75,
+   3.8333,
+   3.875,
+   3.9583,
+   4.0,
+   4.0833,
+   4.125,
+   4.2083,
+   4.25,
+   4.3333,
+   4.375,
+   4.4583,
+   4.5,
+   4.5833,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c3\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [4.21, 4.25, 4.33], \"reason\": \"画面推近到双马尾女孩正面，她仰头向上看、双眼睁大。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PARTIAL\", \"evidence\": [1.5, 2.75, 4.75], \"reason\": \"画面右侧出现大型圆柱形金属物体的侧面，但没有显示它从上方向女孩落下。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [1.5, 4.21], \"reason\": \"双马尾女孩的发型、开衫和学生裙与设定基本一致，但画面为彩色动画画风，并非漫画线稿。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.0, 4.21], \"reason\": \"罐状物翻滚和女孩抬头这两部分都有，但大型圆柱体朝下落的动作没有显示出来。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [1.5, 4.21], \"reason\": \"画面中出现了字幕：Panel 1 / Panel 2，并且物体底部旁有一个深色圆形物体悬浮着。\"}], \"observations\": [{\"id\": \"kick-s1c3-probe\", \"seen\": \"开头格显示灰色罐状物在白色背景中旋转翻滚，周围有碎石和弧线；之后镜头转到有女孩的走廊，罐子不再出现，无法判断它与视线的相对位置。\", \"evidence\": [0.0, 1.38, 1.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:20:58Z",
+ "parsed": {
+  "id": "kick-s1c3",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     4.21,
+     4.25,
+     4.33
+    ],
+    "reason": "画面推近到双马尾女孩正面，她仰头向上看、双眼睁大。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     1.5,
+     2.75,
+     4.75
+    ],
+    "reason": "画面右侧出现大型圆柱形金属物体的侧面，但没有显示它从上方向女孩落下。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.5,
+     4.21
+    ],
+    "reason": "双马尾女孩的发型、开衫和学生裙与设定基本一致，但画面为彩色动画画风，并非漫画线稿。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     4.21
+    ],
+    "reason": "罐状物翻滚和女孩抬头这两部分都有，但大型圆柱体朝下落的动作没有显示出来。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     1.5,
+     4.21
+    ],
+    "reason": "画面中出现了字幕：Panel 1 / Panel 2，并且物体底部旁有一个深色圆形物体悬浮着。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c3-probe",
+    "seen": "开头格显示灰色罐状物在白色背景中旋转翻滚，周围有碎石和弧线；之后镜头转到有女孩的走廊，罐子不再出现，无法判断它与视线的相对位置。",
+    "evidence": [
+     0.0,
+     1.38,
+     1.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

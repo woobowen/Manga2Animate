@@ -1,0 +1,104 @@
+{
+ "key": "4385965a0ffcbcb0acacc5ede4106c1dfb1269c7c041167a127e11432810780a",
+ "tag": "R05b/seam/s1c1->s2c3/S2/t3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4321,
+  "total_tokens": 4793,
+  "completion_tokens": 472,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.57,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "t3",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1->s2c3\", \"before\": {\"people\": \"黑发齐刘海长发的女生，身穿白色短袖上衣和深色百褶裙，正挥动木刀（A01-A07均可见）\", \"objects\": \"女生右手握木刀，身旁悬浮着深色书包（A01-A07均可见）\", \"scene\": \"带竖线速度线的动作场景（A01-A07均可见）\"}, \"after\": {\"people\": \"黑发戴圆框眼镜的男生，身穿白色衬衫，正扒着木柱受惊（B01-B07均可见）\", \"objects\": \"木柱上嵌着一把木刀，木屑飞溅（B01-B07均可见）\", \"scene\": \"带竖线速度线的木柱特写场景（B01-B07均可见）\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为动作接反应，允许人物不同屏，两侧人物及服饰各自连贯，没有出现同一人物的不一致\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生右手握木刀挥动，后段木刀已嵌在木柱上，但动作与受惊反应之间的因果衔接不够明确（B01-B07木刀已入柱，前段A07未见脱手），存在可察觉的跳跃\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为带竖线速度线的动作场景，后段为带竖线速度线的木柱特写，允许速度线转到木柱特写，转场逻辑自然\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:04:35Z",
+ "parsed": {
+  "id": "lovehina-s1c1->s2c3",
+  "before": {
+   "people": "黑发齐刘海长发的女生，身穿白色短袖上衣和深色百褶裙，正挥动木刀（A01-A07均可见）",
+   "objects": "女生右手握木刀，身旁悬浮着深色书包（A01-A07均可见）",
+   "scene": "带竖线速度线的动作场景（A01-A07均可见）"
+  },
+  "after": {
+   "people": "黑发戴圆框眼镜的男生，身穿白色衬衫，正扒着木柱受惊（B01-B07均可见）",
+   "objects": "木柱上嵌着一把木刀，木屑飞溅（B01-B07均可见）",
+   "scene": "带竖线速度线的木柱特写场景（B01-B07均可见）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作接反应，允许人物不同屏，两侧人物及服饰各自连贯，没有出现同一人物的不一致"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生右手握木刀挥动，后段木刀已嵌在木柱上，但动作与受惊反应之间的因果衔接不够明确（B01-B07木刀已入柱，前段A07未见脱手），存在可察觉的跳跃"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为带竖线速度线的动作场景，后段为带竖线速度线的木柱特写，允许速度线转到木柱特写，转场逻辑自然"
+   }
+  ],
+  "review_needed": false
+ }
+}

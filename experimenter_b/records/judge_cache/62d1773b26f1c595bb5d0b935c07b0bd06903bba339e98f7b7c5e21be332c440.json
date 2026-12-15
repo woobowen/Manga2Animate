@@ -1,0 +1,126 @@
+{
+ "key": "62d1773b26f1c595bb5d0b935c07b0bd06903bba339e98f7b7c5e21be332c440",
+ "tag": "R07/kick/seg/s3c1/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6719,
+  "total_tokens": 7119,
+  "completion_tokens": 400,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5716
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.23,
+ "n_images": 28,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c1\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.75, 2.0], \"reason\": \"画面中可见一名穿西装、打领带的浅色头发男生抬起腿做出高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.0, 2.12], \"reason\": \"男生的鞋尖接触大圆柱形物体表面，接触处出现裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.75, 2.0], \"reason\": \"男生的浅色头发、西装领带与漫画设定一致，画风与角色设定相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.75, 2.0], \"reason\": \"从抬腿到踢中圆柱形物体的高踢动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.0, 5.0], \"reason\": \"圆柱形物体裂纹持续存在，但男生踢中后脚部与物体表面长时间保持静态接触，缺乏破裂后的动态变化。\"}], \"observations\": [{\"id\": \"kick-s3c1-probe\", \"seen\": \"先看到脚步重重落地特写（0.00-1.62秒），随后男生接近并高踢（1.75-1.88秒），2.00秒时脚接触圆柱形物体，之后物体裂纹出现但未见明显偏转，女孩背影在前景中保持未动。\", \"evidence\": [0.12, 1.75, 2.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:55:33Z",
+ "parsed": {
+  "id": "kick-s3c1",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     2.0
+    ],
+    "reason": "画面中可见一名穿西装、打领带的浅色头发男生抬起腿做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0,
+     2.12
+    ],
+    "reason": "男生的鞋尖接触大圆柱形物体表面，接触处出现裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.0
+    ],
+    "reason": "男生的浅色头发、西装领带与漫画设定一致，画风与角色设定相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.0
+    ],
+    "reason": "从抬腿到踢中圆柱形物体的高踢动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.0,
+     5.0
+    ],
+    "reason": "圆柱形物体裂纹持续存在，但男生踢中后脚部与物体表面长时间保持静态接触，缺乏破裂后的动态变化。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c1-probe",
+    "seen": "先看到脚步重重落地特写（0.00-1.62秒），随后男生接近并高踢（1.75-1.88秒），2.00秒时脚接触圆柱形物体，之后物体裂纹出现但未见明显偏转，女孩背影在前景中保持未动。",
+    "evidence": [
+     0.12,
+     1.75,
+     2.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

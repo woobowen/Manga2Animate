@@ -1,0 +1,180 @@
+{
+ "kind": "CONSTRUCTED_TEST_DATA_NOT_RESULT",
+ "note": "WHOLE_CLIP_WINDOWS: pseudo segments cut from three whole clips (c1, c2 mini; paper standard). Not split generation; used only to test the review->pool->select->splice pipeline.",
+ "pool_id": "R02_lovehina_windows_3x3",
+ "objective": {
+  "lambda": 1.0
+ },
+ "positions": [
+  {
+   "position": 1,
+   "candidates": [
+    {
+     "id": "s1_c1",
+     "q": 1.0,
+     "fact_fail": false,
+     "conditioned_on": null,
+     "generation_order": 1
+    },
+    {
+     "id": "s1_c2",
+     "q": 1.0,
+     "fact_fail": false,
+     "conditioned_on": null,
+     "generation_order": 2
+    },
+    {
+     "id": "s1_paper",
+     "q": 1.0,
+     "fact_fail": false,
+     "conditioned_on": null,
+     "generation_order": 3
+    }
+   ]
+  },
+  {
+   "position": 2,
+   "candidates": [
+    {
+     "id": "s2_c1",
+     "q": 1.0,
+     "fact_fail": false,
+     "conditioned_on": null,
+     "generation_order": 1
+    },
+    {
+     "id": "s2_c2",
+     "q": 1.0,
+     "fact_fail": false,
+     "conditioned_on": null,
+     "generation_order": 2
+    },
+    {
+     "id": "s2_paper",
+     "q": 0.6667,
+     "fact_fail": false,
+     "conditioned_on": null,
+     "generation_order": 3
+    }
+   ]
+  },
+  {
+   "position": 3,
+   "candidates": [
+    {
+     "id": "s3_c1",
+     "q": 0.8333,
+     "fact_fail": false,
+     "conditioned_on": null,
+     "generation_order": 1
+    },
+    {
+     "id": "s3_c2",
+     "q": 0.6667,
+     "fact_fail": false,
+     "conditioned_on": null,
+     "generation_order": 2
+    },
+    {
+     "id": "s3_paper",
+     "q": 0.8333,
+     "fact_fail": false,
+     "conditioned_on": null,
+     "generation_order": 3
+    }
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "s1_c1",
+   "to": "s2_c1",
+   "e": 1.0
+  },
+  {
+   "from": "s1_c1",
+   "to": "s2_c2",
+   "e": 1.0
+  },
+  {
+   "from": "s1_c1",
+   "to": "s2_paper",
+   "e": 0.6667
+  },
+  {
+   "from": "s1_c2",
+   "to": "s2_c1",
+   "e": 1.0
+  },
+  {
+   "from": "s1_c2",
+   "to": "s2_c2",
+   "e": 1.0
+  },
+  {
+   "from": "s1_c2",
+   "to": "s2_paper",
+   "e": 0.8333
+  },
+  {
+   "from": "s1_paper",
+   "to": "s2_c1",
+   "e": 1.0
+  },
+  {
+   "from": "s1_paper",
+   "to": "s2_c2",
+   "e": 0.8333
+  },
+  {
+   "from": "s1_paper",
+   "to": "s2_paper",
+   "e": 0.6667
+  },
+  {
+   "from": "s2_c1",
+   "to": "s3_c1",
+   "e": 0.8333
+  },
+  {
+   "from": "s2_c1",
+   "to": "s3_c2",
+   "e": 0.8333
+  },
+  {
+   "from": "s2_c1",
+   "to": "s3_paper",
+   "e": 0.8333
+  },
+  {
+   "from": "s2_c2",
+   "to": "s3_c1",
+   "e": 0.6667
+  },
+  {
+   "from": "s2_c2",
+   "to": "s3_c2",
+   "e": 0.8333
+  },
+  {
+   "from": "s2_c2",
+   "to": "s3_paper",
+   "e": 0.6667
+  },
+  {
+   "from": "s2_paper",
+   "to": "s3_c1",
+   "e": 0.8333
+  },
+  {
+   "from": "s2_paper",
+   "to": "s3_c2",
+   "e": 0.8333
+  },
+  {
+   "from": "s2_paper",
+   "to": "s3_paper",
+   "e": 1.0
+  }
+ ]
+}

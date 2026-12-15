@@ -1,0 +1,98 @@
+{
+ "key": "74e014cdc7730b1daf218117b5e8456cabb81d7fc06756f21d9692a94dea7cfb",
+ "tag": "R04/base/seam/s1c2->s2c2/J1-seam/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "total_tokens": 4670,
+  "completion_tokens": 451,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 41.24,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s4",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2->s2c2\", \"before\": {\"people\": \"黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙，双手握木刀（或刀柄）高举过顶作劈砍状\", \"objects\": \"木刀、深色长条包（单肩包）、速度线背景\", \"scene\": \"室内/走廊，背景为速度线\"}, \"after\": {\"people\": \"黑色短发戴圆眼镜男生，穿浅灰白色短袖衬衫，双手扶木栏杆，面露惊恐；木柱侧面可见木刀刀尖\", \"objects\": \"木刀（刀身插入木柱）、木柱、木栏杆\", \"scene\": \"木制走廊/檐廊，背景为木柱与木板\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"UNKNOWN\", \"evidence_before\": [4.0], \"evidence_after\": [0.0], \"reason\": \"前段结尾可见女生白衣深裙，后段开头为男生灰白衬衫，属不同人物；切镜类型为动作接反应，不要求人物同屏，故无法判定服饰连续与否。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.0], \"evidence_after\": [0.0], \"reason\": \"前段结尾女生高举木刀作劈砍动作，后段开头木柱上已插入木刀刀尖，木刀位置与劈砍动作吻合，动作结果自然承接。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.0], \"evidence_after\": [0.0], \"reason\": \"前段结尾为速度线背景的挥刀特写，后段开头转为木柱与走廊空间，切镜类型允许速度线转木柱特写，空间变化合理；但前段结尾未见木柱环境，转场环境信息略缺，有可察觉但不严重的问题。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:42:54Z",
+ "parsed": {
+  "id": "lovehina-s1c2->s2c2",
+  "before": {
+   "people": "黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙，双手握木刀（或刀柄）高举过顶作劈砍状",
+   "objects": "木刀、深色长条包（单肩包）、速度线背景",
+   "scene": "室内/走廊，背景为速度线"
+  },
+  "after": {
+   "people": "黑色短发戴圆眼镜男生，穿浅灰白色短袖衬衫，双手扶木栏杆，面露惊恐；木柱侧面可见木刀刀尖",
+   "objects": "木刀（刀身插入木柱）、木柱、木栏杆",
+   "scene": "木制走廊/檐廊，背景为木柱与木板"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     4.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段结尾可见女生白衣深裙，后段开头为男生灰白衬衫，属不同人物；切镜类型为动作接反应，不要求人物同屏，故无法判定服饰连续与否。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段结尾女生高举木刀作劈砍动作，后段开头木柱上已插入木刀刀尖，木刀位置与劈砍动作吻合，动作结果自然承接。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段结尾为速度线背景的挥刀特写，后段开头转为木柱与走廊空间，切镜类型允许速度线转木柱特写，空间变化合理；但前段结尾未见木柱环境，转场环境信息略缺，有可察觉但不严重的问题。"
+   }
+  ],
+  "review_needed": false
+ }
+}

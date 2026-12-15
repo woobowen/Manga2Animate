@@ -1,0 +1,129 @@
+{
+ "key": "6ef101719237931dd7374b8054c99f2098b5d677d1bcfa8f0fe9e809d985abcb",
+ "tag": "R04/base/seg/s1c1/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6906,
+  "completion_tokens": 478,
+  "total_tokens": 7384,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 6650
+ },
+ "elapsed_s": 6.3,
+ "n_images": 29,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s3",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.7917,
+   2.875,
+   2.9167,
+   3.0,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01 帧近景显示齐刘海黑发女生的眼睛，目光侧视，表情警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 3.0], \"reason\": \"F10 起女生高举手臂，F11 至 F27 保持挥刀前冲姿态，且可见手持木刀，并非站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01 至 F09 画面右侧可见躲在栏杆后、戴眼镜露出头部的男生。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.5], \"reason\": \"人物身份、发型和服饰大致一致，但分镜第 1 格女生近景与分镜第 2 格动作在视频中拼成同一画面，导致同屏出现两个女生，与分镜排版不符。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.5, 4.0], \"reason\": \"可见举刀前冲和挥刀姿态，但视频未展示挥刀击中目标或动作最终落点，动作完整性存疑。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 2.5], \"reason\": \"视频无文字或字幕，但 F10 至 F27 中女生身体下方及右侧刀袋与手臂的衔接处存在局部画面拼接痕迹，疑似画面不完整。\"}], \"observations\": [{\"id\": \"lovehina-s1c1-probe\", \"seen\": \"F10 至 F27 可见深色刀袋在画面右侧，但无法判断是否落下。\", \"evidence\": [2.5, 4.0]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T13:36:13Z",
+ "parsed": {
+  "id": "lovehina-s1c1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01 帧近景显示齐刘海黑发女生的眼睛，目光侧视，表情警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     3.0
+    ],
+    "reason": "F10 起女生高举手臂，F11 至 F27 保持挥刀前冲姿态，且可见手持木刀，并非站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01 至 F09 画面右侧可见躲在栏杆后、戴眼镜露出头部的男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.5
+    ],
+    "reason": "人物身份、发型和服饰大致一致，但分镜第 1 格女生近景与分镜第 2 格动作在视频中拼成同一画面，导致同屏出现两个女生，与分镜排版不符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "可见举刀前冲和挥刀姿态，但视频未展示挥刀击中目标或动作最终落点，动作完整性存疑。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     2.5
+    ],
+    "reason": "视频无文字或字幕，但 F10 至 F27 中女生身体下方及右侧刀袋与手臂的衔接处存在局部画面拼接痕迹，疑似画面不完整。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c1-probe",
+    "seen": "F10 至 F27 可见深色刀袋在画面右侧，但无法判断是否落下。",
+    "evidence": [
+     2.5,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

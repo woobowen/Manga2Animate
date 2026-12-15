@@ -1,0 +1,43 @@
+{
+ "scores": {
+  "segment:s1c1": 0.6826,
+  "segment:s1c2": 0.0667,
+  "segment:s1c3": 0.1054,
+  "segment:s2c1": 0.1247,
+  "segment:s2c2": 0.6054,
+  "segment:s2c3": 0.6247,
+  "segment:s3c1": 0.0817,
+  "segment:s3c2": 0.0667,
+  "segment:s3c3": 0.1333,
+  "seam:s1c1->s2c1": 0.1491,
+  "seam:s1c1->s2c2": 0.0408,
+  "seam:s1c1->s2c3": 0.0667,
+  "seam:s1c2->s2c1": 0.1247,
+  "seam:s1c2->s2c2": 0.0972,
+  "seam:s1c2->s2c3": 0.1225,
+  "seam:s1c3->s2c1": 0.0816,
+  "seam:s1c3->s2c2": 0.1633,
+  "seam:s1c3->s2c3": 0.1247,
+  "seam:s2c1->s3c1": 0.0,
+  "seam:s2c1->s3c2": 0.0666,
+  "seam:s2c1->s3c3": 0.1054,
+  "seam:s2c2->s3c1": 0.0667,
+  "seam:s2c2->s3c2": 0.0666,
+  "seam:s2c2->s3c3": 0.0817,
+  "seam:s2c3->s3c1": 0.0817,
+  "seam:s2c3->s3c2": 0.0666,
+  "seam:s2c3->s3c3": 0.1333
+ },
+ "segments": [
+  "s1c1",
+  "s2c3",
+  "s2c2"
+ ],
+ "seams": [
+  "s1c3->s2c2",
+  "s1c1->s2c1",
+  "s2c3->s3c3",
+  "s1c2->s2c1"
+ ],
+ "rule": "SD of q/e over s1-s5 + 0.5 per required fact with split votes"
+}

@@ -1,0 +1,139 @@
+{
+ "key": "0238b0c7eea62c0c327130811d652dce76d21cd3c4264945654fcc08c5e61bf1",
+ "tag": "R07/elf3/seg/s3c1/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8615,
+  "completion_tokens": 536,
+  "total_tokens": 9151,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 8359
+ },
+ "elapsed_s": 9.89,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s3c1\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.50, 2.38],\n      \"reason\": \"F04-F19显示男孩在奔跑，背后有多只张大嘴且露齿的生物追赶。\"\n    },\n    {\n      \"id\": \"elf3-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.12, 4.75],\n      \"reason\": \"F25-F31画面左侧出现一只眼睛呈叉形、下颌松垂被打倒的生物。\"\n    },\n    {\n      \"id\": \"elf3-S3-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.25, 4.75],\n      \"reason\": \"F25-F31可见男孩在被打倒的生物旁边保持跳跃/挥剑后的姿态。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"0.5\",\n      \"evidence\": [0.00, 0.25, 3.12],\n      \"reason\": \"人物身份和画风与设定一致，但在空跑和转场时（如F04-F19背景生物出现、F20-F24）服饰及佩剑细节（如剑鞘背带）有轻微不一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"0.5\",\n      \"evidence\": [2.50, 3.00],\n      \"reason\": \"男孩挥剑动作（F21-F23）到击中生物转场（F24）之间缺失打击过程帧，导致动作连接不连贯。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0\",\n      \"evidence\": [0.00, 3.12],\n      \"reason\": \"F01-F19男孩腰部右侧出现第二把佩剑；F25-F32左侧背带上的剑鞘口无剑却凭空出现剑柄和剑身，存在道具凭空出现与身体穿插错误。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-s3c1-probe\",\n      \"seen\": \"画面中至少出现5只张大嘴的生物在追赶男孩。\",\n      \"evidence\": [0.50, 2.38]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:09:05Z",
+ "parsed": {
+  "id": "elf3-s3c1",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.5,
+     2.38
+    ],
+    "reason": "F04-F19显示男孩在奔跑，背后有多只张大嘴且露齿的生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     4.75
+    ],
+    "reason": "F25-F31画面左侧出现一只眼睛呈叉形、下颌松垂被打倒的生物。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     3.25,
+     4.75
+    ],
+    "reason": "F25-F31可见男孩在被打倒的生物旁边保持跳跃/挥剑后的姿态。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     0.25,
+     3.12
+    ],
+    "reason": "人物身份和画风与设定一致，但在空跑和转场时（如F04-F19背景生物出现、F20-F24）服饰及佩剑细节（如剑鞘背带）有轻微不一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     3.0
+    ],
+    "reason": "男孩挥剑动作（F21-F23）到击中生物转场（F24）之间缺失打击过程帧，导致动作连接不连贯。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "F01-F19男孩腰部右侧出现第二把佩剑；F25-F32左侧背带上的剑鞘口无剑却凭空出现剑柄和剑身，存在道具凭空出现与身体穿插错误。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c1-probe",
+    "seen": "画面中至少出现5只张大嘴的生物在追赶男孩。",
+    "evidence": [
+     0.5,
+     2.38
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

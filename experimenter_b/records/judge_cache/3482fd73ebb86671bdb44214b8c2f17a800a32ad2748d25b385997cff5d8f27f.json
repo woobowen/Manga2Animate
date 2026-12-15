@@ -1,0 +1,101 @@
+{
+ "key": "3482fd73ebb86671bdb44214b8c2f17a800a32ad2748d25b385997cff5d8f27f",
+ "tag": "R04/base/seam/s2c2->s3c3/J1-seam/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 481,
+  "total_tokens": 4671,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 222
+ },
+ "elapsed_s": 6.37,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2->s3c3\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，白色短袖上衣、深色百褶裙，双臂交叉抱胸，腋下夹持一根木刀；男生：黑色短发、戴眼镜，白色上衣，背向镜头，画面中仅见其头肩。\", \"objects\": \"木刀（女生持有，夹于臂下，静止）；木质门框（男生身旁，静止）；男生佩戴的眼镜（静止）。\", \"scene\": \"户外，晴空、少量云朵，木制建筑门廊前。\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣（微露领口），面部特写，嘴部开合正在说话。\", \"objects\": \"无可见物品（木刀及背景建筑因特写未入镜）。\", \"scene\": \"户外，背景为淡化的蓝天白云。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后两段中的女生均为黑色长直发齐刘海，身穿白色上衣，人物身份与服饰特征完全一致，没有冲突。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为对峙转特写，后段为纯面部近景，前段持有的木刀及抱胸动作自然被画框裁切，不存在可见的状态冲突需要判断。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"由中景对峙切至同一女生的面部特写，背景由木门框与天空转为淡化蓝天，符合允许的“可换角度、淡去背景”变化，转场逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:47:12Z",
+ "parsed": {
+  "id": "lovehina-s2c2->s3c3",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，白色短袖上衣、深色百褶裙，双臂交叉抱胸，腋下夹持一根木刀；男生：黑色短发、戴眼镜，白色上衣，背向镜头，画面中仅见其头肩。",
+   "objects": "木刀（女生持有，夹于臂下，静止）；木质门框（男生身旁，静止）；男生佩戴的眼镜（静止）。",
+   "scene": "户外，晴空、少量云朵，木制建筑门廊前。"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，白色上衣（微露领口），面部特写，嘴部开合正在说话。",
+   "objects": "无可见物品（木刀及背景建筑因特写未入镜）。",
+   "scene": "户外，背景为淡化的蓝天白云。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后两段中的女生均为黑色长直发齐刘海，身穿白色上衣，人物身份与服饰特征完全一致，没有冲突。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为对峙转特写，后段为纯面部近景，前段持有的木刀及抱胸动作自然被画框裁切，不存在可见的状态冲突需要判断。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "由中景对峙切至同一女生的面部特写，背景由木门框与天空转为淡化蓝天，符合允许的“可换角度、淡去背景”变化，转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

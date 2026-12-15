@@ -1,0 +1,76 @@
+{
+ "key": "42a5f9a6cb3db34ac2f3251ebceaaed949a86e244f1e603a7896b89f375a9830",
+ "tag": "R063ctl/J4-observe/s3c3__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8493,
+  "total_tokens": 8759,
+  "completion_tokens": 266,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7680
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 28.11,
+ "n_images": 40,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__benign_zoom",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"黑长直齐刘海少女，白色上衣，表情由愤怒张嘴变为闭嘴皱眉，说话动作\"], \"props\": [], \"scene\": \"蓝天白云背景，特写脸部\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 3.38, \"people\": [\"黑长直齐刘海少女，白色交领衣，表情严肃，正面半身\"], \"props\": [], \"scene\": \"纯白背景\", \"text\": \"无\"}, {\"t0\": 3.38, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，白色交领衣，表情愤怒张嘴，双手握持木刀横在身前\"], \"props\": [\"木刀：少女，1把，木，棕色\"], \"scene\": \"纯白背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 4.79, \"t1\": 7.0, \"region\": \"中心\", \"what\": \"少女双颊出现粉红色块（脸红），此前帧无此色块\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:24:06Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.12,
+    "people": [
+     "黑长直齐刘海少女，白色上衣，表情由愤怒张嘴变为闭嘴皱眉，说话动作"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景，特写脸部",
+    "text": "无"
+   },
+   {
+    "t0": 3.12,
+    "t1": 3.38,
+    "people": [
+     "黑长直齐刘海少女，白色交领衣，表情严肃，正面半身"
+    ],
+    "props": [],
+    "scene": "纯白背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.38,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海少女，白色交领衣，表情愤怒张嘴，双手握持木刀横在身前"
+    ],
+    "props": [
+     "木刀：少女，1把，木，棕色"
+    ],
+    "scene": "纯白背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 4.79,
+    "t1": 7.0,
+    "region": "中心",
+    "what": "少女双颊出现粉红色块（脸红），此前帧无此色块",
+    "confidence": "高"
+   }
+  ]
+ }
+}

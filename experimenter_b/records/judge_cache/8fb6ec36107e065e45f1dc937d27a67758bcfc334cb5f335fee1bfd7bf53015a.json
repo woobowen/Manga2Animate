@@ -1,0 +1,58 @@
+{
+ "key": "8fb6ec36107e065e45f1dc937d27a67758bcfc334cb5f335fee1bfd7bf53015a",
+ "tag": "R07/elf3/L1/s1c1/4.50/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2677,
+  "total_tokens": 2918,
+  "completion_tokens": 241,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2172
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 13.08,
+ "n_images": 11,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "t": 4.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 4.25, \"content\": \"银发精灵和棕色毛茸茸生物在跳舞，精灵指向生物，两者位置正常。\"}, {\"t\": 4.38, \"content\": \"精灵和生物的动作连贯，生物继续跳跃，精灵手指保持指向，没有异常色块或消失。\"}, {\"t\": 4.50, \"content\": \"画面中精灵和生物的形态平稳，生物腿部自然摆动，无凭空出现或材质突变。\"}, {\"t\": 4.62, \"content\": \"精灵手指仍指向，生物继续跳舞，所有实体和道具保持一致性。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 3.75, \"t1\": 4.75, \"region\": \"中心及周围画面\", \"evidence\": \"4.25s至4.62s期间，角色动作连贯，无任何物体凭空出现或消失，表情与肢体正常，画面无闪烁撕裂。\", \"reason\": \"该时间段内的变化属于正常的动画运动，没有生成错误，自动标记为误报。\"}",
+ "time_utc": "2026-12-13T05:43:47Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 4.25,
+    "content": "银发精灵和棕色毛茸茸生物在跳舞，精灵指向生物，两者位置正常。"
+   },
+   {
+    "t": 4.38,
+    "content": "精灵和生物的动作连贯，生物继续跳跃，精灵手指保持指向，没有异常色块或消失。"
+   },
+   {
+    "t": 4.5,
+    "content": "画面中精灵和生物的形态平稳，生物腿部自然摆动，无凭空出现或材质突变。"
+   },
+   {
+    "t": 4.62,
+    "content": "精灵手指仍指向，生物继续跳舞，所有实体和道具保持一致性。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 3.75,
+  "t1": 4.75,
+  "region": "中心及周围画面",
+  "evidence": "4.25s至4.62s期间，角色动作连贯，无任何物体凭空出现或消失，表情与肢体正常，画面无闪烁撕裂。",
+  "reason": "该时间段内的变化属于正常的动画运动，没有生成错误，自动标记为误报。"
+ }
+}

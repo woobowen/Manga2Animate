@@ -1,0 +1,105 @@
+{
+ "key": "963c52b1e84448803c4a860c96762d44e08967a9a3d3d0d3dd218fefc82094fd",
+ "tag": "R07/elf3/seam/s1c2->s2c2/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5223,
+  "completion_tokens": 460,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 29.6,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c2->s2c2\", \"before\": {\"people\": \"银发长耳精灵（紫瞳，紫色披肩与浅紫内衬，坐姿，双食指指向右侧）；棕色小型兽人（站立舞动，双手上举）\", \"objects\": \"彩色音符符号、左侧棕榈树干\", \"scene\": \"白底沙地场景，左侧有棕榈树遮挡\"}, \"after\": {\"people\": \"画面右侧为伸出的手（肤色，穿紫色条纹袖口）；远景日光处有黑色小人剪影（一坐一站）\", \"objects\": \"强烈的放射状速度线/闪光背景\", \"scene\": \"白底且带有放射状光线的空间\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段主体为银发精灵，后段主体为带有紫色条纹袖口的手，两者之间无直接同框或身份确认镜头，仅能通过局部服饰颜色推测为同一人，属于人物切换时出现的主体跳变。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段精灵双手食指指向右侧且处于放松坐姿，后段突然变为单手张开向前伸出且背景出现放射状光芒，动作状态发生了毫无过渡的剧烈变化，不符合自然反应逻辑。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段空间为正常的白底沙地，后段直接切至带有强烈速度线特效的远景空间，且后段中出现了一个不明身份的黑色小人剪影，空间逻辑与前段完全脱节。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:15:39Z",
+ "parsed": {
+  "id": "elf3-s1c2->s2c2",
+  "before": {
+   "people": "银发长耳精灵（紫瞳，紫色披肩与浅紫内衬，坐姿，双食指指向右侧）；棕色小型兽人（站立舞动，双手上举）",
+   "objects": "彩色音符符号、左侧棕榈树干",
+   "scene": "白底沙地场景，左侧有棕榈树遮挡"
+  },
+  "after": {
+   "people": "画面右侧为伸出的手（肤色，穿紫色条纹袖口）；远景日光处有黑色小人剪影（一坐一站）",
+   "objects": "强烈的放射状速度线/闪光背景",
+   "scene": "白底且带有放射状光线的空间"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段主体为银发精灵，后段主体为带有紫色条纹袖口的手，两者之间无直接同框或身份确认镜头，仅能通过局部服饰颜色推测为同一人，属于人物切换时出现的主体跳变。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段精灵双手食指指向右侧且处于放松坐姿，后段突然变为单手张开向前伸出且背景出现放射状光芒，动作状态发生了毫无过渡的剧烈变化，不符合自然反应逻辑。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段空间为正常的白底沙地，后段直接切至带有强烈速度线特效的远景空间，且后段中出现了一个不明身份的黑色小人剪影，空间逻辑与前段完全脱节。"
+   }
+  ],
+  "review_needed": true
+ }
+}

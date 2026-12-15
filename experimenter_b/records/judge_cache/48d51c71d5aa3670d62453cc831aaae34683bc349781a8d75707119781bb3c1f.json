@@ -1,0 +1,136 @@
+{
+ "key": "48d51c71d5aa3670d62453cc831aaae34683bc349781a8d75707119781bb3c1f",
+ "tag": "R07/elf3/seg/s2c2/P2/J3/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9612,
+  "completion_tokens": 358,
+  "total_tokens": 9970,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 9356
+ },
+ "elapsed_s": 7.18,
+ "n_images": 39,
+ "prompt_variant": "J3",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.2917,
+   0.4167,
+   0.5417,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.0833,
+   1.1667,
+   1.2083,
+   1.25,
+   1.2917,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.25,
+   2.75,
+   3.25,
+   3.75,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.25,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25, 1.58], \"reason\": \"从0.00秒起清晰可见一只张开的手掌举向远处的小人影。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.71, 1.96, 4.83], \"reason\": \"精灵耳女孩的脸部特写显示她睁大眼睛、嘴微张并冒汗。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.71], \"reason\": \"角色设计（银发、精灵耳、紫色耳环）与手部画风保持一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.71], \"reason\": \"挥手的手清晰呈现，女孩的惊愕反应也完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 4.83], \"reason\": \"未发现肢体崩坏、物体凭空出现/消失或画面文字。\"}], \"observations\": [{\"id\": \"elf3-s2c2-probe\", \"seen\": \"第0.79秒至1.58秒，远处山丘上出现一个带类似角特征的小黑影，但其具体形状无法确认。\", \"evidence\": [0.79, 1.58]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:08:50Z",
+ "parsed": {
+  "id": "elf3-s2c2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     1.58
+    ],
+    "reason": "从0.00秒起清晰可见一只张开的手掌举向远处的小人影。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.71,
+     1.96,
+     4.83
+    ],
+    "reason": "精灵耳女孩的脸部特写显示她睁大眼睛、嘴微张并冒汗。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.71
+    ],
+    "reason": "角色设计（银发、精灵耳、紫色耳环）与手部画风保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.71
+    ],
+    "reason": "挥手的手清晰呈现，女孩的惊愕反应也完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.83
+    ],
+    "reason": "未发现肢体崩坏、物体凭空出现/消失或画面文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c2-probe",
+    "seen": "第0.79秒至1.58秒，远处山丘上出现一个带类似角特征的小黑影，但其具体形状无法确认。",
+    "evidence": [
+     0.79,
+     1.58
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

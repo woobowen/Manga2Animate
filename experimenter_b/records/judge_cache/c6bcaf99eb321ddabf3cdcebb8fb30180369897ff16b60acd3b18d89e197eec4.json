@@ -1,0 +1,103 @@
+{
+ "key": "c6bcaf99eb321ddabf3cdcebb8fb30180369897ff16b60acd3b18d89e197eec4",
+ "tag": "R04/whole/seam/D01c1w2->D01c1w3/J1-seam/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4194,
+  "completion_tokens": 463,
+  "total_tokens": 4657,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 226
+ },
+ "elapsed_s": 5.87,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w2->D01c1w3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "frame_times": [
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.2083,
+   7.3333,
+   7.4583,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w2->D01c1w3\", \"before\": {\"people\": \"左侧为黑长直齐刘海女生，穿白色上衣、深色百褶裙，双臂抱胸，背负木刀；右侧为黑发戴眼镜男生，穿浅灰衬衫，背对镜头。\", \"objects\": \"女生背负的木刀（腰带处有鞘）；男生手扶的木制结构栏杆。\", \"scene\": \"户外木制建筑旁，背景有蓝天、白云和绿树。\"}, \"after\": {\"people\": \"黑长直齐刘海女生，穿白色上衣，左肩可见木刀刀柄，正面近景。\", \"objects\": \"女生左肩后的木刀刀柄。\", \"scene\": \"蓝天、白云背景，无其他环境细节。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [6.71, 7.08, 7.46], \"evidence_after\": [7.5, 7.88, 8.25], \"reason\": \"前段女生为黑长直齐刘海、白色上衣，后段近景人物发型、发色、白色上衣完全一致，身份服饰延续自然。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [6.71, 7.33], \"evidence_after\": [7.5, 8.0], \"reason\": \"前段女生双臂抱胸、背负木刀，后段特写中左肩可见同一把木刀刀柄，物品状态一致；说话动作变化属于正常表情调动。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [6.71, 7.46], \"evidence_after\": [7.5, 8.25], \"reason\": \"对峙转特写，由全景/中景切至女生特写，背景由木制建筑旁淡化为蓝天白云，符合允可的换角度和淡去背景，转场逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:53:26Z",
+ "parsed": {
+  "id": "lovehina-D01c1w2->D01c1w3",
+  "before": {
+   "people": "左侧为黑长直齐刘海女生，穿白色上衣、深色百褶裙，双臂抱胸，背负木刀；右侧为黑发戴眼镜男生，穿浅灰衬衫，背对镜头。",
+   "objects": "女生背负的木刀（腰带处有鞘）；男生手扶的木制结构栏杆。",
+   "scene": "户外木制建筑旁，背景有蓝天、白云和绿树。"
+  },
+  "after": {
+   "people": "黑长直齐刘海女生，穿白色上衣，左肩可见木刀刀柄，正面近景。",
+   "objects": "女生左肩后的木刀刀柄。",
+   "scene": "蓝天、白云背景，无其他环境细节。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.08,
+     7.46
+    ],
+    "evidence_after": [
+     7.5,
+     7.88,
+     8.25
+    ],
+    "reason": "前段女生为黑长直齐刘海、白色上衣，后段近景人物发型、发色、白色上衣完全一致，身份服饰延续自然。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.33
+    ],
+    "evidence_after": [
+     7.5,
+     8.0
+    ],
+    "reason": "前段女生双臂抱胸、背负木刀，后段特写中左肩可见同一把木刀刀柄，物品状态一致；说话动作变化属于正常表情调动。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "对峙转特写，由全景/中景切至女生特写，背景由木制建筑旁淡化为蓝天白云，符合允可的换角度和淡去背景，转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

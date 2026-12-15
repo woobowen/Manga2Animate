@@ -1,0 +1,124 @@
+{
+ "key": "da0d88d177146e6ca96d6786485b392efaeb43dee6ee4b6957fda471d358e959",
+ "tag": "R07/kick/J4/s1c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10007,
+  "completion_tokens": 552,
+  "total_tokens": 10559,
+  "prompt_tokens_details": {
+   "cached_tokens": 640
+  },
+  "prompt_cache_hit_tokens": 640,
+  "prompt_cache_miss_tokens": 9367
+ },
+ "elapsed_s": 6.1,
+ "n_images": 41,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2"
+ },
+ "raw_text": "{\"id\": \"kick-s1c2\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [3.92, 4.04, 4.17, 4.25, 4.29, 4.42, 4.75, 5.0], \"reason\": \"女孩眼睛特写帧中瞳孔朝上，表明她在向上看。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [1.42, 1.54, 1.67, 1.75, 1.79, 1.92, 2.25, 2.75, 3.25, 3.42, 3.54, 3.67, 3.75, 3.79], \"reason\": \"一个大型破裂金属圆柱体从上方朝向站立的女孩落下。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.42, 3.92, 3.79], \"reason\": \"角色与设定一致：双马尾女孩穿连帽外套，两名穿西装的男子。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.42, 3.92, 5.0], \"reason\": \"圆柱体先翻滚后倒下，女孩在眼睛特写中抬头反应。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [1.42, 1.67, 2.75, 3.79], \"reason\": \"落地圆柱体的体积在 1.8 秒到 3.8 秒间剧烈放大，接近身体尺寸，以不符合物理规律的方式增长。\"}], \"observations\": [{\"id\": \"kick-s1c2-probe\", \"seen\": \"小金属圆柱体在白背景中翻滚，镜头推近，然后切换到房间内倾斜落下。\", \"evidence\": [0.0, 1.38, 1.42, 3.79]}], \"review_needed\": true, \"defects\": [{\"t0\": 1.42, \"t1\": 3.79, \"region\": \"右上角倒下的圆柱体\", \"evidence\": \"1.42 秒时圆柱体相对于人物较小，到 3.79 秒时增长到几乎与女孩身高相当，尽管没有向镜头靠近。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-13T05:32:58Z",
+ "parsed": {
+  "id": "kick-s1c2",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     3.92,
+     4.04,
+     4.17,
+     4.25,
+     4.29,
+     4.42,
+     4.75,
+     5.0
+    ],
+    "reason": "女孩眼睛特写帧中瞳孔朝上，表明她在向上看。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     1.42,
+     1.54,
+     1.67,
+     1.75,
+     1.79,
+     1.92,
+     2.25,
+     2.75,
+     3.25,
+     3.42,
+     3.54,
+     3.67,
+     3.75,
+     3.79
+    ],
+    "reason": "一个大型破裂金属圆柱体从上方朝向站立的女孩落下。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.42,
+     3.92,
+     3.79
+    ],
+    "reason": "角色与设定一致：双马尾女孩穿连帽外套，两名穿西装的男子。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.42,
+     3.92,
+     5.0
+    ],
+    "reason": "圆柱体先翻滚后倒下，女孩在眼睛特写中抬头反应。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     1.42,
+     1.67,
+     2.75,
+     3.79
+    ],
+    "reason": "落地圆柱体的体积在 1.8 秒到 3.8 秒间剧烈放大，接近身体尺寸，以不符合物理规律的方式增长。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c2-probe",
+    "seen": "小金属圆柱体在白背景中翻滚，镜头推近，然后切换到房间内倾斜落下。",
+    "evidence": [
+     0.0,
+     1.38,
+     1.42,
+     3.79
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 1.42,
+    "t1": 3.79,
+    "region": "右上角倒下的圆柱体",
+    "evidence": "1.42 秒时圆柱体相对于人物较小，到 3.79 秒时增长到几乎与女孩身高相当，尽管没有向镜头靠近。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

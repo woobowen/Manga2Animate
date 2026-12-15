@@ -1,0 +1,103 @@
+{
+ "key": "7628091006e2957e75a20f459b9272ed9c37c61f08a2f46f7f6defc5d0fd76cd",
+ "tag": "R063ctl/J3/s2c3__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10381,
+  "completion_tokens": 468,
+  "total_tokens": 10849,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 9997
+ },
+ "elapsed_s": 10.52,
+ "n_images": 45,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__missing_action"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3__missing_action\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 1.04], \"reason\": \"F01-F11/F13-F21 中眼镜男满脸汗、瞪眼张嘴，呈受惊退缩反应，手扶木栏。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 2.17, 3.92], \"reason\": \"F12/F22/F32/F42 宽镜中女生抱臂站立于男生对面、面向他，两人同框。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.12, 1.04, 2.17], \"reason\": \"男生惊恐特写中可见木刀尖插在木柱上、木屑飞溅。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"眼镜、发型、白衬衫与黑发长裙女生均与设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.12, 0.92], \"reason\": \"受惊退缩与女生抱臂对峙均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.92], \"reason\": \"F12/F22/F32/F42 宽镜中女生交叉双臂与长棍位置关系略不自然，但未见明显崩坏或文字。\"}], \"observations\": [{\"id\": \"lovehina-s2c3__missing_action-probe\", \"seen\": \"视频中未见小木棍打到男生后脑；只有木刀尖插在柱上、木屑飞溅。\", \"evidence\": [0.0, 0.12, 0.38]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:12:06Z",
+ "parsed": {
+  "id": "lovehina-s2c3__missing_action",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     1.04
+    ],
+    "reason": "F01-F11/F13-F21 中眼镜男满脸汗、瞪眼张嘴，呈受惊退缩反应，手扶木栏。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     2.17,
+     3.92
+    ],
+    "reason": "F12/F22/F32/F42 宽镜中女生抱臂站立于男生对面、面向他，两人同框。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     1.04,
+     2.17
+    ],
+    "reason": "男生惊恐特写中可见木刀尖插在木柱上、木屑飞溅。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "眼镜、发型、白衬衫与黑发长裙女生均与设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.12,
+     0.92
+    ],
+    "reason": "受惊退缩与女生抱臂对峙均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.92
+    ],
+    "reason": "F12/F22/F32/F42 宽镜中女生交叉双臂与长棍位置关系略不自然，但未见明显崩坏或文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3__missing_action-probe",
+    "seen": "视频中未见小木棍打到男生后脑；只有木刀尖插在柱上、木屑飞溅。",
+    "evidence": [
+     0.0,
+     0.12,
+     0.38
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

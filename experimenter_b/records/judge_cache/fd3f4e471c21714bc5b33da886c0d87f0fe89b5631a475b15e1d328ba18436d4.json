@@ -1,0 +1,101 @@
+{
+ "key": "fd3f4e471c21714bc5b33da886c0d87f0fe89b5631a475b15e1d328ba18436d4",
+ "tag": "R04/base/seam/s1c3->s2c3/J1-seam/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "completion_tokens": 409,
+  "total_tokens": 4628,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 251
+ },
+ "elapsed_s": 7.26,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3->s2c3\", \"before\": {\"people\": \"黑发齐刘海长发女生，穿白色短袖上衣、深灰百褶裙，双手握木刀，处于挥刀动作中\", \"objects\": \"木刀（女生持有）、深色单肩包（悬空飞舞）\", \"scene\": \"道场/走廊，背景为速度线\"}, \"after\": {\"people\": \"黑发戴圆框眼镜男生，穿白色衬衫，双手扒在木柱上，表情惊恐\", \"objects\": \"木刀（插在木柱上）、木柱\", \"scene\": \"木柱特写，背景为速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为动作接反应，前段女生与后段男生不同屏，属于允许的速度线转木柱特写变化，不比较人物延续性\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生挥刀动作与木刀脱手飞出，后段木刀恰好插在木柱上，男生受惊反应，动作与物品状态（木刀）衔接自然\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"允许速度线转到木柱特写，前后均使用速度线背景，转场逻辑顺畅，无空间跳跃感\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:44:54Z",
+ "parsed": {
+  "id": "lovehina-s1c3->s2c3",
+  "before": {
+   "people": "黑发齐刘海长发女生，穿白色短袖上衣、深灰百褶裙，双手握木刀，处于挥刀动作中",
+   "objects": "木刀（女生持有）、深色单肩包（悬空飞舞）",
+   "scene": "道场/走廊，背景为速度线"
+  },
+  "after": {
+   "people": "黑发戴圆框眼镜男生，穿白色衬衫，双手扒在木柱上，表情惊恐",
+   "objects": "木刀（插在木柱上）、木柱",
+   "scene": "木柱特写，背景为速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作接反应，前段女生与后段男生不同屏，属于允许的速度线转木柱特写变化，不比较人物延续性"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生挥刀动作与木刀脱手飞出，后段木刀恰好插在木柱上，男生受惊反应，动作与物品状态（木刀）衔接自然"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "允许速度线转到木柱特写，前后均使用速度线背景，转场逻辑顺畅，无空间跳跃感"
+   }
+  ],
+  "review_needed": false
+ }
+}

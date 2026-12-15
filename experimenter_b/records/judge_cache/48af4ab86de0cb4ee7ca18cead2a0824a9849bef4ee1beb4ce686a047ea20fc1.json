@@ -1,0 +1,105 @@
+{
+ "key": "48af4ab86de0cb4ee7ca18cead2a0824a9849bef4ee1beb4ce686a047ea20fc1",
+ "tag": "R02/segment/c1/seg1/P1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1895,
+  "total_tokens": 2250,
+  "completion_tokens": 355,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 1244
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.33,
+ "n_images": 5,
+ "meta": {
+  "step": "segments",
+  "video": "c1",
+  "segment": 1,
+  "plan": "P1",
+  "n_frames": 3,
+  "frame_times": [
+   0.5,
+   1.5,
+   2.5
+  ],
+  "key_times": [
+   0.1667,
+   2.0417,
+   2.625
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.5], \"reason\": \"F01 可见齐刘海女生警觉侧目，栏杆后戴眼镜男生神情紧张。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5], \"reason\": \"F03 女生手持木刀，身体前倾并挥出，不是站立不动。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.5, 2.5], \"reason\": \"女生齐刘海黑长直、白上衣深色裙，男生眼镜身份清晰，画风稳定且符合角色设定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.5], \"reason\": \"F03 完整呈现女生持木刀前冲挥出的动作。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.5, 1.5, 2.5], \"reason\": \"三帧中人体结构正常，无肢体崩坏或画面文字，物体未凭空出现消失。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg1-probe\", \"seen\": \"在 F03 中右侧可见深色刀袋悬空或正被甩动，但仅有一帧，无法判断其完整落下过程。\", \"evidence\": [2.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:37:04Z",
+ "parsed": {
+  "id": "lovehina-c1-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.5
+    ],
+    "reason": "F01 可见齐刘海女生警觉侧目，栏杆后戴眼镜男生神情紧张。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5
+    ],
+    "reason": "F03 女生手持木刀，身体前倾并挥出，不是站立不动。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.5,
+     2.5
+    ],
+    "reason": "女生齐刘海黑长直、白上衣深色裙，男生眼镜身份清晰，画风稳定且符合角色设定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.5
+    ],
+    "reason": "F03 完整呈现女生持木刀前冲挥出的动作。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.5,
+     1.5,
+     2.5
+    ],
+    "reason": "三帧中人体结构正常，无肢体崩坏或画面文字，物体未凭空出现消失。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg1-probe",
+    "seen": "在 F03 中右侧可见深色刀袋悬空或正被甩动，但仅有一帧，无法判断其完整落下过程。",
+    "evidence": [
+     2.5
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

@@ -1,0 +1,140 @@
+{
+ "key": "f967793d7d20248c54839c6b2720c355116507b1dde82152ec56b7073d2422df",
+ "tag": "R07/elf3/seg/WHc2w3/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8697,
+  "total_tokens": 9068,
+  "completion_tokens": 371,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7589
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 15.16,
+ "n_images": 35,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   10.5,
+   10.75,
+   11.25,
+   11.75,
+   11.875,
+   12.0,
+   12.125,
+   12.25,
+   12.375,
+   12.5,
+   12.625,
+   12.75,
+   13.0417,
+   13.1667,
+   13.25,
+   13.2917,
+   13.4167,
+   13.5417,
+   13.6667,
+   13.75,
+   13.7917,
+   13.9167,
+   14.0417,
+   14.1667,
+   14.25,
+   14.2917,
+   14.4167,
+   14.5417,
+   14.6667,
+   14.75,
+   14.7917,
+   14.9167,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [10.5], \"reason\": \"F01显示男孩在奔跑，身后是一群张着嘴的怪物。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [13.67], \"reason\": \"F19开始出现一只眼睛为叉形的生物，之后持续可见。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [13.75], \"reason\": \"被击倒的生物出现时，男孩在画面右侧跃起并举剑摆出攻击姿态。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [10.5, 13.75], \"reason\": \"男孩的盔甲、发色和整体画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [10.5, 13.54, 13.75], \"reason\": \"奔跑追逐以及跃起攻击的姿态均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [10.5, 13.75], \"reason\": \"未发现肢体崩坏、物体凭空出现消失或画面文字。\"}], \"observations\": [{\"id\": \"elf3-WHc2w3-probe\", \"seen\": \"追赶的生物有多只（至少6只可见），倒地生物呈眼睛叉形。\", \"evidence\": [10.5, 13.67]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:31:03Z",
+ "parsed": {
+  "id": "elf3-WHc2w3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     10.5
+    ],
+    "reason": "F01显示男孩在奔跑，身后是一群张着嘴的怪物。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     13.67
+    ],
+    "reason": "F19开始出现一只眼睛为叉形的生物，之后持续可见。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     13.75
+    ],
+    "reason": "被击倒的生物出现时，男孩在画面右侧跃起并举剑摆出攻击姿态。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     10.5,
+     13.75
+    ],
+    "reason": "男孩的盔甲、发色和整体画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     10.5,
+     13.54,
+     13.75
+    ],
+    "reason": "奔跑追逐以及跃起攻击的姿态均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     10.5,
+     13.75
+    ],
+    "reason": "未发现肢体崩坏、物体凭空出现消失或画面文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc2w3-probe",
+    "seen": "追赶的生物有多只（至少6只可见），倒地生物呈眼睛叉形。",
+    "evidence": [
+     10.5,
+     13.67
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "key": "776807d47c158e3c2d89ad088c32b4b7e213d033e52e02aca6f11d82086b7b0a",
+ "tag": "R07/elf3/seg/s1c2/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9808,
+  "completion_tokens": 475,
+  "total_tokens": 10283,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 9552
+ },
+ "elapsed_s": 7.44,
+ "n_images": 40,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.2917,
+   3.3333,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.5417,
+   4.6667,
+   4.75,
+   4.7917,
+   4.9167,
+   5.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s1c2\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S1-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0],\n      \"reason\": \"画面以深色头发男孩的微笑近景开场，可见其黑发、蓝衣和微笑表情。\"\n    },\n    {\n      \"id\": \"elf3-S1-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.96],\n      \"reason\": \"出现银白长发、尖耳朵的女孩，形象与设定一致。\"\n    },\n    {\n      \"id\": \"elf3-S1-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.96],\n      \"reason\": \"尖耳女孩旁边有一只小型棕色动物（如小精灵/宝可梦）。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 2.96],\n      \"reason\": \"人物身份、发型服饰与角色设定一致，画风为清晰的2D动画风格，无明显崩坏或风格偏离。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [2.96, 5.0],\n      \"reason\": \"男孩微笑、女孩指向小动物、小动物跳舞（单脚抬起、伴随音符）的对应动作均完整发生。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [2.96, 5.0],\n      \"reason\": \"逐帧检查未见道具数量或材质突变、人物出现异常色块/标记、肢体崩坏或悬浮，画面中无文字、字幕或对话框。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-s1c2-probe\",\n      \"seen\": \"小动物在跳舞，单脚抬起，周围伴有彩色音符；女孩用手指着小动物。\",\n      \"evidence\": [2.96, 5.0]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:08:08Z",
+ "parsed": {
+  "id": "elf3-s1c2",
+  "facts": [
+   {
+    "id": "elf3-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "画面以深色头发男孩的微笑近景开场，可见其黑发、蓝衣和微笑表情。"
+   },
+   {
+    "id": "elf3-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.96
+    ],
+    "reason": "出现银白长发、尖耳朵的女孩，形象与设定一致。"
+   },
+   {
+    "id": "elf3-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     2.96
+    ],
+    "reason": "尖耳女孩旁边有一只小型棕色动物（如小精灵/宝可梦）。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.96
+    ],
+    "reason": "人物身份、发型服饰与角色设定一致，画风为清晰的2D动画风格，无明显崩坏或风格偏离。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.96,
+     5.0
+    ],
+    "reason": "男孩微笑、女孩指向小动物、小动物跳舞（单脚抬起、伴随音符）的对应动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     2.96,
+     5.0
+    ],
+    "reason": "逐帧检查未见道具数量或材质突变、人物出现异常色块/标记、肢体崩坏或悬浮，画面中无文字、字幕或对话框。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s1c2-probe",
+    "seen": "小动物在跳舞，单脚抬起，周围伴有彩色音符；女孩用手指着小动物。",
+    "evidence": [
+     2.96,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

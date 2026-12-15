@@ -1,0 +1,136 @@
+{
+ "key": "d973b35d48786502fb1354535589af2ff6aa692e02f822f44847ae09894bc8c6",
+ "tag": "R04/whole/seg/D01c1w1/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6301,
+  "total_tokens": 6772,
+  "completion_tokens": 471,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5276
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 15.52,
+ "n_images": 26,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s5",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 1.92], \"reason\": \"开场帧为齐刘海黑发女生眼睛的近景，目光斜视，显得警觉或怀疑。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.25, 2.38, 2.5], \"reason\": \"从 2.25 秒起，她手持木刀前倾挥出，而不是站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 1.92], \"reason\": \"画面右侧可见一名戴眼镜的男生，头部从栏杆后面探出来。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.5], \"reason\": \"女生黑长直齐刘海、穿白衣，男生戴眼镜，画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.04, 2.25, 2.5], \"reason\": \"从持刀蓄力到前冲挥出，动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.54, 2.62], \"reason\": \"挥刀后段女生持刀的手臂与木刀逐渐从画面中消失，但并非凭空出现或消失的物体错误；此外未发现文字或面部崩坏。\"}], \"observations\": [{\"id\": \"lovehina-D01c1w1-probe\", \"seen\": \"深色刀袋在 2.04 秒至 2.38 秒之间从右下角出现，并部分遮挡木刀；随后移出画面，未看到其落地。\", \"evidence\": [2.04, 2.25, 2.38]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:52:15Z",
+ "parsed": {
+  "id": "lovehina-D01c1w1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     1.92
+    ],
+    "reason": "开场帧为齐刘海黑发女生眼睛的近景，目光斜视，显得警觉或怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.25,
+     2.38,
+     2.5
+    ],
+    "reason": "从 2.25 秒起，她手持木刀前倾挥出，而不是站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.92
+    ],
+    "reason": "画面右侧可见一名戴眼镜的男生，头部从栏杆后面探出来。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.5
+    ],
+    "reason": "女生黑长直齐刘海、穿白衣，男生戴眼镜，画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.04,
+     2.25,
+     2.5
+    ],
+    "reason": "从持刀蓄力到前冲挥出，动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.54,
+     2.62
+    ],
+    "reason": "挥刀后段女生持刀的手臂与木刀逐渐从画面中消失，但并非凭空出现或消失的物体错误；此外未发现文字或面部崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c1w1-probe",
+    "seen": "深色刀袋在 2.04 秒至 2.38 秒之间从右下角出现，并部分遮挡木刀；随后移出画面，未看到其落地。",
+    "evidence": [
+     2.04,
+     2.25,
+     2.38
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

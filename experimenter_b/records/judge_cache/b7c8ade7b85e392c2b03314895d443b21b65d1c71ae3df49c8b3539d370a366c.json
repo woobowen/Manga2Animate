@@ -1,0 +1,105 @@
+{
+ "key": "b7c8ade7b85e392c2b03314895d443b21b65d1c71ae3df49c8b3539d370a366c",
+ "tag": "R07/kick/seam/s1c2->s2c3/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4840,
+  "completion_tokens": 402,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 30.13,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c2->s2c3\", \"before\": {\"people\": \"无完整可见人物，仅见一名黑发少女的右眼局部（黑发、灰瞳）\", \"objects\": \"无归属物品，仅见眼部特写\", \"scene\": \"极近景眼部特写，背景不可见\"}, \"after\": {\"people\": \"一名黑发双马尾少女，穿米色拉链立领外套，表情惊恐、睁大眼张嘴\", \"objects\": \"无归属物品，周围为集中线效果\", \"scene\": \"正面中近景，背景为集中线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段眼部特写的黑发、灰瞳与后段少女的黑发双马尾、灰色眼睛一致，面部特征可延续，无服饰冲突。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为静止的眼部特写，后段为同一人物惊恐表情，属于同一惊恐反应的延续，动作状态自然衔接；圆柱体按允许已暂出画。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为动作延续，允许切至面部且物体暂时出画；由眼部特写切至面部中近景，空间关系一致，转场合理。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:01:10Z",
+ "parsed": {
+  "id": "kick-s1c2->s2c3",
+  "before": {
+   "people": "无完整可见人物，仅见一名黑发少女的右眼局部（黑发、灰瞳）",
+   "objects": "无归属物品，仅见眼部特写",
+   "scene": "极近景眼部特写，背景不可见"
+  },
+  "after": {
+   "people": "一名黑发双马尾少女，穿米色拉链立领外套，表情惊恐、睁大眼张嘴",
+   "objects": "无归属物品，周围为集中线效果",
+   "scene": "正面中近景，背景为集中线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段眼部特写的黑发、灰瞳与后段少女的黑发双马尾、灰色眼睛一致，面部特征可延续，无服饰冲突。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为静止的眼部特写，后段为同一人物惊恐表情，属于同一惊恐反应的延续，动作状态自然衔接；圆柱体按允许已暂出画。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作延续，允许切至面部且物体暂时出画；由眼部特写切至面部中近景，空间关系一致，转场合理。"
+   }
+  ],
+  "review_needed": false
+ }
+}

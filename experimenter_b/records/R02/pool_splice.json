@@ -1,0 +1,48 @@
+{
+ "path": [
+  "s1_c1",
+  "s2_c1",
+  "s3_c1"
+ ],
+ "file": "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/R02_constructed_dp_path.mp4",
+ "sha256": "bcd6b623e87596c6f6616b2046d03d2eae9d32e09690d6dbdffeed4f5e786644",
+ "seams_s": [
+  2.75,
+  7.5
+ ],
+ "inputs": [
+  {
+   "file": "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/windows/s1_c1.mp4",
+   "sha256": "3dc9226187811c9f748515412a4bc63da5b943890d840ee893e8e1e19986ec27",
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "n_frames": 66,
+   "duration": 2.75,
+   "has_audio": true,
+   "audio_sample_rate": 32000
+  },
+  {
+   "file": "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/windows/s2_c1.mp4",
+   "sha256": "aaee8e1f339b0b3d41a0bf28e67fc5ca087cd86a0b314757661840f922c4ddb2",
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "n_frames": 114,
+   "duration": 4.75,
+   "has_audio": true,
+   "audio_sample_rate": 32000
+  },
+  {
+   "file": "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/windows/s3_c1.mp4",
+   "sha256": "73fd5e980d954c61b565c4b4fa9bb852324bee75329699eac03dac921ae7ea30",
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "n_frames": 181,
+   "duration": 7.542,
+   "has_audio": true,
+   "audio_sample_rate": 32000
+  }
+ ]
+}

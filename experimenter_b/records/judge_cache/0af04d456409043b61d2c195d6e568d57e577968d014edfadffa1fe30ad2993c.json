@@ -1,0 +1,104 @@
+{
+ "key": "0af04d456409043b61d2c195d6e568d57e577968d014edfadffa1fe30ad2993c",
+ "tag": "R07/elf3/J4/s2c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10106,
+  "completion_tokens": 452,
+  "total_tokens": 10558,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 9594
+ },
+ "elapsed_s": 7.32,
+ "n_images": 39,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.58, 3.79], \"reason\": \"画面右侧可见浅肤色的右手五指张开向远处招手。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.92, 4.25, 5.0], \"reason\": \"银白长发尖耳女孩近景，双眼睁大、嘴微张、脸颊有汗珠。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.92, 5.0], \"reason\": \"尖耳、银白长发、紫眼特征与设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.79, 3.92, 5.0], \"reason\": \"挥手和惊愕反应均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 3.79], \"reason\": \"从 t=0.00s 至 3.79s 的招手右手出现多余关节轮廓，拇指与其余手指结构异常。\"}], \"observations\": [{\"id\": \"elf3-s2c1-probe\", \"seen\": \"远处山丘上有戴高帽者与圆头人影的黑色剪影。\", \"evidence\": [0.0, 3.79]}], \"review_needed\": false, \"defects\": [{\"t0\": 0.0, \"t1\": 3.79, \"region\": \"右中招手手部\", \"evidence\": \"五指张开，但拇指根部与其余手指之间出现多余关节轮廓，形似六个指节。\", \"severity\": \"中\", \"uncertain\": \"观察记录显示中等置信度，帧中可确认手部结构异常。\"}]}",
+ "time_utc": "2026-12-13T05:41:01Z",
+ "parsed": {
+  "id": "elf3-s2c1",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.58,
+     3.79
+    ],
+    "reason": "画面右侧可见浅肤色的右手五指张开向远处招手。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.92,
+     4.25,
+     5.0
+    ],
+    "reason": "银白长发尖耳女孩近景，双眼睁大、嘴微张、脸颊有汗珠。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.92,
+     5.0
+    ],
+    "reason": "尖耳、银白长发、紫眼特征与设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.79,
+     3.92,
+     5.0
+    ],
+    "reason": "挥手和惊愕反应均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     3.79
+    ],
+    "reason": "从 t=0.00s 至 3.79s 的招手右手出现多余关节轮廓，拇指与其余手指结构异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c1-probe",
+    "seen": "远处山丘上有戴高帽者与圆头人影的黑色剪影。",
+    "evidence": [
+     0.0,
+     3.79
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 0.0,
+    "t1": 3.79,
+    "region": "右中招手手部",
+    "evidence": "五指张开，但拇指根部与其余手指之间出现多余关节轮廓，形似六个指节。",
+    "severity": "中",
+    "uncertain": "观察记录显示中等置信度，帧中可确认手部结构异常。"
+   }
+  ]
+ }
+}

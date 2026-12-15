@@ -1,0 +1,117 @@
+{
+ "key": "d59c58f3d9923ca420a972b87affc5d8dc738a941b38eef613f9109736828d77",
+ "tag": "R063ctl/J4/s1c3__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7805,
+  "completion_tokens": 606,
+  "total_tokens": 8411,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7293
+ },
+ "elapsed_s": 7.43,
+ "n_images": 30,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__freeze",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3__freeze\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01 起画面为齐刘海黑发女生眼睛近景，眉头紧锁、目光警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 3.0], \"reason\": \"F10 起女生双手持木刀前倾挥出，身体呈攻击姿态，并非站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 2.25], \"reason\": \"F01–F09 右侧可见戴圆框眼镜的短发男生躲在木栏杆后探出头。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.5], \"reason\": \"女生齐刘海黑长直、白上衣深色裙，男生眼镜短发白衣，画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.5, 4.0], \"reason\": \"挥刀动作有起始和持续过程，但末段停留在同一姿态，未见完整收势/击出结果。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.5, 4.0], \"reason\": \"木刀挥出时黑色挎包无人物握持悬浮于空中，属于道具凭空悬空异常。\"}], \"observations\": [{\"id\": \"lovehina-s1c3__freeze-probe\", \"seen\": \"深灰色刀袋状挎包在 F10 后出现并向画面右下移动/旋转，未见明确落地过程，始终悬空。\", \"evidence\": [2.5, 4.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.5, \"t1\": 4.0, \"region\": \"右中\", \"evidence\": \"F10–F28 黑色挎包无人物握持或支撑，悬浮于空中并摆动。\", \"severity\": \"中\", \"uncertain\": \"\"}, {\"t0\": 3.38, \"t1\": 3.46, \"region\": \"中心（女子面部）\", \"evidence\": \"F20 张嘴怒吼，F21 突变为闭嘴怒视，嘴型跳变。\", \"severity\": \"轻\", \"uncertain\": \"相邻帧间隔约 0.08 秒，可能是作画抽帧跳变\"}]}",
+ "time_utc": "2026-12-12T16:19:08Z",
+ "parsed": {
+  "id": "lovehina-s1c3__freeze",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01 起画面为齐刘海黑发女生眼睛近景，眉头紧锁、目光警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     3.0
+    ],
+    "reason": "F10 起女生双手持木刀前倾挥出，身体呈攻击姿态，并非站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.25
+    ],
+    "reason": "F01–F09 右侧可见戴圆框眼镜的短发男生躲在木栏杆后探出头。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.5
+    ],
+    "reason": "女生齐刘海黑长直、白上衣深色裙，男生眼镜短发白衣，画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "挥刀动作有起始和持续过程，但末段停留在同一姿态，未见完整收势/击出结果。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "木刀挥出时黑色挎包无人物握持悬浮于空中，属于道具凭空悬空异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c3__freeze-probe",
+    "seen": "深灰色刀袋状挎包在 F10 后出现并向画面右下移动/旋转，未见明确落地过程，始终悬空。",
+    "evidence": [
+     2.5,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "region": "右中",
+    "evidence": "F10–F28 黑色挎包无人物握持或支撑，悬浮于空中并摆动。",
+    "severity": "中",
+    "uncertain": ""
+   },
+   {
+    "t0": 3.38,
+    "t1": 3.46,
+    "region": "中心（女子面部）",
+    "evidence": "F20 张嘴怒吼，F21 突变为闭嘴怒视，嘴型跳变。",
+    "severity": "轻",
+    "uncertain": "相邻帧间隔约 0.08 秒，可能是作画抽帧跳变"
+   }
+  ]
+ }
+}

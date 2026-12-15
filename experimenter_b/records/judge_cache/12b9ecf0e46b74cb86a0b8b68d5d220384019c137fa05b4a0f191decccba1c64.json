@@ -1,0 +1,103 @@
+{
+ "key": "12b9ecf0e46b74cb86a0b8b68d5d220384019c137fa05b4a0f191decccba1c64",
+ "tag": "R02/control/drop_key/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1692,
+  "completion_tokens": 367,
+  "total_tokens": 2059,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 1564
+ },
+ "elapsed_s": 5.26,
+ "n_images": 4,
+ "meta": {
+  "step": "controls",
+  "control": "drop_key",
+  "segment": 1,
+  "frame_times": [
+   0.75,
+   1.25
+  ],
+  "n_frames": 2,
+  "dropped_around": [
+   0.1667,
+   2.0417,
+   2.625
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.75, 1.25], \"reason\": \"画面可见黑发齐刘海女生侧脸，目光斜视，同时栏杆后有戴眼镜的男生神情紧张地张望。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"FAIL\", \"evidence\": [0.75, 1.25], \"reason\": \"视频帧中女生仅保持警觉目光和侧脸，没有出现持木刀前冲或挥出的动作。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.75, 1.25], \"reason\": \"女生齐刘海黑发、男生眼镜衬衫的造型与画风同角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0\", \"evidence\": [0.75, 1.25], \"reason\": \"本段应有的持木刀猛然出手动作完全没有发生，两帧均为静止警觉画面。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.75, 1.25], \"reason\": \"两帧中人物面部、肢体均完整，无崩坏、物体凭空出现消失或文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg1-probe\", \"seen\": \"视频帧中未看到深色刀袋落下，两帧均无刀袋出现。\", \"evidence\": [0.75, 1.25]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T12:38:18Z",
+ "parsed": {
+  "id": "lovehina-c1-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     1.25
+    ],
+    "reason": "画面可见黑发齐刘海女生侧脸，目光斜视，同时栏杆后有戴眼镜的男生神情紧张地张望。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "FAIL",
+    "evidence": [
+     0.75,
+     1.25
+    ],
+    "reason": "视频帧中女生仅保持警觉目光和侧脸，没有出现持木刀前冲或挥出的动作。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.75,
+     1.25
+    ],
+    "reason": "女生齐刘海黑发、男生眼镜衬衫的造型与画风同角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0",
+    "evidence": [
+     0.75,
+     1.25
+    ],
+    "reason": "本段应有的持木刀猛然出手动作完全没有发生，两帧均为静止警觉画面。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.75,
+     1.25
+    ],
+    "reason": "两帧中人物面部、肢体均完整，无崩坏、物体凭空出现消失或文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg1-probe",
+    "seen": "视频帧中未看到深色刀袋落下，两帧均无刀袋出现。",
+    "evidence": [
+     0.75,
+     1.25
+    ]
+   }
+  ],
+  "review_needed": true
+ },
+ "prompt_variant": "J1",
+ "sample_id": "drop_key",
+ "facts_version": "2",
+ "backfilled": true
+}

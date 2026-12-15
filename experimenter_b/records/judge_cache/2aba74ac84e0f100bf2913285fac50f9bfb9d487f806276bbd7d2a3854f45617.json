@@ -1,0 +1,143 @@
+{
+ "key": "2aba74ac84e0f100bf2913285fac50f9bfb9d487f806276bbd7d2a3854f45617",
+ "tag": "R07/elf3/seg/s2c2/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9612,
+  "total_tokens": 10002,
+  "completion_tokens": 390,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8357
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 24.74,
+ "n_images": 39,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.2917,
+   0.4167,
+   0.5417,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.0833,
+   1.1667,
+   1.2083,
+   1.25,
+   1.2917,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.25,
+   2.75,
+   3.25,
+   3.75,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.25,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25, 0.42, 0.67], \"reason\": \"从 0.0s 到 1.58s，画面中前景可见一只张开五指的手掌，做出招手姿态。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.58, 1.71, 3.25, 5.0], \"reason\": \"从 1.71s 起，尖耳女孩的近景显示双眼圆睁、嘴巴张开、面颊有汗珠。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.71], \"reason\": \"人物身份、发型服饰与角色设定一致，画风无明显偏离。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.58], \"reason\": \"招手动作完整呈现，随后切至女孩惊愕近景，动作发生完整。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 1.58, 5.0], \"reason\": \"未发现道具突变、肢体崩坏、悬浮物体或画面文字等异常。\"}], \"observations\": [{\"id\": \"elf3-s2c2-probe\", \"seen\": \"远处山丘上可见带角的小黑影，旁边有一只鸟状轮廓，与剧本描述吻合。\", \"evidence\": [0.0, 0.67, 1.58]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:46:23Z",
+ "parsed": {
+  "id": "elf3-s2c2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     0.42,
+     0.67
+    ],
+    "reason": "从 0.0s 到 1.58s，画面中前景可见一只张开五指的手掌，做出招手姿态。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.58,
+     1.71,
+     3.25,
+     5.0
+    ],
+    "reason": "从 1.71s 起，尖耳女孩的近景显示双眼圆睁、嘴巴张开、面颊有汗珠。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.71
+    ],
+    "reason": "人物身份、发型服饰与角色设定一致，画风无明显偏离。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.58
+    ],
+    "reason": "招手动作完整呈现，随后切至女孩惊愕近景，动作发生完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.58,
+     5.0
+    ],
+    "reason": "未发现道具突变、肢体崩坏、悬浮物体或画面文字等异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c2-probe",
+    "seen": "远处山丘上可见带角的小黑影，旁边有一只鸟状轮廓，与剧本描述吻合。",
+    "evidence": [
+     0.0,
+     0.67,
+     1.58
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

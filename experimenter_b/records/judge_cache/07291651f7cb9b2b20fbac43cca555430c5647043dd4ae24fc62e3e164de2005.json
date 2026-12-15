@@ -1,0 +1,56 @@
+{
+ "key": "07291651f7cb9b2b20fbac43cca555430c5647043dd4ae24fc62e3e164de2005",
+ "tag": "R063/J4-observe/s2c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6666,
+  "completion_tokens": 193,
+  "total_tokens": 6859,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6538
+ },
+ "elapsed_s": 4.52,
+ "n_images": 31,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.79, \"people\": [\"男性：黑色短发，白色衬衫，戴圆框眼镜，表情惊恐，闭眼或睁大眼，张嘴，趴在横木上\"], \"props\": [], \"scene\": \"木制走廊或建筑内，木柱和横木\", \"text\": \"无\"}, {\"t0\": 0.92, \"t1\": 4.0, \"people\": [\"女性：黑色长直发，白色上衣，深灰色百褶裙，微笑，双臂交叉站立\", \"男性：黑色短发，白色衬衫，戴眼镜，背对画面，流汗\"], \"props\": [\"木刀：女性，1把，木制，棕色，扛在肩上\"], \"scene\": \"户外木制走廊，蓝天白云\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:01:58Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 0.79,
+    "people": [
+     "男性：黑色短发，白色衬衫，戴圆框眼镜，表情惊恐，闭眼或睁大眼，张嘴，趴在横木上"
+    ],
+    "props": [],
+    "scene": "木制走廊或建筑内，木柱和横木",
+    "text": "无"
+   },
+   {
+    "t0": 0.92,
+    "t1": 4.0,
+    "people": [
+     "女性：黑色长直发，白色上衣，深灰色百褶裙，微笑，双臂交叉站立",
+     "男性：黑色短发，白色衬衫，戴眼镜，背对画面，流汗"
+    ],
+    "props": [
+     "木刀：女性，1把，木制，棕色，扛在肩上"
+    ],
+    "scene": "户外木制走廊，蓝天白云",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

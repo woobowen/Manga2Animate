@@ -1,0 +1,59 @@
+{
+ "key": "8410a156c6f095086e6ba7d64da610fba6088ccd65616d9efcf4fd78c2768d1d",
+ "tag": "R07/kick/L1/s2c3/2.75/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3081,
+  "completion_tokens": 279,
+  "total_tokens": 3360,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3081
+ },
+ "elapsed_s": 5.99,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "t": 2.75
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.5, \"content\": \"女孩正面特写，睁大眼睛张嘴，背景有放射状速度线\"}, {\"t\": 2.62, \"content\": \"与前一帧相同，只有轻微的发丝运动\"}, {\"t\": 2.75, \"content\": \"切到眼睛侧面极近特写，背景有对角速度线，可见一滴汗\"}, {\"t\": 2.88, \"content\": \"侧面特写里眼睛闭合，汗滴仍在\"}, {\"t\": 3.0, \"content\": \"眼睛重新睁开，侧面构图相同\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 2.62, \"t1\": 2.75, \"region\": \"中心（画面 1280x720）\", \"evidence\": \"在 2.62s 至 2.75s 之间，构图从女生的面部切换到眼睛极近特写，与分镜格 Panel 4 一致；从 2.75s 到 2.88s 出现的短暂闭眼属于正常眨眼，角色外观和道具均无凭空出现或消失。\", \"reason\": \"可疑窗口内的变化仅是符合分镜设计的镜头切换和正常眨眼，没有出现生成错误。\"}",
+ "time_utc": "2026-12-13T05:37:42Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.5,
+    "content": "女孩正面特写，睁大眼睛张嘴，背景有放射状速度线"
+   },
+   {
+    "t": 2.62,
+    "content": "与前一帧相同，只有轻微的发丝运动"
+   },
+   {
+    "t": 2.75,
+    "content": "切到眼睛侧面极近特写，背景有对角速度线，可见一滴汗"
+   },
+   {
+    "t": 2.88,
+    "content": "侧面特写里眼睛闭合，汗滴仍在"
+   },
+   {
+    "t": 3.0,
+    "content": "眼睛重新睁开，侧面构图相同"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 2.62,
+  "t1": 2.75,
+  "region": "中心（画面 1280x720）",
+  "evidence": "在 2.62s 至 2.75s 之间，构图从女生的面部切换到眼睛极近特写，与分镜格 Panel 4 一致；从 2.75s 到 2.88s 出现的短暂闭眼属于正常眨眼，角色外观和道具均无凭空出现或消失。",
+  "reason": "可疑窗口内的变化仅是符合分镜设计的镜头切换和正常眨眼，没有出现生成错误。"
+ }
+}

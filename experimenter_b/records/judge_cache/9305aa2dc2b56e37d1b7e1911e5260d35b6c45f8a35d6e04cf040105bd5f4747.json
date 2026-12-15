@@ -1,0 +1,131 @@
+{
+ "key": "9305aa2dc2b56e37d1b7e1911e5260d35b6c45f8a35d6e04cf040105bd5f4747",
+ "tag": "R02c/v2.2/J2/b/paper/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7197,
+  "completion_tokens": 421,
+  "total_tokens": 7618,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 6941
+ },
+ "elapsed_s": 6.8,
+ "n_images": 30,
+ "meta": {
+  "video": "paper",
+  "rep": "b",
+  "frame_times": [
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75,
+   7.125,
+   7.625,
+   8.125,
+   8.625,
+   8.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.0], \"reason\": \"戴眼镜的男生在木柱/栏杆旁瞪大眼睛、冒汗、张嘴，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [5.0, 5.12], \"reason\": \"较宽视角下女生抱臂、表情严厉，男生背对且冒汗，形成女生质问、男生慌张的对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.0, 4.5], \"reason\": \"男生惊恐特写中可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.0, 5.0], \"reason\": \"人物身份、眼镜、发型和服饰与设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.0, 5.0], \"reason\": \"受惊反应与宽景对峙均有完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [6.12, 6.25], \"reason\": \"后段出现断木棍凭空悬浮在男生后脑附近，且位置不变。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg2-probe\", \"seen\": \"F18–F28 有断木棍悬浮在男生后脑附近，但未见接触；F19 起断棍位置基本不变。\", \"evidence\": [6.12, 6.25, 7.12]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:51:17Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.0
+    ],
+    "reason": "戴眼镜的男生在木柱/栏杆旁瞪大眼睛、冒汗、张嘴，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     5.0,
+     5.12
+    ],
+    "reason": "较宽视角下女生抱臂、表情严厉，男生背对且冒汗，形成女生质问、男生慌张的对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.0,
+     4.5
+    ],
+    "reason": "男生惊恐特写中可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.0,
+     5.0
+    ],
+    "reason": "人物身份、眼镜、发型和服饰与设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.0,
+     5.0
+    ],
+    "reason": "受惊反应与宽景对峙均有完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     6.12,
+     6.25
+    ],
+    "reason": "后段出现断木棍凭空悬浮在男生后脑附近，且位置不变。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "F18–F28 有断木棍悬浮在男生后脑附近，但未见接触；F19 起断棍位置基本不变。",
+    "evidence": [
+     6.12,
+     6.25,
+     7.12
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "b",
+ "facts_version": "2.2",
+ "backfilled": true
+}

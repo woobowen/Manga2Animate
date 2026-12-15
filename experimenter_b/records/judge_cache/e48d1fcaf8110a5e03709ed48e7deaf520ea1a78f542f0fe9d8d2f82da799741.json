@@ -1,0 +1,105 @@
+{
+ "key": "e48d1fcaf8110a5e03709ed48e7deaf520ea1a78f542f0fe9d8d2f82da799741",
+ "tag": "R07/elf3/seam/s1c1->s2c3/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5170,
+  "completion_tokens": 407,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 37.22,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c1->s2c3\", \"before\": {\"people\": \"银发紫瞳精灵耳女性（紫色露背披风、白色内衬、浅紫裤），坐姿；棕色小兽（有背带），站立跳跃。\", \"objects\": \"棕榈树、沙地；小兽周围有音符符号。\", \"scene\": \"白天沙滩，棕榈树下。\"}, \"after\": {\"people\": \"画面右侧为浅紫袖口的手（推测为前段精灵女性）；画面左侧远处为黑色剪影人物。\", \"objects\": \"无。\", \"scene\": \"高对比度放射状背景（集中线/闪光），无具体景物。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": 0.5, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段精灵女性穿紫色露背披风，后段只露出浅紫袖口，颜色接近但款式和露背细节无法确认。\"}, {\"name\": \"动作和物品状态\", \"score\": 0, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段精灵女性抬手指示，小兽跳舞；后段突然变为伸手远望并出现黑色剪影，动作和物品状态完全断裂。\"}, {\"name\": \"空间与转场逻辑\", \"score\": 0, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为沙滩实景，后段瞬间进入放射状特效背景，空间不连续且缺少转场过渡。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:14:55Z",
+ "parsed": {
+  "id": "elf3-s1c1->s2c3",
+  "before": {
+   "people": "银发紫瞳精灵耳女性（紫色露背披风、白色内衬、浅紫裤），坐姿；棕色小兽（有背带），站立跳跃。",
+   "objects": "棕榈树、沙地；小兽周围有音符符号。",
+   "scene": "白天沙滩，棕榈树下。"
+  },
+  "after": {
+   "people": "画面右侧为浅紫袖口的手（推测为前段精灵女性）；画面左侧远处为黑色剪影人物。",
+   "objects": "无。",
+   "scene": "高对比度放射状背景（集中线/闪光），无具体景物。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 0.5,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段精灵女性穿紫色露背披风，后段只露出浅紫袖口，颜色接近但款式和露背细节无法确认。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 0,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段精灵女性抬手指示，小兽跳舞；后段突然变为伸手远望并出现黑色剪影，动作和物品状态完全断裂。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 0,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为沙滩实景，后段瞬间进入放射状特效背景，空间不连续且缺少转场过渡。"
+   }
+  ],
+  "review_needed": true
+ }
+}

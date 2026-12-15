@@ -1,0 +1,52 @@
+{
+ "key": "2c4b1f1421ceabe578ea88bd61e6b74c3b8a825b53c6f7a31c6131ce8a218251",
+ "tag": "R07/kick/J4-observe/s2c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7275,
+  "completion_tokens": 176,
+  "total_tokens": 7451,
+  "prompt_tokens_details": {
+   "cached_tokens": 7040
+  },
+  "prompt_cache_hit_tokens": 7040,
+  "prompt_cache_miss_tokens": 235
+ },
+ "elapsed_s": 4.14,
+ "n_images": 34,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.75, \"people\": [\"黑发双马尾少女，身穿浅卡其色高领拉链外套，睁大眼睛、张嘴，表情惊恐，脸部有汗滴，身体基本静止\"], \"props\": [], \"scene\": \"白色放射状集中线背景，四周悬浮着深灰色长方形块状物\", \"text\": \"无\"}, {\"t0\": 2.75, \"t1\": 5.0, \"people\": [\"黑发少女侧脸特写，仅露出右眼和部分脸颊，肤色偏浅，睁大眼睛，脸颊有汗滴，表情紧张\"], \"props\": [], \"scene\": \"背景为黑灰白斜向速度线\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:34:40Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.75,
+    "people": [
+     "黑发双马尾少女，身穿浅卡其色高领拉链外套，睁大眼睛、张嘴，表情惊恐，脸部有汗滴，身体基本静止"
+    ],
+    "props": [],
+    "scene": "白色放射状集中线背景，四周悬浮着深灰色长方形块状物",
+    "text": "无"
+   },
+   {
+    "t0": 2.75,
+    "t1": 5.0,
+    "people": [
+     "黑发少女侧脸特写，仅露出右眼和部分脸颊，肤色偏浅，睁大眼睛，脸颊有汗滴，表情紧张"
+    ],
+    "props": [],
+    "scene": "背景为黑灰白斜向速度线",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

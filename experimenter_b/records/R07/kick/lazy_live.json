@@ -1,0 +1,78 @@
+{
+ "t_start": 1797135649.8357956,
+ "waves": [
+  {
+   "units": [
+    "s1c3",
+    "s2c2",
+    "s3c1"
+   ],
+   "verdicts": {
+    "s1c3": "PASS",
+    "s2c2": "PASS",
+    "s3c1": "PASS"
+   },
+   "escalated": [],
+   "calls": 9,
+   "cache_hits": 0,
+   "tokens": 73469,
+   "wall_s": 64.1
+  },
+  {
+   "units": [
+    "s1c3->s2c2",
+    "s2c2->s3c1"
+   ],
+   "verdicts": {
+    "s1c3->s2c2": "PASS",
+    "s2c2->s3c1": "PASS"
+   },
+   "escalated": [],
+   "calls": 6,
+   "cache_hits": 0,
+   "tokens": 30057,
+   "wall_s": 110.6
+  }
+ ],
+ "status": "QUALIFIED",
+ "path": [
+  "s1c3",
+  "s2c2",
+  "s3c1"
+ ],
+ "order": [
+  "s1c3",
+  "s2c2",
+  "s3c1",
+  "s1c3->s2c2",
+  "s2c2->s3c1"
+ ],
+ "rounds": [
+  {
+   "path": [
+    "s1c3",
+    "s2c2",
+    "s3c1"
+   ],
+   "verified": [
+    "s1c3",
+    "s2c2",
+    "s3c1",
+    "s1c3->s2c2",
+    "s2c2->s3c1"
+   ]
+  }
+ ],
+ "verdicts": {
+  "s1c3": "PASS",
+  "s2c2": "PASS",
+  "s3c1": "PASS",
+  "s1c3->s2c2": "PASS",
+  "s2c2->s3c1": "PASS"
+ },
+ "prefilter_blocked": [],
+ "unverified_on_path": [],
+ "calls": 15,
+ "tokens": 103526,
+ "wall_s": 174.7
+}

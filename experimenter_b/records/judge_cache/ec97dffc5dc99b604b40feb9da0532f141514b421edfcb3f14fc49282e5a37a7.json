@@ -1,0 +1,102 @@
+{
+ "key": "ec97dffc5dc99b604b40feb9da0532f141514b421edfcb3f14fc49282e5a37a7",
+ "tag": "R07/elf3/seam/s2c2->s3c2/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 424,
+  "total_tokens": 5191,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 6.12,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2->s3c2\", \"before\": {\"people\": \"精灵女性（玛丽），银色长发、尖耳、紫色耳坠、深灰色领口\", \"objects\": \"无可见持握物\", \"scene\": \"近景，纯色/模糊背景（反应镜头）\"}, \"after\": {\"people\": \"黑发男性（和真），蓝色上衣、白色腰带、深色裤子、佩剑；多只绿色/褐色蜥蜴型怪物\", \"objects\": \"和真持长剑，腰间别匕首；怪物张着大嘴\", \"scene\": \"户外沙地，背景为大量扬起的尘土云与蓝天\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"反应转揭示切镜，前后为不同人物（玛丽→和真），不适用人物延续性评分。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段玛丽呈惊讶反应，后段揭示和真持剑奔跑并被怪物追逐，符合“惊讶之后揭示追逐场面”的切镜逻辑，情绪与动作状态衔接自然。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为近景反应特写，后段突然切换至大远景追逐场面，景别跨度较大；但切镜类型为反应转揭示，且允许突然扩大景别，空间逻辑可被理解，仅存在轻微跳跃感。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:18:11Z",
+ "parsed": {
+  "id": "elf3-s2c2->s3c2",
+  "before": {
+   "people": "精灵女性（玛丽），银色长发、尖耳、紫色耳坠、深灰色领口",
+   "objects": "无可见持握物",
+   "scene": "近景，纯色/模糊背景（反应镜头）"
+  },
+  "after": {
+   "people": "黑发男性（和真），蓝色上衣、白色腰带、深色裤子、佩剑；多只绿色/褐色蜥蜴型怪物",
+   "objects": "和真持长剑，腰间别匕首；怪物张着大嘴",
+   "scene": "户外沙地，背景为大量扬起的尘土云与蓝天"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "反应转揭示切镜，前后为不同人物（玛丽→和真），不适用人物延续性评分。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段玛丽呈惊讶反应，后段揭示和真持剑奔跑并被怪物追逐，符合“惊讶之后揭示追逐场面”的切镜逻辑，情绪与动作状态衔接自然。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为近景反应特写，后段突然切换至大远景追逐场面，景别跨度较大；但切镜类型为反应转揭示，且允许突然扩大景别，空间逻辑可被理解，仅存在轻微跳跃感。"
+   }
+  ],
+  "review_needed": false
+ }
+}

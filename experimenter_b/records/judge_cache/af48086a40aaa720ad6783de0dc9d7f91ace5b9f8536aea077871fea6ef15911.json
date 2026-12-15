@@ -1,0 +1,68 @@
+{
+ "key": "af48086a40aaa720ad6783de0dc9d7f91ace5b9f8536aea077871fea6ef15911",
+ "tag": "R07/elf3/SPEC/s3c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 742,
+  "total_tokens": 1055,
+  "completion_tokens": 313,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 10.21,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 1 (boy) has short, layered two-tone dark blue/black hair\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"Character 1 (boy) has prominent light streaks in hair (streak may be small)\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"Strike shot shows exactly two main subjects\", \"status\": \"CONTRADICT\", \"quote\": \"恐龙形怪物：灰绿色皮肤，张嘴，呈现冲跑姿态（6只）\", \"t0\": 2.08, \"t1\": 2.71}, {\"spec\": \"One human character visible\", \"status\": \"CONSISTENT\", \"quote\": \"少年：深蓝色短发，身穿蓝色镶白边的上衣，黑色长裤，表情紧张，持剑奔跑\", \"t0\": 2.08, \"t1\": 2.71}, {\"spec\": \"One large monster head visible on the left\", \"status\": \"CONSISTENT\", \"quote\": \"恐龙形怪物：灰绿色皮肤，一侧眼睛紧闭，另一侧睁大，张嘴，头部可见（1只）\", \"t0\": 2.71, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:46:04Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 1 (boy) has short, layered two-tone dark blue/black hair",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "Character 1 (boy) has prominent light streaks in hair (streak may be small)",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "Strike shot shows exactly two main subjects",
+    "status": "CONTRADICT",
+    "quote": "恐龙形怪物：灰绿色皮肤，张嘴，呈现冲跑姿态（6只）",
+    "t0": 2.08,
+    "t1": 2.71
+   },
+   {
+    "spec": "One human character visible",
+    "status": "CONSISTENT",
+    "quote": "少年：深蓝色短发，身穿蓝色镶白边的上衣，黑色长裤，表情紧张，持剑奔跑",
+    "t0": 2.08,
+    "t1": 2.71
+   },
+   {
+    "spec": "One large monster head visible on the left",
+    "status": "CONSISTENT",
+    "quote": "恐龙形怪物：灰绿色皮肤，一侧眼睛紧闭，另一侧睁大，张嘴，头部可见（1只）",
+    "t0": 2.71,
+    "t1": 5.0
+   }
+  ]
+ }
+}

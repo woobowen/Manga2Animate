@@ -1,0 +1,47 @@
+{
+ "key": "0a0ad1c69125a47e30ae16af5cd397ac5d4c5cadd32f131ae8924b0214bedfd6",
+ "tag": "R07/kick/SPEC/s2c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 459,
+  "total_tokens": 595,
+  "completion_tokens": 136,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 3.4,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"画面中心恰好可见一个角色（允许背景人物模糊或缺失）\", \"status\": \"CONSISTENT\", \"quote\": \"黑发双马尾少女，穿灰绿色高领拉链上衣，表情惊恐，张嘴抬头\", \"t0\": 0.0, \"t1\": 2.75}, {\"spec\": \"角色1（女孩）：黑色长发双马尾（允许极端特写遮挡马尾）\", \"status\": \"CONSISTENT\", \"quote\": \"黑发双马尾少女\", \"t0\": 0.0, \"t1\": 2.75}]}",
+ "time_utc": "2026-12-13T05:39:39Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "画面中心恰好可见一个角色（允许背景人物模糊或缺失）",
+    "status": "CONSISTENT",
+    "quote": "黑发双马尾少女，穿灰绿色高领拉链上衣，表情惊恐，张嘴抬头",
+    "t0": 0.0,
+    "t1": 2.75
+   },
+   {
+    "spec": "角色1（女孩）：黑色长发双马尾（允许极端特写遮挡马尾）",
+    "status": "CONSISTENT",
+    "quote": "黑发双马尾少女",
+    "t0": 0.0,
+    "t1": 2.75
+   }
+  ]
+ }
+}

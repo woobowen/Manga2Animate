@@ -1,0 +1,130 @@
+{
+ "key": "173851f1a5add59856e594aca514acb084540252732ca519f14eb818b495a604",
+ "tag": "R07/elf3/seg/WHc1w2/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8070,
+  "total_tokens": 8458,
+  "completion_tokens": 388,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936,
+   "image_tokens": 7013
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 34.6,
+ "n_images": 32,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   5.25,
+   5.375,
+   5.5,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.5,
+   7.0,
+   7.25,
+   7.375,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.5,
+   8.5833,
+   8.7083,
+   8.8333,
+   8.9583,
+   9.0,
+   9.0833,
+   9.2083,
+   9.3333,
+   9.4583,
+   9.5,
+   9.9583
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc1w2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PARTIAL\", \"evidence\": [5.25, 7.75], \"reason\": \"在5.25秒至7.75秒期间，画面中始终可见一只张开五指的手，但手部姿态基本静止，未见明显的挥动招呼过程。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [7.75, 9.96], \"reason\": \"7.75秒起可见尖耳女孩近景，表现为睁大双眼、张嘴、面部带有冷汗与惊愕竖线。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [5.25, 9.96], \"reason\": \"尖耳女孩的发型服饰与近景画风稳定，整体角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [5.25, 7.75], \"reason\": \"手部张开招呼的姿态存在，但缺少明显的挥动过程，动作完成度不足。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [5.25, 9.96], \"reason\": \"帧间未见肢体或面部崩坏、物体凭空出现消失，画面无明显文字或字幕。\"}], \"observations\": [{\"id\": \"elf3-WHc1w2-probe\", \"seen\": \"画面远处山丘上可见带角的小黑影，以及旁边一个较小的轮廓；未直接看到画外男孩喊话的完整形象。\", \"evidence\": [5.25, 7.75]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:28:08Z",
+ "parsed": {
+  "id": "elf3-WHc1w2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PARTIAL",
+    "evidence": [
+     5.25,
+     7.75
+    ],
+    "reason": "在5.25秒至7.75秒期间，画面中始终可见一只张开五指的手，但手部姿态基本静止，未见明显的挥动招呼过程。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     7.75,
+     9.96
+    ],
+    "reason": "7.75秒起可见尖耳女孩近景，表现为睁大双眼、张嘴、面部带有冷汗与惊愕竖线。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     5.25,
+     9.96
+    ],
+    "reason": "尖耳女孩的发型服饰与近景画风稳定，整体角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     5.25,
+     7.75
+    ],
+    "reason": "手部张开招呼的姿态存在，但缺少明显的挥动过程，动作完成度不足。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     5.25,
+     9.96
+    ],
+    "reason": "帧间未见肢体或面部崩坏、物体凭空出现消失，画面无明显文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc1w2-probe",
+    "seen": "画面远处山丘上可见带角的小黑影，以及旁边一个较小的轮廓；未直接看到画外男孩喊话的完整形象。",
+    "evidence": [
+     5.25,
+     7.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

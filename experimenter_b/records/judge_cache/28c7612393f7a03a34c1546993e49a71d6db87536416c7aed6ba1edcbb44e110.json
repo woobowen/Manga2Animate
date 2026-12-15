@@ -1,0 +1,148 @@
+{
+ "key": "28c7612393f7a03a34c1546993e49a71d6db87536416c7aed6ba1edcbb44e110",
+ "tag": "R05b/seg/s2c3/P2/J3/t2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7939,
+  "total_tokens": 8470,
+  "completion_tokens": 531,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936,
+   "image_tokens": 6631
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 43.09,
+ "n_images": 33,
+ "prompt_variant": "J3",
+ "sample_id": "t2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "t2",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.25, 0.92], \"reason\": \"特写帧中眼镜男生在木柱旁闭眼、张嘴、冒汗并后退，随后在宽景帧中仍显汗水，符合受惊退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 1.42, 2.0], \"reason\": \"F12 起宽景帧中女生与眼镜男生同框，女生抱臂面向他站立。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.25], \"reason\": \"特写帧中可见木刀刀尖插在木柱上，仅部分可见。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"眼镜男生与女生的发型、眼镜、服装和画风与分镜角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.62, 0.67, 0.75, 0.92], \"reason\": \"受惊特写完整，但宽景中缺少木刀震动及后脑受到打击的明确可见过程，镜头直接切换。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.62, 0.67, 0.92, 1.17], \"reason\": \"F09–F11 柱上的木刀突然消失，F12 宽景中男生头后方木柱旁出现无支撑的悬空木棍，到 F14 才与柱关联。\"}], \"observations\": [{\"id\": \"lovehina-s2c3-probe\", \"seen\": \"特写帧显示木刀刀尖插入木柱，片中没有小木棍打到男生后脑的明确接触，宽景中木刀在男生头后方由悬空变为抵柱。\", \"evidence\": [0.0, 0.92, 1.17]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T14:02:26Z",
+ "parsed": {
+  "id": "lovehina-s2c3",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25,
+     0.92
+    ],
+    "reason": "特写帧中眼镜男生在木柱旁闭眼、张嘴、冒汗并后退，随后在宽景帧中仍显汗水，符合受惊退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     1.42,
+     2.0
+    ],
+    "reason": "F12 起宽景帧中女生与眼镜男生同框，女生抱臂面向他站立。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25
+    ],
+    "reason": "特写帧中可见木刀刀尖插在木柱上，仅部分可见。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "眼镜男生与女生的发型、眼镜、服装和画风与分镜角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.62,
+     0.67,
+     0.75,
+     0.92
+    ],
+    "reason": "受惊特写完整，但宽景中缺少木刀震动及后脑受到打击的明确可见过程，镜头直接切换。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.62,
+     0.67,
+     0.92,
+     1.17
+    ],
+    "reason": "F09–F11 柱上的木刀突然消失，F12 宽景中男生头后方木柱旁出现无支撑的悬空木棍，到 F14 才与柱关联。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3-probe",
+    "seen": "特写帧显示木刀刀尖插入木柱，片中没有小木棍打到男生后脑的明确接触，宽景中木刀在男生头后方由悬空变为抵柱。",
+    "evidence": [
+     0.0,
+     0.92,
+     1.17
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

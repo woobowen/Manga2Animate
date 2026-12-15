@@ -1,0 +1,62 @@
+{
+ "key": "dce5624e38d4a45c3e7eea2b4c4cdd408ecc94aa7b5fbf19f9d7fda5f506c1f0",
+ "tag": "R07/kick/L1/s3c3/1.25/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3081,
+  "total_tokens": 3344,
+  "completion_tokens": 263,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2556
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.44,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "t": 1.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.0, \"content\": \"金发刺猬头男性面部特写，皱眉张嘴表情，背景为蓝色放射速度线\"}, {\"t\": 1.12, \"content\": \"同一男性，口型微变，脸部与头发无明显形变\"}, {\"t\": 1.25, \"content\": \"表情和口型继续小幅变化，角色结构保持稳定\"}, {\"t\": 1.38, \"content\": \"嘴巴张合，眼睛和眉毛的位置不变\"}, {\"t\": 1.5, \"content\": \"面部表情持续，无穿模或色块突变\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 1.0, \"t1\": 1.5, \"region\": \"画面中心人物面部及上半身\", \"evidence\": \"1.00s-1.50s 内角色五官、发型、衣着结构稳定，仅有嘴部开合和轻微表情变化，背景速度线保持一致，无凭空出现、材质突变或闪烁撕裂\", \"reason\": \"该窗口为同一角色的连续面部特写，表情和口型的变化属于正常的动画作画差异，不是生成错误\"}",
+ "time_utc": "2026-12-13T05:38:18Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.0,
+    "content": "金发刺猬头男性面部特写，皱眉张嘴表情，背景为蓝色放射速度线"
+   },
+   {
+    "t": 1.12,
+    "content": "同一男性，口型微变，脸部与头发无明显形变"
+   },
+   {
+    "t": 1.25,
+    "content": "表情和口型继续小幅变化，角色结构保持稳定"
+   },
+   {
+    "t": 1.38,
+    "content": "嘴巴张合，眼睛和眉毛的位置不变"
+   },
+   {
+    "t": 1.5,
+    "content": "面部表情持续，无穿模或色块突变"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 1.0,
+  "t1": 1.5,
+  "region": "画面中心人物面部及上半身",
+  "evidence": "1.00s-1.50s 内角色五官、发型、衣着结构稳定，仅有嘴部开合和轻微表情变化，背景速度线保持一致，无凭空出现、材质突变或闪烁撕裂",
+  "reason": "该窗口为同一角色的连续面部特写，表情和口型的变化属于正常的动画作画差异，不是生成错误"
+ }
+}

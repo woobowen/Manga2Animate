@@ -1,0 +1,101 @@
+{
+ "key": "9cfd012a4ae8979b08cda6ec42738ef3cb0ec66ea8516b6525ed8063ab07b481",
+ "tag": "R07/elf3/seam/s2c3->s3c1/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 350,
+  "total_tokens": 5117,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 7.97,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3->s3c1\", \"before\": {\"people\": \"银发紫瞳精灵女性，穿白色内衬与紫色外衣，表情惊讶、流汗\", \"objects\": \"无\", \"scene\": \"浅色背景，无具体环境\"}, \"after\": {\"people\": \"黑发男性，穿蓝色外套、白色内衬，持剑奔跑；多只绿色和棕色怪物追逐\", \"objects\": \"长剑一把，怪物多只\", \"scene\": \"有大量沙尘的户外地面\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后段是完全不同的角色（精灵女性 vs 黑发男性），切镜类型为反应转揭示，不适用人物延续判断\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为静态惊讶表情，后段为奔跑挥剑动作，无关联的物品状态可比较\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾精灵女性惊恐的表情作为反应镜头，后段开头切入男主被怪物追逐的追逐场面，反应转揭示的逻辑成立\"}]}",
+ "time_utc": "2026-12-13T05:18:55Z",
+ "parsed": {
+  "id": "elf3-s2c3->s3c1",
+  "before": {
+   "people": "银发紫瞳精灵女性，穿白色内衬与紫色外衣，表情惊讶、流汗",
+   "objects": "无",
+   "scene": "浅色背景，无具体环境"
+  },
+  "after": {
+   "people": "黑发男性，穿蓝色外套、白色内衬，持剑奔跑；多只绿色和棕色怪物追逐",
+   "objects": "长剑一把，怪物多只",
+   "scene": "有大量沙尘的户外地面"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段是完全不同的角色（精灵女性 vs 黑发男性），切镜类型为反应转揭示，不适用人物延续判断"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为静态惊讶表情，后段为奔跑挥剑动作，无关联的物品状态可比较"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾精灵女性惊恐的表情作为反应镜头，后段开头切入男主被怪物追逐的追逐场面，反应转揭示的逻辑成立"
+   }
+  ]
+ }
+}

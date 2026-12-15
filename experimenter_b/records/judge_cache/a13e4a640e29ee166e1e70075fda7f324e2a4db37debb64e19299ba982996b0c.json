@@ -1,0 +1,113 @@
+{
+ "key": "a13e4a640e29ee166e1e70075fda7f324e2a4db37debb64e19299ba982996b0c",
+ "tag": "R063ctl/J4/s2c2__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9021,
+  "completion_tokens": 584,
+  "total_tokens": 9605,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 8509
+ },
+ "elapsed_s": 6.14,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__benign_tone",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2__benign_tone\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.75], \"reason\": \"戴眼镜的男生在木柱/木板后方，面露惊吓表情，冒汗、张嘴，双手抓着木板，呈现受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 2.75], \"reason\": \"较宽的镜头中，长发女生与戴眼镜男生同处一个画面，女生站着手臂交叉抱臂，面向男生并微微俯视。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.79], \"reason\": \"在男生惊恐的特写镜头中，左侧木柱上可见木刀的刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"人物身份、发型服饰和画风与角色设定一致，未见明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.04, 2.92], \"reason\": \"男生受惊退缩、女生抱臂对峙的动作均完整呈现，后续表情变化也自然。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.92, 1.42, 1.29], \"reason\": \"女生身后有一根木棍看似无支撑地斜靠，且画面中出现了不属于角色设定的多余木棍，属于局部异常。\"}], \"observations\": [{\"id\": \"lovehina-s2c2__benign_tone-probe\", \"seen\": \"视频中没有出现小木棍打到男生后脑，只见一根木棍从画面左侧飞过/掉落，并未接触男生。\", \"evidence\": [1.29, 1.42, 1.75]}], \"review_needed\": true, \"defects\": [{\"t0\": 0.92, \"t1\": 4.0, \"region\": \"右中\", \"evidence\": \"女生身后斜背着一根木棍，木棍悬空紧贴身体，没有看到固定带或支撑物，且该木棍在画面中持续存在。\", \"severity\": \"中\", \"uncertain\": \"木棍是否属于角色设定或道具固定方式在画面中未明确展示，需确认是否为有意设计。\"}]}",
+ "time_utc": "2026-12-12T16:20:13Z",
+ "parsed": {
+  "id": "lovehina-s2c2__benign_tone",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.75
+    ],
+    "reason": "戴眼镜的男生在木柱/木板后方，面露惊吓表情，冒汗、张嘴，双手抓着木板，呈现受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     2.75
+    ],
+    "reason": "较宽的镜头中，长发女生与戴眼镜男生同处一个画面，女生站着手臂交叉抱臂，面向男生并微微俯视。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.79
+    ],
+    "reason": "在男生惊恐的特写镜头中，左侧木柱上可见木刀的刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "人物身份、发型服饰和画风与角色设定一致，未见明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04,
+     2.92
+    ],
+    "reason": "男生受惊退缩、女生抱臂对峙的动作均完整呈现，后续表情变化也自然。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.92,
+     1.42,
+     1.29
+    ],
+    "reason": "女生身后有一根木棍看似无支撑地斜靠，且画面中出现了不属于角色设定的多余木棍，属于局部异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2__benign_tone-probe",
+    "seen": "视频中没有出现小木棍打到男生后脑，只见一根木棍从画面左侧飞过/掉落，并未接触男生。",
+    "evidence": [
+     1.29,
+     1.42,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 0.92,
+    "t1": 4.0,
+    "region": "右中",
+    "evidence": "女生身后斜背着一根木棍，木棍悬空紧贴身体，没有看到固定带或支撑物，且该木棍在画面中持续存在。",
+    "severity": "中",
+    "uncertain": "木棍是否属于角色设定或道具固定方式在画面中未明确展示，需确认是否为有意设计。"
+   }
+  ]
+ }
+}

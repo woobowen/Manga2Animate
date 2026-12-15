@@ -1,0 +1,52 @@
+{
+ "key": "ab04a982b46eea247450a244860f5754638cfc2c874dfaf1e352fd888f227637",
+ "tag": "R07/elf3/SPEC/s1c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 521,
+  "completion_tokens": 252,
+  "total_tokens": 773,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 393
+ },
+ "elapsed_s": 2.35,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"开场特写中恰好只有一个人物可见（允许：无人物）\", \"status\": \"CONSISTENT\", \"quote\": \"少年：深蓝色短发带浅色挑染，蓝白色服装，起初微笑，后张嘴笑\", \"t0\": 0.0, \"t1\": 2.88}, {\"spec\": \"右侧有一只小型、圆胖、爬行类怪物，戴着有图案的头巾项圈，周围有漂浮音符（允许：音符可缺席）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"棕色小型生物：站立并用前肢摆动，张嘴\", \"t0\": 3.0, \"t1\": 5.0}, {\"spec\": \"精灵角色有长直银白色头发，齐刘海和较长的鬓发；白皙皮肤、紫色眼睛、明显的尖精灵耳（允许：不检查眼睛颜色）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"精灵少女：银色长发，紫色披风与白色内衬，表情平静，双手食指指向右侧\", \"t0\": 3.0, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:43Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "开场特写中恰好只有一个人物可见（允许：无人物）",
+    "status": "CONSISTENT",
+    "quote": "少年：深蓝色短发带浅色挑染，蓝白色服装，起初微笑，后张嘴笑",
+    "t0": 0.0,
+    "t1": 2.88
+   },
+   {
+    "spec": "右侧有一只小型、圆胖、爬行类怪物，戴着有图案的头巾项圈，周围有漂浮音符（允许：音符可缺席）",
+    "status": "NOT_OBSERVED",
+    "quote": "棕色小型生物：站立并用前肢摆动，张嘴",
+    "t0": 3.0,
+    "t1": 5.0
+   },
+   {
+    "spec": "精灵角色有长直银白色头发，齐刘海和较长的鬓发；白皙皮肤、紫色眼睛、明显的尖精灵耳（允许：不检查眼睛颜色）",
+    "status": "NOT_OBSERVED",
+    "quote": "精灵少女：银色长发，紫色披风与白色内衬，表情平静，双手食指指向右侧",
+    "t0": 3.0,
+    "t1": 5.0
+   }
+  ]
+ }
+}

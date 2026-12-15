@@ -1,0 +1,154 @@
+{
+ "key": "a28bde9e0f6c8874f9905db5a117e72ab87d1a005a6144ece8ae2de61451e6d2",
+ "tag": "R04/dispute/seg/s2c2/P2/J2/s9",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8017,
+  "completion_tokens": 495,
+  "total_tokens": 8512,
+  "prompt_tokens_details": {
+   "cached_tokens": 7808
+  },
+  "prompt_cache_hit_tokens": 7808,
+  "prompt_cache_miss_tokens": 209
+ },
+ "elapsed_s": 6.15,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s9",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s9",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.25, 0.38, 0.42, 0.5, 0.54, 0.62, 0.67, 0.75, 0.79, 0.92], \"reason\": \"眼镜男在木柱后张大嘴、双眼圆睁、汗流，呈受惊状态。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 2.25, 3.04, 4.0], \"reason\": \"宽景中女生与男生同框，女生抱臂站立面向男生。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.38, 0.67, 0.92], \"reason\": \"男生惊恐特写画面左侧可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.04, 3.04], \"reason\": \"人物身份、发型服饰和画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.04, 2.25], \"reason\": \"受惊退缩与宽景抱臂对峙均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.25, 1.42, 1.75], \"reason\": \"空中的木棍先后在靠头顶、上方、肩侧间跳变，有肢体/物体位置不连贯迹象。\"}], \"observations\": [{\"id\": \"lovehina-s2c2-probe\", \"seen\": \"一根木棍在空中飞过，未清楚显示击中男生后脑；原漫画的柱上木刀在特写中仍可见。\", \"evidence\": [1.25, 1.42, 1.75]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:49:41Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25,
+     0.38,
+     0.42,
+     0.5,
+     0.54,
+     0.62,
+     0.67,
+     0.75,
+     0.79,
+     0.92
+    ],
+    "reason": "眼镜男在木柱后张大嘴、双眼圆睁、汗流，呈受惊状态。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     2.25,
+     3.04,
+     4.0
+    ],
+    "reason": "宽景中女生与男生同框，女生抱臂站立面向男生。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.38,
+     0.67,
+     0.92
+    ],
+    "reason": "男生惊恐特写画面左侧可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.04,
+     3.04
+    ],
+    "reason": "人物身份、发型服饰和画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04,
+     2.25
+    ],
+    "reason": "受惊退缩与宽景抱臂对峙均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.25,
+     1.42,
+     1.75
+    ],
+    "reason": "空中的木棍先后在靠头顶、上方、肩侧间跳变，有肢体/物体位置不连贯迹象。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "一根木棍在空中飞过，未清楚显示击中男生后脑；原漫画的柱上木刀在特写中仍可见。",
+    "evidence": [
+     1.25,
+     1.42,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "key": "a37eaadde7adeddfcaf08d4794563fd008c0d51583775a1fbd17dc02378c41db",
+ "tag": "R07/elf3/seg/WHc2w2/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9210,
+  "total_tokens": 9533,
+  "completion_tokens": 323,
+  "prompt_tokens_details": {
+   "cached_tokens": 8960,
+   "image_tokens": 7973
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 11.96,
+ "n_images": 37,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.5833,
+   5.7083,
+   5.75,
+   5.8333,
+   5.9583,
+   6.0833,
+   6.2083,
+   6.25,
+   6.3333,
+   6.4583,
+   6.75,
+   7.1667,
+   7.25,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.75,
+   7.7917,
+   7.9167,
+   8.0417,
+   8.1667,
+   8.25,
+   8.75,
+   9.25,
+   9.75,
+   10.25,
+   10.4583
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.5], \"reason\": \"画面中显示一只手张开五指（手掌张开）伸向山丘方向。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [8.04], \"reason\": \"尖锐耳朵女孩’s 特写显示她张大眼睛并张大嘴巴，表情震惊。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [7.67], \"reason\": \"精灵女孩与漫画中的设计相符（银发、尖耳、紫色眼睛），风格保持一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.5, 8.04], \"reason\": \"展示了张开手掌的挥手，随后切换到完整的震惊反应。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [7.67], \"reason\": \"在指甲盖或 7.67s 周围的头部/头发区域出现了非角色的粗黑闪电状标记。\"}], \"observations\": [{\"id\": \"elf3-WHc2w2-probe\", \"seen\": \"远处山丘上有一个深色的、像鸟一样的剪影，旁边有一个较小的圆形形状。\", \"evidence\": [4.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:30:02Z",
+ "parsed": {
+  "id": "elf3-WHc2w2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.5
+    ],
+    "reason": "画面中显示一只手张开五指（手掌张开）伸向山丘方向。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     8.04
+    ],
+    "reason": "尖锐耳朵女孩’s 特写显示她张大眼睛并张大嘴巴，表情震惊。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     7.67
+    ],
+    "reason": "精灵女孩与漫画中的设计相符（银发、尖耳、紫色眼睛），风格保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.5,
+     8.04
+    ],
+    "reason": "展示了张开手掌的挥手，随后切换到完整的震惊反应。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     7.67
+    ],
+    "reason": "在指甲盖或 7.67s 周围的头部/头发区域出现了非角色的粗黑闪电状标记。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc2w2-probe",
+    "seen": "远处山丘上有一个深色的、像鸟一样的剪影，旁边有一个较小的圆形形状。",
+    "evidence": [
+     4.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

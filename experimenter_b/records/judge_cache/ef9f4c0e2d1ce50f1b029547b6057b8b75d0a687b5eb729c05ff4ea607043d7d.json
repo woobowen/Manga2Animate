@@ -1,0 +1,126 @@
+{
+ "key": "ef9f4c0e2d1ce50f1b029547b6057b8b75d0a687b5eb729c05ff4ea607043d7d",
+ "tag": "R07/kick/seg/s3c1/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6719,
+  "total_tokens": 7115,
+  "completion_tokens": 396,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656,
+   "image_tokens": 5716
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 38.8,
+ "n_images": 28,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c1\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.75, 2.0], \"reason\": \"F12-F14 中，一位身穿西装、打着领带、浅色头发的男性高高踢腿。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.0, 2.12], \"reason\": \"F14-F15 中，他的脚明显接触到大圆柱形物体，接触点出现裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.75, 2.25], \"reason\": \"西装、领带、浅色头发与角色设定相符；画风与分镜一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.75, 2.12], \"reason\": \"从起脚到脚部接触并造成裂纹，整个踢击动作均已呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [2.0, 2.25], \"reason\": \"无肢体或面部崩坏，无物体凭空出现或消失，未见文字或字幕。\"}], \"observations\": [{\"id\": \"kick-s3c1-probe\", \"seen\": \"脚向前接近圆柱体约在 1.75s 至 2.00s 之间；接触约在 2.00s 至 2.12s 之间开始，并出现裂纹。未看到圆柱体明显偏转，也未看到女孩脱离原位置。\", \"evidence\": [1.75, 2.0, 2.12]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:56:11Z",
+ "parsed": {
+  "id": "kick-s3c1",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     2.0
+    ],
+    "reason": "F12-F14 中，一位身穿西装、打着领带、浅色头发的男性高高踢腿。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0,
+     2.12
+    ],
+    "reason": "F14-F15 中，他的脚明显接触到大圆柱形物体，接触点出现裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.25
+    ],
+    "reason": "西装、领带、浅色头发与角色设定相符；画风与分镜一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.12
+    ],
+    "reason": "从起脚到脚部接触并造成裂纹，整个踢击动作均已呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     2.0,
+     2.25
+    ],
+    "reason": "无肢体或面部崩坏，无物体凭空出现或消失，未见文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c1-probe",
+    "seen": "脚向前接近圆柱体约在 1.75s 至 2.00s 之间；接触约在 2.00s 至 2.12s 之间开始，并出现裂纹。未看到圆柱体明显偏转，也未看到女孩脱离原位置。",
+    "evidence": [
+     1.75,
+     2.0,
+     2.12
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

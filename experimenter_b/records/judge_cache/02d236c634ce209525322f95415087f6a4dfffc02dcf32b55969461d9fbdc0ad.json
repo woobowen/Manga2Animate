@@ -1,0 +1,50 @@
+{
+ "key": "02d236c634ce209525322f95415087f6a4dfffc02dcf32b55969461d9fbdc0ad",
+ "tag": "R04/whole/seam/D01c1w2->D01c1w3/J1-seam/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4194,
+  "total_tokens": 4750,
+  "completion_tokens": 556,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 32.65,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w2->D01c1w3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s4",
+  "frame_times": [
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.2083,
+   7.3333,
+   7.4583,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w2->D01c1w3\", \"before\": {\"people\": \"女生：黑色长直发、齐刘海、白色上衣、深色百褶裙，双臂交叉，木刀扛于肩后；男生：黑色短发、戴眼镜、白色衬衫，回望女生。\", \"objects\": \"木刀（女生持有，扛在肩后）；木制围栏（男生倚靠）；木柱（男生旁）。\", \"scene\": \"户外，蓝天白云，有木制结构（围栏/木柱），背景可见树木。\"}, \"after\": {\"people\": \"女生：黑色长直发、齐刘海、白色上衣，近景特写，面部表情严肃，嘴微张。男生不入镜。\", \"objects\": \"木刀（女生持有，扛在肩后，刀鞘可见）。\", \"scene\": \"户外，蓝天白云，背景为天空，无前景木制结构。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [A01, A02, A03, A04, A05, A06, A07], \"evidence_after\": [B01, B02, B03, B04, B05, B06, B07], \"reason\": \"两侧女生均为黑色长直发、齐刘海、白色上衣，服饰和发型特征完全一致，符合特写切镜的景别变化，无矛盾。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [A01, A07, B01, B07], \"reason\": \"前段女生双臂交叉、木刀扛于肩后；后段特写中木刀仍位于肩后，女生面部表情从严肃转为开口说话，动作状态延续自然，无突兀跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [A01, A02, A03, A04, A05, A06, A07], \"evidence_after\": [B01, B02, B03, B04, B05, B06, B07], \"reason\": \"对峙转特写，景别从包含两人的中景切至女生单人近景，空间逻辑成立，但前段背景中的木制结构（围栏/木柱）在后段特写中消失，换景时背景变化虽属允许，但切镜稍显跳脱，存在可察觉但不严重的问题。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:53:54Z",
+ "error": "parse: Expecting value: line 1 column 408 (char 407)"
+}

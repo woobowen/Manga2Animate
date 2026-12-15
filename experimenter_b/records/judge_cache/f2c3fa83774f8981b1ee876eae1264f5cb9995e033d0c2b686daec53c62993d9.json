@@ -1,0 +1,64 @@
+{
+ "key": "f2c3fa83774f8981b1ee876eae1264f5cb9995e033d0c2b686daec53c62993d9",
+ "tag": "R07/elf3/J4-observe/s2c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7275,
+  "total_tokens": 7609,
+  "completion_tokens": 334,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6528
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 26.68,
+ "n_images": 34,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\n  \"shots\": [\n    {\n      \"t0\": 0.00,\n      \"t1\": 1.29,\n      \"people\": [\n        \"右手：肤色苍白，五指张开伸向画面左侧，静止，手腕处可见紫色袖口\",\n        \"远处人物：戴宽檐帽，穿长斗篷，黑色剪影，站立在亮光中，静止\"\n      ],\n      \"props\": [],\n      \"scene\": \"以旋涡状高强度放射线为背景，强光集中在画面左侧偏中，周围有类似速度线的线条\",\n      \"text\": \"无\"\n    },\n    {\n      \"t0\": 1.42,\n      \"t1\": 5.00,\n      \"people\": [\n        \"银发精灵女性：长直银发，紫瞳，尖耳，穿紫色衣领，表情为惊讶、冒汗、屏息，脸部闪烁阴影线（F13-F27有抽搐般的嘴部动作，F28-F34嘴巴张开）\"\n      ],\n      \"props\": [],\n      \"scene\": \"人物面部特写，背景为白色\",\n      \"text\": \"无\"\n    }\n  ],\n  \"anomalies\": [\n    {\n      \"t0\": 0.92,\n      \"t1\": 1.04,\n      \"region\": \"中心\",\n      \"what\": \"一只模糊的、带有面孔的黑色团状物突然出现在伸出的手和远处人物之间，朝向手指方向，上一帧和下一帧均无此物体\",\n      \"confidence\": \"高\"\n    }\n  ]\n}",
+ "time_utc": "2026-12-13T05:41:55Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 1.29,
+    "people": [
+     "右手：肤色苍白，五指张开伸向画面左侧，静止，手腕处可见紫色袖口",
+     "远处人物：戴宽檐帽，穿长斗篷，黑色剪影，站立在亮光中，静止"
+    ],
+    "props": [],
+    "scene": "以旋涡状高强度放射线为背景，强光集中在画面左侧偏中，周围有类似速度线的线条",
+    "text": "无"
+   },
+   {
+    "t0": 1.42,
+    "t1": 5.0,
+    "people": [
+     "银发精灵女性：长直银发，紫瞳，尖耳，穿紫色衣领，表情为惊讶、冒汗、屏息，脸部闪烁阴影线（F13-F27有抽搐般的嘴部动作，F28-F34嘴巴张开）"
+    ],
+    "props": [],
+    "scene": "人物面部特写，背景为白色",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 0.92,
+    "t1": 1.04,
+    "region": "中心",
+    "what": "一只模糊的、带有面孔的黑色团状物突然出现在伸出的手和远处人物之间，朝向手指方向，上一帧和下一帧均无此物体",
+    "confidence": "高"
+   }
+  ]
+ }
+}

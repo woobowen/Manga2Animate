@@ -1,0 +1,146 @@
+{
+ "key": "8a98b35f0d010a6d0b22c7a05c07a82cd41cd088700318cfe2d16ad4f5ce35aa",
+ "tag": "R05b/seg/s2c2/P2/J3/t4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8142,
+  "total_tokens": 8671,
+  "completion_tokens": 529,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 6823
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.34,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "t4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "t4",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-s2c2\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 0.12, 0.92],\n      \"reason\": \"画面中戴眼镜的男生在木柱旁露出惊恐的表情并向后缩，双手抓住栏杆，表现出受惊退缩的反应。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [1.04, 1.17, 3.75],\n      \"reason\": \"在较宽的镜头里，女生与男生同处一个画面中，女生面向男生站立、抱臂。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 0.12, 0.5],\n      \"reason\": \"在男生惊恐的特写镜头中，可以看到一把木刀的刀尖插在画面左侧的木柱上。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 1.04],\n      \"reason\": \"人物身份、发型服饰与角色设定一致，画风也与原作风格相符。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 1.04, 1.42],\n      \"reason\": \"男生受惊退缩和女生抱臂俯视的动作完整发生。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [1.17, 1.25, 1.42],\n      \"reason\": \"在男生身后出现一根悬空的木棍，随后该木棍凭空消失，没有支撑物，属于物体凭空出现与消失的问题。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-s2c2-probe\",\n      \"seen\": \"在宽镜头中，男生头部后方出现一根小木棍，随后木棍离开画面，并未接触男生后脑。\",\n      \"evidence\": [1.17, 1.25, 1.42]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T14:11:20Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.92
+    ],
+    "reason": "画面中戴眼镜的男生在木柱旁露出惊恐的表情并向后缩，双手抓住栏杆，表现出受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     1.17,
+     3.75
+    ],
+    "reason": "在较宽的镜头里，女生与男生同处一个画面中，女生面向男生站立、抱臂。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.5
+    ],
+    "reason": "在男生惊恐的特写镜头中，可以看到一把木刀的刀尖插在画面左侧的木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "人物身份、发型服饰与角色设定一致，画风也与原作风格相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04,
+     1.42
+    ],
+    "reason": "男生受惊退缩和女生抱臂俯视的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.25,
+     1.42
+    ],
+    "reason": "在男生身后出现一根悬空的木棍，随后该木棍凭空消失，没有支撑物，属于物体凭空出现与消失的问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "在宽镜头中，男生头部后方出现一根小木棍，随后木棍离开画面，并未接触男生后脑。",
+    "evidence": [
+     1.17,
+     1.25,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

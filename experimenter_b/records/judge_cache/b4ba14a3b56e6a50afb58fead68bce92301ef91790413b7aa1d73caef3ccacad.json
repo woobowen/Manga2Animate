@@ -1,0 +1,108 @@
+{
+ "key": "b4ba14a3b56e6a50afb58fead68bce92301ef91790413b7aa1d73caef3ccacad",
+ "tag": "R063ctl/J4/s3c3__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10227,
+  "total_tokens": 10690,
+  "completion_tokens": 463,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 8324
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 43.55,
+ "n_images": 42,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__benign_crf32",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c3__benign_crf32\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 2.62], \"reason\": \"近景中同一齐刘海黑长发女生表情严肃，多帧可见其张嘴说话。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.5, 4.25, 6.75], \"reason\": \"最后镜头中她双手在胸前横握一根棕色长形木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.5], \"reason\": \"人物身份、齐刘海黑长发、白色交领上衣及画风均与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.25, 3.5], \"reason\": \"近景说话动作完整，最终双手横握木刀的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.38, 4.79, 6.75], \"reason\": \"木刀从画面下方出现虽为动作起始，但脸颊出现红色色块属于额外标记，且未出现要求的文字框。\"}], \"observations\": [{\"id\": \"lovehina-s3c3__benign_crf32-probe\", \"seen\": \"未出现“実力”文字框，近景脸颊出现红色色块（脸红），无字幕；音频内容未在帧中体现。\", \"evidence\": [4.79, 6.75]}], \"review_needed\": false, \"defects\": [{\"t0\": 4.79, \"t1\": 6.75, \"region\": \"脸颊中心\", \"evidence\": \"人物脸颊出现不属于角色设定的红色色块并逐渐加深。\", \"severity\": \"轻\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:24:16Z",
+ "parsed": {
+  "id": "lovehina-s3c3__benign_crf32",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.62
+    ],
+    "reason": "近景中同一齐刘海黑长发女生表情严肃，多帧可见其张嘴说话。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.5,
+     4.25,
+     6.75
+    ],
+    "reason": "最后镜头中她双手在胸前横握一根棕色长形木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.5
+    ],
+    "reason": "人物身份、齐刘海黑长发、白色交领上衣及画风均与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.25,
+     3.5
+    ],
+    "reason": "近景说话动作完整，最终双手横握木刀的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.38,
+     4.79,
+     6.75
+    ],
+    "reason": "木刀从画面下方出现虽为动作起始，但脸颊出现红色色块属于额外标记，且未出现要求的文字框。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c3__benign_crf32-probe",
+    "seen": "未出现“実力”文字框，近景脸颊出现红色色块（脸红），无字幕；音频内容未在帧中体现。",
+    "evidence": [
+     4.79,
+     6.75
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 4.79,
+    "t1": 6.75,
+    "region": "脸颊中心",
+    "evidence": "人物脸颊出现不属于角色设定的红色色块并逐渐加深。",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

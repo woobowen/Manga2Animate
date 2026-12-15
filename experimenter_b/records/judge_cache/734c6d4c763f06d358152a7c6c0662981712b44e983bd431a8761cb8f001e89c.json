@@ -1,0 +1,101 @@
+{
+ "key": "734c6d4c763f06d358152a7c6c0662981712b44e983bd431a8761cb8f001e89c",
+ "tag": "R04/base/seam/s2c1->s3c3/J1-seam/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 464,
+  "total_tokens": 4654,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4190
+ },
+ "elapsed_s": 8.96,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1->s3c3\", \"before\": {\"people\": \"前景男生：黑色短发、戴眼镜、白色衬衫；后景女生：黑色长直发齐刘海、白色上衣、深蓝百褶裙、双臂交叉、身后斜靠一根木刀\", \"objects\": \"木刀（归后景女生，斜靠状态）；木栏杆（前景男生倚靠）；木屋檐（场景结构）\", \"scene\": \"室外木质回廊/走廊，蓝天白云\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海、白色上衣（领口可见），近景，表情从说话变为平静\", \"objects\": \"无人物外持物入镜（木刀未入镜）\", \"scene\": \"蓝天白云背景，淡去环境细节\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧女生均为黑色长直发齐刘海、白色上衣，身份与服饰一致；男生按允许可不入镜，不扣分。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双臂交叉、木刀斜靠身后，后段切为近景特写后双臂与木刀未入镜；因是对峙转特写，局部动作不可见属可接受，但木刀状态无法延续确认，有可察觉但不严重的问题。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为男生视角看女生，后段切为女生近景说话，属对峙转特写的正常反打，背景淡去且角度变化为允许变化。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:45:51Z",
+ "parsed": {
+  "id": "lovehina-s2c1->s3c3",
+  "before": {
+   "people": "前景男生：黑色短发、戴眼镜、白色衬衫；后景女生：黑色长直发齐刘海、白色上衣、深蓝百褶裙、双臂交叉、身后斜靠一根木刀",
+   "objects": "木刀（归后景女生，斜靠状态）；木栏杆（前景男生倚靠）；木屋檐（场景结构）",
+   "scene": "室外木质回廊/走廊，蓝天白云"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海、白色上衣（领口可见），近景，表情从说话变为平静",
+   "objects": "无人物外持物入镜（木刀未入镜）",
+   "scene": "蓝天白云背景，淡去环境细节"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧女生均为黑色长直发齐刘海、白色上衣，身份与服饰一致；男生按允许可不入镜，不扣分。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双臂交叉、木刀斜靠身后，后段切为近景特写后双臂与木刀未入镜；因是对峙转特写，局部动作不可见属可接受，但木刀状态无法延续确认，有可察觉但不严重的问题。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为男生视角看女生，后段切为女生近景说话，属对峙转特写的正常反打，背景淡去且角度变化为允许变化。"
+   }
+  ],
+  "review_needed": false
+ }
+}

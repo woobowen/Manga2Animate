@@ -1,0 +1,91 @@
+{
+ "key": "f040501e52ab0b997d509366c296c1feed2097d7ae8d9e735fa4710dc74e4279",
+ "tag": "R07/kick/J4/s2c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7457,
+  "completion_tokens": 346,
+  "total_tokens": 7803,
+  "prompt_tokens_details": {
+   "cached_tokens": 640
+  },
+  "prompt_cache_hit_tokens": 640,
+  "prompt_cache_miss_tokens": 6817
+ },
+ "elapsed_s": 7.08,
+ "n_images": 29,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"id\": \"kick-s2c2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 2.88], \"reason\": \"女孩近景中眼睛睁大、张嘴，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.12, 4.0, 5.0], \"reason\": \"出现女孩单只眼睛睁大的眼部特写，表现察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"黑色双马尾、黑色刘海、浅灰绿色高领拉链外套与角色设定一致，画风与漫画分镜风格相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"惊恐近景和睁大眼睛特写两个镜头均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 3.12, 5.0], \"reason\": \"未发现肢体崩坏、道具突变、多余色块或文字字幕等异常。\"}], \"observations\": [{\"id\": \"kick-s2c2-probe\", \"seen\": \"画外喊声不适用于图像审核；未出现赶来的人。\", \"evidence\": []}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:34:35Z",
+ "parsed": {
+  "id": "kick-s2c2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.88
+    ],
+    "reason": "女孩近景中眼睛睁大、张嘴，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     4.0,
+     5.0
+    ],
+    "reason": "出现女孩单只眼睛睁大的眼部特写，表现察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "黑色双马尾、黑色刘海、浅灰绿色高领拉链外套与角色设定一致，画风与漫画分镜风格相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "惊恐近景和睁大眼睛特写两个镜头均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12,
+     5.0
+    ],
+    "reason": "未发现肢体崩坏、道具突变、多余色块或文字字幕等异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c2-probe",
+    "seen": "画外喊声不适用于图像审核；未出现赶来的人。",
+    "evidence": []
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

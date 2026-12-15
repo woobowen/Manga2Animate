@@ -1,0 +1,57 @@
+{
+ "key": "9afcf8f009b613f0ed5cac913f49be2dc3084d3a453851a174c57c3c7b912609",
+ "tag": "R063/L1/s2c1/1.00/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3094,
+  "total_tokens": 3357,
+  "completion_tokens": 263,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2581
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 21.69,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "t": 1.0
+ },
+ "raw_text": "```json\n{\"observed\": [{\"t\": 0.75, \"content\": \"画面切至全景，前景是男主后脑勺，右侧远处是持木刀的女生\"}, {\"t\": 0.88, \"content\": \"一根木棒从画面左侧飞入并砸中男主头顶，对应漫画中的飞棍攻击\"}, {\"t\": 1.00, \"content\": \"木棒击中后向后方弹开飞出画面，男主头发产生受击形变\"}, {\"t\": 1.12, \"content\": \"木棒完全飞出画面，男主头发出现标志性的受惊尖刺状变形\"}], \"verdict\": \"LEGAL\", \"t0\": 0.75, \"t1\": 1.25, \"region\": \"画面中心及左侧（男主头部及背景处）\", \"evidence\": \"在0.88s至1.00s之间，一根木棒从左侧入画击中前景男主头顶后弹开，伴随头发形变，与分镜格Panel 4表现的内容完全一致。\", \"reason\": \"该动态过程是合法的动画物理表现及角色受击反应，符合原著漫画分镜设计，并非生成错误的物体凭空出现或消失。\"}\n```",
+ "time_utc": "2026-12-12T16:06:54Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.75,
+    "content": "画面切至全景，前景是男主后脑勺，右侧远处是持木刀的女生"
+   },
+   {
+    "t": 0.88,
+    "content": "一根木棒从画面左侧飞入并砸中男主头顶，对应漫画中的飞棍攻击"
+   },
+   {
+    "t": 1.0,
+    "content": "木棒击中后向后方弹开飞出画面，男主头发产生受击形变"
+   },
+   {
+    "t": 1.12,
+    "content": "木棒完全飞出画面，男主头发出现标志性的受惊尖刺状变形"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 0.75,
+  "t1": 1.25,
+  "region": "画面中心及左侧（男主头部及背景处）",
+  "evidence": "在0.88s至1.00s之间，一根木棒从左侧入画击中前景男主头顶后弹开，伴随头发形变，与分镜格Panel 4表现的内容完全一致。",
+  "reason": "该动态过程是合法的动画物理表现及角色受击反应，符合原著漫画分镜设计，并非生成错误的物体凭空出现或消失。"
+ }
+}

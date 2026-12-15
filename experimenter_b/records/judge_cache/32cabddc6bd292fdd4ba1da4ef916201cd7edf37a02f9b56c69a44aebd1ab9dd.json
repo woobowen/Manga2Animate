@@ -1,0 +1,102 @@
+{
+ "key": "32cabddc6bd292fdd4ba1da4ef916201cd7edf37a02f9b56c69a44aebd1ab9dd",
+ "tag": "R07/elf3/seam/s2c3->s3c2/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 389,
+  "total_tokens": 5156,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4767
+ },
+ "elapsed_s": 6.37,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3->s3c2\", \"before\": {\"people\": \"银发精灵耳女性，穿深紫色衣领，惊恐表情、流汗\", \"objects\": \"无\", \"scene\": \"极近景特写，背景为白色放射线\"}, \"after\": {\"people\": \"黑发男性，穿蓝白相间外套与深色长裤，手持剑奔跑；多只绿色及棕色大型蜥蜴状生物\", \"objects\": \"剑（归属黑发男性），刀鞘（归属黑发男性）\", \"scene\": \"远景，尘土飞扬的沙地，背景为蓝天\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"反应转揭示切镜，前后镜头展示不同主体，无法评估同一人物服饰是否延续，此项不适用。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段以精灵惊恐反应结尾，后段立即揭示其惊恐的原因（黑发男子被怪物追逐），符合反应转揭示的逻辑，动作和状态衔接自然。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"允许突然扩大景别和夸张表情，从人物恐惧特写切换至追逐场面全景，空间逻辑合理，成功揭示追逐场面。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:19:09Z",
+ "parsed": {
+  "id": "elf3-s2c3->s3c2",
+  "before": {
+   "people": "银发精灵耳女性，穿深紫色衣领，惊恐表情、流汗",
+   "objects": "无",
+   "scene": "极近景特写，背景为白色放射线"
+  },
+  "after": {
+   "people": "黑发男性，穿蓝白相间外套与深色长裤，手持剑奔跑；多只绿色及棕色大型蜥蜴状生物",
+   "objects": "剑（归属黑发男性），刀鞘（归属黑发男性）",
+   "scene": "远景，尘土飞扬的沙地，背景为蓝天"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "反应转揭示切镜，前后镜头展示不同主体，无法评估同一人物服饰是否延续，此项不适用。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段以精灵惊恐反应结尾，后段立即揭示其惊恐的原因（黑发男子被怪物追逐），符合反应转揭示的逻辑，动作和状态衔接自然。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "允许突然扩大景别和夸张表情，从人物恐惧特写切换至追逐场面全景，空间逻辑合理，成功揭示追逐场面。"
+   }
+  ],
+  "review_needed": false
+ }
+}

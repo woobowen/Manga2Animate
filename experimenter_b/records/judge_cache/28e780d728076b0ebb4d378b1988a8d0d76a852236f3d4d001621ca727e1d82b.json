@@ -1,0 +1,79 @@
+{
+ "key": "28e780d728076b0ebb4d378b1988a8d0d76a852236f3d4d001621ca727e1d82b",
+ "tag": "R063ctl/J4-observe/s2c3__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6666,
+  "completion_tokens": 347,
+  "total_tokens": 7013,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6538
+ },
+ "elapsed_s": 4.14,
+ "n_images": 31,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__benign_zoom",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.79, \"people\": [\"黑发，戴圆框眼镜，穿浅灰衬衫，表情由闭眼咬牙变为惊恐张大嘴，汗珠滴落，双手扒住木梁\"], \"props\": [\"木刺：从左侧插入木板，木质，棕色\"], \"scene\": \"室内木制建筑，有横梁和竖柱\", \"text\": \"无\"}, {\"t0\": 0.92, \"t1\": 4.0, \"people\": [\"黑发齐刘海，穿白色上衣和深蓝百褶裙，双臂交叉，微笑说话；黑发，戴眼镜，背对镜头，穿浅灰衬衫，头部有汗珠\"], \"props\": [\"木刀：黑发女子背后，1把，木质，棕色\"], \"scene\": \"户外木制走廊，蓝天白云\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 0.92, \"t1\": 1.04, \"region\": \"左中\", \"what\": \"女子背后的木刀出现，之前室内画面中无此道具\", \"confidence\": \"中\"}, {\"t0\": 1.17, \"t1\": 1.17, \"region\": \"右上\", \"what\": \"木柱上出现一根斜向木刺，随后消失\", \"confidence\": \"中\"}, {\"t0\": 1.17, \"t1\": 1.42, \"region\": \"中心\", \"what\": \"男子头顶出现汗珠线条，随后消失\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:20:37Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 0.79,
+    "people": [
+     "黑发，戴圆框眼镜，穿浅灰衬衫，表情由闭眼咬牙变为惊恐张大嘴，汗珠滴落，双手扒住木梁"
+    ],
+    "props": [
+     "木刺：从左侧插入木板，木质，棕色"
+    ],
+    "scene": "室内木制建筑，有横梁和竖柱",
+    "text": "无"
+   },
+   {
+    "t0": 0.92,
+    "t1": 4.0,
+    "people": [
+     "黑发齐刘海，穿白色上衣和深蓝百褶裙，双臂交叉，微笑说话；黑发，戴眼镜，背对镜头，穿浅灰衬衫，头部有汗珠"
+    ],
+    "props": [
+     "木刀：黑发女子背后，1把，木质，棕色"
+    ],
+    "scene": "户外木制走廊，蓝天白云",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 0.92,
+    "t1": 1.04,
+    "region": "左中",
+    "what": "女子背后的木刀出现，之前室内画面中无此道具",
+    "confidence": "中"
+   },
+   {
+    "t0": 1.17,
+    "t1": 1.17,
+    "region": "右上",
+    "what": "木柱上出现一根斜向木刺，随后消失",
+    "confidence": "中"
+   },
+   {
+    "t0": 1.17,
+    "t1": 1.42,
+    "region": "中心",
+    "what": "男子头顶出现汗珠线条，随后消失",
+    "confidence": "高"
+   }
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "key": "d05a7f8a187288ea5ae2eeaeced5a8fed3905ea7f9bd8076a1a99104239c0293",
+ "tag": "R07/kick/seam/WHc2w1->WHc2w2/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4441,
+  "total_tokens": 4836,
+  "completion_tokens": 395,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 24.08,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w1->WHc2w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   5.7083,
+   5.8333,
+   5.9583,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5,
+   6.625,
+   6.75,
+   6.875,
+   7.0,
+   7.125,
+   7.25
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w1->WHc2w2\", \"before\": {\"people\": \"双马尾女孩，黑发，米色立领外套，深色短裙，长袜；左下角嵌入其左眼特写\", \"objects\": \"破损的金属圆柱体下落，表面有裂纹，周围碎石飞溅\", \"scene\": \"铺瓷砖的室内空间，墙面有裂纹，地面有圆柱体阴影\"}, \"after\": {\"people\": \"双马尾女孩，黑发，米色立领外套；画面为面部特写，带汗滴\", \"objects\": \"无可见物体（圆柱体已出画）\", \"scene\": \"抽象放射线背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": 1, \"evidence_before\": [6.46], \"evidence_after\": [6.5], \"reason\": \"前后段均为同一双马尾女孩，米色立领外套、发型与面部特征一致，切至面部特写属于允许变化。\"}, {\"name\": \"动作和物品状态\", \"score\": 0.5, \"evidence_before\": [6.33, 6.46], \"evidence_after\": [6.5], \"reason\": \"前段结尾圆柱体正在下落，女孩抬头惊恐；后段切至面部表情，圆柱体按允许暂时出画，但缺失下落物与女孩视线/惊恐的因果延续，有可察觉但不严重的问题。\"}, {\"name\": \"空间与转场逻辑\", \"score\": 1, \"evidence_before\": [6.46], \"evidence_after\": [6.5], \"reason\": \"动作延续切镜，由中景切至面部特写，背景变为放射线背景符合特写表现，转场逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:25:00Z",
+ "parsed": {
+  "id": "kick-WHc2w1->WHc2w2",
+  "before": {
+   "people": "双马尾女孩，黑发，米色立领外套，深色短裙，长袜；左下角嵌入其左眼特写",
+   "objects": "破损的金属圆柱体下落，表面有裂纹，周围碎石飞溅",
+   "scene": "铺瓷砖的室内空间，墙面有裂纹，地面有圆柱体阴影"
+  },
+  "after": {
+   "people": "双马尾女孩，黑发，米色立领外套；画面为面部特写，带汗滴",
+   "objects": "无可见物体（圆柱体已出画）",
+   "scene": "抽象放射线背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 1,
+    "evidence_before": [
+     6.46
+    ],
+    "evidence_after": [
+     6.5
+    ],
+    "reason": "前后段均为同一双马尾女孩，米色立领外套、发型与面部特征一致，切至面部特写属于允许变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 0.5,
+    "evidence_before": [
+     6.33,
+     6.46
+    ],
+    "evidence_after": [
+     6.5
+    ],
+    "reason": "前段结尾圆柱体正在下落，女孩抬头惊恐；后段切至面部表情，圆柱体按允许暂时出画，但缺失下落物与女孩视线/惊恐的因果延续，有可察觉但不严重的问题。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 1,
+    "evidence_before": [
+     6.46
+    ],
+    "evidence_after": [
+     6.5
+    ],
+    "reason": "动作延续切镜，由中景切至面部特写，背景变为放射线背景符合特写表现，转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

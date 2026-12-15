@@ -1,0 +1,66 @@
+{
+ "key": "6a4a65cd7abc6100aaa920ad6a2087818a9b0b6536d9177e26098c7415de29a2",
+ "tag": "R07/kick/SPEC/s1c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 712,
+  "completion_tokens": 352,
+  "total_tokens": 1064,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 584
+ },
+ "elapsed_s": 2.68,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"第一个镜头：画面中央恰好可见一个主体物体（旋转的圆柱体），周围有弧形运动线和少量碎片\", \"status\": \"CONSISTENT\", \"quote\": \"金属圆柱：中心，1个，金属，灰色，表面有裂纹\", \"t0\": 0.0, \"t1\": 1.38}, {\"spec\": \"房间内恰好可见三个人：中间一个女孩，左边一个男人，右边一个男人\", \"status\": \"CONSISTENT\", \"quote\": \"左侧男子：金色短发，穿深色西装、白衬衫、深色领带，表情紧张，向左侧跑动\", \"t0\": 1.42, \"t1\": 3.79}, {\"spec\": \"一个巨大的、有裂纹的圆柱体物体从右上方落下，周围有下落的碎片\", \"status\": \"CONSISTENT\", \"quote\": \"金属圆柱：右上方，1个，金属，灰色，表面有裂纹，倾斜倒下\", \"t0\": 1.42, \"t1\": 3.79}, {\"spec\": \"角色1（女孩）：黑色头发，梳成双马尾（允许部分隐藏）\", \"status\": \"CONSISTENT\", \"quote\": \"中央女孩：黑色双马尾\", \"t0\": 1.42, \"t1\": 3.79}, {\"spec\": \"第一个镜头：圆柱体是主体物体，允许有碎片，音效文字可以缺失\", \"status\": \"NOT_OBSERVED\", \"quote\": \"无\", \"t0\": 0.0, \"t1\": 1.38}]}",
+ "time_utc": "2026-12-13T05:39:20Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "第一个镜头：画面中央恰好可见一个主体物体（旋转的圆柱体），周围有弧形运动线和少量碎片",
+    "status": "CONSISTENT",
+    "quote": "金属圆柱：中心，1个，金属，灰色，表面有裂纹",
+    "t0": 0.0,
+    "t1": 1.38
+   },
+   {
+    "spec": "房间内恰好可见三个人：中间一个女孩，左边一个男人，右边一个男人",
+    "status": "CONSISTENT",
+    "quote": "左侧男子：金色短发，穿深色西装、白衬衫、深色领带，表情紧张，向左侧跑动",
+    "t0": 1.42,
+    "t1": 3.79
+   },
+   {
+    "spec": "一个巨大的、有裂纹的圆柱体物体从右上方落下，周围有下落的碎片",
+    "status": "CONSISTENT",
+    "quote": "金属圆柱：右上方，1个，金属，灰色，表面有裂纹，倾斜倒下",
+    "t0": 1.42,
+    "t1": 3.79
+   },
+   {
+    "spec": "角色1（女孩）：黑色头发，梳成双马尾（允许部分隐藏）",
+    "status": "CONSISTENT",
+    "quote": "中央女孩：黑色双马尾",
+    "t0": 1.42,
+    "t1": 3.79
+   },
+   {
+    "spec": "第一个镜头：圆柱体是主体物体，允许有碎片，音效文字可以缺失",
+    "status": "NOT_OBSERVED",
+    "quote": "无",
+    "t0": 0.0,
+    "t1": 1.38
+   }
+  ]
+ }
+}

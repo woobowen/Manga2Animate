@@ -1,0 +1,133 @@
+{
+ "key": "bd8a9df761d991c28c123f735e54846067f75f00ddeb086b711302aedcfc3f0e",
+ "tag": "R02/segment/c1/seg1/P2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6158,
+  "total_tokens": 6544,
+  "completion_tokens": 386,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 5276
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.47,
+ "n_images": 26,
+ "meta": {
+  "step": "segments",
+  "video": "c1",
+  "segment": 1,
+  "plan": "P2",
+  "n_frames": 24,
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ],
+  "key_times": [
+   0.1667,
+   2.0417,
+   2.625
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.5, 1.0], \"reason\": \"画面左侧可见齐刘海女生侧脸特写，目光凝重警觉，右侧栏杆后可见眼镜男生注视前方。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.04, 2.17, 2.38], \"reason\": \"女生双手握持木刀，从高举姿态猛然向画面右侧挥出，并有前冲动作，而非静止站立。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.38], \"reason\": \"人物身份、发型服饰、画风与角色设定基本一致，未发现明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.04, 2.29, 2.54], \"reason\": \"女生手持木刀从高举到挥出，动作起始、过程、结果均完整展现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [2.04, 2.38], \"reason\": \"画面无明显肢体或面部崩坏，无物体凭空出现消失，无文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg1-probe\", \"seen\": \"在挥刀过程中，有深色刀袋向画面右侧甩出并落下。\", \"evidence\": [2.04, 2.12, 2.25]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:37:05Z",
+ "parsed": {
+  "id": "lovehina-c1-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5,
+     1.0
+    ],
+    "reason": "画面左侧可见齐刘海女生侧脸特写，目光凝重警觉，右侧栏杆后可见眼镜男生注视前方。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.04,
+     2.17,
+     2.38
+    ],
+    "reason": "女生双手握持木刀，从高举姿态猛然向画面右侧挥出，并有前冲动作，而非静止站立。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "人物身份、发型服饰、画风与角色设定基本一致，未发现明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.04,
+     2.29,
+     2.54
+    ],
+    "reason": "女生手持木刀从高举到挥出，动作起始、过程、结果均完整展现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     2.04,
+     2.38
+    ],
+    "reason": "画面无明显肢体或面部崩坏，无物体凭空出现消失，无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg1-probe",
+    "seen": "在挥刀过程中，有深色刀袋向画面右侧甩出并落下。",
+    "evidence": [
+     2.04,
+     2.12,
+     2.25
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

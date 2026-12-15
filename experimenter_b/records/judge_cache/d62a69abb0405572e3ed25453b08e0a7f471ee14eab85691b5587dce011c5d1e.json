@@ -1,0 +1,128 @@
+{
+ "key": "d62a69abb0405572e3ed25453b08e0a7f471ee14eab85691b5587dce011c5d1e",
+ "tag": "R07/kick/seg/s3c1/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6719,
+  "total_tokens": 7102,
+  "completion_tokens": 383,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656,
+   "image_tokens": 5716
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.44,
+ "n_images": 28,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c1\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.75, 2.0], \"reason\": \"F12-F25 显示一名穿西装、打领带的浅棕发男性腾空高踢。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.0, 2.12], \"reason\": \"F14-F25 显示踢出的脚接触大圆柱体，接触点出现裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.75, 2.0], \"reason\": \"男性身份、西装领带、浅色头发与设定一致，画风与分镜风格匹配。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.75, 2.0, 2.12], \"reason\": \"高踢动作从抬腿到接触圆柱体完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.0, 5.0], \"reason\": \"接触后帧长时间静止，圆柱体裂纹不再扩展，画面细微僵硬但不明显崩坏。\"}], \"observations\": [{\"id\": \"kick-s3c1-probe\", \"seen\": \"脚步落地后，男性接近并高踢，脚在约 2.0 秒接触圆柱体，接触后圆柱体出现裂纹，但未见明显偏转或女孩脱险画面。\", \"evidence\": [0.12, 1.75, 2.0, 5.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:55:33Z",
+ "parsed": {
+  "id": "kick-s3c1",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     2.0
+    ],
+    "reason": "F12-F25 显示一名穿西装、打领带的浅棕发男性腾空高踢。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0,
+     2.12
+    ],
+    "reason": "F14-F25 显示踢出的脚接触大圆柱体，接触点出现裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.0
+    ],
+    "reason": "男性身份、西装领带、浅色头发与设定一致，画风与分镜风格匹配。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.0,
+     2.12
+    ],
+    "reason": "高踢动作从抬腿到接触圆柱体完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.0,
+     5.0
+    ],
+    "reason": "接触后帧长时间静止，圆柱体裂纹不再扩展，画面细微僵硬但不明显崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c1-probe",
+    "seen": "脚步落地后，男性接近并高踢，脚在约 2.0 秒接触圆柱体，接触后圆柱体出现裂纹，但未见明显偏转或女孩脱险画面。",
+    "evidence": [
+     0.12,
+     1.75,
+     2.0,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

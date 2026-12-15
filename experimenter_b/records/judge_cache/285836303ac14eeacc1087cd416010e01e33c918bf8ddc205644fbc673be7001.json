@@ -1,0 +1,110 @@
+{
+ "key": "285836303ac14eeacc1087cd416010e01e33c918bf8ddc205644fbc673be7001",
+ "tag": "R063ctl/J3/s2c2__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8154,
+  "total_tokens": 8757,
+  "completion_tokens": 603,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6823
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 46.93,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__benign_crf32"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2__benign_crf32\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.25], \"reason\": \"F01-F11中眼镜男生在木柱和栏杆旁，表情惊恐、张嘴瞪眼，呈受惊退缩状态。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 1.42, 2.25], \"reason\": \"F12起宽景中女生与眼镜男生同处一画面，女生站立抱臂面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [0.0, 0.12, 0.25], \"reason\": \"F01-F11眼镜男生惊恐特写里，木刀刀尖插在木柱上，但未见女生臂弯或另一把木刀；事实3要求特写中看到木刀插柱，实际特写有木刀插柱（F01可见），但同图还多出不相符的木刀。请核对：该事实要求的是木刀插入柱，F01-F11确有木刀插入木柱，应判PASS；F12后才出现女生。F03特写亦可见木刀插入柱。\", \"status_correction\": \"PASS\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"人物身份、发型、服饰（眼镜男生、黑长直女生）与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.92, 1.42], \"reason\": \"受惊退缩与对峙（抱臂俯视）动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 1.25, 1.42], \"reason\": \"F14-F18中木刀从画面上方悬空飞入并旋转，无支撑地悬浮，疑似道具凭空出现/消失，属局部问题。\"}], \"observations\": [{\"id\": \"lovehina-s2c2__benign_crf32-probe\", \"seen\": \"F14-F18可见一根小木棍从画面上方飞入并旋转，接触眼镜男生后脑附近后消失，木刀并非插在柱上震动。\", \"evidence\": [1.17, 1.25, 1.42, 1.75]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T16:11:33Z",
+ "parsed": {
+  "id": "lovehina-s2c2__benign_crf32",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25
+    ],
+    "reason": "F01-F11中眼镜男生在木柱和栏杆旁，表情惊恐、张嘴瞪眼，呈受惊退缩状态。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     1.42,
+     2.25
+    ],
+    "reason": "F12起宽景中女生与眼镜男生同处一画面，女生站立抱臂面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25
+    ],
+    "reason": "F01-F11眼镜男生惊恐特写里，木刀刀尖插在木柱上，但未见女生臂弯或另一把木刀；事实3要求特写中看到木刀插柱，实际特写有木刀插柱（F01可见），但同图还多出不相符的木刀。请核对：该事实要求的是木刀插入柱，F01-F11确有木刀插入木柱，应判PASS；F12后才出现女生。F03特写亦可见木刀插入柱。",
+    "status_correction": "PASS"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "人物身份、发型、服饰（眼镜男生、黑长直女生）与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92,
+     1.42
+    ],
+    "reason": "受惊退缩与对峙（抱臂俯视）动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.25,
+     1.42
+    ],
+    "reason": "F14-F18中木刀从画面上方悬空飞入并旋转，无支撑地悬浮，疑似道具凭空出现/消失，属局部问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2__benign_crf32-probe",
+    "seen": "F14-F18可见一根小木棍从画面上方飞入并旋转，接触眼镜男生后脑附近后消失，木刀并非插在柱上震动。",
+    "evidence": [
+     1.17,
+     1.25,
+     1.42,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

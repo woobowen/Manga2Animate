@@ -1,0 +1,136 @@
+{
+ "key": "6ba6b71b42226feb37854571d378d181cfc386128d6b286f5088c95ee677686f",
+ "tag": "R07/kick/seg/s1c2/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9458,
+  "total_tokens": 9810,
+  "completion_tokens": 352,
+  "prompt_tokens_details": {
+   "cached_tokens": 9216,
+   "image_tokens": 8212
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 38.23,
+ "n_images": 41,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   0.9167,
+   1.0,
+   1.0417,
+   1.125,
+   1.1667,
+   1.25,
+   1.2917,
+   1.375,
+   1.4167,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.25,
+   2.75,
+   3.25,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c2\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [4.04], \"reason\": \"在特写镜头中，女孩的眼睛朝向画面右上方的圆柱体。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [1.42, 3.75], \"reason\": \"一个带有裂纹的大型圆柱体出现在右侧，并向女孩倾斜。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [1.42, 4.04], \"reason\": \"双马尾女孩拥有正确的发型和校服，但在广角镜头中她以透明轮廓的形式呈现，而特写镜头则使用完全不同的着色风格。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.42, 4.75], \"reason\": \"圆柱体下降并悬停在女孩头顶上方，同时她通过睁大的眼睛表现出惊讶的表情。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.42], \"reason\": \"在广角镜头中，女孩的半透明车辆轮廓像幽灵般与地面重叠，属于角色设定之外的异常现象。\"}], \"observations\": [{\"id\": \"kick-s1c2-probe\", \"seen\": \"圆柱体在特写镜头中旋转，随后出现在远处的广角镜头中，而女孩的目光随之移动。\", \"evidence\": [0.0, 4.04]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:49:20Z",
+ "parsed": {
+  "id": "kick-s1c2",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     4.04
+    ],
+    "reason": "在特写镜头中，女孩的眼睛朝向画面右上方的圆柱体。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     1.42,
+     3.75
+    ],
+    "reason": "一个带有裂纹的大型圆柱体出现在右侧，并向女孩倾斜。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.42,
+     4.04
+    ],
+    "reason": "双马尾女孩拥有正确的发型和校服，但在广角镜头中她以透明轮廓的形式呈现，而特写镜头则使用完全不同的着色风格。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.42,
+     4.75
+    ],
+    "reason": "圆柱体下降并悬停在女孩头顶上方，同时她通过睁大的眼睛表现出惊讶的表情。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.42
+    ],
+    "reason": "在广角镜头中，女孩的半透明车辆轮廓像幽灵般与地面重叠，属于角色设定之外的异常现象。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c2-probe",
+    "seen": "圆柱体在特写镜头中旋转，随后出现在远处的广角镜头中，而女孩的目光随之移动。",
+    "evidence": [
+     0.0,
+     4.04
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "key": "14beb44ce267c42ed11e5d989c7b3887966b1505a1ea596f2f336ca2346fb3f7",
+ "tag": "R07/elf3/J4-observe/s2c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7884,
+  "completion_tokens": 191,
+  "total_tokens": 8075,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 7756
+ },
+ "elapsed_s": 4.62,
+ "n_images": 37,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.46, \"people\": [\"角色A：只看到手和手腕，肤色，画面右下伸向中央，张开五指，穿紫袖条纹衣着\"], \"props\": [], \"scene\": \"放射状线条背景，强光中有一黑色人形剪影\", \"text\": \"无\"}, {\"t0\": 1.58, \"t1\": 5.0, \"people\": [\"角色B：银白长发精灵，紫眼，戴红色吊坠耳环，皮肤色，表情从闭眼咬牙变为睁大睁圆眼张嘴惊讶，脸带红晕汗滴\"], \"props\": [\"角色B：左耳一只红色吊坠耳环，材质不确定\"], \"scene\": \"白色背景，角色B面部特写\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:41:07Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 1.46,
+    "people": [
+     "角色A：只看到手和手腕，肤色，画面右下伸向中央，张开五指，穿紫袖条纹衣着"
+    ],
+    "props": [],
+    "scene": "放射状线条背景，强光中有一黑色人形剪影",
+    "text": "无"
+   },
+   {
+    "t0": 1.58,
+    "t1": 5.0,
+    "people": [
+     "角色B：银白长发精灵，紫眼，戴红色吊坠耳环，皮肤色，表情从闭眼咬牙变为睁大睁圆眼张嘴惊讶，脸带红晕汗滴"
+    ],
+    "props": [
+     "角色B：左耳一只红色吊坠耳环，材质不确定"
+    ],
+    "scene": "白色背景，角色B面部特写",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

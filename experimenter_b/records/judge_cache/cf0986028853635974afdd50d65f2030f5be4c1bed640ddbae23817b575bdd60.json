@@ -1,0 +1,54 @@
+{
+ "key": "cf0986028853635974afdd50d65f2030f5be4c1bed640ddbae23817b575bdd60",
+ "tag": "R063/SPEC/s3c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 444,
+  "total_tokens": 604,
+  "completion_tokens": 160,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 4.74,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"木刀：1把（数量）\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：少女双手持，1把，木制，棕色\", \"t0\": 3.25, \"t1\": 7.0}, {\"spec\": \"木刀：材质为木\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：少女双手持，1把，木制，棕色\", \"t0\": 3.25, \"t1\": 7.0}, {\"spec\": \"小文本框：1个\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0, \"t1\": 0}]}",
+ "time_utc": "2026-12-12T16:14:27Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "木刀：1把（数量）",
+    "status": "CONSISTENT",
+    "quote": "木刀：少女双手持，1把，木制，棕色",
+    "t0": 3.25,
+    "t1": 7.0
+   },
+   {
+    "spec": "木刀：材质为木",
+    "status": "CONSISTENT",
+    "quote": "木刀：少女双手持，1把，木制，棕色",
+    "t0": 3.25,
+    "t1": 7.0
+   },
+   {
+    "spec": "小文本框：1个",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0,
+    "t1": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "key": "dcccfdfd831130ea487f191f03a06c2184c51fc635230c9bb7436daea8952551",
+ "tag": "R07/elf3/seam/s2c2->s3c1/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 409,
+  "total_tokens": 5176,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 10.39,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2->s3c1\", \"before\": {\"people\": \"精灵女性（银白长发、尖耳、紫瞳、戴红宝石耳坠），格子中伏在悬崖边，仅见其右手\", \"objects\": \"悬崖岩石、远处的细小黑色剪影\", \"scene\": \"明亮的户外悬崖边缘\"}, \"after\": {\"people\": \"黑发男性冒险者（蓝色上衣、白色披风、深色裤子、佩剑）；多只绿色和褐色兽人\", \"objects\": \"剑、扬起的尘土\", \"scene\": \"泥土/沙地，背景有大量尘土\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾为银发精灵女性特写，后段开头为黑发男性冒险者，人物及服饰完全改变，无延续性。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为静止的惊讶表情和手部，后段为奔跑动作及武器挥舞，状态无连贯性。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为悬崖边的局部特写，后段为开阔的追逐场面，切镜类型为反应转揭示，符合从惊讶特写切换到揭示追逐场面的逻辑，但场景从悬崖边缘突变到尘土飞扬的平地，存在空间跳跃。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:17:56Z",
+ "parsed": {
+  "id": "elf3-s2c2->s3c1",
+  "before": {
+   "people": "精灵女性（银白长发、尖耳、紫瞳、戴红宝石耳坠），格子中伏在悬崖边，仅见其右手",
+   "objects": "悬崖岩石、远处的细小黑色剪影",
+   "scene": "明亮的户外悬崖边缘"
+  },
+  "after": {
+   "people": "黑发男性冒险者（蓝色上衣、白色披风、深色裤子、佩剑）；多只绿色和褐色兽人",
+   "objects": "剑、扬起的尘土",
+   "scene": "泥土/沙地，背景有大量尘土"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾为银发精灵女性特写，后段开头为黑发男性冒险者，人物及服饰完全改变，无延续性。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为静止的惊讶表情和手部，后段为奔跑动作及武器挥舞，状态无连贯性。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为悬崖边的局部特写，后段为开阔的追逐场面，切镜类型为反应转揭示，符合从惊讶特写切换到揭示追逐场面的逻辑，但场景从悬崖边缘突变到尘土飞扬的平地，存在空间跳跃。"
+   }
+  ],
+  "review_needed": false
+ }
+}

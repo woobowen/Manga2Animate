@@ -1,0 +1,138 @@
+{
+ "key": "a04944df04af897d3d7560691271977f67a5132209908952d3bed7039ed3a301",
+ "tag": "R07/elf3/seg/WHc2w2/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9085,
+  "completion_tokens": 367,
+  "total_tokens": 9452,
+  "prompt_tokens_details": {
+   "cached_tokens": 8832
+  },
+  "prompt_cache_hit_tokens": 8832,
+  "prompt_cache_miss_tokens": 253
+ },
+ "elapsed_s": 8.54,
+ "n_images": 37,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.5833,
+   5.7083,
+   5.75,
+   5.8333,
+   5.9583,
+   6.0833,
+   6.2083,
+   6.25,
+   6.3333,
+   6.4583,
+   6.75,
+   7.1667,
+   7.25,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.75,
+   7.7917,
+   7.9167,
+   8.0417,
+   8.1667,
+   8.25,
+   8.75,
+   9.25,
+   9.75,
+   10.25,
+   10.4583
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.5, 5.25, 7.54], \"reason\": \"画面右下角持续可见一只张开五指的手，呈挥手招呼的姿势。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [7.67, 7.92, 8.75], \"reason\": \"尖耳女孩的近景中，她睁大眼睛、张嘴，脸颊上挂着汗珠，呈现惊愕的表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [7.67, 10.46], \"reason\": \"尖耳女孩及男孩的形象与漫画设定一致，画风良好。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.5, 5.25, 7.67, 8.75], \"reason\": \"挥手动作和女孩惊愕的反应都有完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [7.67, 8.17, 10.46], \"reason\": \"人物肢体和面部完好，无崩坏，也没有出现字幕或文字。\"}], \"observations\": [{\"id\": \"elf3-WHc2w2-probe\", \"seen\": \"远处山丘上可见头顶长角的黑色人物剪影，以及一个较大的黑色轮廓。\", \"evidence\": [4.5, 5.25, 7.54]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:30:10Z",
+ "parsed": {
+  "id": "elf3-WHc2w2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.5,
+     5.25,
+     7.54
+    ],
+    "reason": "画面右下角持续可见一只张开五指的手，呈挥手招呼的姿势。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     7.67,
+     7.92,
+     8.75
+    ],
+    "reason": "尖耳女孩的近景中，她睁大眼睛、张嘴，脸颊上挂着汗珠，呈现惊愕的表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     7.67,
+     10.46
+    ],
+    "reason": "尖耳女孩及男孩的形象与漫画设定一致，画风良好。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.5,
+     5.25,
+     7.67,
+     8.75
+    ],
+    "reason": "挥手动作和女孩惊愕的反应都有完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     7.67,
+     8.17,
+     10.46
+    ],
+    "reason": "人物肢体和面部完好，无崩坏，也没有出现字幕或文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc2w2-probe",
+    "seen": "远处山丘上可见头顶长角的黑色人物剪影，以及一个较大的黑色轮廓。",
+    "evidence": [
+     4.5,
+     5.25,
+     7.54
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

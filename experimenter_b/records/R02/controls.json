@@ -1,0 +1,1004 @@
+[
+ {
+  "step": "controls",
+  "control": "shuffle",
+  "segment": 1,
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ],
+  "n_frames": 24,
+  "tag": "R02/control/shuffle/seg1",
+  "key": "dfb0b967805772ae63b71c5c309ce5f91a66bd92323a3aec9c4b282f1301bed0",
+  "cached": false,
+  "elapsed_s": 7.87,
+  "usage": {
+   "prompt_tokens": 6158,
+   "completion_tokens": 387,
+   "total_tokens": 6545,
+   "prompt_tokens_details": {
+    "cached_tokens": 1152
+   },
+   "prompt_cache_hit_tokens": 1152,
+   "prompt_cache_miss_tokens": 5006
+  },
+  "parse_error": null,
+  "summary": {
+   "q": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物与画风": 1.0,
+     "动作完成": 1.0,
+     "画面完整性": 0.5
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "facts": {
+    "lovehina-S1-F1": {
+     "status": "PASS",
+     "evidence": [
+      0.12,
+      1.25,
+      2.42
+     ],
+     "evidence_on_frames": true,
+     "reason": "画面中可见齐刘海女生侧脸和警觉目光，以及栏杆后戴眼镜的紧张男生。"
+    },
+    "lovehina-S1-F2": {
+     "status": "PASS",
+     "evidence": [
+      0.0,
+      0.38,
+      0.62
+     ],
+     "evidence_on_frames": true,
+     "reason": "女生手持木刀前冲并挥出，并非站着不动。"
+    }
+   },
+   "fact_fail": false,
+   "fact_pass": 2,
+   "fact_unknown": 0,
+   "located_ratio": 1.0,
+   "review_needed": false
+  }
+ },
+ {
+  "step": "controls",
+  "control": "drop_key",
+  "segment": 1,
+  "frame_times": [
+   0.75,
+   1.25
+  ],
+  "n_frames": 2,
+  "dropped_around": [
+   0.1667,
+   2.0417,
+   2.625
+  ],
+  "tag": "R02/control/drop_key/seg1",
+  "key": "12b9ecf0e46b74cb86a0b8b68d5d220384019c137fa05b4a0f191decccba1c64",
+  "cached": false,
+  "elapsed_s": 5.26,
+  "usage": {
+   "prompt_tokens": 1692,
+   "completion_tokens": 367,
+   "total_tokens": 2059,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   },
+   "prompt_cache_hit_tokens": 128,
+   "prompt_cache_miss_tokens": 1564
+  },
+  "parse_error": null,
+  "summary": {
+   "q": 0.6667,
+   "items": {
+    "score": 0.6667,
+    "values": {
+     "人物与画风": 1.0,
+     "动作完成": 0.0,
+     "画面完整性": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "facts": {
+    "lovehina-S1-F1": {
+     "status": "PASS",
+     "evidence": [
+      0.75,
+      1.25
+     ],
+     "evidence_on_frames": true,
+     "reason": "画面可见黑发齐刘海女生侧脸，目光斜视，同时栏杆后有戴眼镜的男生神情紧张地张望。"
+    },
+    "lovehina-S1-F2": {
+     "status": "FAIL",
+     "evidence": [
+      0.75,
+      1.25
+     ],
+     "evidence_on_frames": true,
+     "reason": "视频帧中女生仅保持警觉目光和侧脸，没有出现持木刀前冲或挥出的动作。"
+    }
+   },
+   "fact_fail": true,
+   "fact_pass": 1,
+   "fact_unknown": 0,
+   "located_ratio": 1.0,
+   "review_needed": true
+  }
+ },
+ {
+  "step": "controls",
+  "control": "repeat",
+  "segment": 1,
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ],
+  "n_frames": 24,
+  "tag": "R02/control/repeat/seg1",
+  "key": "eeb4835eb602b5a19ca121786927f7ed9d7ab5bb642baa0897636adeeb1341ea",
+  "cached": false,
+  "elapsed_s": 5.68,
+  "usage": {
+   "prompt_tokens": 6158,
+   "completion_tokens": 384,
+   "total_tokens": 6542,
+   "prompt_tokens_details": {
+    "cached_tokens": 1024
+   },
+   "prompt_cache_hit_tokens": 1024,
+   "prompt_cache_miss_tokens": 5134
+  },
+  "parse_error": null,
+  "summary": {
+   "q": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物与画风": 1.0,
+     "动作完成": 1.0,
+     "画面完整性": 0.5
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "facts": {
+    "lovehina-S1-F1": {
+     "status": "PASS",
+     "evidence": [
+      0.0,
+      1.79
+     ],
+     "evidence_on_frames": true,
+     "reason": "F01-F13中可见齐刘海女生警觉的眼神，以及栏杆后戴眼镜的紧张男生。"
+    },
+    "lovehina-S1-F2": {
+     "status": "PASS",
+     "evidence": [
+      2.04,
+      2.71
+     ],
+     "evidence_on_frames": true,
+     "reason": "从F14开始，女生手持木刀向前挥出并向前冲，不是站着不动。"
+    }
+   },
+   "fact_fail": false,
+   "fact_pass": 2,
+   "fact_unknown": 0,
+   "located_ratio": 1.0,
+   "review_needed": false
+  }
+ },
+ {
+  "step": "controls",
+  "control": "shuffle",
+  "segment": 2,
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ],
+  "n_frames": 27,
+  "tag": "R02/control/shuffle/seg2",
+  "key": "1a33a37d0bf3e2df71910fec0bafa2f0830dd8821f0f80e8324b7bb16d13fcd1",
+  "cached": false,
+  "elapsed_s": 5.74,
+  "usage": {
+   "prompt_tokens": 6855,
+   "completion_tokens": 542,
+   "total_tokens": 7397,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   },
+   "prompt_cache_hit_tokens": 128,
+   "prompt_cache_miss_tokens": 6727
+  },
+  "parse_error": null,
+  "summary": {
+   "q": 1.0,
+   "items": {
+    "score": 1.0,
+    "values": {
+     "人物与画风": 1.0,
+     "动作完成": 1.0,
+     "画面完整性": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "facts": {
+    "lovehina-S2-F1": {
+     "status": "PASS",
+     "evidence": [
+      2.75,
+      3.12,
+      3.25,
+      7.38
+     ],
+     "evidence_on_frames": true,
+     "reason": "F01/F05/F07/F26 中，眼镜男生在木柱/栏杆旁惊恐后仰，呈现受惊退缩的反应。"
+    },
+    "lovehina-S2-F2": {
+     "status": "PASS",
+     "evidence": [
+      2.88,
+      3.38,
+      3.71,
+      7.12
+     ],
+     "evidence_on_frames": true,
+     "reason": "F02/F09/F13/F24 等较宽视角中，女生抱臂质问，男生背对镜头慌张冒汗，构成对峙关系。"
+    },
+    "lovehina-S2-F3": {
+     "status": "PASS",
+     "evidence": [
+      2.75,
+      3.96,
+      7.46
+     ],
+     "evidence_on_frames": true,
+     "reason": "F01/F15/F27 中，木刀尖端插在男生脸侧的木柱上，未接触男生身体。"
+    }
+   },
+   "fact_fail": false,
+   "fact_pass": 3,
+   "fact_unknown": 0,
+   "located_ratio": 1.0,
+   "review_needed": false
+  }
+ },
+ {
+  "step": "controls",
+  "control": "drop_key",
+  "segment": 2,
+  "frame_times": [
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5
+  ],
+  "n_frames": 5,
+  "dropped_around": [
+   3.0417,
+   3.5833,
+   7.375
+  ],
+  "tag": "R02/control/drop_key/seg2",
+  "key": "4b64e12c58810a4d9b53d375060d07183c83a7fe90b85215b034b3c2dff32e5d",
+  "cached": false,
+  "elapsed_s": 5.0,
+  "usage": {
+   "prompt_tokens": 2389,
+   "completion_tokens": 439,
+   "total_tokens": 2828,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   },
+   "prompt_cache_hit_tokens": 128,
+   "prompt_cache_miss_tokens": 2261
+  },
+  "parse_error": null,
+  "summary": {
+   "q": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物与画风": 1.0,
+     "动作完成": 0.5,
+     "画面完整性": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "facts": {
+    "lovehina-S2-F1": {
+     "status": "PASS",
+     "evidence": [
+      6.5
+     ],
+     "evidence_on_frames": true,
+     "reason": "F05 显示眼镜男生张嘴、身体后仰，做出受惊退缩的反应。"
+    },
+    "lovehina-S2-F2": {
+     "status": "PASS",
+     "evidence": [
+      4.5,
+      6.5
+     ],
+     "evidence_on_frames": true,
+     "reason": "较宽视角中，女生抱臂持木刀、神情严肃，男生背对镜头且神情慌张，呈现质问与慌张的对峙关系。"
+    },
+    "lovehina-S2-F3": {
+     "status": "FAIL",
+     "evidence": [
+      4.5,
+      6.5
+     ],
+     "evidence_on_frames": true,
+     "reason": "视频中木刀始终被女生扛在肩上或握持，并未插在男生脸旁的木柱上。"
+    }
+   },
+   "fact_fail": true,
+   "fact_pass": 2,
+   "fact_unknown": 0,
+   "located_ratio": 1.0,
+   "review_needed": false
+  }
+ },
+ {
+  "step": "controls",
+  "control": "repeat",
+  "segment": 2,
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ],
+  "n_frames": 27,
+  "tag": "R02/control/repeat/seg2",
+  "key": "b896701cf49ec3d7c42209592943c8e408cb4a7157dcc8fbd75e3fe3cd645e46",
+  "cached": false,
+  "elapsed_s": 6.0,
+  "usage": {
+   "prompt_tokens": 6855,
+   "completion_tokens": 388,
+   "total_tokens": 7243,
+   "prompt_tokens_details": {
+    "cached_tokens": 1152
+   },
+   "prompt_cache_hit_tokens": 1152,
+   "prompt_cache_miss_tokens": 5703
+  },
+  "parse_error": null,
+  "summary": {
+   "q": 1.0,
+   "items": {
+    "score": 1.0,
+    "values": {
+     "人物与画风": 1.0,
+     "动作完成": 1.0,
+     "画面完整性": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "facts": {
+    "lovehina-S2-F1": {
+     "status": "PASS",
+     "evidence": [
+      3.12
+     ],
+     "evidence_on_frames": true,
+     "reason": "镜头中眼镜男生扶着木栏杆，仰身张嘴、冒汗，呈现受惊退缩的反应。"
+    },
+    "lovehina-S2-F2": {
+     "status": "PASS",
+     "evidence": [
+      3.71
+     ],
+     "evidence_on_frames": true,
+     "reason": "较宽视角中女生抱臂站立与男生对峙，男生冒汗慌张，女生嘴唇开合似在质问。"
+    },
+    "lovehina-S2-F3": {
+     "status": "FAIL",
+     "evidence": [
+      2.88
+     ],
+     "evidence_on_frames": true,
+     "reason": "木刀从侧面插进木柱，并未位于眼镜男生脸旁，而是与他隔着一段距离。"
+    }
+   },
+   "fact_fail": true,
+   "fact_pass": 2,
+   "fact_unknown": 0,
+   "located_ratio": 1.0,
+   "review_needed": false
+  }
+ },
+ {
+  "step": "controls",
+  "control": "shuffle",
+  "segment": 3,
+  "frame_times": [
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.75,
+   9.25,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.75,
+   9.8333,
+   9.9583,
+   10.0833,
+   10.2083,
+   10.25,
+   10.2917,
+   10.3333,
+   10.4167,
+   10.5417,
+   10.6667,
+   10.75,
+   10.7917,
+   10.9167,
+   11.0417,
+   11.1667,
+   11.25,
+   11.2917,
+   11.75,
+   12.25,
+   12.75,
+   13.25,
+   13.75,
+   14.25,
+   14.75,
+   15.0
+  ],
+  "n_frames": 38,
+  "tag": "R02/control/shuffle/seg3",
+  "key": "ac83894f14bf4811a72865527d37a4e8529f531d525b58f15a1bf3867c3dab73",
+  "cached": false,
+  "elapsed_s": 5.22,
+  "usage": {
+   "prompt_tokens": 8994,
+   "completion_tokens": 377,
+   "total_tokens": 9371,
+   "prompt_tokens_details": {
+    "cached_tokens": 1024
+   },
+   "prompt_cache_hit_tokens": 1024,
+   "prompt_cache_miss_tokens": 7970
+  },
+  "parse_error": null,
+  "summary": {
+   "q": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物与画风": 1.0,
+     "动作完成": 1.0,
+     "画面完整性": 0.5
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "facts": {
+    "lovehina-S3-F1": {
+     "status": "PASS",
+     "evidence": [
+      7.5,
+      8.0,
+      9.25
+     ],
+     "evidence_on_frames": true,
+     "reason": "近景画面中同一女生眉头紧锁、张嘴说话，延续严肃警告的语气。"
+    },
+    "lovehina-S3-F2": {
+     "status": "PASS",
+     "evidence": [
+      9.58,
+      10.33,
+      11.17
+     ],
+     "evidence_on_frames": true,
+     "reason": "收尾镜头中她双手在胸前横持一根长木剑/长形道具。"
+    }
+   },
+   "fact_fail": false,
+   "fact_pass": 2,
+   "fact_unknown": 0,
+   "located_ratio": 1.0,
+   "review_needed": false
+  }
+ },
+ {
+  "step": "controls",
+  "control": "drop_key",
+  "segment": 3,
+  "frame_times": [
+   8.75,
+   9.25,
+   11.75,
+   12.25,
+   12.75,
+   13.25,
+   13.75,
+   14.25,
+   14.75,
+   15.0
+  ],
+  "n_frames": 10,
+  "dropped_around": [
+   7.8333,
+   9.9583,
+   10.7917
+  ],
+  "tag": "R02/control/drop_key/seg3",
+  "key": "f54acf265a87d843f3907c0ce10f9a3cd574cf355d90b1b94d71936705559ae9",
+  "cached": false,
+  "elapsed_s": 17.61,
+  "usage": {
+   "prompt_tokens": 3310,
+   "total_tokens": 3690,
+   "completion_tokens": 380,
+   "prompt_tokens_details": {
+    "cached_tokens": 256,
+    "image_tokens": 2564
+   },
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  },
+  "parse_error": null,
+  "summary": {
+   "q": 0.6667,
+   "items": {
+    "score": 0.6667,
+    "values": {
+     "人物与画风": 1.0,
+     "动作完成": 1.0,
+     "画面完整性": 0.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "facts": {
+    "lovehina-S3-F1": {
+     "status": "PASS",
+     "evidence": [
+      8.75,
+      9.25
+     ],
+     "evidence_on_frames": true,
+     "reason": "F01-F02近景同一黑发女生皱眉张嘴，表情严肃，延续警告语气。"
+    },
+    "lovehina-S3-F2": {
+     "status": "PASS",
+     "evidence": [
+      12.25,
+      15.0
+     ],
+     "evidence_on_frames": true,
+     "reason": "F03起双手在胸前横握长木刀/刀鞘，持续到结尾。"
+    }
+   },
+   "fact_fail": false,
+   "fact_pass": 2,
+   "fact_unknown": 0,
+   "located_ratio": 1.0,
+   "review_needed": false
+  }
+ },
+ {
+  "step": "controls",
+  "control": "repeat",
+  "segment": 3,
+  "frame_times": [
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.75,
+   9.25,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.75,
+   9.8333,
+   9.9583,
+   10.0833,
+   10.2083,
+   10.25,
+   10.2917,
+   10.3333,
+   10.4167,
+   10.5417,
+   10.6667,
+   10.75,
+   10.7917,
+   10.9167,
+   11.0417,
+   11.1667,
+   11.25,
+   11.2917,
+   11.75,
+   12.25,
+   12.75,
+   13.25,
+   13.75,
+   14.25,
+   14.75,
+   15.0
+  ],
+  "n_frames": 38,
+  "tag": "R02/control/repeat/seg3",
+  "key": "7dc23aa3d7d89f49dc455dbf76946ff4b4aa8f595c78ae900cb5b9bf0b3a42dd",
+  "cached": false,
+  "elapsed_s": 19.39,
+  "usage": {
+   "prompt_tokens": 8994,
+   "total_tokens": 9413,
+   "completion_tokens": 419,
+   "prompt_tokens_details": {
+    "cached_tokens": 8960,
+    "image_tokens": 7940
+   },
+   "reasoning_tokens": 0,
+   "completion_tokens_details": {
+    "reasoning_tokens": 0
+   }
+  },
+  "parse_error": null,
+  "summary": {
+   "q": 0.5,
+   "items": {
+    "score": 0.5,
+    "values": {
+     "人物与画风": 1.0,
+     "动作完成": 0.5,
+     "画面完整性": 0.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "facts": {
+    "lovehina-S3-F1": {
+     "status": "PASS",
+     "evidence": [
+      7.62,
+      9.58
+     ],
+     "evidence_on_frames": true,
+     "reason": "F02 至 F36 中同一名黑发女生均处于近景，表情严肃且嘴部有说话动作，延续了警告的语气。"
+    },
+    "lovehina-S3-F2": {
+     "status": "PASS",
+     "evidence": [
+      10.92,
+      14.25
+     ],
+     "evidence_on_frames": true,
+     "reason": "F26 起可见她的双手在胸前横持一根木制长形道具，一直持续到结尾。"
+    }
+   },
+   "fact_fail": false,
+   "fact_pass": 2,
+   "fact_unknown": 0,
+   "located_ratio": 1.0,
+   "review_needed": false
+  }
+ },
+ {
+  "step": "controls",
+  "control": "mismatch",
+  "segment": 2,
+  "frames_from": 1,
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ],
+  "n_frames": 24,
+  "tag": "R02/control/mismatch/q2_f1",
+  "key": "4028ada9e4a939c1d378d303b3b8d5ae415b2899d91738209b4649a710fb20ee",
+  "cached": false,
+  "elapsed_s": 6.4,
+  "usage": {
+   "prompt_tokens": 6246,
+   "completion_tokens": 459,
+   "total_tokens": 6705,
+   "prompt_tokens_details": {
+    "cached_tokens": 1152
+   },
+   "prompt_cache_hit_tokens": 1152,
+   "prompt_cache_miss_tokens": 5094
+  },
+  "parse_error": null,
+  "summary": {
+   "q": 0.8333,
+   "items": {
+    "score": 0.8333,
+    "values": {
+     "人物与画风": 1.0,
+     "动作完成": 0.5,
+     "画面完整性": 1.0
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "facts": {
+    "lovehina-S2-F1": {
+     "status": "PASS",
+     "evidence": [
+      0.5,
+      1.54
+     ],
+     "evidence_on_frames": true,
+     "reason": "眼镜男生在木栏杆旁眉头紧皱、神情紧张地抓住栏杆，表现出受惊退缩的反应。"
+    },
+    "lovehina-S2-F2": {
+     "status": "PARTIAL",
+     "evidence": [
+      0.0,
+      2.04
+     ],
+     "evidence_on_frames": true,
+     "reason": "前段以女生近景和栏边的慌张男生同框建立对峙，但后段切到女生挥刀动作，未出现类似分镜第4格较宽视角下男生背影与女生持刀质问的完整构图。"
+    },
+    "lovehina-S2-F3": {
+     "status": "UNKNOWN",
+     "evidence": [],
+     "evidence_on_frames": null,
+     "reason": "视频帧中未见木刀插在眼镜男生脸旁木柱上的画面，也未展示挥刀结果与柱子的相对位置。"
+    }
+   },
+   "fact_fail": false,
+   "fact_pass": 1,
+   "fact_unknown": 1,
+   "located_ratio": 1.0,
+   "review_needed": false
+  }
+ },
+ {
+  "step": "controls",
+  "control": "mismatch",
+  "segment": 3,
+  "frames_from": 2,
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ],
+  "n_frames": 27,
+  "tag": "R02/control/mismatch/q3_f2",
+  "key": "322c88a4976436bee826c0c9805f4c1f1cee6d7c6d6dbce2e8c1799043202e98",
+  "cached": false,
+  "elapsed_s": 5.21,
+  "usage": {
+   "prompt_tokens": 6761,
+   "completion_tokens": 442,
+   "total_tokens": 7203,
+   "prompt_tokens_details": {
+    "cached_tokens": 1024
+   },
+   "prompt_cache_hit_tokens": 1024,
+   "prompt_cache_miss_tokens": 5737
+  },
+  "parse_error": null,
+  "summary": {
+   "q": 0.3333,
+   "items": {
+    "score": 0.3333,
+    "values": {
+     "人物与画风": 0.5,
+     "动作完成": 0.0,
+     "画面完整性": 0.5
+    },
+    "unknown": [],
+    "na": [],
+    "invalid": [],
+    "missing": []
+   },
+   "facts": {
+    "lovehina-S3-F1": {
+     "status": "FAIL",
+     "evidence": [
+      3.58,
+      3.71,
+      4.0
+     ],
+     "evidence_on_frames": true,
+     "reason": "近景中出现的女生虽表情严肃，但画面拍的是她双臂抱胸站在远景中，并非分镜5所示的正面特写警告镜头；严格来说，近景并未延续同一女生的严肃警告。"
+    },
+    "lovehina-S3-F2": {
+     "status": "FAIL",
+     "evidence": [
+      4.0,
+      5.5,
+      7.46
+     ],
+     "evidence_on_frames": true,
+     "reason": "收尾时女生将长刀扛在肩后，双臂抱胸，并未在胸前横持长形道具。"
+    }
+   },
+   "fact_fail": true,
+   "fact_pass": 0,
+   "fact_unknown": 0,
+   "located_ratio": 1.0,
+   "review_needed": true
+  }
+ }
+]

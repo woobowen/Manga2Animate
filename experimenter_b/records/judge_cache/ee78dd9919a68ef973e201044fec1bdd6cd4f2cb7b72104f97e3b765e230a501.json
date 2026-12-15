@@ -1,0 +1,136 @@
+{
+ "key": "ee78dd9919a68ef973e201044fec1bdd6cd4f2cb7b72104f97e3b765e230a501",
+ "tag": "R02b/J2/j2b/paper/seg3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8291,
+  "total_tokens": 8669,
+  "completion_tokens": 378,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7172
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.75,
+ "n_images": 36,
+ "meta": {
+  "kind": "segment",
+  "video": "paper",
+  "segment": 3,
+  "frame_times": [
+   8.75,
+   8.875,
+   9.0,
+   9.125,
+   9.25,
+   9.375,
+   9.5,
+   9.625,
+   10.0,
+   10.125,
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.0417,
+   11.1667,
+   11.2917,
+   11.4167,
+   11.5,
+   11.5417,
+   11.6667,
+   11.7917,
+   11.9167,
+   12.0,
+   12.0417,
+   12.5,
+   13.0,
+   13.5,
+   14.0,
+   14.5,
+   15.0
+  ],
+  "variant": "J2",
+  "rep": "j2b"
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [8.75, 10.0, 11.42], \"reason\": \"同一个黑发女生的近景持续，眉头紧皱、板着脸，用严肃的语气说话。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.54, 12.04, 15.0], \"reason\": \"收尾时她在胸前水平握着一根长木条道具，双手清晰可见。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [8.75, 11.54, 15.0], \"reason\": \"黑发、齐刘海和白色上衣跟角色设计对得上，画风也一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [10.0, 11.54, 15.0], \"reason\": \"严肃说话和握住长条道具这两个动作都完整做出来了。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [23.0], \"reason\": \"画面里出现了分镜中的“実力”文字框，跟规则 1 要求的“不画文字”不符，不过人物没有崩坏。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg3-probe\", \"seen\": \"第 23 帧之后，她脸颊泛红，画面上方出现了“実力”文字框。\", \"evidence\": [23.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:47:16Z",
+ "parsed": {
+  "id": "lovehina-paper-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     8.75,
+     10.0,
+     11.42
+    ],
+    "reason": "同一个黑发女生的近景持续，眉头紧皱、板着脸，用严肃的语气说话。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.54,
+     12.04,
+     15.0
+    ],
+    "reason": "收尾时她在胸前水平握着一根长木条道具，双手清晰可见。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.75,
+     11.54,
+     15.0
+    ],
+    "reason": "黑发、齐刘海和白色上衣跟角色设计对得上，画风也一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     10.0,
+     11.54,
+     15.0
+    ],
+    "reason": "严肃说话和握住长条道具这两个动作都完整做出来了。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     23.0
+    ],
+    "reason": "画面里出现了分镜中的“実力”文字框，跟规则 1 要求的“不画文字”不符，不过人物没有崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg3-probe",
+    "seen": "第 23 帧之后，她脸颊泛红，画面上方出现了“実力”文字框。",
+    "evidence": [
+     23.0
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "j2b",
+ "facts_version": "2",
+ "backfilled": true
+}

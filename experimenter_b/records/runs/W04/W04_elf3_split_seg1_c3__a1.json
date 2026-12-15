@@ -1,0 +1,77 @@
+{
+  "kind": "run_record",
+  "schema_version": "2.0",
+  "run_id": "W04:W04/elf3/split/seg1/c3#a1",
+  "experiment_id": "D05",
+  "group": "split3__seedance-2.0-mini",
+  "logical_job_id": "W04/elf3/split/seg1/c3",
+  "attempt_id": "W04/elf3/split/seg1/c3#a1",
+  "provider_job_id": "cgt-20261213121911-eemlz",
+  "operation": "video_generation",
+  "model_and_version": "doubao-seedance-2-0-mini-260615",
+  "input_hash": "61eac747e1544be4044bb0f759a0a4356be1c21d8194d9576668adde580faa1f",
+  "configuration_hash": "61eac747e1544be4044bb0f759a0a4356be1c21d8194d9576668adde580faa1f",
+  "conditioned_on": [],
+  "source_panels": [
+    "elf3 storyboard panels [1, 2]"
+  ],
+  "reference_assets": [
+    "private_data/inputs/elf3/seg1_panels1-2.png"
+  ],
+  "prompt_file": "experimenter_b/plans/inputs/elf3_seg1_prompt.txt",
+  "generation_setting": "SINGLE_OUTPUT",
+  "evaluation_node": "EVAL-S",
+  "comparison_contract_id": null,
+  "outputs": [
+    "private_data/runs/W04/W04_elf3_split_seg1_c3__a1.mp4"
+  ],
+  "output_hashes": [
+    "938d6f88fd5dbc3e70987eec001f0a282885f3da2dc356b8b9a839874bbf1519"
+  ],
+  "media": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24.0,
+    "nb_frames": 121,
+    "duration_s": 5.088,
+    "has_audio": true
+  },
+  "media_check": {
+    "status": "OK",
+    "problems": []
+  },
+  "provider_echo": {
+    "seed": 31459,
+    "resolution": "720p",
+    "ratio": "16:9",
+    "duration": 5,
+    "framespersecond": 24,
+    "generate_audio": true,
+    "service_tier": "default",
+    "created_at": 1797135556,
+    "updated_at": 1797135710
+  },
+  "timing": {
+    "created_at": 1797135556,
+    "updated_at": 1797135710,
+    "recorded_at": "2026-12-13T04:22:08+00:00"
+  },
+  "billing_units": 108900,
+  "actual_amount": 2.5047,
+  "cost_status": "ACTUAL",
+  "currency": "CNY",
+  "failure_reason": null,
+  "execution_status": "SUCCEEDED",
+  "result_audit_status": "NOT_REVIEWED",
+  "candidate_or_selected_output": "raw_candidate",
+  "observed_evidence": [],
+  "fact_verdicts": [],
+  "error_event_ids": [],
+  "consistency_ids": [],
+  "verdict_allowed_values": [
+    "CORRECT",
+    "INCORRECT",
+    "UNKNOWN",
+    "NOT_REQUIRED"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+ "key": "8c715ae4cd39135c119be526068d258b36fec2d68fee19a298605184eb55158f",
+ "tag": "R07dev/L1b/s2c2/0.75/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3157,
+  "completion_tokens": 208,
+  "total_tokens": 3365,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 3029
+ },
+ "elapsed_s": 4.97,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "t": 0.75
+ },
+ "raw_text": "{\n  \"observed\": [\n    {\n      \"t\": 0.5,\n      \"content\": \"画面右中区域（人物右脸颊处）可见一个小型白色U形反光点，为角色皮肤上的高光细节，在窗口内保持静止。\"\n    }\n  ],\n  \"verdict\": \"LEGAL\",\n  \"type\": \"合法差异\",\n  \"t0\": 0.5,\n  \"t1\": 1.0,\n  \"region\": \"右中，像素框 x 960–1005，y 405–450\",\n  \"evidence\": \"标记区域为人物面部的微小白色高光点，属于动画上色质感表现，分镜格中虽无此具体高光点，但不构成道具数量、材质或结构的矛盾，也无凭空出现或消失的异常。\",\n  \"reason\": \"该高光点为角色面部正常的作画细节，属于动画与原作画风间的合法差异，无错误。\"\n}",
+ "time_utc": "2026-12-13T03:19:29Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.5,
+    "content": "画面右中区域（人物右脸颊处）可见一个小型白色U形反光点，为角色皮肤上的高光细节，在窗口内保持静止。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.5,
+  "t1": 1.0,
+  "region": "右中，像素框 x 960–1005，y 405–450",
+  "evidence": "标记区域为人物面部的微小白色高光点，属于动画上色质感表现，分镜格中虽无此具体高光点，但不构成道具数量、材质或结构的矛盾，也无凭空出现或消失的异常。",
+  "reason": "该高光点为角色面部正常的作画细节，属于动画与原作画风间的合法差异，无错误。"
+ }
+}

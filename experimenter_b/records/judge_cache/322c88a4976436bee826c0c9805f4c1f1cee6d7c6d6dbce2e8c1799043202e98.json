@@ -1,0 +1,128 @@
+{
+ "key": "322c88a4976436bee826c0c9805f4c1f1cee6d7c6d6dbce2e8c1799043202e98",
+ "tag": "R02/control/mismatch/q3_f2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6761,
+  "completion_tokens": 442,
+  "total_tokens": 7203,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024
+  },
+  "prompt_cache_hit_tokens": 1024,
+  "prompt_cache_miss_tokens": 5737
+ },
+ "elapsed_s": 5.21,
+ "n_images": 29,
+ "meta": {
+  "step": "controls",
+  "control": "mismatch",
+  "segment": 3,
+  "frames_from": 2,
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ],
+  "n_frames": 27
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"FAIL\", \"evidence\": [3.58, 3.71, 4.0], \"reason\": \"近景中出现的女生虽表情严肃，但画面拍的是她双臂抱胸站在远景中，并非分镜5所示的正面特写警告镜头；严格来说，近景并未延续同一女生的严肃警告。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"FAIL\", \"evidence\": [4.0, 5.5, 7.46], \"reason\": \"收尾时女生将长刀扛在肩后，双臂抱胸，并未在胸前横持长形道具。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [3.58, 5.5], \"reason\": \"人物身份、发型、服饰与角色设定基本一致，但画风与漫画原作相比偏简化，呈现出较明显的 AI 生成质感。\"}, {\"name\": \"动作完成\", \"score\": \"0\", \"evidence\": [6.5, 7.0, 7.46], \"reason\": \"本段应有的收尾动作，即像分镜6那样在胸前横持长刀，完全没有发生；女生始终将刀扛在肩后。\"}, {\"name\": \"画面完整性\", \"score\": 0.5, \"evidence\": [3.58, 4.5, 7.0], \"reason\": \"人物手脚和面部基本完整，但画面中出现了文字框“実力”，与提示词“不画文字”的要求冲突。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg3-probe\", \"seen\": \"女生面部有轻微泛红；画面中出现“実力”文字框；音频为英语而非日语。\", \"evidence\": [3.58, 4.5]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T12:38:40Z",
+ "parsed": {
+  "id": "lovehina-c1-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "FAIL",
+    "evidence": [
+     3.58,
+     3.71,
+     4.0
+    ],
+    "reason": "近景中出现的女生虽表情严肃，但画面拍的是她双臂抱胸站在远景中，并非分镜5所示的正面特写警告镜头；严格来说，近景并未延续同一女生的严肃警告。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "FAIL",
+    "evidence": [
+     4.0,
+     5.5,
+     7.46
+    ],
+    "reason": "收尾时女生将长刀扛在肩后，双臂抱胸，并未在胸前横持长形道具。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     3.58,
+     5.5
+    ],
+    "reason": "人物身份、发型、服饰与角色设定基本一致，但画风与漫画原作相比偏简化，呈现出较明显的 AI 生成质感。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0",
+    "evidence": [
+     6.5,
+     7.0,
+     7.46
+    ],
+    "reason": "本段应有的收尾动作，即像分镜6那样在胸前横持长刀，完全没有发生；女生始终将刀扛在肩后。"
+   },
+   {
+    "name": "画面完整性",
+    "score": 0.5,
+    "evidence": [
+     3.58,
+     4.5,
+     7.0
+    ],
+    "reason": "人物手脚和面部基本完整，但画面中出现了文字框“実力”，与提示词“不画文字”的要求冲突。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg3-probe",
+    "seen": "女生面部有轻微泛红；画面中出现“実力”文字框；音频为英语而非日语。",
+    "evidence": [
+     3.58,
+     4.5
+    ]
+   }
+  ],
+  "review_needed": true
+ },
+ "prompt_variant": "J1",
+ "sample_id": "mismatch",
+ "facts_version": "2",
+ "backfilled": true
+}

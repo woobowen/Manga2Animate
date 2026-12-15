@@ -1,0 +1,131 @@
+{
+ "key": "8dccf90cae967031ad9c321650e1455b45ee4c7e9f9787af84b54f02e5b33455",
+ "tag": "R05b/seg/s1c1/P2/J3/t4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7031,
+  "completion_tokens": 350,
+  "total_tokens": 7381,
+  "prompt_tokens_details": {
+   "cached_tokens": 6784
+  },
+  "prompt_cache_hit_tokens": 6784,
+  "prompt_cache_miss_tokens": 247
+ },
+ "elapsed_s": 5.25,
+ "n_images": 29,
+ "prompt_variant": "J3",
+ "sample_id": "t4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "t4",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.7917,
+   2.875,
+   2.9167,
+   3.0,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\":\"lovehina-s1c1\",\"facts\":[{\"id\":\"lovehina-S1-F1\",\"status\":\"PASS\",\"evidence\":[0.0],\"reason\":\"F01 起即可见齐刘海黑发女生眼睛近景，目光警觉。\"},{\"id\":\"lovehina-S1-F2\",\"status\":\"PASS\",\"evidence\":[2.5,2.75],\"reason\":\"F10 手臂举起，F11 起持木刀前冲挥出，非站立不动。\"},{\"id\":\"lovehina-S1-F3\",\"status\":\"PASS\",\"evidence\":[0.0,2.38],\"reason\":\"F01 至 F09 栏杆后可见露头的眼镜男生。\"}],\"items\":[{\"name\":\"人物与画风\",\"score\":\"1\",\"evidence\":[0.0,2.62],\"reason\":\"人物身份、齐刘海黑发、白上衣深色裙与木刀均与设定一致。\"},{\"name\":\"动作完成\",\"score\":\"1\",\"evidence\":[2.5,3.17],\"reason\":\"举刀、前冲、挥出的起始与过程清楚发生。\"},{\"name\":\"画面完整性\",\"score\":\"0\",\"evidence\":[2.5,2.62],\"reason\":\"F10 至 F27 女性右手边持续悬浮一个深色刀袋/书包，无支撑也无持拿关系，且刀袋形状重复出现。\"}],\"observations\":[{\"id\":\"lovehina-s1c1-probe\",\"seen\":\"画面右侧可见深色刀袋/物件悬空，之后各帧持续存在，未见明确落下过程。\",\"evidence\":[2.5,2.62]}],\"review_needed\":true}",
+ "time_utc": "2026-12-12T14:10:33Z",
+ "parsed": {
+  "id": "lovehina-s1c1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01 起即可见齐刘海黑发女生眼睛近景，目光警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     2.75
+    ],
+    "reason": "F10 手臂举起，F11 起持木刀前冲挥出，非站立不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "F01 至 F09 栏杆后可见露头的眼镜男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.62
+    ],
+    "reason": "人物身份、齐刘海黑发、白上衣深色裙与木刀均与设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.5,
+     3.17
+    ],
+    "reason": "举刀、前冲、挥出的起始与过程清楚发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.5,
+     2.62
+    ],
+    "reason": "F10 至 F27 女性右手边持续悬浮一个深色刀袋/书包，无支撑也无持拿关系，且刀袋形状重复出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c1-probe",
+    "seen": "画面右侧可见深色刀袋/物件悬空，之后各帧持续存在，未见明确落下过程。",
+    "evidence": [
+     2.5,
+     2.62
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

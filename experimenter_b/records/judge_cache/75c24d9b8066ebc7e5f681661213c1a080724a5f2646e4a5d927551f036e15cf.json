@@ -1,0 +1,137 @@
+{
+ "key": "75c24d9b8066ebc7e5f681661213c1a080724a5f2646e4a5d927551f036e15cf",
+ "tag": "R07/elf3/seg/s1c3/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8262,
+  "total_tokens": 8666,
+  "completion_tokens": 404,
+  "prompt_tokens_details": {
+   "cached_tokens": 8192,
+   "image_tokens": 7205
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.05,
+ "n_images": 33,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c3\", \"facts\": [{\"id\": \"elf3-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01（0.00秒）显示一名深色头发男孩微笑的特写。\"}, {\"id\": \"elf3-S1-F2\", \"status\": \"PASS\", \"evidence\": [3.0], \"reason\": \"F15（3.00秒）显示一名留着银白长发、长着尖耳朵的女孩。\"}, {\"id\": \"elf3-S1-F3\", \"status\": \"PASS\", \"evidence\": [3.0], \"reason\": \"F15（3.00秒）显示一只棕色小动物坐在尖耳女孩旁边。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.0], \"reason\": \"男孩和精灵女孩都与角色设计相符，发型、尖耳和画风一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.0, 5.0], \"reason\": \"男孩微笑，女孩指向跳舞的小动物，且各帧中动作保持连续。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 3.0], \"reason\": \"F01 至 F14 的男孩近景之外，其他画面无崩坏，但男孩衣物遮挡略简化；无明显凭空出现/消失的文字或字幕。\"}], \"observations\": [{\"id\": \"elf3-s1c3-probe\", \"seen\": \"小动物抬起一只脚并挥动手臂，旁边漂浮着音符；女孩用手指着它。\", \"evidence\": [3.0, 4.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:11:36Z",
+ "parsed": {
+  "id": "elf3-s1c3",
+  "facts": [
+   {
+    "id": "elf3-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01（0.00秒）显示一名深色头发男孩微笑的特写。"
+   },
+   {
+    "id": "elf3-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     3.0
+    ],
+    "reason": "F15（3.00秒）显示一名留着银白长发、长着尖耳朵的女孩。"
+   },
+   {
+    "id": "elf3-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     3.0
+    ],
+    "reason": "F15（3.00秒）显示一只棕色小动物坐在尖耳女孩旁边。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.0
+    ],
+    "reason": "男孩和精灵女孩都与角色设计相符，发型、尖耳和画风一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.0,
+     5.0
+    ],
+    "reason": "男孩微笑，女孩指向跳舞的小动物，且各帧中动作保持连续。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     3.0
+    ],
+    "reason": "F01 至 F14 的男孩近景之外，其他画面无崩坏，但男孩衣物遮挡略简化；无明显凭空出现/消失的文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s1c3-probe",
+    "seen": "小动物抬起一只脚并挥动手臂，旁边漂浮着音符；女孩用手指着它。",
+    "evidence": [
+     3.0,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

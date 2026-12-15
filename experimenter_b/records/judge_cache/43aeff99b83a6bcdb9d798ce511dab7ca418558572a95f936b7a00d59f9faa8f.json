@@ -1,0 +1,99 @@
+{
+ "key": "43aeff99b83a6bcdb9d798ce511dab7ca418558572a95f936b7a00d59f9faa8f",
+ "tag": "R07/elf3/seam/s1c3->s2c3/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5240,
+  "completion_tokens": 477,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.79,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c3->s2c3\", \"before\": {\"people\": \"银发紫瞳精灵女性，双马尾，紫白相间露肩长裙，坐姿，手指指向右侧；棕色小兽（类似狸猫/土拨鼠），站立拍手\", \"objects\": \"无关键道具；小兽周围飘浮音符特效\", \"scene\": \"户外营地，左侧有棕榈树，地面浅色沙地\"}, \"after\": {\"people\": \"画面右侧前景为女性右手（紫白袖口），手张开；远处逆光下有一个戴宽檐帽、穿深色斗篷的黑色剪影，身后有深色物体/生物\", \"objects\": \"无其他关键道具；远处剪影周围有速度线和爆炸光效\", \"scene\": \"逆光/爆发光效背景，速度线覆盖全屏，看不清具体环境\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.62], \"evidence_after\": [0.0], \"reason\": \"前段为银发精灵女性和小兽；后段仅见女性手腕部紫色袖口，符合前段她左手所穿服饰，但人物本身和脸部未出现，且有新角色剪影，延续性较弱。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.88], \"evidence_after\": [0.0], \"reason\": \"前段精灵女性手指指向右侧、小兽拍手；后段女性手掌张开抬起朝向亮光方向，可理解为她指向后看到远处异状的反应，但缺乏直接连贯动作证据，需靠推理。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [5.0], \"evidence_after\": [0.62], \"reason\": \"前段在户外棕榈树下营地，后段为逆光爆发和速度线背景，两者空间环境完全突变，无过渡；虽切镜类型为人物切换允许换景，但此处前后没有空间连接依据，显得突兀。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T04:44:45Z",
+ "parsed": {
+  "id": "elf3-s1c3->s2c3",
+  "before": {
+   "people": "银发紫瞳精灵女性，双马尾，紫白相间露肩长裙，坐姿，手指指向右侧；棕色小兽（类似狸猫/土拨鼠），站立拍手",
+   "objects": "无关键道具；小兽周围飘浮音符特效",
+   "scene": "户外营地，左侧有棕榈树，地面浅色沙地"
+  },
+  "after": {
+   "people": "画面右侧前景为女性右手（紫白袖口），手张开；远处逆光下有一个戴宽檐帽、穿深色斗篷的黑色剪影，身后有深色物体/生物",
+   "objects": "无其他关键道具；远处剪影周围有速度线和爆炸光效",
+   "scene": "逆光/爆发光效背景，速度线覆盖全屏，看不清具体环境"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.62
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为银发精灵女性和小兽；后段仅见女性手腕部紫色袖口，符合前段她左手所穿服饰，但人物本身和脸部未出现，且有新角色剪影，延续性较弱。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.88
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段精灵女性手指指向右侧、小兽拍手；后段女性手掌张开抬起朝向亮光方向，可理解为她指向后看到远处异状的反应，但缺乏直接连贯动作证据，需靠推理。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.62
+    ],
+    "reason": "前段在户外棕榈树下营地，后段为逆光爆发和速度线背景，两者空间环境完全突变，无过渡；虽切镜类型为人物切换允许换景，但此处前后没有空间连接依据，显得突兀。"
+   }
+  ],
+  "review_needed": true
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "key": "23ccbdc95ae95f8f33113a038ce17490bda66514e0663513964c62746f7e6b0b",
+ "tag": "R05b/seam/s2c2->s3c2/S2/t3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "completion_tokens": 498,
+  "total_tokens": 4790,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096
+  },
+  "prompt_cache_hit_tokens": 4096,
+  "prompt_cache_miss_tokens": 196
+ },
+ "elapsed_s": 5.55,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t3",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "```json\n{\n  \"id\": \"lovehina-s2c2->s3c2\",\n  \"before\": {\n    \"people\": \"女生：黑色长直发、齐刘海，穿白色上衣和深蓝色百褶裙，双臂交叉；男生：黑色短发、戴眼镜，穿白色衬衫，背对镜头。\",\n    \"objects\": \"女生身后/肩后有一根木刀，木刀斜放；男生面前有木制栏杆。\",\n    \"scene\": \"户外晴天，蓝天白云，左侧有木制建筑结构。\"\n  },\n  \"after\": {\n    \"people\": \"女生：黑色长直发、齐刘海，穿白色上衣（领口可见），面部表情特写。\",\n    \"objects\": \"无可见道具（木刀未入镜）。\",\n    \"scene\": \"户外晴天，蓝天白云背景。\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"1\",\n      \"evidence_before\": [3.25, 4.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前后段女生均为黑色长直发、齐刘海，面部特征一致；前段可见白色上衣，后段特写中白色衣领延续，无矛盾。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"0.5\",\n      \"evidence_before\": [3.25, 4.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段女生双臂交叉、肩后靠有木刀；后段切为面部特写，手臂和木刀均未入镜，属于特写切镜的合理省略，但道具状态无法直接确认。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"1\",\n      \"evidence_before\": [3.25, 4.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"由对峙全景转为女生面部特写，符合对峙转特写的切镜类型；允许换角度和淡化背景，背景均为蓝天白云，空间逻辑自然。\"\n    }\n  ],\n  \"review_needed\": false\n}\n```",
+ "time_utc": "2026-12-12T14:08:01Z",
+ "parsed": {
+  "id": "lovehina-s2c2->s3c2",
+  "before": {
+   "people": "女生：黑色长直发、齐刘海，穿白色上衣和深蓝色百褶裙，双臂交叉；男生：黑色短发、戴眼镜，穿白色衬衫，背对镜头。",
+   "objects": "女生身后/肩后有一根木刀，木刀斜放；男生面前有木制栏杆。",
+   "scene": "户外晴天，蓝天白云，左侧有木制建筑结构。"
+  },
+  "after": {
+   "people": "女生：黑色长直发、齐刘海，穿白色上衣（领口可见），面部表情特写。",
+   "objects": "无可见道具（木刀未入镜）。",
+   "scene": "户外晴天，蓝天白云背景。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段女生均为黑色长直发、齐刘海，面部特征一致；前段可见白色上衣，后段特写中白色衣领延续，无矛盾。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双臂交叉、肩后靠有木刀；后段切为面部特写，手臂和木刀均未入镜，属于特写切镜的合理省略，但道具状态无法直接确认。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "由对峙全景转为女生面部特写，符合对峙转特写的切镜类型；允许换角度和淡化背景，背景均为蓝天白云，空间逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

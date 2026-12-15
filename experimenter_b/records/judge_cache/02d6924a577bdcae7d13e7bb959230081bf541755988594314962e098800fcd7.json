@@ -1,0 +1,136 @@
+{
+ "key": "02d6924a577bdcae7d13e7bb959230081bf541755988594314962e098800fcd7",
+ "tag": "R07/elf3/seg/s3c3/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7803,
+  "total_tokens": 8199,
+  "completion_tokens": 396,
+  "prompt_tokens_details": {
+   "cached_tokens": 7680,
+   "image_tokens": 6629
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 32.96,
+ "n_images": 30,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s3c3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.88, 1.25], \"reason\": \"F07至F10中，男孩在多个张开大嘴的生物前方奔跑。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.88, 3.12], \"reason\": \"F19中可见一只眼睛带有叉形标记的生物。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [2.88, 3.0], \"reason\": \"F19-F20中，男孩在被打倒的生物旁边跃起并挥剑。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.88, 4.25], \"reason\": \"男孩的服装和发型基本一致，但手中原本的刀在F19后似乎消失或变为一把长弓状武器。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.88, 3.0], \"reason\": \"男孩靠近被打倒生物时跃起并挥剑的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.88, 4.25], \"reason\": \"F19起男孩手中的剑消失，且背后出现本段未展示的弓形道具，同时画面中出现了日文拟声词。\"}], \"observations\": [{\"id\": \"elf3-s3c3-probe\", \"seen\": \"追赶男孩的张开大嘴的生物至少有六只。\", \"evidence\": [1.25]}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T04:42:52Z",
+ "parsed": {
+  "id": "elf3-s3c3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.88,
+     1.25
+    ],
+    "reason": "F07至F10中，男孩在多个张开大嘴的生物前方奔跑。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.12
+    ],
+    "reason": "F19中可见一只眼睛带有叉形标记的生物。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.0
+    ],
+    "reason": "F19-F20中，男孩在被打倒的生物旁边跃起并挥剑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.88,
+     4.25
+    ],
+    "reason": "男孩的服装和发型基本一致，但手中原本的刀在F19后似乎消失或变为一把长弓状武器。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.88,
+     3.0
+    ],
+    "reason": "男孩靠近被打倒生物时跃起并挥剑的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.88,
+     4.25
+    ],
+    "reason": "F19起男孩手中的剑消失，且背后出现本段未展示的弓形道具，同时画面中出现了日文拟声词。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c3-probe",
+    "seen": "追赶男孩的张开大嘴的生物至少有六只。",
+    "evidence": [
+     1.25
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

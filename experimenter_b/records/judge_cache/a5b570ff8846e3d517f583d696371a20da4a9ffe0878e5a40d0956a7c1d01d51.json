@@ -1,0 +1,128 @@
+{
+ "key": "a5b570ff8846e3d517f583d696371a20da4a9ffe0878e5a40d0956a7c1d01d51",
+ "tag": "R07/kick/seg/WHc2w1/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7838,
+  "total_tokens": 8231,
+  "completion_tokens": 393,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6676
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 30.51,
+ "n_images": 33,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.25,
+   3.75,
+   4.25,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.2083,
+   5.25,
+   5.3333,
+   5.4583,
+   5.75,
+   6.25,
+   6.4583
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [6.46], \"reason\": \"第30帧清晰显示双马尾女孩抬头向上看，表情震惊。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 4.25, 5.08], \"reason\": \"从第10帧起，大型圆柱形物体出现在画面上方；在第17帧至第29帧中，可见该圆柱形物体朝女孩方向落下并伴随碎块。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.5, 6.46], \"reason\": \"双马尾女孩、西装男及画风与原漫画设定基本一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [6.46], \"reason\": \"大圆柱下落的过程可见，但视频在展现罐体下落和女孩被攻击的关键时刻前结束，缺乏完整的起始、过程、结果。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [5.08], \"reason\": \"画面左下角出现了漫画分镜中的眼睛特写画框，没有融入视频的连续画面中，造成了构图上的突兀感。\"}], \"observations\": [{\"id\": \"kick-WHc2w1-probe\", \"seen\": \"第01至09帧中，小圆柱体在空中翻滚，此时画面上没有女孩；到第10帧镜头切换至全景，小圆柱体不再出现，大型圆柱体正落下。\", \"evidence\": [0.0, 2.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:22:52Z",
+ "parsed": {
+  "id": "kick-WHc2w1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     6.46
+    ],
+    "reason": "第30帧清晰显示双马尾女孩抬头向上看，表情震惊。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     4.25,
+     5.08
+    ],
+    "reason": "从第10帧起，大型圆柱形物体出现在画面上方；在第17帧至第29帧中，可见该圆柱形物体朝女孩方向落下并伴随碎块。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.5,
+     6.46
+    ],
+    "reason": "双马尾女孩、西装男及画风与原漫画设定基本一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     6.46
+    ],
+    "reason": "大圆柱下落的过程可见，但视频在展现罐体下落和女孩被攻击的关键时刻前结束，缺乏完整的起始、过程、结果。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     5.08
+    ],
+    "reason": "画面左下角出现了漫画分镜中的眼睛特写画框，没有融入视频的连续画面中，造成了构图上的突兀感。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc2w1-probe",
+    "seen": "第01至09帧中，小圆柱体在空中翻滚，此时画面上没有女孩；到第10帧镜头切换至全景，小圆柱体不再出现，大型圆柱体正落下。",
+    "evidence": [
+     0.0,
+     2.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

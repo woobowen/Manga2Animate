@@ -1,0 +1,108 @@
+{
+ "key": "9b97926b5202a70729e77591b9fb71af94b8b0d09234c1a1424f6ccf07d21059",
+ "tag": "R07/elf3/J4/s3c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8994,
+  "completion_tokens": 578,
+  "total_tokens": 9572,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 8482
+ },
+ "elapsed_s": 5.91,
+ "n_images": 31,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s3c2\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.25, 2.58],\n      \"reason\": \"视频中男孩在前方奔跑，身后有多只张着嘴的绿色和棕色恐龙形生物追赶。\"\n    },\n    {\n      \"id\": \"elf3-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.96, 3.25],\n      \"reason\": \"画面左侧生物眼睛呈闭眼状态，鼻子上有黑色叉形标记，符合被打倒的视觉特征。\"\n    },\n    {\n      \"id\": \"elf3-S3-F3\",\n      \"status\": \"PARTIAL\",\n      \"evidence\": [2.75, 2.96],\n      \"reason\": \"视频显示男孩在打倒的生物旁呈蹲姿且举着剑，但并未看到跃起或挥剑的动作过程。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 2.25],\n      \"reason\": \"角色身份、发型服饰及画风在全片中保持一致，与角色设定相符。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"0.5\",\n      \"evidence\": [2.83, 2.96],\n      \"reason\": \"末尾事实中男孩跃起或挥剑的动作未完整呈现，直接从奔跑切至蹲姿。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [2.96],\n      \"reason\": \"左侧绿色恐龙鼻子上出现了前序镜头中没有的黑色十字形标记，存在道具/标记凭空出现的问题。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-s3c2-probe\",\n      \"seen\": \"画面中可见约 5-6 只张大嘴的绿色和棕色恐龙形生物在追赶男孩。\",\n      \"evidence\": [0.25, 2.71]\n    }\n  ],\n  \"review_needed\": false,\n  \"defects\": [\n    {\n      \"t0\": 2.96,\n      \"t1\": 5.0,\n      \"region\": \"中心\",\n      \"evidence\": \"左侧绿色恐龙的鼻子上出现黑色十字形标记，而此前的镜头（如2.83s）中该恐龙面部并无此标记。\",\n      \"severity\": \"中\",\n      \"uncertain\": \"\"\n    }\n  ]\n}",
+ "time_utc": "2026-12-13T05:42:47Z",
+ "parsed": {
+  "id": "elf3-s3c2",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.25,
+     2.58
+    ],
+    "reason": "视频中男孩在前方奔跑，身后有多只张着嘴的绿色和棕色恐龙形生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.96,
+     3.25
+    ],
+    "reason": "画面左侧生物眼睛呈闭眼状态，鼻子上有黑色叉形标记，符合被打倒的视觉特征。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PARTIAL",
+    "evidence": [
+     2.75,
+     2.96
+    ],
+    "reason": "视频显示男孩在打倒的生物旁呈蹲姿且举着剑，但并未看到跃起或挥剑的动作过程。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.25
+    ],
+    "reason": "角色身份、发型服饰及画风在全片中保持一致，与角色设定相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.83,
+     2.96
+    ],
+    "reason": "末尾事实中男孩跃起或挥剑的动作未完整呈现，直接从奔跑切至蹲姿。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.96
+    ],
+    "reason": "左侧绿色恐龙鼻子上出现了前序镜头中没有的黑色十字形标记，存在道具/标记凭空出现的问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c2-probe",
+    "seen": "画面中可见约 5-6 只张大嘴的绿色和棕色恐龙形生物在追赶男孩。",
+    "evidence": [
+     0.25,
+     2.71
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.96,
+    "t1": 5.0,
+    "region": "中心",
+    "evidence": "左侧绿色恐龙的鼻子上出现黑色十字形标记，而此前的镜头（如2.83s）中该恐龙面部并无此标记。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

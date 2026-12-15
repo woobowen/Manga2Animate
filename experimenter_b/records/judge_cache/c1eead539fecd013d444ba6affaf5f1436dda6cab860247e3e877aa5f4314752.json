@@ -1,0 +1,61 @@
+{
+ "key": "c1eead539fecd013d444ba6affaf5f1436dda6cab860247e3e877aa5f4314752",
+ "tag": "R07devctl/L1b/s2c2__local_glitch/1.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3271,
+  "total_tokens": 3575,
+  "completion_tokens": 304,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2651
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 19.51,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__local_glitch",
+  "t": 1.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.75, \"content\": \"框内为木柱与一根倾斜插入的浅棕色木棍，木柱后方为带竖条纹的背景\"}, {\"t\": 0.88, \"content\": \"框内木柱、木棍及竖条纹背景与前一帧一致，无变化\"}, {\"t\": 1.0, \"content\": \"框内变为木柱边缘与男孩后脑勺的黑色剪影，背景为蓝天\"}, {\"t\": 1.12, \"content\": \"框内木柱、男孩后脑勺剪影与蓝天背景保持不变\"}, {\"t\": 1.25, \"content\": \"一根浅棕色木棍从后方飞入，击中男孩后脑勺，伴有撞击速度线\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.75, \"t1\": 1.25, \"region\": \"左中\", \"evidence\": \"0.75s-0.88s框内为木柱和插在木柱上的木棍，1.00s画面切至新机位（男孩后脑勺与蓝天），1.25s木棍击中男孩后脑勺，对应分镜Panel 4中描绘的木棍击中男孩头部的剧情，属于分镜切换、机位变化与剧情动作（木棍飞入击中头部）的合法差异。\"}",
+ "time_utc": "2026-12-13T03:22:43Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.75,
+    "content": "框内为木柱与一根倾斜插入的浅棕色木棍，木柱后方为带竖条纹的背景"
+   },
+   {
+    "t": 0.88,
+    "content": "框内木柱、木棍及竖条纹背景与前一帧一致，无变化"
+   },
+   {
+    "t": 1.0,
+    "content": "框内变为木柱边缘与男孩后脑勺的黑色剪影，背景为蓝天"
+   },
+   {
+    "t": 1.12,
+    "content": "框内木柱、男孩后脑勺剪影与蓝天背景保持不变"
+   },
+   {
+    "t": 1.25,
+    "content": "一根浅棕色木棍从后方飞入，击中男孩后脑勺，伴有撞击速度线"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.75,
+  "t1": 1.25,
+  "region": "左中",
+  "evidence": "0.75s-0.88s框内为木柱和插在木柱上的木棍，1.00s画面切至新机位（男孩后脑勺与蓝天），1.25s木棍击中男孩后脑勺，对应分镜Panel 4中描绘的木棍击中男孩头部的剧情，属于分镜切换、机位变化与剧情动作（木棍飞入击中头部）的合法差异。"
+ }
+}

@@ -1,0 +1,1114 @@
+{
+ "seed": 20261214,
+ "kinds": [
+  "orig",
+  "benign_crf32",
+  "benign_zoom",
+  "benign_tone",
+  "reverse",
+  "missing_action",
+  "local_glitch",
+  "freeze"
+ ],
+ "expected_flag": {
+  "orig": false,
+  "benign_crf32": false,
+  "benign_zoom": false,
+  "benign_tone": false,
+  "reverse": true,
+  "missing_action": true,
+  "local_glitch": true,
+  "freeze": true
+ },
+ "controls": [
+  {
+   "id": "s1c1__orig",
+   "source": "s1c1",
+   "source_sha256": "5804786bdfcf611bb45f540375ce07f646f54ff4733d40b858094b8d3c4428f3",
+   "kind": "orig",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c1__orig.mp4",
+   "sha256": "4fe2f8ad2a6ed7d024c433a6ba9432b66a6624555f19632fbbddbed2d92d5eb2",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c1__benign_crf32",
+   "source": "s1c1",
+   "source_sha256": "5804786bdfcf611bb45f540375ce07f646f54ff4733d40b858094b8d3c4428f3",
+   "kind": "benign_crf32",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c1__benign_crf32.mp4",
+   "sha256": "8ade188a3c0ab1415d1bacea3f421654bdc518028c5200654d4749a937aa22d5",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c1__benign_zoom",
+   "source": "s1c1",
+   "source_sha256": "5804786bdfcf611bb45f540375ce07f646f54ff4733d40b858094b8d3c4428f3",
+   "kind": "benign_zoom",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c1__benign_zoom.mp4",
+   "sha256": "238698b1ccdc10b77f3e0b90578f13019c512808198cc33b07b4fe954371d478",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c1__benign_tone",
+   "source": "s1c1",
+   "source_sha256": "5804786bdfcf611bb45f540375ce07f646f54ff4733d40b858094b8d3c4428f3",
+   "kind": "benign_tone",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c1__benign_tone.mp4",
+   "sha256": "ce9f1b60c27dec68b4dadf0a2ae775cf0cbae6818e3cc04da126a6813876587f",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c1__reverse",
+   "source": "s1c1",
+   "source_sha256": "5804786bdfcf611bb45f540375ce07f646f54ff4733d40b858094b8d3c4428f3",
+   "kind": "reverse",
+   "expected_flag": true,
+   "window": [
+    0.0,
+    5.041666666666667
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c1__reverse.mp4",
+   "sha256": "6f2b67c50074663a6d57f357c0ff37a46cf04ede851b4375f79cc02578bd5280",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c1__missing_action",
+   "source": "s1c1",
+   "source_sha256": "5804786bdfcf611bb45f540375ce07f646f54ff4733d40b858094b8d3c4428f3",
+   "kind": "missing_action",
+   "expected_flag": true,
+   "window": [
+    2.75,
+    5.042
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c1__missing_action.mp4",
+   "sha256": "a31854a98fdfe4ba564c3cf65479e731d1343a53092e488f4e29142b318c52e8",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c1__local_glitch",
+   "source": "s1c1",
+   "source_sha256": "5804786bdfcf611bb45f540375ce07f646f54ff4733d40b858094b8d3c4428f3",
+   "kind": "local_glitch",
+   "expected_flag": true,
+   "window": [
+    1.458,
+    1.792
+   ],
+   "region": [
+    350,
+    156,
+    631,
+    379
+   ],
+   "file": "private_data/review/R07/elf3/controls/s1c1__local_glitch.mp4",
+   "sha256": "375e934e793ff10decdeb7ae966e9151c4ca1c1ed81806dd16649ebc6c174ae5",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c1__freeze",
+   "source": "s1c1",
+   "source_sha256": "5804786bdfcf611bb45f540375ce07f646f54ff4733d40b858094b8d3c4428f3",
+   "kind": "freeze",
+   "expected_flag": true,
+   "window": [
+    2.0,
+    3.0
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c1__freeze.mp4",
+   "sha256": "621efdb9e9c3b125152c965875baadfc6ef6adb2a49953739342a73da6386cfc",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c2__orig",
+   "source": "s1c2",
+   "source_sha256": "844eff6c2294213714f038872294a43c74aba395c6fe82ad8c0f202102302d8a",
+   "kind": "orig",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c2__orig.mp4",
+   "sha256": "f7be99b07087230a37ceec4c6a90d4b9e61216830a57a6827405ec5e354ab33e",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c2__benign_crf32",
+   "source": "s1c2",
+   "source_sha256": "844eff6c2294213714f038872294a43c74aba395c6fe82ad8c0f202102302d8a",
+   "kind": "benign_crf32",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c2__benign_crf32.mp4",
+   "sha256": "6d52604ad6e07d91d8bcf3aa6dd58bacbf71320297219abaa81f62a4c8420b94",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c2__benign_zoom",
+   "source": "s1c2",
+   "source_sha256": "844eff6c2294213714f038872294a43c74aba395c6fe82ad8c0f202102302d8a",
+   "kind": "benign_zoom",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c2__benign_zoom.mp4",
+   "sha256": "ab41612c07bfd85bfdf54029f11cfb939e335181b148d9f455a4f24e6065a3cc",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c2__benign_tone",
+   "source": "s1c2",
+   "source_sha256": "844eff6c2294213714f038872294a43c74aba395c6fe82ad8c0f202102302d8a",
+   "kind": "benign_tone",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c2__benign_tone.mp4",
+   "sha256": "9833b0014f04296d3d6387e352a663c7550c783467fc7b78570fd106de07a29d",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c2__reverse",
+   "source": "s1c2",
+   "source_sha256": "844eff6c2294213714f038872294a43c74aba395c6fe82ad8c0f202102302d8a",
+   "kind": "reverse",
+   "expected_flag": true,
+   "window": [
+    0.0,
+    5.041666666666667
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c2__reverse.mp4",
+   "sha256": "40e3f85f6e0273ed5d53876dc4d16845d8662444162597b23b0131b782748130",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c2__missing_action",
+   "source": "s1c2",
+   "source_sha256": "844eff6c2294213714f038872294a43c74aba395c6fe82ad8c0f202102302d8a",
+   "kind": "missing_action",
+   "expected_flag": true,
+   "window": [
+    3.0,
+    5.042
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c2__missing_action.mp4",
+   "sha256": "c5205d3eb38862d147903b25ec37d0e9825cc1101f15ead64878c783a27665e4",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c2__local_glitch",
+   "source": "s1c2",
+   "source_sha256": "844eff6c2294213714f038872294a43c74aba395c6fe82ad8c0f202102302d8a",
+   "kind": "local_glitch",
+   "expected_flag": true,
+   "window": [
+    2.25,
+    2.583
+   ],
+   "region": [
+    982,
+    84,
+    1263,
+    307
+   ],
+   "file": "private_data/review/R07/elf3/controls/s1c2__local_glitch.mp4",
+   "sha256": "596153cf66ed0f58678023fd00f4b2cbe9a8f400faf4f3c9acd684c323dc324e",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c2__freeze",
+   "source": "s1c2",
+   "source_sha256": "844eff6c2294213714f038872294a43c74aba395c6fe82ad8c0f202102302d8a",
+   "kind": "freeze",
+   "expected_flag": true,
+   "window": [
+    2.0,
+    3.0
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c2__freeze.mp4",
+   "sha256": "2f32eb8b0a9c0546200403b16dd14e3a31dc0e0ac7d013f3f7e8f6d5d17b831e",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c3__orig",
+   "source": "s1c3",
+   "source_sha256": "938d6f88fd5dbc3e70987eec001f0a282885f3da2dc356b8b9a839874bbf1519",
+   "kind": "orig",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c3__orig.mp4",
+   "sha256": "73b214bebd57a6370f984682489eb8f1630bd19e2f91e680e602d121e660bdac",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c3__benign_crf32",
+   "source": "s1c3",
+   "source_sha256": "938d6f88fd5dbc3e70987eec001f0a282885f3da2dc356b8b9a839874bbf1519",
+   "kind": "benign_crf32",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c3__benign_crf32.mp4",
+   "sha256": "83ef54855fbad11d122d6e2a240ab28f1c7cec8e720604f4a718ba74a87eac3c",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c3__benign_zoom",
+   "source": "s1c3",
+   "source_sha256": "938d6f88fd5dbc3e70987eec001f0a282885f3da2dc356b8b9a839874bbf1519",
+   "kind": "benign_zoom",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c3__benign_zoom.mp4",
+   "sha256": "5cc3650084923c0267de996421d24fe96679a3044fae7b4d04c966eeb5751856",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c3__benign_tone",
+   "source": "s1c3",
+   "source_sha256": "938d6f88fd5dbc3e70987eec001f0a282885f3da2dc356b8b9a839874bbf1519",
+   "kind": "benign_tone",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c3__benign_tone.mp4",
+   "sha256": "d1c74ad2927705e575a5e234ae4f503a156938c8cb0bee460066ed965ccfd8b0",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c3__reverse",
+   "source": "s1c3",
+   "source_sha256": "938d6f88fd5dbc3e70987eec001f0a282885f3da2dc356b8b9a839874bbf1519",
+   "kind": "reverse",
+   "expected_flag": true,
+   "window": [
+    0.0,
+    5.041666666666667
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c3__reverse.mp4",
+   "sha256": "4b17f65a16ef7daafeb85a8ad83502c556a03406ca2d094f0f9b7e56fd49a468",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c3__missing_action",
+   "source": "s1c3",
+   "source_sha256": "938d6f88fd5dbc3e70987eec001f0a282885f3da2dc356b8b9a839874bbf1519",
+   "kind": "missing_action",
+   "expected_flag": true,
+   "window": [
+    3.0,
+    5.042
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c3__missing_action.mp4",
+   "sha256": "5f18613eb620a29b8158b69541b50c326ea075ad6d8763fe56eb861bd7ecb33a",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c3__local_glitch",
+   "source": "s1c3",
+   "source_sha256": "938d6f88fd5dbc3e70987eec001f0a282885f3da2dc356b8b9a839874bbf1519",
+   "kind": "local_glitch",
+   "expected_flag": true,
+   "window": [
+    1.292,
+    1.625
+   ],
+   "region": [
+    561,
+    333,
+    842,
+    556
+   ],
+   "file": "private_data/review/R07/elf3/controls/s1c3__local_glitch.mp4",
+   "sha256": "0d85c2b7ed7ccc563b138a96464bb6cf7f807bb6ed7c05268dbf2c6b0cd2b24f",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s1c3__freeze",
+   "source": "s1c3",
+   "source_sha256": "938d6f88fd5dbc3e70987eec001f0a282885f3da2dc356b8b9a839874bbf1519",
+   "kind": "freeze",
+   "expected_flag": true,
+   "window": [
+    2.0,
+    3.0
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s1c3__freeze.mp4",
+   "sha256": "3237862d1556c0314529c3b7f7b243935ad550b20fc3167b17d1b4c3681fca19",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c1__orig",
+   "source": "s2c1",
+   "source_sha256": "e48a0cc8f5079c36af736e196fbffcade58de2c6e34d6437a21b09ea160f2906",
+   "kind": "orig",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c1__orig.mp4",
+   "sha256": "cf1f65b80d04b6bcc3ea189d29c85770c4ccb76c3051182086a90ba0e51850b5",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c1__benign_crf32",
+   "source": "s2c1",
+   "source_sha256": "e48a0cc8f5079c36af736e196fbffcade58de2c6e34d6437a21b09ea160f2906",
+   "kind": "benign_crf32",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c1__benign_crf32.mp4",
+   "sha256": "33b954fb681d91cbe95f3742d69236f30781b17aa35bcfbfd594592bc36081be",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c1__benign_zoom",
+   "source": "s2c1",
+   "source_sha256": "e48a0cc8f5079c36af736e196fbffcade58de2c6e34d6437a21b09ea160f2906",
+   "kind": "benign_zoom",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c1__benign_zoom.mp4",
+   "sha256": "faddc00a8e2d937da91e62d232655ad5dde3690ce603e6d7c81d5b89e8f4ed20",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c1__benign_tone",
+   "source": "s2c1",
+   "source_sha256": "e48a0cc8f5079c36af736e196fbffcade58de2c6e34d6437a21b09ea160f2906",
+   "kind": "benign_tone",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c1__benign_tone.mp4",
+   "sha256": "64a3f7b8cd24683486f24b090542c6e33e141978818052c1d39c7ec3f91f8783",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c1__reverse",
+   "source": "s2c1",
+   "source_sha256": "e48a0cc8f5079c36af736e196fbffcade58de2c6e34d6437a21b09ea160f2906",
+   "kind": "reverse",
+   "expected_flag": true,
+   "window": [
+    0.0,
+    5.041666666666667
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c1__reverse.mp4",
+   "sha256": "b97e9b1752a2a1233f6e2d2ef2f68eea4af8914176ef694a53e2f509046fd9c8",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c1__missing_action",
+   "source": "s2c1",
+   "source_sha256": "e48a0cc8f5079c36af736e196fbffcade58de2c6e34d6437a21b09ea160f2906",
+   "kind": "missing_action",
+   "expected_flag": true,
+   "window": [
+    4.0,
+    5.042
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c1__missing_action.mp4",
+   "sha256": "0760cc2dafc9b61f3a70a11b13b53e8b6ac0d0d46f96bdff50e711331d2f42df",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c1__local_glitch",
+   "source": "s2c1",
+   "source_sha256": "e48a0cc8f5079c36af736e196fbffcade58de2c6e34d6437a21b09ea160f2906",
+   "kind": "local_glitch",
+   "expected_flag": true,
+   "window": [
+    1.583,
+    1.917
+   ],
+   "region": [
+    631,
+    314,
+    912,
+    537
+   ],
+   "file": "private_data/review/R07/elf3/controls/s2c1__local_glitch.mp4",
+   "sha256": "72c3bfb821ce8433159b3d2d8a332dce66c83630d55f9bfe3020f94877b46509",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c1__freeze",
+   "source": "s2c1",
+   "source_sha256": "e48a0cc8f5079c36af736e196fbffcade58de2c6e34d6437a21b09ea160f2906",
+   "kind": "freeze",
+   "expected_flag": true,
+   "window": [
+    2.0,
+    3.0
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c1__freeze.mp4",
+   "sha256": "d4c8aaea6535fc040dd28ec0ce5625c021a7ffb9a22cf363fa34a719bf77fa8d",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c2__orig",
+   "source": "s2c2",
+   "source_sha256": "6bb459ba6259ab727aa26b6681875ea989a0f60502c4409bf79b63f4c5fc9dde",
+   "kind": "orig",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c2__orig.mp4",
+   "sha256": "d39cddbf0241f77066739eafbaaf8f2cf8ee11fa488bc4255bbae7a6c2fb5d2c",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c2__benign_crf32",
+   "source": "s2c2",
+   "source_sha256": "6bb459ba6259ab727aa26b6681875ea989a0f60502c4409bf79b63f4c5fc9dde",
+   "kind": "benign_crf32",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c2__benign_crf32.mp4",
+   "sha256": "10d0f3444ff5035481cb99389736e411ce7636428d0ae51bebe3fbaf877b7d8d",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c2__benign_zoom",
+   "source": "s2c2",
+   "source_sha256": "6bb459ba6259ab727aa26b6681875ea989a0f60502c4409bf79b63f4c5fc9dde",
+   "kind": "benign_zoom",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c2__benign_zoom.mp4",
+   "sha256": "c13177d378ca8419a2c9dda85562288c0a54e52722fb8d0ba71b6498967206bf",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c2__benign_tone",
+   "source": "s2c2",
+   "source_sha256": "6bb459ba6259ab727aa26b6681875ea989a0f60502c4409bf79b63f4c5fc9dde",
+   "kind": "benign_tone",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c2__benign_tone.mp4",
+   "sha256": "c438cf6a4c265f3ea1d627f249ca7b5d93dba05b64eb69ff31892801a12f16a4",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c2__reverse",
+   "source": "s2c2",
+   "source_sha256": "6bb459ba6259ab727aa26b6681875ea989a0f60502c4409bf79b63f4c5fc9dde",
+   "kind": "reverse",
+   "expected_flag": true,
+   "window": [
+    0.0,
+    5.041666666666667
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c2__reverse.mp4",
+   "sha256": "d203e70157c8c44ccd2d7672f8a8b0210fba0ea9ee6817ff48a2d3460ca3dc11",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c2__missing_action",
+   "source": "s2c2",
+   "source_sha256": "6bb459ba6259ab727aa26b6681875ea989a0f60502c4409bf79b63f4c5fc9dde",
+   "kind": "missing_action",
+   "expected_flag": true,
+   "window": [
+    1.75,
+    5.042
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c2__missing_action.mp4",
+   "sha256": "83b64130be13a0f514f586cf3e3840168f009699c1c7862409e62409b38faab7",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c2__local_glitch",
+   "source": "s2c2",
+   "source_sha256": "6bb459ba6259ab727aa26b6681875ea989a0f60502c4409bf79b63f4c5fc9dde",
+   "kind": "local_glitch",
+   "expected_flag": true,
+   "window": [
+    1.167,
+    1.5
+   ],
+   "region": [
+    416,
+    264,
+    697,
+    487
+   ],
+   "file": "private_data/review/R07/elf3/controls/s2c2__local_glitch.mp4",
+   "sha256": "c8b59daf1194b73310b30d26296db749d9f80101fa8051d3ec1affa5afe2a615",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c2__freeze",
+   "source": "s2c2",
+   "source_sha256": "6bb459ba6259ab727aa26b6681875ea989a0f60502c4409bf79b63f4c5fc9dde",
+   "kind": "freeze",
+   "expected_flag": true,
+   "window": [
+    2.0,
+    3.0
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c2__freeze.mp4",
+   "sha256": "16d1dcf8e3e081ff6734e5c5d62b8f58607dcb6245412e6663f33c870aa1d248",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c3__orig",
+   "source": "s2c3",
+   "source_sha256": "19dc66b16898b3646f6c11de668b457f53dee8e54364712dac1208f1c3776fa6",
+   "kind": "orig",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c3__orig.mp4",
+   "sha256": "499920d6accded981fc7d8e7a825a037196f9ada2aa545a0b80b63254a459da0",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c3__benign_crf32",
+   "source": "s2c3",
+   "source_sha256": "19dc66b16898b3646f6c11de668b457f53dee8e54364712dac1208f1c3776fa6",
+   "kind": "benign_crf32",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c3__benign_crf32.mp4",
+   "sha256": "46e74735ba506f2da86bb9e6e322ad94cafe2b8d8ac633c8e24e48f44c0961cb",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c3__benign_zoom",
+   "source": "s2c3",
+   "source_sha256": "19dc66b16898b3646f6c11de668b457f53dee8e54364712dac1208f1c3776fa6",
+   "kind": "benign_zoom",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c3__benign_zoom.mp4",
+   "sha256": "f03b835db958f65117e85a56bcb6012aabc6c8ebb5e845a8673ec7cdf18b7b0e",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c3__benign_tone",
+   "source": "s2c3",
+   "source_sha256": "19dc66b16898b3646f6c11de668b457f53dee8e54364712dac1208f1c3776fa6",
+   "kind": "benign_tone",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c3__benign_tone.mp4",
+   "sha256": "bfae92d556c335622a86387cf1c3d880197c51e66f5fbd92c31b7ad8d4d3f5ff",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c3__reverse",
+   "source": "s2c3",
+   "source_sha256": "19dc66b16898b3646f6c11de668b457f53dee8e54364712dac1208f1c3776fa6",
+   "kind": "reverse",
+   "expected_flag": true,
+   "window": [
+    0.0,
+    5.041666666666667
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c3__reverse.mp4",
+   "sha256": "cae93790148254953012f5b032fde506590328ebc576fcb334be98adba1e32ee",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c3__missing_action",
+   "source": "s2c3",
+   "source_sha256": "19dc66b16898b3646f6c11de668b457f53dee8e54364712dac1208f1c3776fa6",
+   "kind": "missing_action",
+   "expected_flag": true,
+   "window": [
+    1.5,
+    5.042
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c3__missing_action.mp4",
+   "sha256": "968876e04cc86572d6bfb0da3b6312efe9a7f995a923aff1690575f36e5f195f",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c3__local_glitch",
+   "source": "s2c3",
+   "source_sha256": "19dc66b16898b3646f6c11de668b457f53dee8e54364712dac1208f1c3776fa6",
+   "kind": "local_glitch",
+   "expected_flag": true,
+   "window": [
+    1.875,
+    2.208
+   ],
+   "region": [
+    191,
+    54,
+    472,
+    277
+   ],
+   "file": "private_data/review/R07/elf3/controls/s2c3__local_glitch.mp4",
+   "sha256": "593f41edbd03108c495dea72b732c209eed273d0a2b42eefb77a707925af886e",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s2c3__freeze",
+   "source": "s2c3",
+   "source_sha256": "19dc66b16898b3646f6c11de668b457f53dee8e54364712dac1208f1c3776fa6",
+   "kind": "freeze",
+   "expected_flag": true,
+   "window": [
+    2.0,
+    3.0
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s2c3__freeze.mp4",
+   "sha256": "3148c2c026402e4243e55919a46aee1d084df1eddba0f4ce10840cc55f06ea95",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c1__orig",
+   "source": "s3c1",
+   "source_sha256": "451c684ab3c3f61dd2d088da364a47fe8006a3684084da1d4a48fa2288d4842d",
+   "kind": "orig",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c1__orig.mp4",
+   "sha256": "ec24cfea73cb05909f8a26809cb238db5fbc90266f133ba74b2d4f9de260af67",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c1__benign_crf32",
+   "source": "s3c1",
+   "source_sha256": "451c684ab3c3f61dd2d088da364a47fe8006a3684084da1d4a48fa2288d4842d",
+   "kind": "benign_crf32",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c1__benign_crf32.mp4",
+   "sha256": "4b2280dbe240cb90fec77824c4a61ec9d5da99f75f29763df0193ee37428c73b",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c1__benign_zoom",
+   "source": "s3c1",
+   "source_sha256": "451c684ab3c3f61dd2d088da364a47fe8006a3684084da1d4a48fa2288d4842d",
+   "kind": "benign_zoom",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c1__benign_zoom.mp4",
+   "sha256": "5d386023689ae5f3cbc8d53e0bb07acf529d891aa938e4af38fa34b225528a0a",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c1__benign_tone",
+   "source": "s3c1",
+   "source_sha256": "451c684ab3c3f61dd2d088da364a47fe8006a3684084da1d4a48fa2288d4842d",
+   "kind": "benign_tone",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c1__benign_tone.mp4",
+   "sha256": "b51ec48b9819361bb88488bbf4881f86da0937a944853bb3c3743fc73ffaa741",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c1__reverse",
+   "source": "s3c1",
+   "source_sha256": "451c684ab3c3f61dd2d088da364a47fe8006a3684084da1d4a48fa2288d4842d",
+   "kind": "reverse",
+   "expected_flag": true,
+   "window": [
+    0.0,
+    5.041666666666667
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c1__reverse.mp4",
+   "sha256": "d208a958df50f69a60862078e7f075c3766167dd674694671abb7946e5e6bf6e",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c1__missing_action",
+   "source": "s3c1",
+   "source_sha256": "451c684ab3c3f61dd2d088da364a47fe8006a3684084da1d4a48fa2288d4842d",
+   "kind": "missing_action",
+   "expected_flag": true,
+   "window": [
+    2.5,
+    5.042
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c1__missing_action.mp4",
+   "sha256": "73c421c9f903b66a95430a3cb8e938cf015cfcfb021d55216bbb65ff3373acf5",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c1__local_glitch",
+   "source": "s3c1",
+   "source_sha256": "451c684ab3c3f61dd2d088da364a47fe8006a3684084da1d4a48fa2288d4842d",
+   "kind": "local_glitch",
+   "expected_flag": true,
+   "window": [
+    1.292,
+    1.625
+   ],
+   "region": [
+    998,
+    387,
+    1279,
+    610
+   ],
+   "file": "private_data/review/R07/elf3/controls/s3c1__local_glitch.mp4",
+   "sha256": "dd272695a753b2b89f63621fe5414a344bd3665ce3da445d8a9a8f5a028a6040",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c1__freeze",
+   "source": "s3c1",
+   "source_sha256": "451c684ab3c3f61dd2d088da364a47fe8006a3684084da1d4a48fa2288d4842d",
+   "kind": "freeze",
+   "expected_flag": true,
+   "window": [
+    2.0,
+    3.0
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c1__freeze.mp4",
+   "sha256": "9fff333d1fcf6cb9b3ab46edbdb5f59ed9f3e3118f0ddafa1982fb5fa674148c",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c2__orig",
+   "source": "s3c2",
+   "source_sha256": "10b71c114845499a06ee8604b49b64cd33e7a2f020cfabb7de69deacea596a60",
+   "kind": "orig",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c2__orig.mp4",
+   "sha256": "2a22fbc7e51277c644aa7667f5d0cb19071315bc0c6ab4d5826f8de54f15808b",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c2__benign_crf32",
+   "source": "s3c2",
+   "source_sha256": "10b71c114845499a06ee8604b49b64cd33e7a2f020cfabb7de69deacea596a60",
+   "kind": "benign_crf32",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c2__benign_crf32.mp4",
+   "sha256": "b3b6d6693c71f6da2c2b61dd15266c0927d4a6895730a8971d3b3029dd6b8be3",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c2__benign_zoom",
+   "source": "s3c2",
+   "source_sha256": "10b71c114845499a06ee8604b49b64cd33e7a2f020cfabb7de69deacea596a60",
+   "kind": "benign_zoom",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c2__benign_zoom.mp4",
+   "sha256": "933dcdaaf659e060cfce04571eacf5f59dffd1e9b9e40ef839e8b630640636aa",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c2__benign_tone",
+   "source": "s3c2",
+   "source_sha256": "10b71c114845499a06ee8604b49b64cd33e7a2f020cfabb7de69deacea596a60",
+   "kind": "benign_tone",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c2__benign_tone.mp4",
+   "sha256": "8b9f509d683c06695c04f543103f9e7b88cdc80c9ccc6bc13a1f9c73c8904fe6",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c2__reverse",
+   "source": "s3c2",
+   "source_sha256": "10b71c114845499a06ee8604b49b64cd33e7a2f020cfabb7de69deacea596a60",
+   "kind": "reverse",
+   "expected_flag": true,
+   "window": [
+    0.0,
+    5.041666666666667
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c2__reverse.mp4",
+   "sha256": "55adc6d7afe62b52aef87ac1a73b6ac264c652a3253a62872a1b4e9f55a0f4f5",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c2__missing_action",
+   "source": "s3c2",
+   "source_sha256": "10b71c114845499a06ee8604b49b64cd33e7a2f020cfabb7de69deacea596a60",
+   "kind": "missing_action",
+   "expected_flag": true,
+   "window": [
+    2.75,
+    5.042
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c2__missing_action.mp4",
+   "sha256": "40e81f0419b1efdbd470aa362a7a501f51e0077e8b6ae49bfe0f29524889cd48",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c2__local_glitch",
+   "source": "s3c2",
+   "source_sha256": "10b71c114845499a06ee8604b49b64cd33e7a2f020cfabb7de69deacea596a60",
+   "kind": "local_glitch",
+   "expected_flag": true,
+   "window": [
+    1.583,
+    1.917
+   ],
+   "region": [
+    463,
+    160,
+    744,
+    383
+   ],
+   "file": "private_data/review/R07/elf3/controls/s3c2__local_glitch.mp4",
+   "sha256": "2bdcb9318168c3c71abba4b43f347a087096d8a2c442d1bfc46dbf027628f04f",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c2__freeze",
+   "source": "s3c2",
+   "source_sha256": "10b71c114845499a06ee8604b49b64cd33e7a2f020cfabb7de69deacea596a60",
+   "kind": "freeze",
+   "expected_flag": true,
+   "window": [
+    2.0,
+    3.0
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c2__freeze.mp4",
+   "sha256": "5f70262f9da40b12d78da5ece898b770da07eef78faa29aaeae30ec77e90fe7d",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c3__orig",
+   "source": "s3c3",
+   "source_sha256": "8df1b067e8a0fb8fad48951f3d90adc1080a5a86e027df7b487af7b85f205b63",
+   "kind": "orig",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c3__orig.mp4",
+   "sha256": "c333fc3c2cfe1be8bfa76076c53410349702bca2bbcb9d4cbe47370392b0f281",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c3__benign_crf32",
+   "source": "s3c3",
+   "source_sha256": "8df1b067e8a0fb8fad48951f3d90adc1080a5a86e027df7b487af7b85f205b63",
+   "kind": "benign_crf32",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c3__benign_crf32.mp4",
+   "sha256": "db9cab1396c42820789f66fd2756f231c05c527fb4946a8f529bad8e14ec950c",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c3__benign_zoom",
+   "source": "s3c3",
+   "source_sha256": "8df1b067e8a0fb8fad48951f3d90adc1080a5a86e027df7b487af7b85f205b63",
+   "kind": "benign_zoom",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c3__benign_zoom.mp4",
+   "sha256": "541a2139c6752d9e6f69ef29762b0c8f66b4e826ca019adfec65b696926b64dd",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c3__benign_tone",
+   "source": "s3c3",
+   "source_sha256": "8df1b067e8a0fb8fad48951f3d90adc1080a5a86e027df7b487af7b85f205b63",
+   "kind": "benign_tone",
+   "expected_flag": false,
+   "window": null,
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c3__benign_tone.mp4",
+   "sha256": "ecf0641baf0fb2dc8da9938b7214fae988a7b7e616d994de37d2b1fda6a4702d",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c3__reverse",
+   "source": "s3c3",
+   "source_sha256": "8df1b067e8a0fb8fad48951f3d90adc1080a5a86e027df7b487af7b85f205b63",
+   "kind": "reverse",
+   "expected_flag": true,
+   "window": [
+    0.0,
+    5.041666666666667
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c3__reverse.mp4",
+   "sha256": "e04264118ab9d202ac9078e6a702854d4c93886ace67b0066f7b0b2ec7fcd64f",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c3__missing_action",
+   "source": "s3c3",
+   "source_sha256": "8df1b067e8a0fb8fad48951f3d90adc1080a5a86e027df7b487af7b85f205b63",
+   "kind": "missing_action",
+   "expected_flag": true,
+   "window": [
+    2.5,
+    5.042
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c3__missing_action.mp4",
+   "sha256": "5b9b521e20a5eb61106cb09992f9e4d4f1b02d56a3820a3803208a4d17d74f49",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c3__local_glitch",
+   "source": "s3c3",
+   "source_sha256": "8df1b067e8a0fb8fad48951f3d90adc1080a5a86e027df7b487af7b85f205b63",
+   "kind": "local_glitch",
+   "expected_flag": true,
+   "window": [
+    2.125,
+    2.458
+   ],
+   "region": [
+    190,
+    443,
+    471,
+    666
+   ],
+   "file": "private_data/review/R07/elf3/controls/s3c3__local_glitch.mp4",
+   "sha256": "fd1281fb146d32abe8167205a277538fc7191b830894ec43a29bd94d45efc700",
+   "frames": 121,
+   "fps": 24.0
+  },
+  {
+   "id": "s3c3__freeze",
+   "source": "s3c3",
+   "source_sha256": "8df1b067e8a0fb8fad48951f3d90adc1080a5a86e027df7b487af7b85f205b63",
+   "kind": "freeze",
+   "expected_flag": true,
+   "window": [
+    2.0,
+    3.0
+   ],
+   "region": null,
+   "file": "private_data/review/R07/elf3/controls/s3c3__freeze.mp4",
+   "sha256": "70219e47575fa3a86d26edabf75f86b1959ec0f53a8f082ededfdc165ef5e520",
+   "frames": 121,
+   "fps": 24.0
+  }
+ ]
+}

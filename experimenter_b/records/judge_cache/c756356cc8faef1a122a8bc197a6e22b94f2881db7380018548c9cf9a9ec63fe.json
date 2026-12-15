@@ -1,0 +1,95 @@
+{
+ "key": "c756356cc8faef1a122a8bc197a6e22b94f2881db7380018548c9cf9a9ec63fe",
+ "tag": "R04/whole/seam/D01c2w2->D01c2w3/J1-seam/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4194,
+  "completion_tokens": 461,
+  "total_tokens": 4655,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 226
+ },
+ "elapsed_s": 7.14,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c2w2->D01c2w3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "frame_times": [
+   7.1667,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.7917,
+   7.9167,
+   7.9583,
+   8.0833,
+   8.2083,
+   8.3333,
+   8.4583,
+   8.5833,
+   8.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c2w2->D01c2w3\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，穿白色短袖上衣与深色长百褶裙，双臂抱于胸前，身后斜挎木刀；男生：黑色短发，戴圆框眼镜，穿浅灰白色短袖衬衫，背对镜头，右手抬起，有汗滴。\", \"objects\": \"木刀（斜挎在女生身后，状态静止）；木架（画面左侧，男生倚靠）。\", \"scene\": \"室内/廊下，背景为浅灰白色，光线柔和。\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，穿白色上衣（领口可见），未入镜男生。\", \"objects\": \"木刀（斜置于女生肩后，刀柄可见于其左侧，状态静止）。\", \"scene\": \"室内/廊下，背景为浅灰白色，光线柔和。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [7.92], \"evidence_after\": [7.96], \"reason\": \"前段结尾A07与后段开头B01均展示同一女生，发型（黑色长直发齐刘海）及白色上衣领口完全一致，身份和服饰延续自然。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [7.92], \"evidence_after\": [7.96], \"reason\": \"前段A07女生面部表情严肃，后段B01表情延续，木刀位置未变，动作和物品状态一致，无跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [7.92], \"evidence_after\": [7.96], \"reason\": \"前段A07为特写，后段B01为同角度特写，切镜类型为对峙转特写，淡去背景后空间逻辑自然，男生按允许不入镜，转场合理。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:55:47Z",
+ "parsed": {
+  "id": "lovehina-D01c2w2->D01c2w3",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，穿白色短袖上衣与深色长百褶裙，双臂抱于胸前，身后斜挎木刀；男生：黑色短发，戴圆框眼镜，穿浅灰白色短袖衬衫，背对镜头，右手抬起，有汗滴。",
+   "objects": "木刀（斜挎在女生身后，状态静止）；木架（画面左侧，男生倚靠）。",
+   "scene": "室内/廊下，背景为浅灰白色，光线柔和。"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，穿白色上衣（领口可见），未入镜男生。",
+   "objects": "木刀（斜置于女生肩后，刀柄可见于其左侧，状态静止）。",
+   "scene": "室内/廊下，背景为浅灰白色，光线柔和。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     7.92
+    ],
+    "evidence_after": [
+     7.96
+    ],
+    "reason": "前段结尾A07与后段开头B01均展示同一女生，发型（黑色长直发齐刘海）及白色上衣领口完全一致，身份和服饰延续自然。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     7.92
+    ],
+    "evidence_after": [
+     7.96
+    ],
+    "reason": "前段A07女生面部表情严肃，后段B01表情延续，木刀位置未变，动作和物品状态一致，无跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     7.92
+    ],
+    "evidence_after": [
+     7.96
+    ],
+    "reason": "前段A07为特写，后段B01为同角度特写，切镜类型为对峙转特写，淡去背景后空间逻辑自然，男生按允许不入镜，转场合理。"
+   }
+  ],
+  "review_needed": false
+ }
+}

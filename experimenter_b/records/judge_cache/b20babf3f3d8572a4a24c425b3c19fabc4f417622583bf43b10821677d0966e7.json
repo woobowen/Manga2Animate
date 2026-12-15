@@ -1,0 +1,45 @@
+{
+ "key": "b20babf3f3d8572a4a24c425b3c19fabc4f417622583bf43b10821677d0966e7",
+ "tag": "R063/SPEC/s3c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 442,
+  "completion_tokens": 103,
+  "total_tokens": 545,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 442
+ },
+ "elapsed_s": 1.59,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"木剑：持有人为黑发女子，1把，木质，棕色\", \"t0\": 3.25, \"t1\": 7.0}, {\"spec\": \"one small text box\", \"status\": \"NOT_OBSERVED\", \"quote\": \"无\", \"t0\": 0.0, \"t1\": 3.25}]}",
+ "time_utc": "2026-12-12T16:14:19Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "木剑：持有人为黑发女子，1把，木质，棕色",
+    "t0": 3.25,
+    "t1": 7.0
+   },
+   {
+    "spec": "one small text box",
+    "status": "NOT_OBSERVED",
+    "quote": "无",
+    "t0": 0.0,
+    "t1": 3.25
+   }
+  ]
+ }
+}

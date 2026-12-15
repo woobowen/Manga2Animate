@@ -1,0 +1,102 @@
+{
+ "key": "8f7fa80b49883adf4205b8abb13b1d1c1a12dfa385d5b8738880c3ef5c7dc590",
+ "tag": "R07/elf3/seam/s1c2->s2c2/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 457,
+  "total_tokens": 5220,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 8.1,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c2->s2c2\", \"before\": {\"people\": \"银发紫瞳精灵女性，穿紫色露背长袍、灰色裤子、戴项链，坐在地上；棕色小型毛茸茸生物，戴有图案的围巾/胸饰，站立起舞\", \"objects\": \"无特殊物品；角色状态：精灵平静地坐着并伸指，小生物欢快跳舞\", \"scene\": \"户外沙地，画面上方有棕榈叶，背景为浅色\"}, \"after\": {\"people\": \"一只手（肤色，仅见手背和手指，袖口为紫色加条纹），手势为张开五指前伸；远处有一个黑色剪影人物（带长帽形）和一只小生物\", \"objects\": \"无特殊物品；状态：手静止张开，远处人物和生物在光效中\", \"scene\": \"白色放射状光芒背景，与前一场景的户外沙地截然不同\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段可见银发精灵和棕色小生物，后段仅见一只肤色手和远处剪影，无任何发型或服饰特征可对应\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段精灵坐着伸指，小生物跳舞，后段一只手张开前伸，远处有不明剪影，动作和状态无法衔接\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"人物切换允许视角变化，但背景从户外沙地突变为放射状光效空间，场景不连续，转场突兀\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:15:09Z",
+ "parsed": {
+  "id": "elf3-s1c2->s2c2",
+  "before": {
+   "people": "银发紫瞳精灵女性，穿紫色露背长袍、灰色裤子、戴项链，坐在地上；棕色小型毛茸茸生物，戴有图案的围巾/胸饰，站立起舞",
+   "objects": "无特殊物品；角色状态：精灵平静地坐着并伸指，小生物欢快跳舞",
+   "scene": "户外沙地，画面上方有棕榈叶，背景为浅色"
+  },
+  "after": {
+   "people": "一只手（肤色，仅见手背和手指，袖口为紫色加条纹），手势为张开五指前伸；远处有一个黑色剪影人物（带长帽形）和一只小生物",
+   "objects": "无特殊物品；状态：手静止张开，远处人物和生物在光效中",
+   "scene": "白色放射状光芒背景，与前一场景的户外沙地截然不同"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段可见银发精灵和棕色小生物，后段仅见一只肤色手和远处剪影，无任何发型或服饰特征可对应"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段精灵坐着伸指，小生物跳舞，后段一只手张开前伸，远处有不明剪影，动作和状态无法衔接"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "人物切换允许视角变化，但背景从户外沙地突变为放射状光效空间，场景不连续，转场突兀"
+   }
+  ],
+  "review_needed": true
+ }
+}

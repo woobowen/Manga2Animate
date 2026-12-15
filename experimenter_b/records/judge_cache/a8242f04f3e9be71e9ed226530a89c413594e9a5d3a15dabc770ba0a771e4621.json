@@ -1,0 +1,134 @@
+{
+ "key": "a8242f04f3e9be71e9ed226530a89c413594e9a5d3a15dabc770ba0a771e4621",
+ "tag": "R07/elf3/seg/s2c1/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9487,
+  "completion_tokens": 362,
+  "total_tokens": 9849,
+  "prompt_tokens_details": {
+   "cached_tokens": 9344
+  },
+  "prompt_cache_hit_tokens": 9344,
+  "prompt_cache_miss_tokens": 143
+ },
+ "elapsed_s": 5.5,
+ "n_images": 39,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.0833,
+   1.2083,
+   1.25,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.25,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4167,
+   3.4583,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 3.92], \"reason\": \"从 F01 到 F29 持续可见前景中五指张开的手掌，呈举起招呼状。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.17, 5.0], \"reason\": \"F31 至 F37 中尖耳女孩特写显示睁大的眼睛、张开的嘴和脸颊上的汗珠，呈惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 4.17], \"reason\": \"人物身份、尖耳与银发造型，以及彩绘动漫风格均与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 4.17], \"reason\": \"挥手手势全程可见，随后完整切换至惊愕反应镜头。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"无肢体崩坏、物体消失或字幕类文字出现在画面中。\"}], \"observations\": [{\"id\": \"elf3-s2c1-probe\", \"seen\": \"远处山丘上的黑色剪影，呈鸟状或带角轮廓，与分镜第 3 格一致。\", \"evidence\": [0.0, 3.92]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:12:03Z",
+ "parsed": {
+  "id": "elf3-s2c1",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "从 F01 到 F29 持续可见前景中五指张开的手掌，呈举起招呼状。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.17,
+     5.0
+    ],
+    "reason": "F31 至 F37 中尖耳女孩特写显示睁大的眼睛、张开的嘴和脸颊上的汗珠，呈惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.17
+    ],
+    "reason": "人物身份、尖耳与银发造型，以及彩绘动漫风格均与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.17
+    ],
+    "reason": "挥手手势全程可见，随后完整切换至惊愕反应镜头。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "无肢体崩坏、物体消失或字幕类文字出现在画面中。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c1-probe",
+    "seen": "远处山丘上的黑色剪影，呈鸟状或带角轮廓，与分镜第 3 格一致。",
+    "evidence": [
+     0.0,
+     3.92
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

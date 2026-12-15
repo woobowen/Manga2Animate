@@ -1,0 +1,95 @@
+{
+ "key": "ef0f0e5d177605d75288ed1c4f785eb89d188d885848cdb6bc957882cf6d0204",
+ "tag": "R04/base/seam/s2c2->s3c1/J1-seam/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 403,
+  "total_tokens": 4593,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 222
+ },
+ "elapsed_s": 7.23,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2->s3c1\", \"before\": {\"people\": \"前景左侧：黑色短发眼镜男，穿白色短袖衬衫；对面：黑色齐刘海长直发女生，穿白色上衣、深色百褶裙，双臂交叉抱胸，肩后斜搭一根木刀/长棍\", \"objects\": \"木刀/长棍：女生肩后斜靠，处于被夹持状态\", \"scene\": \"户外，蓝天白云，左侧有木质门框/柱\"}, \"after\": {\"people\": \"近景女生：黑色齐刘海长直发，白色上衣，面部特写，嘴微张说话\", \"objects\": \"无可见长棍/木刀\", \"scene\": \"户外，蓝天白云，背景淡化\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25], \"evidence_after\": [0.0], \"reason\": \"两侧女生均为黑色齐刘海长直发、白色上衣，身份和服饰一致；男生按允许可不入镜。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25], \"evidence_after\": [0.0], \"reason\": \"前段女生双臂交叉，肩后斜靠长棍；后段切为面部特写，长棍不可见，属于特写裁剪允许范围，但动作状态不可直接验证，有轻微可察觉问题。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25], \"evidence_after\": [0.0], \"reason\": \"对峙转特写，从双人中景切入女生面部近景，空间方位合理，背景淡化属于允许变化，转场逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:46:18Z",
+ "parsed": {
+  "id": "lovehina-s2c2->s3c1",
+  "before": {
+   "people": "前景左侧：黑色短发眼镜男，穿白色短袖衬衫；对面：黑色齐刘海长直发女生，穿白色上衣、深色百褶裙，双臂交叉抱胸，肩后斜搭一根木刀/长棍",
+   "objects": "木刀/长棍：女生肩后斜靠，处于被夹持状态",
+   "scene": "户外，蓝天白云，左侧有木质门框/柱"
+  },
+  "after": {
+   "people": "近景女生：黑色齐刘海长直发，白色上衣，面部特写，嘴微张说话",
+   "objects": "无可见长棍/木刀",
+   "scene": "户外，蓝天白云，背景淡化"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "两侧女生均为黑色齐刘海长直发、白色上衣，身份和服饰一致；男生按允许可不入镜。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段女生双臂交叉，肩后斜靠长棍；后段切为面部特写，长棍不可见，属于特写裁剪允许范围，但动作状态不可直接验证，有轻微可察觉问题。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "对峙转特写，从双人中景切入女生面部近景，空间方位合理，背景淡化属于允许变化，转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

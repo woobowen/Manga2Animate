@@ -1,0 +1,50 @@
+{
+ "key": "c3753f57aa6fec916c641a1d08cc6b6a8127e182c0c664cc344befa0ce9410ca",
+ "tag": "R07devctl/L1b/s1c2__local_glitch/4.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2013,
+  "total_tokens": 2237,
+  "completion_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 1454
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.15,
+ "n_images": 7,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__local_glitch",
+  "t": 4.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 3.75, \"content\": \"黑色剑道护具（胴）和垂下的黑色带子，位于画面右侧，被角色拿住/所在位置。框内是护具的右上部，有带子横跨；前后帧中护具位置和形态保持稳定。\"}, {\"t\": 3.88, \"content\": \"同一黑色护具和带子，位置稳定，表面高光略有变化。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 3.75, \"t1\": 3.88, \"region\": \"右中，像素框 x 1005–1280, y 270–585\", \"evidence\": \"框内均为角色的黑色护具，分镜2中也有同样的护具；视频帧间无出现、消失或变形。\", \"reason\": \"该区域为动画机位/构图造成的护具特写，内容与分镜中护具一致，属于合法差异。\"}",
+ "time_utc": "2026-12-13T03:21:19Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 3.75,
+    "content": "黑色剑道护具（胴）和垂下的黑色带子，位于画面右侧，被角色拿住/所在位置。框内是护具的右上部，有带子横跨；前后帧中护具位置和形态保持稳定。"
+   },
+   {
+    "t": 3.88,
+    "content": "同一黑色护具和带子，位置稳定，表面高光略有变化。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 3.75,
+  "t1": 3.88,
+  "region": "右中，像素框 x 1005–1280, y 270–585",
+  "evidence": "框内均为角色的黑色护具，分镜2中也有同样的护具；视频帧间无出现、消失或变形。",
+  "reason": "该区域为动画机位/构图造成的护具特写，内容与分镜中护具一致，属于合法差异。"
+ }
+}

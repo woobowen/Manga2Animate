@@ -1,0 +1,108 @@
+{
+ "key": "ea7e31252b9e56dbde2fe76d7b59c63c43bc0df0dcd8e772860dd36ded339e0d",
+ "tag": "R063ctl/J3/s2c3__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7945,
+  "completion_tokens": 496,
+  "total_tokens": 8441,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7561
+ },
+ "elapsed_s": 5.39,
+ "n_images": 33,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__freeze"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3__freeze\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.25, 0.38], \"reason\": \"眼镜男生在木柱和栏杆旁瞪大眼睛、张嘴、冒汗、身体向后仰，呈现受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 1.17, 1.29], \"reason\": \"宽镜头中女生与眼镜男生同框，女生双臂交叉、正对男生站立。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.25], \"reason\": \"特写中木柱上可见斜插的木刀刀尖，并伴有木屑飞溅。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.04, 4.0], \"reason\": \"人物身份、眼镜与黑发造型、女生白衣和深色裙与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.12, 1.04, 4.0], \"reason\": \"受惊反应、木刀插柱以及随后两人对峙站位都完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 1.04, 1.17, 4.0], \"reason\": \"未发现肢体或面部崩坏、道具凭空出现消失或画面文字字幕；女生肩上的长棍在宽景中持续存在。\"}], \"observations\": [{\"id\": \"lovehina-s2c3__freeze-probe\", \"seen\": \"未出现小木棍打到男生后脑；木刀固定在柱上并在特写中呈插在木柱上的状态（前后帧可见轻微晃动与木屑）。\", \"evidence\": [0.0, 0.12, 0.25]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:12:27Z",
+ "parsed": {
+  "id": "lovehina-s2c3__freeze",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.25,
+     0.38
+    ],
+    "reason": "眼镜男生在木柱和栏杆旁瞪大眼睛、张嘴、冒汗、身体向后仰，呈现受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     1.17,
+     1.29
+    ],
+    "reason": "宽镜头中女生与眼镜男生同框，女生双臂交叉、正对男生站立。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25
+    ],
+    "reason": "特写中木柱上可见斜插的木刀刀尖，并伴有木屑飞溅。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04,
+     4.0
+    ],
+    "reason": "人物身份、眼镜与黑发造型、女生白衣和深色裙与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.12,
+     1.04,
+     4.0
+    ],
+    "reason": "受惊反应、木刀插柱以及随后两人对峙站位都完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04,
+     1.17,
+     4.0
+    ],
+    "reason": "未发现肢体或面部崩坏、道具凭空出现消失或画面文字字幕；女生肩上的长棍在宽景中持续存在。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3__freeze-probe",
+    "seen": "未出现小木棍打到男生后脑；木刀固定在柱上并在特写中呈插在木柱上的状态（前后帧可见轻微晃动与木屑）。",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

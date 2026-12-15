@@ -1,0 +1,108 @@
+{
+ "key": "caf32c0043689b2f77de6da6bba049e4eb554fe661ee56a4e6363034f7fe3d2e",
+ "tag": "R063ctl/J4/s2c2__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8651,
+  "completion_tokens": 487,
+  "total_tokens": 9138,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 8139
+ },
+ "elapsed_s": 5.52,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__benign_crf32",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2__benign_crf32\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"眼镜男生在木栏杆旁张嘴流汗，呈现受惊表情。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92], \"reason\": \"宽景中女生与男生同框，女生抱臂面向男生站立。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"男生特写画面左侧可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"眼镜男生与黑发女生发型服饰、画风与原作设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [1.17, 1.42], \"reason\": \"男生受惊与女生对峙动作完整，但空中飞来木棍轨迹突兀、来向不明。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 1.42], \"reason\": \"1.17–1.42秒空中出现一根无来源木棍，疑似道具凭空出现。\"}], \"observations\": [{\"id\": \"lovehina-s2c2__benign_crf32-probe\", \"seen\": \"1.17–1.42秒有一根木棍在空中飞过，未看到接触男生后脑。\", \"evidence\": [1.17, 1.29, 1.42]}], \"review_needed\": true, \"defects\": [{\"t0\": 1.17, \"t1\": 1.42, \"region\": \"左上\", \"evidence\": \"一根木棍从画外飞入空中，无明确持握者或来源。\", \"severity\": \"中\", \"uncertain\": \"需加密帧确认木棍来向及是否接触男生头部\"}]}",
+ "time_utc": "2026-12-12T16:20:06Z",
+ "parsed": {
+  "id": "lovehina-s2c2__benign_crf32",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "眼镜男生在木栏杆旁张嘴流汗，呈现受惊表情。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92
+    ],
+    "reason": "宽景中女生与男生同框，女生抱臂面向男生站立。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "男生特写画面左侧可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "眼镜男生与黑发女生发型服饰、画风与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.42
+    ],
+    "reason": "男生受惊与女生对峙动作完整，但空中飞来木棍轨迹突兀、来向不明。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.42
+    ],
+    "reason": "1.17–1.42秒空中出现一根无来源木棍，疑似道具凭空出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2__benign_crf32-probe",
+    "seen": "1.17–1.42秒有一根木棍在空中飞过，未看到接触男生后脑。",
+    "evidence": [
+     1.17,
+     1.29,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 1.17,
+    "t1": 1.42,
+    "region": "左上",
+    "evidence": "一根木棍从画外飞入空中，无明确持握者或来源。",
+    "severity": "中",
+    "uncertain": "需加密帧确认木棍来向及是否接触男生头部"
+   }
+  ]
+ }
+}

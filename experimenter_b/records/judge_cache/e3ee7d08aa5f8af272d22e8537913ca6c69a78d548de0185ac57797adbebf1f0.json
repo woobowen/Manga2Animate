@@ -1,0 +1,103 @@
+{
+ "key": "e3ee7d08aa5f8af272d22e8537913ca6c69a78d548de0185ac57797adbebf1f0",
+ "tag": "R063/SPEC/s2c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 741,
+  "total_tokens": 1242,
+  "completion_tokens": 501,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 13.49,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 3: 一根木柱\", \"status\": \"CONSISTENT\", \"quote\": \"木色尖头木桩，插入木柱\", \"t0\": 0.0, \"t1\": 0.12}, {\"spec\": \"clip 3: 一根水平木栏\", \"status\": \"CONSISTENT\", \"quote\": \"双手扶在木栏上\", \"t0\": 0.12, \"t1\": 0.67}, {\"spec\": \"clip 3: 一把木剑的尖端\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"戴圆框眼镜\", \"t0\": 0.12, \"t1\": 0.67}, {\"spec\": \"clip 3: 惊恐表情、瞪大的圆点状眼睛和汗珠\", \"status\": \"CONSISTENT\", \"quote\": \"满脸汗、张嘴大喊\", \"t0\": 0.12, \"t1\": 0.67}, {\"spec\": \"clip 4: 一把木剑\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一根小棍\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"戴眼镜\", \"t0\": 0.67, \"t1\": 1.75}, {\"spec\": \"clip 4: 刺猬状头发竖起\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一根小棍打在后脑勺上\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:13:29Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: 一根木柱",
+    "status": "CONSISTENT",
+    "quote": "木色尖头木桩，插入木柱",
+    "t0": 0.0,
+    "t1": 0.12
+   },
+   {
+    "spec": "clip 3: 一根水平木栏",
+    "status": "CONSISTENT",
+    "quote": "双手扶在木栏上",
+    "t0": 0.12,
+    "t1": 0.67
+   },
+   {
+    "spec": "clip 3: 一把木剑的尖端",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "戴圆框眼镜",
+    "t0": 0.12,
+    "t1": 0.67
+   },
+   {
+    "spec": "clip 3: 惊恐表情、瞪大的圆点状眼睛和汗珠",
+    "status": "CONSISTENT",
+    "quote": "满脸汗、张嘴大喊",
+    "t0": 0.12,
+    "t1": 0.67
+   },
+   {
+    "spec": "clip 4: 一把木剑",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一根小棍",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "戴眼镜",
+    "t0": 0.67,
+    "t1": 1.75
+   },
+   {
+    "spec": "clip 4: 刺猬状头发竖起",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一根小棍打在后脑勺上",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

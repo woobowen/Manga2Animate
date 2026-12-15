@@ -1,0 +1,129 @@
+{
+ "key": "88a229cbd0eef2b8abb0d176c0ef8c96c3414bbe4446fffa2c7ef70319e361fd",
+ "tag": "R07/kick/seg/s1c1/P2/J2/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8318,
+  "completion_tokens": 362,
+  "total_tokens": 8680,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 8190
+ },
+ "elapsed_s": 4.84,
+ "n_images": 36,
+ "prompt_variant": "J2",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [4.12], \"reason\": \"特写镜头中女孩瞳孔朝上，视线朝画面右上方看。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.88, 3.12], \"reason\": \"画面右上方有一根带裂纹的大型圆柱体，位置高于女孩并朝她方向倾斜。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.88, 4.12], \"reason\": \"双马尾女孩和两名西装男的造型、画风与角色设定一致，未见明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [1.88, 2.88, 4.12], \"reason\": \"圆柱向女孩倾斜、女孩抬眼看均已表现，但圆柱体落下砸向女孩的结果没有在画面中呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [4.12], \"reason\": \"所有可见帧中未出现肢体或面部崩坏、物体凭空出现消失或字幕文字。\"}], \"observations\": [{\"id\": \"kick-s1c1-probe\", \"seen\": \"开头的独立镜头中罐状小圆柱体在空中翻滚，周围有飞散碎屑；随后切换到女孩与大型圆柱体的场景，罐状物不再出现。\", \"evidence\": [0.75, 1.88]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:52:23Z",
+ "parsed": {
+  "id": "kick-s1c1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     4.12
+    ],
+    "reason": "特写镜头中女孩瞳孔朝上，视线朝画面右上方看。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.12
+    ],
+    "reason": "画面右上方有一根带裂纹的大型圆柱体，位置高于女孩并朝她方向倾斜。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.88,
+     4.12
+    ],
+    "reason": "双马尾女孩和两名西装男的造型、画风与角色设定一致，未见明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.88,
+     2.88,
+     4.12
+    ],
+    "reason": "圆柱向女孩倾斜、女孩抬眼看均已表现，但圆柱体落下砸向女孩的结果没有在画面中呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     4.12
+    ],
+    "reason": "所有可见帧中未出现肢体或面部崩坏、物体凭空出现消失或字幕文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c1-probe",
+    "seen": "开头的独立镜头中罐状小圆柱体在空中翻滚，周围有飞散碎屑；随后切换到女孩与大型圆柱体的场景，罐状物不再出现。",
+    "evidence": [
+     0.75,
+     1.88
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

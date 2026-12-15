@@ -1,0 +1,94 @@
+{
+ "key": "aed5309c3dd76944295c763bc545304e0cea0a5f4ada95fb20292472ee4def81",
+ "tag": "R07/kick/J4/s3c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8527,
+  "completion_tokens": 399,
+  "total_tokens": 8926,
+  "prompt_tokens_details": {
+   "cached_tokens": 640
+  },
+  "prompt_cache_hit_tokens": 640,
+  "prompt_cache_miss_tokens": 7887
+ },
+ "elapsed_s": 5.74,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"id\": \"kick-s3c2\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.71, 1.83], \"reason\": \"一个穿深灰西装打深蓝领带、浅棕刺发的男生出现，并在F15抬腿做出高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [1.96, 2.08], \"reason\": \"F16起其靴尖接触左侧巨大灰色金属圆柱体并使其破裂。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.71, 1.96], \"reason\": \"人物身份、发型服饰和画风与角色设定一致，未见崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.71, 1.96, 2.08], \"reason\": \"抬腿、起脚、接触圆柱体并使其破裂的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [1.96, 4.25], \"reason\": \"道具数量稳定，无肢体崩坏、无悬浮穿模、画面无文字字幕。\"}], \"observations\": [{\"id\": \"kick-s3c2-probe\", \"seen\": \"脚步特写从抬起变为踩实（0.00-1.58秒），约1.96秒起靴尖接触圆柱体，圆柱体出现裂纹并在后续帧中轻微偏转，画面中有一名双马尾女孩背对镜头。\", \"evidence\": [0.0, 1.58, 1.96, 4.25]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:35:17Z",
+ "parsed": {
+  "id": "kick-s3c2",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.71,
+     1.83
+    ],
+    "reason": "一个穿深灰西装打深蓝领带、浅棕刺发的男生出现，并在F15抬腿做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     1.96,
+     2.08
+    ],
+    "reason": "F16起其靴尖接触左侧巨大灰色金属圆柱体并使其破裂。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.71,
+     1.96
+    ],
+    "reason": "人物身份、发型服饰和画风与角色设定一致，未见崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.71,
+     1.96,
+     2.08
+    ],
+    "reason": "抬腿、起脚、接触圆柱体并使其破裂的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     1.96,
+     4.25
+    ],
+    "reason": "道具数量稳定，无肢体崩坏、无悬浮穿模、画面无文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c2-probe",
+    "seen": "脚步特写从抬起变为踩实（0.00-1.58秒），约1.96秒起靴尖接触圆柱体，圆柱体出现裂纹并在后续帧中轻微偏转，画面中有一名双马尾女孩背对镜头。",
+    "evidence": [
+     0.0,
+     1.58,
+     1.96,
+     4.25
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

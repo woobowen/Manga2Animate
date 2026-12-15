@@ -1,0 +1,28 @@
+{
+ "key": "e4f8c9114d6a7191b3e71feb799313bcaa8456824a6a5b26abd853abadd3ebdb",
+ "tag": "R07/elf3/J4-observe/s2c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7884,
+  "completion_tokens": 222,
+  "total_tokens": 8106,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 7756
+ },
+ "elapsed_s": 6.34,
+ "n_images": 37,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.79, \"people\": [\"画面前方的人物：只可见伸出的右手，皮肤色，五指张开，掌心朝向画面，动作僵硬；袖口为紫色和深紫色\"], \"props\": [], \"scene\": \"蓝天背景，有放射状的速度线；画面左边是浅色岩壁的边缘，天空放射出白色闪光；岩壁边缘有两个黑色剪影：一个戴尖帽、穿长袍，形状细长，另一个是坐着的团块状\"], \"text\": \"无\"}, {\"t0\": 3.92, \"t1\": 5.0, \"people\": [\"精灵少女：银白色长直发，有刘海，尖耳，紫色眼睛；表情是惊讶、害怕，嘴巴张开，露出牙齿，额头和脸颊有阴影线，脸左侧有一滴汗珠\"], \"props\": [], \"scene\": \"背景是模糊的蓝灰色竖向纹理\"], \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:40:53Z",
+ "error": "parse: Expecting ',' delimiter: line 1 column 197 (char 196)"
+}

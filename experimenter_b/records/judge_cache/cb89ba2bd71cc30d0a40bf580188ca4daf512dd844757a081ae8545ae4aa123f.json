@@ -1,0 +1,52 @@
+{
+ "key": "cb89ba2bd71cc30d0a40bf580188ca4daf512dd844757a081ae8545ae4aa123f",
+ "tag": "R07/elf3/SPEC/s2c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 526,
+  "completion_tokens": 183,
+  "total_tokens": 709,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 398
+ },
+ "elapsed_s": 2.04,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"精灵少女脸颊上恰好一滴汗珠流下\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"精灵少女拥有长直银白色头发、整齐刘海和较长侧发\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"精灵少女肤色白皙、紫色眼睛、突出的尖精灵耳\", \"status\": \"CONSISTENT\", \"quote\": \"精灵少女：银白发，尖耳，紫色眼睛，表情震惊、紧张，张嘴或咬紧牙，脸上有汗珠，几乎静止\", \"t0\": 1.42, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:52Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "精灵少女脸颊上恰好一滴汗珠流下",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "精灵少女拥有长直银白色头发、整齐刘海和较长侧发",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "精灵少女肤色白皙、紫色眼睛、突出的尖精灵耳",
+    "status": "CONSISTENT",
+    "quote": "精灵少女：银白发，尖耳，紫色眼睛，表情震惊、紧张，张嘴或咬紧牙，脸上有汗珠，几乎静止",
+    "t0": 1.42,
+    "t1": 5.0
+   }
+  ]
+ }
+}

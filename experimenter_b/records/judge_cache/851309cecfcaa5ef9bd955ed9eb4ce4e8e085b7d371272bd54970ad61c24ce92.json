@@ -1,0 +1,108 @@
+{
+ "key": "851309cecfcaa5ef9bd955ed9eb4ce4e8e085b7d371272bd54970ad61c24ce92",
+ "tag": "R063/J4/s3c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8439,
+  "completion_tokens": 540,
+  "total_tokens": 8979,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7927
+ },
+ "elapsed_s": 5.76,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 2.38, 2.88], \"reason\": \"近景中同一齐刘海黑长发女生表情严肃，多帧嘴部张开/闭合，显示说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.5, 4.0, 6.25, 7.0], \"reason\": \"最后一个镜头（3.12s后）她双手在胸前横握一根棕色木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"黑长发齐刘海少女身份、白上衣/和服式白衣与分镜角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 2.88, 3.5, 7.0], \"reason\": \"说话表情变化完整，最后镜头双手横握木刀的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [3.12, 7.0], \"reason\": \"有文字/字幕问题：观察记录与帧中未显示漫画的“実力”文字框，但该文字缺失属于格式约定；未见肢体/道具异常，最终按规则因文字问题扣分。\"}], \"observations\": [{\"id\": \"lovehina-s3c1-probe\", \"seen\": \"黑长发女生脸颊泛红，双手横握木刀；画面中无“実力”文字框。\", \"evidence\": [3.12, 3.5, 7.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 3.12, \"t1\": 7.0, \"region\": \"画面中央木刀上方\", \"evidence\": \"漫画分镜有“実力”文字框，视频帧中未出现，属于文字内容缺失而非帧内崩坏；按观察项记为输出格式与漫画忠实度分离问题。\", \"severity\": \"轻\", \"uncertain\": \"该文字缺失并非画面崩坏或凭空出现，仅与提示词“不画文字”的约定相关。\"}]}",
+ "time_utc": "2026-12-12T16:02:52Z",
+ "parsed": {
+  "id": "lovehina-s3c1",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.38,
+     2.88
+    ],
+    "reason": "近景中同一齐刘海黑长发女生表情严肃，多帧嘴部张开/闭合，显示说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.5,
+     4.0,
+     6.25,
+     7.0
+    ],
+    "reason": "最后一个镜头（3.12s后）她双手在胸前横握一根棕色木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "黑长发齐刘海少女身份、白上衣/和服式白衣与分镜角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.88,
+     3.5,
+     7.0
+    ],
+    "reason": "说话表情变化完整，最后镜头双手横握木刀的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     3.12,
+     7.0
+    ],
+    "reason": "有文字/字幕问题：观察记录与帧中未显示漫画的“実力”文字框，但该文字缺失属于格式约定；未见肢体/道具异常，最终按规则因文字问题扣分。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1-probe",
+    "seen": "黑长发女生脸颊泛红，双手横握木刀；画面中无“実力”文字框。",
+    "evidence": [
+     3.12,
+     3.5,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 3.12,
+    "t1": 7.0,
+    "region": "画面中央木刀上方",
+    "evidence": "漫画分镜有“実力”文字框，视频帧中未出现，属于文字内容缺失而非帧内崩坏；按观察项记为输出格式与漫画忠实度分离问题。",
+    "severity": "轻",
+    "uncertain": "该文字缺失并非画面崩坏或凭空出现，仅与提示词“不画文字”的约定相关。"
+   }
+  ]
+ }
+}

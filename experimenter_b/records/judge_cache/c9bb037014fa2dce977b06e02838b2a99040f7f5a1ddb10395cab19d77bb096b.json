@@ -1,0 +1,105 @@
+{
+ "key": "c9bb037014fa2dce977b06e02838b2a99040f7f5a1ddb10395cab19d77bb096b",
+ "tag": "R07/elf3/seam/s2c1->s3c3/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5127,
+  "completion_tokens": 360,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.92,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1->s3c3\", \"before\": {\"people\": \"银发精灵耳女性，紫色内衬，惊恐表情，瞳孔缩小，脸有汗滴\", \"objects\": \"无\", \"scene\": \"模糊的室内/近景背景\"}, \"after\": {\"people\": \"黑发男性剑士，蓝色上衣、护甲、深色长裤、长剑入鞘，奔跑战斗姿态；多个类似蜥蜴的魔物\", \"objects\": \"长剑、剑鞘、魔物群\", \"scene\": \"空旷的沙土地面，巨大烟尘背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"反应转揭示，前后人物不同，不适用人物延续检查。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段角色为震惊反应，后段直接切到奔跑与魔物追逐，符合反应后揭示画面的逻辑。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"从角色表情特写突然切到大景别追逐场面，符合反应转揭示的切镜类型，空间转换自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:17:41Z",
+ "parsed": {
+  "id": "elf3-s2c1->s3c3",
+  "before": {
+   "people": "银发精灵耳女性，紫色内衬，惊恐表情，瞳孔缩小，脸有汗滴",
+   "objects": "无",
+   "scene": "模糊的室内/近景背景"
+  },
+  "after": {
+   "people": "黑发男性剑士，蓝色上衣、护甲、深色长裤、长剑入鞘，奔跑战斗姿态；多个类似蜥蜴的魔物",
+   "objects": "长剑、剑鞘、魔物群",
+   "scene": "空旷的沙土地面，巨大烟尘背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "反应转揭示，前后人物不同，不适用人物延续检查。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段角色为震惊反应，后段直接切到奔跑与魔物追逐，符合反应后揭示画面的逻辑。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "从角色表情特写突然切到大景别追逐场面，符合反应转揭示的切镜类型，空间转换自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

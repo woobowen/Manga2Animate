@@ -1,0 +1,118 @@
+{
+ "key": "c64fd93651e796f1d33121e745e4afc64b4005e83882f421ef97667a90b30de5",
+ "tag": "R063/J4/s2c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8442,
+  "completion_tokens": 719,
+  "total_tokens": 9161,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7930
+ },
+ "elapsed_s": 6.48,
+ "n_images": 32,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "stage": "compare"
+ },
+ "raw_text": "```json\n{\n  \"id\": \"lovehina-s2c1\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.12, 0.54],\n      \"reason\": \"戴圆框眼镜的少年在木质横梁旁张嘴、流汗、双手扶梁，表现出明显的受惊状态。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.75, 2.25],\n      \"reason\": \"宽镜头中少年与黑发少女同处一个画面，少女抱臂站立面向少年。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.12, 0.50],\n      \"reason\": \"在少年惊恐的特写镜头左侧，可见木质刀尖/木刺插在木柱上。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.12, 1.25],\n      \"reason\": \"眼镜男生和黑发少女的外貌、发型、服饰与角色设定基本一致，画风稳定。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"0.5\",\n      \"evidence\": [0.67, 1.25],\n      \"reason\": \"少年受惊和少女对峙的动作完整，但少年后脑被木棍打到/接近的过程在帧中表现不连贯，存在头部后方的残影。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0\",\n      \"evidence\": [0.67, 1.25],\n      \"reason\": \"画面左上方出现一根无支撑悬浮的木棍从少年头部后方穿过，随后消失，且少年头发形状发生突变。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-s2c1-probe\",\n      \"seen\": \"视频中未明确显示木棍击中后脑的接触瞬间，但有木棍从少年头部后方穿过的画面；柱上的木刀/木刺随后消失。\",\n      \"evidence\": [0.67, 1.25]\n    }\n  ],\n  \"review_needed\": false,\n  \"defects\": [\n    {\n      \"t0\": 0.67,\n      \"t1\": 1.25,\n      \"region\": \"左上\",\n      \"evidence\": \"画面左上方出现一根木棍，从少年头部后方穿过，随后在F15消失。\",\n      \"severity\": \"中\",\n      \"uncertain\": \"抽帧间隔可能导致木棍的完整动作过程未完全呈现。\"\n    },\n    {\n      \"t0\": 0.0,\n      \"t1\": 0.62,\n      \"region\": \"左中\",\n      \"evidence\": \"木质尖刺状物体从画面左侧伸出并刺入木柱，F02起该尖刺位置与木柱上的裂纹/痕迹发生变化，随后消失。\",\n      \"severity\": \"轻\",\n      \"uncertain\": \"镜头切换导致尖刺物体消失过程不清晰。\"\n    }\n  ]\n}\n```",
+ "time_utc": "2026-12-12T16:01:23Z",
+ "parsed": {
+  "id": "lovehina-s2c1",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.54
+    ],
+    "reason": "戴圆框眼镜的少年在木质横梁旁张嘴、流汗、双手扶梁，表现出明显的受惊状态。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     2.25
+    ],
+    "reason": "宽镜头中少年与黑发少女同处一个画面，少女抱臂站立面向少年。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.5
+    ],
+    "reason": "在少年惊恐的特写镜头左侧，可见木质刀尖/木刺插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     1.25
+    ],
+    "reason": "眼镜男生和黑发少女的外貌、发型、服饰与角色设定基本一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.67,
+     1.25
+    ],
+    "reason": "少年受惊和少女对峙的动作完整，但少年后脑被木棍打到/接近的过程在帧中表现不连贯，存在头部后方的残影。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     0.67,
+     1.25
+    ],
+    "reason": "画面左上方出现一根无支撑悬浮的木棍从少年头部后方穿过，随后消失，且少年头发形状发生突变。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1-probe",
+    "seen": "视频中未明确显示木棍击中后脑的接触瞬间，但有木棍从少年头部后方穿过的画面；柱上的木刀/木刺随后消失。",
+    "evidence": [
+     0.67,
+     1.25
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 0.67,
+    "t1": 1.25,
+    "region": "左上",
+    "evidence": "画面左上方出现一根木棍，从少年头部后方穿过，随后在F15消失。",
+    "severity": "中",
+    "uncertain": "抽帧间隔可能导致木棍的完整动作过程未完全呈现。"
+   },
+   {
+    "t0": 0.0,
+    "t1": 0.62,
+    "region": "左中",
+    "evidence": "木质尖刺状物体从画面左侧伸出并刺入木柱，F02起该尖刺位置与木柱上的裂纹/痕迹发生变化，随后消失。",
+    "severity": "轻",
+    "uncertain": "镜头切换导致尖刺物体消失过程不清晰。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "key": "684f47a7e5fa28b8431b613330b0bdb09c770d9cbe11ddbd36d650a10475bb6b",
+ "tag": "R07/kick/seg/WHc1w2/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8326,
+  "completion_tokens": 325,
+  "total_tokens": 8651,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 8070
+ },
+ "elapsed_s": 5.38,
+ "n_images": 36,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   6.0,
+   6.25,
+   6.75,
+   7.25,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.0833,
+   8.125,
+   8.2083,
+   8.25,
+   8.3333,
+   8.375,
+   8.4583,
+   8.5,
+   8.5833,
+   8.7083,
+   8.75,
+   8.8333,
+   8.9583,
+   9.0833,
+   9.2083,
+   9.25,
+   9.3333,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.75,
+   9.8333,
+   9.9583,
+   10.2083
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [6.0, 7.5], \"reason\": \"F01-F08 帧中双马尾女孩睁大眼睛、张嘴，呈现惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [8.0, 9.75], \"reason\": \"F09 起切换为金发角色眼睛特写，瞳孔清晰睁大，表现察觉险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [6.0, 8.0], \"reason\": \"女孩与金发角色形象、发型服饰及画风与角色设定基本一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [6.0, 9.75], \"reason\": \"惊恐表情与察觉险情的眼睛特写均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [6.0, 10.21], \"reason\": \"各帧无肢体或面部崩坏，无文字或字幕出现。\"}], \"observations\": [{\"id\": \"kick-WHc1w2-probe\", \"seen\": \"图像中未出现文字台词，无法从画面判断喊声\", \"evidence\": []}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:21:02Z",
+ "parsed": {
+  "id": "kick-WHc1w2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     6.0,
+     7.5
+    ],
+    "reason": "F01-F08 帧中双马尾女孩睁大眼睛、张嘴，呈现惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     8.0,
+     9.75
+    ],
+    "reason": "F09 起切换为金发角色眼睛特写，瞳孔清晰睁大，表现察觉险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     6.0,
+     8.0
+    ],
+    "reason": "女孩与金发角色形象、发型服饰及画风与角色设定基本一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     6.0,
+     9.75
+    ],
+    "reason": "惊恐表情与察觉险情的眼睛特写均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     6.0,
+     10.21
+    ],
+    "reason": "各帧无肢体或面部崩坏，无文字或字幕出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w2-probe",
+    "seen": "图像中未出现文字台词，无法从画面判断喊声",
+    "evidence": []
+   }
+  ],
+  "review_needed": false
+ }
+}

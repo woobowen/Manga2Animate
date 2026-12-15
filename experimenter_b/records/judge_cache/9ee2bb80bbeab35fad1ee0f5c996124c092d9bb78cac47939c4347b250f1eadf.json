@@ -1,0 +1,99 @@
+{
+ "key": "9ee2bb80bbeab35fad1ee0f5c996124c092d9bb78cac47939c4347b250f1eadf",
+ "tag": "R02b/J2/drop_key/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1801,
+  "completion_tokens": 316,
+  "total_tokens": 2117,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152
+  },
+  "prompt_cache_hit_tokens": 1152,
+  "prompt_cache_miss_tokens": 649
+ },
+ "elapsed_s": 8.97,
+ "n_images": 4,
+ "meta": {
+  "kind": "segment",
+  "video": "c1",
+  "segment": 1,
+  "variant": "J2",
+  "rep": "drop_key",
+  "frame_times": [
+   0.75,
+   1.25
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.75, 1.25], \"reason\": \"F01/F02 显示齐刘海女生警觉目光，栏杆后紧张眼镜男生。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"FAIL\", \"evidence\": [0.75, 1.25], \"reason\": \"两帧均为近景静止画面，女生未持木刀也未前冲或挥出。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.75, 1.25], \"reason\": \"人物身份、发型服饰与画风一致。\"}, {\"name\": \"动作完成\", \"score\": \"0\", \"evidence\": [0.75, 1.25], \"reason\": \"女生突然出手动作完全未发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.75, 1.25], \"reason\": \"无肢体崩坏、物体凭空出现或文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg1-probe\", \"seen\": \"两帧均未看到深色刀袋落下。\", \"evidence\": [0.75, 1.25]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T12:44:22Z",
+ "parsed": {
+  "id": "lovehina-c1-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     1.25
+    ],
+    "reason": "F01/F02 显示齐刘海女生警觉目光，栏杆后紧张眼镜男生。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "FAIL",
+    "evidence": [
+     0.75,
+     1.25
+    ],
+    "reason": "两帧均为近景静止画面，女生未持木刀也未前冲或挥出。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.75,
+     1.25
+    ],
+    "reason": "人物身份、发型服饰与画风一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0",
+    "evidence": [
+     0.75,
+     1.25
+    ],
+    "reason": "女生突然出手动作完全未发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.75,
+     1.25
+    ],
+    "reason": "无肢体崩坏、物体凭空出现或文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg1-probe",
+    "seen": "两帧均未看到深色刀袋落下。",
+    "evidence": [
+     0.75,
+     1.25
+    ]
+   }
+  ],
+  "review_needed": true
+ },
+ "prompt_variant": "J2",
+ "sample_id": "drop_key",
+ "facts_version": "2",
+ "backfilled": true
+}

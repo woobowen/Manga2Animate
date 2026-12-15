@@ -1,0 +1,139 @@
+{
+ "key": "a4cceeb2f207e8c242507405f77fec00c8a31ddacee5af33cfbae6d5d353c006",
+ "tag": "R04/base/seg/s2c3/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7814,
+  "total_tokens": 8278,
+  "completion_tokens": 464,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6631
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 61.71,
+ "n_images": 33,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s1",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.25], \"reason\": \"F02-F03 近景中，眼镜男生在木柱旁闭眼张嘴、流汗，表现出受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 1.42], \"reason\": \"F13-F17 宽景中，女生与男生同处一画面，女生站立抱臂、面向男生。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.12, 0.5], \"reason\": \"F02-F06 特写里，木柱上可见插着的木刀刀尖（棒状物）和木屑。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 1.04], \"reason\": \"人物身份、黑发眼镜男生和持木刀的女生与分镜一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [1.17, 1.25], \"reason\": \"男生受惊动作和女生抱臂对峙完整；但木棍打到后脑的衔接只有短暂过渡帧，过程不清晰。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 1.25], \"reason\": \"木棍在 F14-F15 打到男生后脑后迅速消失，有物体凭空消失的瑕疵，其余无崩坏。\"}], \"observations\": [{\"id\": \"lovehina-s2c3-probe\", \"seen\": \"F14 短暂出现一根木棍飞向男生后脑，F15 后木棍消失，未见持续接触或后续反应。\", \"evidence\": [1.17, 1.25]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:39:30Z",
+ "parsed": {
+  "id": "lovehina-s2c3",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.25
+    ],
+    "reason": "F02-F03 近景中，眼镜男生在木柱旁闭眼张嘴、流汗，表现出受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     1.42
+    ],
+    "reason": "F13-F17 宽景中，女生与男生同处一画面，女生站立抱臂、面向男生。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.5
+    ],
+    "reason": "F02-F06 特写里，木柱上可见插着的木刀刀尖（棒状物）和木屑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     1.04
+    ],
+    "reason": "人物身份、黑发眼镜男生和持木刀的女生与分镜一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.25
+    ],
+    "reason": "男生受惊动作和女生抱臂对峙完整；但木棍打到后脑的衔接只有短暂过渡帧，过程不清晰。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.25
+    ],
+    "reason": "木棍在 F14-F15 打到男生后脑后迅速消失，有物体凭空消失的瑕疵，其余无崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3-probe",
+    "seen": "F14 短暂出现一根木棍飞向男生后脑，F15 后木棍消失，未见持续接触或后续反应。",
+    "evidence": [
+     1.17,
+     1.25
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

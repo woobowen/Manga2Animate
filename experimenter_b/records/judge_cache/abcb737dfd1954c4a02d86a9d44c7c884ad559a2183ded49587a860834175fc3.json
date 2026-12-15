@@ -1,0 +1,105 @@
+{
+ "key": "abcb737dfd1954c4a02d86a9d44c7c884ad559a2183ded49587a860834175fc3",
+ "tag": "R07/elf3/seam/s2c3->s3c2/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5231,
+  "completion_tokens": 464,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 32.68,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3->s3c2\", \"before\": {\"people\": \"精灵少女玛丽（银色长直发、尖耳、深紫色衣领），神情惊讶，额头流汗，嘴巴张开\", \"objects\": \"无\", \"scene\": \"极近特写，背景纯白\"}, \"after\": {\"people\": \"黑发少年和真（蓝色镶金边短外套、深蓝色内衬、黑裤黑靴、腰带、手套、右手持剑），神情紧张咬牙，正向前奔跑；身后有绿、棕色多只带红眼、尖牙的蜥蜴型魔物\", \"objects\": \"和真右手持银色剑并握白色剑鞘，腰间挂棕色皮包，周围有大片灰白色烟尘\", \"scene\": \"户外泥土地面、蓝天白云，魔物们从烟尘中涌出\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾始终是银发精灵少女玛丽的极近特写，后段开头转变为黑发少年和真及魔物，人物与服饰完全改变，属于反应转揭示的正常切镜\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段玛丽仅是惊讶的反应动作，无物品交互；后段揭示和真持剑奔跑及身后魔物追逐的状态，两者无直接物品状态冲突\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"符合反应转揭示的切镜逻辑，从玛丽惊讶的特写反应，直接切到和真被魔物追逐的紧张场面，空间自然过渡，成功揭示了追逐场面\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:19:27Z",
+ "parsed": {
+  "id": "elf3-s2c3->s3c2",
+  "before": {
+   "people": "精灵少女玛丽（银色长直发、尖耳、深紫色衣领），神情惊讶，额头流汗，嘴巴张开",
+   "objects": "无",
+   "scene": "极近特写，背景纯白"
+  },
+  "after": {
+   "people": "黑发少年和真（蓝色镶金边短外套、深蓝色内衬、黑裤黑靴、腰带、手套、右手持剑），神情紧张咬牙，正向前奔跑；身后有绿、棕色多只带红眼、尖牙的蜥蜴型魔物",
+   "objects": "和真右手持银色剑并握白色剑鞘，腰间挂棕色皮包，周围有大片灰白色烟尘",
+   "scene": "户外泥土地面、蓝天白云，魔物们从烟尘中涌出"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾始终是银发精灵少女玛丽的极近特写，后段开头转变为黑发少年和真及魔物，人物与服饰完全改变，属于反应转揭示的正常切镜"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段玛丽仅是惊讶的反应动作，无物品交互；后段揭示和真持剑奔跑及身后魔物追逐的状态，两者无直接物品状态冲突"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "符合反应转揭示的切镜逻辑，从玛丽惊讶的特写反应，直接切到和真被魔物追逐的紧张场面，空间自然过渡，成功揭示了追逐场面"
+   }
+  ],
+  "review_needed": false
+ }
+}

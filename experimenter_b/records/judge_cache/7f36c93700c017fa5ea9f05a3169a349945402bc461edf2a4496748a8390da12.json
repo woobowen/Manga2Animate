@@ -1,0 +1,95 @@
+{
+ "key": "7f36c93700c017fa5ea9f05a3169a349945402bc461edf2a4496748a8390da12",
+ "tag": "R04/base/seam/s2c3->s3c1/J1-seam/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 418,
+  "total_tokens": 4608,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 222
+ },
+ "elapsed_s": 5.73,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3->s3c1\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣、深色百褶裙；男生：黑色短发、戴眼镜，白色上衣\", \"objects\": \"木刀（女生持有，扛在右肩）；木栏杆（男生手扶）\", \"scene\": \"户外木制走廊，背景为蓝天白云\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣\", \"objects\": \"无（近景未见物品）\", \"scene\": \"户外，背景为蓝天白云\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.0], \"evidence_after\": [0.0], \"reason\": \"前段结尾女生为黑长直齐刘海、白上衣，后段开头近景人物发型、发色、刘海及白上衣领口均一致，可确认为同一角色。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.0], \"evidence_after\": [0.0], \"reason\": \"前段女生双手交叉抱胸、木刀扛于肩并用手扶住；后段切至面部特写，手部及木刀均不可见，属景别造成的合理不可见，但构图上失去木刀支撑的视觉延续，存在轻微可察觉的跳切感。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.0], \"evidence_after\": [0.0], \"reason\": \"切镜类型为对峙转特写，前段以男生为前景对视女生，后段切至女生面部特写，景别推进自然，背景同为蓝天白云，符合反打及淡去背景的允许变化。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:47:27Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c1",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，白色上衣、深色百褶裙；男生：黑色短发、戴眼镜，白色上衣",
+   "objects": "木刀（女生持有，扛在右肩）；木栏杆（男生手扶）",
+   "scene": "户外木制走廊，背景为蓝天白云"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，白色上衣",
+   "objects": "无（近景未见物品）",
+   "scene": "户外，背景为蓝天白云"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段结尾女生为黑长直齐刘海、白上衣，后段开头近景人物发型、发色、刘海及白上衣领口均一致，可确认为同一角色。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段女生双手交叉抱胸、木刀扛于肩并用手扶住；后段切至面部特写，手部及木刀均不可见，属景别造成的合理不可见，但构图上失去木刀支撑的视觉延续，存在轻微可察觉的跳切感。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "切镜类型为对峙转特写，前段以男生为前景对视女生，后段切至女生面部特写，景别推进自然，背景同为蓝天白云，符合反打及淡去背景的允许变化。"
+   }
+  ],
+  "review_needed": false
+ }
+}

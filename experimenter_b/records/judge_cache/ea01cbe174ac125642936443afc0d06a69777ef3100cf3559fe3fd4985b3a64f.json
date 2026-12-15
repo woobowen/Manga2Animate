@@ -1,0 +1,102 @@
+{
+ "key": "ea01cbe174ac125642936443afc0d06a69777ef3100cf3559fe3fd4985b3a64f",
+ "tag": "R07/elf3/seam/WHc1w2->WHc1w3/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4770,
+  "completion_tokens": 418,
+  "total_tokens": 5188,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 162
+ },
+ "elapsed_s": 7.0,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w2->WHc1w3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s4",
+  "step": "whole",
+  "frame_times": [
+   9.2083,
+   9.3333,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.8333,
+   9.9583,
+   10.0,
+   10.125,
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc1w2->WHc1w3\", \"before\": {\"people\": \"精灵女性，银白长发，紫色眼睛，尖耳，穿着紫色衣物，表情由惊讶转为极度惊恐\", \"objects\": \"无\", \"scene\": \"浅灰蓝色背景，带有锯齿形惊吓特效符号\"}, \"after\": {\"people\": \"黑发男性，蓝色服饰，手持长剑，奔跑姿态；背景有多个绿色和棕色的魔兽生物\", \"objects\": \"长剑（由男性持有，处于挥动状态）、身后大团烟尘\", \"scene\": \"户外沙地/荒地背景，天空有放射状线条\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [9.21, 9.96], \"evidence_after\": [10.0, 10.75], \"reason\": \"前段结尾是银发精灵女性，后段开头是黑发男性，角色完全变更，无服饰延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [9.21, 9.96], \"evidence_after\": [10.0, 10.75], \"reason\": \"反应转揭示的切镜类型允许场景和人物切换，但前段无动作和物品，后段是激烈的奔跑战斗，存在明显的动作和物品状态的不延续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [9.21, 9.96], \"evidence_after\": [10.0, 10.75], \"reason\": \"切镜类型为反应转揭示，前段为精灵看到场景后的惊恐反应，后段为揭示她所看到的具体场景（男主被魔兽追逐），符合正常的转场逻辑，空间从特写切换为大场景，属于允许的变化。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:29:12Z",
+ "parsed": {
+  "id": "elf3-WHc1w2->WHc1w3",
+  "before": {
+   "people": "精灵女性，银白长发，紫色眼睛，尖耳，穿着紫色衣物，表情由惊讶转为极度惊恐",
+   "objects": "无",
+   "scene": "浅灰蓝色背景，带有锯齿形惊吓特效符号"
+  },
+  "after": {
+   "people": "黑发男性，蓝色服饰，手持长剑，奔跑姿态；背景有多个绿色和棕色的魔兽生物",
+   "objects": "长剑（由男性持有，处于挥动状态）、身后大团烟尘",
+   "scene": "户外沙地/荒地背景，天空有放射状线条"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     9.21,
+     9.96
+    ],
+    "evidence_after": [
+     10.0,
+     10.75
+    ],
+    "reason": "前段结尾是银发精灵女性，后段开头是黑发男性，角色完全变更，无服饰延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     9.21,
+     9.96
+    ],
+    "evidence_after": [
+     10.0,
+     10.75
+    ],
+    "reason": "反应转揭示的切镜类型允许场景和人物切换，但前段无动作和物品，后段是激烈的奔跑战斗，存在明显的动作和物品状态的不延续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     9.21,
+     9.96
+    ],
+    "evidence_after": [
+     10.0,
+     10.75
+    ],
+    "reason": "切镜类型为反应转揭示，前段为精灵看到场景后的惊恐反应，后段为揭示她所看到的具体场景（男主被魔兽追逐），符合正常的转场逻辑，空间从特写切换为大场景，属于允许的变化。"
+   }
+  ],
+  "review_needed": false
+ }
+}

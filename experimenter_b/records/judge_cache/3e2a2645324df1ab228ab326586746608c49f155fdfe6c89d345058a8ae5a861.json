@@ -1,0 +1,70 @@
+{
+ "key": "3e2a2645324df1ab228ab326586746608c49f155fdfe6c89d345058a8ae5a861",
+ "tag": "R063ctl/J4-observe/s1c3__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6260,
+  "total_tokens": 6540,
+  "completion_tokens": 280,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5568
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 19.16,
+ "n_images": 29,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__benign_crf32",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.5, \"people\": [\"女性：黑色长直发齐刘海，面部特写，眼神锐利，表情不悦，静止\", \"男性：黑色短发，戴圆框眼镜，身穿白色短袖上衣，趴在木质栏杆上，表情紧张，额头有汗滴线条\"], \"props\": [\"男性：木质栏杆，棕色\"], \"scene\": \"日间木质走廊/缘侧，背景可见绿植和天空\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 4.0, \"people\": [\"女性：黑色长发，身穿白色短袖上衣和深色百褶裙，双手持木刀，表情愤怒张嘴，挥刀动作\"], \"props\": [\"女性：木质木刀，棕色，1把\", \"女性：深蓝色/黑色长条形包，1个\"], \"scene\": \"白色背景，带有密集的垂直速度线\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.5, \"t1\": 4.0, \"region\": \"右中\", \"what\": \"深蓝色/黑色长条形包悬空，没有任何支撑物，且在空中移动\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:18:08Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.5,
+    "people": [
+     "女性：黑色长直发齐刘海，面部特写，眼神锐利，表情不悦，静止",
+     "男性：黑色短发，戴圆框眼镜，身穿白色短袖上衣，趴在木质栏杆上，表情紧张，额头有汗滴线条"
+    ],
+    "props": [
+     "男性：木质栏杆，棕色"
+    ],
+    "scene": "日间木质走廊/缘侧，背景可见绿植和天空",
+    "text": "无"
+   },
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "people": [
+     "女性：黑色长发，身穿白色短袖上衣和深色百褶裙，双手持木刀，表情愤怒张嘴，挥刀动作"
+    ],
+    "props": [
+     "女性：木质木刀，棕色，1把",
+     "女性：深蓝色/黑色长条形包，1个"
+    ],
+    "scene": "白色背景，带有密集的垂直速度线",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "region": "右中",
+    "what": "深蓝色/黑色长条形包悬空，没有任何支撑物，且在空中移动",
+    "confidence": "高"
+   }
+  ]
+ }
+}

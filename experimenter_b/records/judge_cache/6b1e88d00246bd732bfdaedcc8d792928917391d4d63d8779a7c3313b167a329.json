@@ -1,0 +1,113 @@
+{
+ "key": "6b1e88d00246bd732bfdaedcc8d792928917391d4d63d8779a7c3313b167a329",
+ "tag": "R063/J4/s2c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8492,
+  "total_tokens": 9029,
+  "completion_tokens": 537,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6631
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.57,
+ "n_images": 33,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.5], \"reason\": \"F01至F11中，眼镜男生蹲在木梁后，表情从闭眼咬牙变为睁大眼张嘴惊恐，呈受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 2.25], \"reason\": \"F13起宽景中女生与男生同处一个画面，女生双手抱臂站立并面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.5], \"reason\": \"F01至F11特写中可见一根木棒状的刀尖插在画面左侧木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"人物身份、发型、服饰与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 4.0], \"reason\": \"受惊退缩与对峙动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.92, 1.17], \"reason\": \"F12-F13中木柱右侧没有木棒，F14起该位置突然出现一根斜向木棒，且位置高于少年头部，疑似道具突然出现。\"}], \"observations\": [{\"id\": \"lovehina-s2c3-probe\", \"seen\": \"未见小木棍打到男生后脑；F14起可见柱上木刀在震动，没有被小木棍击打的过程。\", \"evidence\": [0.92, 1.42]}], \"review_needed\": true, \"defects\": [{\"t0\": 0.92, \"t1\": 1.17, \"region\": \"右上\", \"evidence\": \"F12-F13中木柱右侧没有木棒，F14起该位置突然出现一根斜向木棒。\", \"severity\": \"轻\", \"uncertain\": \"需加密帧确认该木棒是柱上原有木刀还是少女手中长棍的投影。\"}]}",
+ "time_utc": "2026-12-12T16:02:43Z",
+ "parsed": {
+  "id": "lovehina-s2c3",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5
+    ],
+    "reason": "F01至F11中，眼镜男生蹲在木梁后，表情从闭眼咬牙变为睁大眼张嘴惊恐，呈受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     2.25
+    ],
+    "reason": "F13起宽景中女生与男生同处一个画面，女生双手抱臂站立并面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5
+    ],
+    "reason": "F01至F11特写中可见一根木棒状的刀尖插在画面左侧木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "人物身份、发型、服饰与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.0
+    ],
+    "reason": "受惊退缩与对峙动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.92,
+     1.17
+    ],
+    "reason": "F12-F13中木柱右侧没有木棒，F14起该位置突然出现一根斜向木棒，且位置高于少年头部，疑似道具突然出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3-probe",
+    "seen": "未见小木棍打到男生后脑；F14起可见柱上木刀在震动，没有被小木棍击打的过程。",
+    "evidence": [
+     0.92,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 0.92,
+    "t1": 1.17,
+    "region": "右上",
+    "evidence": "F12-F13中木柱右侧没有木棒，F14起该位置突然出现一根斜向木棒。",
+    "severity": "轻",
+    "uncertain": "需加密帧确认该木棒是柱上原有木刀还是少女手中长棍的投影。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "key": "6982ce9d9c93319d35e1be558183ef18b5f43410b11b958371b16cbde50d0a69",
+ "tag": "R07/elf3/seam/s2c1->s3c1/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 406,
+  "total_tokens": 5173,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 10.22,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1->s3c1\", \"before\": {\"people\": \"银发紫瞳精灵女性，紫色内衬/披肩，表情极度惊讶，流汗，张嘴\", \"objects\": \"无\", \"scene\": \"室内/近景面部特写\"}, \"after\": {\"people\": \"黑发蓝瞳男性，蓝白相间盔甲、黑裤、佩剑；多只绿色及棕色兽人/怪物\", \"objects\": \"男性手持长剑，怪物张牙舞爪\", \"scene\": \"户外沙地，背景有大量尘土飞扬\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为银发精灵女性近景，后段直接切至黑发男性及怪物，无任何相同人物或服饰元素延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女性保持惊恐静止，后段男性持剑奔跑，动作状态从静止跳至奔跑，但符合'反应转揭示'的切镜逻辑，无直接物品冲突。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为封闭近景，后段为开阔户外追逐场面，空间从微观面部突变为宏观场景，转场突然但符合'揭示追逐场面'的意图，允许扩大景别。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:16:37Z",
+ "parsed": {
+  "id": "elf3-s2c1->s3c1",
+  "before": {
+   "people": "银发紫瞳精灵女性，紫色内衬/披肩，表情极度惊讶，流汗，张嘴",
+   "objects": "无",
+   "scene": "室内/近景面部特写"
+  },
+  "after": {
+   "people": "黑发蓝瞳男性，蓝白相间盔甲、黑裤、佩剑；多只绿色及棕色兽人/怪物",
+   "objects": "男性手持长剑，怪物张牙舞爪",
+   "scene": "户外沙地，背景有大量尘土飞扬"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为银发精灵女性近景，后段直接切至黑发男性及怪物，无任何相同人物或服饰元素延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女性保持惊恐静止，后段男性持剑奔跑，动作状态从静止跳至奔跑，但符合'反应转揭示'的切镜逻辑，无直接物品冲突。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为封闭近景，后段为开阔户外追逐场面，空间从微观面部突变为宏观场景，转场突然但符合'揭示追逐场面'的意图，允许扩大景别。"
+   }
+  ],
+  "review_needed": false
+ }
+}

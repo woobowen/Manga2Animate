@@ -1,0 +1,138 @@
+{
+ "key": "babc80eec80345a084223fb12f413609ec58c04e11f99cd31408b0fd08933efb",
+ "tag": "R07/elf3/seg/s3c1/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8490,
+  "completion_tokens": 452,
+  "total_tokens": 8942,
+  "prompt_tokens_details": {
+   "cached_tokens": 8320
+  },
+  "prompt_cache_hit_tokens": 8320,
+  "prompt_cache_miss_tokens": 170
+ },
+ "elapsed_s": 9.64,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s3c1\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.5, 1.0],\n      \"reason\": \"画面显示男孩在前方跑动，其身后有多只张着大嘴的生物成群追逐。\"\n    },\n    {\n      \"id\": \"elf3-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.12, 3.25],\n      \"reason\": \"画面左侧出现一只眼睛被画成叉形的生物，表现为被打倒的状态。\"\n    },\n    {\n      \"id\": \"elf3-S3-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.12, 3.5],\n      \"reason\": \"在被画成叉形眼睛的生物旁边，男孩呈现出跃起挥剑的姿态。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 3.12],\n      \"reason\": \"男孩的发型、服饰，以及生物的画风与原设定基本保持一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 3.12],\n      \"reason\": \"奔跑动势和挥剑击倒生物的动作均有完整表现，动作连贯。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [2.62, 3.12],\n      \"reason\": \"画面中存在较强的速度线遮挡，但没有明显的人物肢体崩坏或物体凭空消失。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-s3c1-probe\",\n      \"seen\": \"画面背景中可见数只大嘴生物在追赶男孩。\",\n      \"evidence\": [0.5, 1.5]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:12:44Z",
+ "parsed": {
+  "id": "elf3-s3c1",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.5,
+     1.0
+    ],
+    "reason": "画面显示男孩在前方跑动，其身后有多只张着大嘴的生物成群追逐。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.25
+    ],
+    "reason": "画面左侧出现一只眼睛被画成叉形的生物，表现为被打倒的状态。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.5
+    ],
+    "reason": "在被画成叉形眼睛的生物旁边，男孩呈现出跃起挥剑的姿态。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "男孩的发型、服饰，以及生物的画风与原设定基本保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "奔跑动势和挥剑击倒生物的动作均有完整表现，动作连贯。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.62,
+     3.12
+    ],
+    "reason": "画面中存在较强的速度线遮挡，但没有明显的人物肢体崩坏或物体凭空消失。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c1-probe",
+    "seen": "画面背景中可见数只大嘴生物在追赶男孩。",
+    "evidence": [
+     0.5,
+     1.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

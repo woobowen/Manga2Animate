@@ -1,0 +1,59 @@
+{
+ "key": "39032dcbe1ac50e73cbec60cb64f457814e94f28f55dec05fb5753ea03a38d5f",
+ "tag": "R063ctl/J4-observe/s1c1__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6260,
+  "total_tokens": 6467,
+  "completion_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 5568
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 11.55,
+ "n_images": 29,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__benign_zoom",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.5, \"people\": [\"左侧女子：黑色长直发齐刘海，肤色偏深，仅上半脸可见，表情严肃；右侧男孩：黑色短发，戴圆框眼镜，穿白色短袖上衣和深色裤子，双手扶木栏杆，表情惊讶\"], \"props\": [], \"scene\": \"木制走廊或阳台，背景有绿树和天空\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 4.0, \"people\": [\"黑发齐刘海女子：穿白色上衣和深色裙装，表情愤怒，右手高举，左手持木刀向下挥动\"], \"props\": [\"女子左手持1把浅棕色木刀\", \"深蓝色书包及背带位于画面右下\"], \"scene\": \"白色背景，带黑色速度线\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:15:34Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.5,
+    "people": [
+     "左侧女子：黑色长直发齐刘海，肤色偏深，仅上半脸可见，表情严肃；右侧男孩：黑色短发，戴圆框眼镜，穿白色短袖上衣和深色裤子，双手扶木栏杆，表情惊讶"
+    ],
+    "props": [],
+    "scene": "木制走廊或阳台，背景有绿树和天空",
+    "text": "无"
+   },
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "people": [
+     "黑发齐刘海女子：穿白色上衣和深色裙装，表情愤怒，右手高举，左手持木刀向下挥动"
+    ],
+    "props": [
+     "女子左手持1把浅棕色木刀",
+     "深蓝色书包及背带位于画面右下"
+    ],
+    "scene": "白色背景，带黑色速度线",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "key": "9e61fd2615e32c9e744b22d1506f05734d86aec09d8123ad81ccc04e9cb4483e",
+ "tag": "R07/kick/J4/s1c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10161,
+  "total_tokens": 10634,
+  "completion_tokens": 473,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 8212
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.42,
+ "n_images": 41,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3"
+ },
+ "raw_text": "{\n  \"id\": \"kick-s1c3\",\n  \"facts\": [\n    {\n      \"id\": \"kick-S1-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [1.5, 4.75],\n      \"reason\": \"双马尾女孩站立，头部略微后仰，眼睛看向画面上方偏右，随后画面推近至其抬视的眼睛。\"\n    },\n    {\n      \"id\": \"kick-S1-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [1.5, 4.75],\n      \"reason\": \"画面右侧可见一个表面有裂纹的大型金属圆柱体斜置，女孩在旁显得很小，暗示其从上方落下。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": 1,\n      \"evidence\": [1.5, 4.75],\n      \"reason\": \"女孩双马尾、浅米色外套、深色裙及及膝袜，两侧男子西装领带，画风与设定一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": 1,\n      \"evidence\": [1.5, 4.75],\n      \"reason\": \"女孩从站立、惊讶到惊恐并抬眼的动作完整发生，大型金属圆柱体在画面中呈现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": 1,\n      \"evidence\": [0.0, 5.0],\n      \"reason\": \"逐帧检查未发现道具凭空出现/消失、角色身上异常色块、肢体崩坏或画面文字。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"kick-s1c3-probe\",\n      \"seen\": \"第1格小圆柱体（罐状物）在白色背景中旋转，周围有运动线和碎屑，无人物；第2格起人物出现，女孩视线向上偏右，大型圆柱体在右侧。\",\n      \"evidence\": [0.0, 1.5, 4.75]\n    }\n  ],\n  \"review_needed\": false,\n  \"defects\": []\n}",
+ "time_utc": "2026-12-13T05:34:09Z",
+ "parsed": {
+  "id": "kick-s1c3",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     1.5,
+     4.75
+    ],
+    "reason": "双马尾女孩站立，头部略微后仰，眼睛看向画面上方偏右，随后画面推近至其抬视的眼睛。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     1.5,
+     4.75
+    ],
+    "reason": "画面右侧可见一个表面有裂纹的大型金属圆柱体斜置，女孩在旁显得很小，暗示其从上方落下。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": 1,
+    "evidence": [
+     1.5,
+     4.75
+    ],
+    "reason": "女孩双马尾、浅米色外套、深色裙及及膝袜，两侧男子西装领带，画风与设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": 1,
+    "evidence": [
+     1.5,
+     4.75
+    ],
+    "reason": "女孩从站立、惊讶到惊恐并抬眼的动作完整发生，大型金属圆柱体在画面中呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": 1,
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "逐帧检查未发现道具凭空出现/消失、角色身上异常色块、肢体崩坏或画面文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c3-probe",
+    "seen": "第1格小圆柱体（罐状物）在白色背景中旋转，周围有运动线和碎屑，无人物；第2格起人物出现，女孩视线向上偏右，大型圆柱体在右侧。",
+    "evidence": [
+     0.0,
+     1.5,
+     4.75
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

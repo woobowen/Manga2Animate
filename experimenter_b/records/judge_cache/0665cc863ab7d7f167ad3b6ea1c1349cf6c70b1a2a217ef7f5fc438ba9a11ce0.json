@@ -1,0 +1,143 @@
+{
+ "key": "0665cc863ab7d7f167ad3b6ea1c1349cf6c70b1a2a217ef7f5fc438ba9a11ce0",
+ "tag": "R07/elf3/seg/WHc1w1/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9203,
+  "completion_tokens": 528,
+  "total_tokens": 9731,
+  "prompt_tokens_details": {
+   "cached_tokens": 8960
+  },
+  "prompt_cache_hit_tokens": 8960,
+  "prompt_cache_miss_tokens": 243
+ },
+ "elapsed_s": 8.22,
+ "n_images": 37,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4583,
+   3.5833,
+   3.7083,
+   3.75,
+   3.8333,
+   3.9583,
+   4.2083,
+   4.25,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.2083
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-WHc1w1\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S1-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 1.25, 2.5],\n      \"reason\": \"视频开场（0.00秒）至2.50秒之间，清晰呈现深色头发男孩微笑的近景。\"\n    },\n    {\n      \"id\": \"elf3-S1-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.5, 2.62, 3.0],\n      \"reason\": \"2.50秒时画面切至银白长发、尖耳朵的女孩，特征明确。\"\n    },\n    {\n      \"id\": \"elf3-S1-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.5, 2.62, 3.0],\n      \"reason\": \"同一画面中（2.50秒起），尖耳女孩右侧出现一只小动物。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"0.5\",\n      \"evidence\": [2.5],\n      \"reason\": \"前半段男孩画风基本符合，但后半段女孩画面中，小动物无端带上了漫画中不存在的小领巾，属于角色设定上的局部不一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [2.5, 4.96],\n      \"reason\": \"男孩微笑近景、女孩出现并指引、小动物跳舞（单脚抬起、周围有音符）等关键动作都完整呈现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [2.5],\n      \"reason\": \"2.50秒起，小动物脖子上多出漫画设定中不存在的织物领巾，属于道具凭空出现，不符合画面完整性要求。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-WHc1w1-probe\",\n      \"seen\": \"小动物持续以单脚抬起的姿势跳舞，周围有音符；女孩用手指向它。\",\n      \"evidence\": [2.62, 3.25, 4.96]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:26:28Z",
+ "parsed": {
+  "id": "elf3-WHc1w1",
+  "facts": [
+   {
+    "id": "elf3-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.5
+    ],
+    "reason": "视频开场（0.00秒）至2.50秒之间，清晰呈现深色头发男孩微笑的近景。"
+   },
+   {
+    "id": "elf3-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     2.62,
+     3.0
+    ],
+    "reason": "2.50秒时画面切至银白长发、尖耳朵的女孩，特征明确。"
+   },
+   {
+    "id": "elf3-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     2.62,
+     3.0
+    ],
+    "reason": "同一画面中（2.50秒起），尖耳女孩右侧出现一只小动物。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.5
+    ],
+    "reason": "前半段男孩画风基本符合，但后半段女孩画面中，小动物无端带上了漫画中不存在的小领巾，属于角色设定上的局部不一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.5,
+     4.96
+    ],
+    "reason": "男孩微笑近景、女孩出现并指引、小动物跳舞（单脚抬起、周围有音符）等关键动作都完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.5
+    ],
+    "reason": "2.50秒起，小动物脖子上多出漫画设定中不存在的织物领巾，属于道具凭空出现，不符合画面完整性要求。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc1w1-probe",
+    "seen": "小动物持续以单脚抬起的姿势跳舞，周围有音符；女孩用手指向它。",
+    "evidence": [
+     2.62,
+     3.25,
+     4.96
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

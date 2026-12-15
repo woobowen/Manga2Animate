@@ -1,0 +1,138 @@
+{
+ "key": "9b122e533b5954ef88706eaa84d7ff6d9ba9ab220457441735e462408bc490bb",
+ "tag": "R04/whole/seg/D01c2w2/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6194,
+  "total_tokens": 6714,
+  "completion_tokens": 520,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5095
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 15.72,
+ "n_images": 25,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "frame_times": [
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.5833,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5833,
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.5833,
+   7.9167
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c2w2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.08, 4.21, 4.33], \"reason\": \"F03-F05 中，戴眼镜的男生在木柱旁因受惊而瞪大眼睛、张大嘴巴，表现出退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.71, 4.83, 6.71], \"reason\": \"宽景（如F08-F17）中女生与戴眼镜的男生同处一个画面，女生站立并抱臂面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.08, 4.21, 4.33], \"reason\": \"在惊慌特写（F03-F07）中，可见木刀的刀尖插在木柱上，旁边有木屑飞溅。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.08, 4.71, 7.92], \"reason\": \"人物身份、发型和服饰与原作设定一致，画风与角色设计相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.08, 4.71, 7.92], \"reason\": \"受惊与对峙的动作完整发生，从特写过渡到宽景，女生抱臂站立。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [4.96, 5.08, 5.58], \"reason\": \"F10-F11中木刀插在男生后脑附近，随后在F12中消失；此现象提示木刀可能触碰到男生后脑，但根据观察项说明，这并非事实错误，只是物体位置发生变化。\"}], \"observations\": [{\"id\": \"lovehina-D01c2w2-probe\", \"seen\": \"F10-F11中木刀插在男生后脑附近，疑似碰到后脑；F12起木刀不再出现在该位置。\", \"evidence\": [4.96, 5.08, 5.58]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:54:12Z",
+ "parsed": {
+  "id": "lovehina-D01c2w2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.08,
+     4.21,
+     4.33
+    ],
+    "reason": "F03-F05 中，戴眼镜的男生在木柱旁因受惊而瞪大眼睛、张大嘴巴，表现出退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.71,
+     4.83,
+     6.71
+    ],
+    "reason": "宽景（如F08-F17）中女生与戴眼镜的男生同处一个画面，女生站立并抱臂面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.08,
+     4.21,
+     4.33
+    ],
+    "reason": "在惊慌特写（F03-F07）中，可见木刀的刀尖插在木柱上，旁边有木屑飞溅。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.08,
+     4.71,
+     7.92
+    ],
+    "reason": "人物身份、发型和服饰与原作设定一致，画风与角色设计相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.08,
+     4.71,
+     7.92
+    ],
+    "reason": "受惊与对峙的动作完整发生，从特写过渡到宽景，女生抱臂站立。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.96,
+     5.08,
+     5.58
+    ],
+    "reason": "F10-F11中木刀插在男生后脑附近，随后在F12中消失；此现象提示木刀可能触碰到男生后脑，但根据观察项说明，这并非事实错误，只是物体位置发生变化。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c2w2-probe",
+    "seen": "F10-F11中木刀插在男生后脑附近，疑似碰到后脑；F12起木刀不再出现在该位置。",
+    "evidence": [
+     4.96,
+     5.08,
+     5.58
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

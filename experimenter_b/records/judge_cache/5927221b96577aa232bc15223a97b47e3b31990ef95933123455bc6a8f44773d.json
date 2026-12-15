@@ -1,0 +1,52 @@
+{
+ "key": "5927221b96577aa232bc15223a97b47e3b31990ef95933123455bc6a8f44773d",
+ "tag": "R07/elf3/SPEC/s1c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 605,
+  "completion_tokens": 197,
+  "total_tokens": 802,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 477
+ },
+ "elapsed_s": 2.5,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"[opening close-up] Exactly one character is visible. (allowed: none)\", \"status\": \"CONSISTENT\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"[small animal] On the right, one small, chubby, reptilian monster wearing a patterned bandana collar, surrounded by floating musical notes (notes may be absent)\", \"status\": \"CONSISTENT\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"[Character 3 (elf)] long straight silver-white hair with neat bangs and longer sidelocks; fair skin with purple eyes, prominent pointed elf ears (eye colour not checked)\", \"status\": \"CONSISTENT\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-13T05:45:39Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "[opening close-up] Exactly one character is visible. (allowed: none)",
+    "status": "CONSISTENT",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "[small animal] On the right, one small, chubby, reptilian monster wearing a patterned bandana collar, surrounded by floating musical notes (notes may be absent)",
+    "status": "CONSISTENT",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "[Character 3 (elf)] long straight silver-white hair with neat bangs and longer sidelocks; fair skin with purple eyes, prominent pointed elf ears (eye colour not checked)",
+    "status": "CONSISTENT",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

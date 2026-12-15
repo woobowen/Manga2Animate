@@ -1,0 +1,132 @@
+{
+ "key": "73adbcb9259d76896319bce94a87cef87944cde8ba512d7d2e977dcf6de4d4b7",
+ "tag": "R07/kick/seg/s1c1/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8443,
+  "total_tokens": 8794,
+  "completion_tokens": 351,
+  "prompt_tokens_details": {
+   "cached_tokens": 8192,
+   "image_tokens": 7252
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 40.71,
+ "n_images": 36,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [4.5], \"reason\": \"末尾眼睛大特写中瞳孔向上偏移，显示女孩正抬头向上看。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.0], \"reason\": \"画面右侧有一个表面布满裂纹的大型圆柱形物体自上方朝她落下的位置逼近。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.0, 4.5], \"reason\": \"双马尾女孩、黑发、米色连帽衫与漫画形象一致，背景中成年男性的奔跑形态也符合画面设定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 4.5], \"reason\": \"罐状物在空中翻滚及女孩抬头凝视的方向均已呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 2.0], \"reason\": \"画面干净，未出现文字、字幕、肢体崩坏，也无道具凭空出现或消失。\"}], \"observations\": [{\"id\": \"kick-s1c1-probe\", \"seen\": \"第1格特写显示小罐状物在空中翻转，后续镜头拉远后女孩位于画面中央静止，罐体占据右上角。\", \"evidence\": [0.0, 1.75, 2.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:49:10Z",
+ "parsed": {
+  "id": "kick-s1c1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     4.5
+    ],
+    "reason": "末尾眼睛大特写中瞳孔向上偏移，显示女孩正抬头向上看。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0
+    ],
+    "reason": "画面右侧有一个表面布满裂纹的大型圆柱形物体自上方朝她落下的位置逼近。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.0,
+     4.5
+    ],
+    "reason": "双马尾女孩、黑发、米色连帽衫与漫画形象一致，背景中成年男性的奔跑形态也符合画面设定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.5
+    ],
+    "reason": "罐状物在空中翻滚及女孩抬头凝视的方向均已呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.0
+    ],
+    "reason": "画面干净，未出现文字、字幕、肢体崩坏，也无道具凭空出现或消失。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c1-probe",
+    "seen": "第1格特写显示小罐状物在空中翻转，后续镜头拉远后女孩位于画面中央静止，罐体占据右上角。",
+    "evidence": [
+     0.0,
+     1.75,
+     2.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

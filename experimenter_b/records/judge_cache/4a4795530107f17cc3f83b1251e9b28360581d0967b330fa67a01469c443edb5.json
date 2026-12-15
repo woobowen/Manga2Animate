@@ -1,0 +1,135 @@
+{
+ "key": "4a4795530107f17cc3f83b1251e9b28360581d0967b330fa67a01469c443edb5",
+ "tag": "R05b/seg/s2c1/P2/J3/t2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7736,
+  "completion_tokens": 462,
+  "total_tokens": 8198,
+  "prompt_tokens_details": {
+   "cached_tokens": 7552
+  },
+  "prompt_cache_hit_tokens": 7552,
+  "prompt_cache_miss_tokens": 184
+ },
+ "elapsed_s": 5.73,
+ "n_images": 32,
+ "prompt_variant": "J3",
+ "sample_id": "t2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "t2",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.1667,
+   0.25,
+   0.2917,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.75,
+   2.25,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.62], \"reason\": \"F02 起，眼镜男生在木柱旁靠栏杆，张嘴瞪眼、带汗，呈受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.79, 3.0], \"reason\": \"F13–F24 的宽景里，女生与男生同处一画面，女生抱臂站立并面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.12, 0.62], \"reason\": \"F02–F10 男生惊恐特写中，木刀刀尖插在左侧木柱上清晰可见。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [0.67, 0.79], \"reason\": \"F11 画面模糊、F13 起男生发型由漫画短发突变为长刺发且多出木刀，人物造型与漫画设定局部不一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.12, 0.79], \"reason\": \"受惊反应、木刀插柱震动、女生抱臂俯视等关键动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [0.79, 0.92], \"reason\": \"F13 起男生背后凭空多出一根木刀并穿过头部，违反同一角色道具数量与物理支撑规则。\"}], \"observations\": [{\"id\": \"lovehina-s2c1-probe\", \"seen\": \"F01–F10 木刀刀尖插在柱上并震动，未看到小木棍打到男生后脑\", \"evidence\": [0.0, 0.62]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:00:58Z",
+ "parsed": {
+  "id": "lovehina-s2c1",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.62
+    ],
+    "reason": "F02 起，眼镜男生在木柱旁靠栏杆，张嘴瞪眼、带汗，呈受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.79,
+     3.0
+    ],
+    "reason": "F13–F24 的宽景里，女生与男生同处一画面，女生抱臂站立并面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.62
+    ],
+    "reason": "F02–F10 男生惊恐特写中，木刀刀尖插在左侧木柱上清晰可见。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     0.67,
+     0.79
+    ],
+    "reason": "F11 画面模糊、F13 起男生发型由漫画短发突变为长刺发且多出木刀，人物造型与漫画设定局部不一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.79
+    ],
+    "reason": "受惊反应、木刀插柱震动、女生抱臂俯视等关键动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     0.79,
+     0.92
+    ],
+    "reason": "F13 起男生背后凭空多出一根木刀并穿过头部，违反同一角色道具数量与物理支撑规则。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1-probe",
+    "seen": "F01–F10 木刀刀尖插在柱上并震动，未看到小木棍打到男生后脑",
+    "evidence": [
+     0.0,
+     0.62
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

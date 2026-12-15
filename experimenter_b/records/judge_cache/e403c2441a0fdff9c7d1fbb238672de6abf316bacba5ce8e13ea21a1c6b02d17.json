@@ -1,0 +1,105 @@
+{
+ "key": "e403c2441a0fdff9c7d1fbb238672de6abf316bacba5ce8e13ea21a1c6b02d17",
+ "tag": "R07/kick/seam/s1c1->s2c3/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4925,
+  "completion_tokens": 487,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 49.98,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1->s2c3\", \"before\": {\"people\": \"双马尾黑发少女，浅米色高领运动上衣，面部特写，睁大双眼、瞳孔收缩、神情惊恐，额头可见冷汗，画面仅露出脸部及部分头发。\", \"objects\": \"无可见物品。\", \"scene\": \"极特写，仅见少女面部，无环境背景。\"}, \"after\": {\"people\": \"同一双马尾黑发少女，浅米色高领运动上衣，正面半身特写，张嘴、睁大双眼、神情惊恐；画面左上方及右侧有速度线漫画效果框。\", \"objects\": \"无实物道具，仅漫画式放射状速度线框。\", \"scene\": \"正面近景，无具体环境，背景为放射状效果线。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后两侧均为同一少女：黑色双马尾、齐刘海、浅米色高领运动上衣，服饰与发型特征一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.88, 5.0], \"evidence_after\": [0.0, 0.12], \"reason\": \"前段仅见眼部极特写、睁眼惊恐；后段切为正面半身、嘴张开发出惊呼。情绪延续为惊恐，但景别由眼部极特写跳至半身，且前段未交代的圆柱体险情在后段被切至面部而暂时出画，属于允许变化但存在可察觉的景别跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"动作延续切镜，由眼部特写切至同一人物正面反应镜头，空间主体一致；切至面部及物体暂时出画为允许变化，转场逻辑成立。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:59:25Z",
+ "parsed": {
+  "id": "kick-s1c1->s2c3",
+  "before": {
+   "people": "双马尾黑发少女，浅米色高领运动上衣，面部特写，睁大双眼、瞳孔收缩、神情惊恐，额头可见冷汗，画面仅露出脸部及部分头发。",
+   "objects": "无可见物品。",
+   "scene": "极特写，仅见少女面部，无环境背景。"
+  },
+  "after": {
+   "people": "同一双马尾黑发少女，浅米色高领运动上衣，正面半身特写，张嘴、睁大双眼、神情惊恐；画面左上方及右侧有速度线漫画效果框。",
+   "objects": "无实物道具，仅漫画式放射状速度线框。",
+   "scene": "正面近景，无具体环境，背景为放射状效果线。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后两侧均为同一少女：黑色双马尾、齐刘海、浅米色高领运动上衣，服饰与发型特征一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.88,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.12
+    ],
+    "reason": "前段仅见眼部极特写、睁眼惊恐；后段切为正面半身、嘴张开发出惊呼。情绪延续为惊恐，但景别由眼部极特写跳至半身，且前段未交代的圆柱体险情在后段被切至面部而暂时出画，属于允许变化但存在可察觉的景别跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "动作延续切镜，由眼部特写切至同一人物正面反应镜头，空间主体一致；切至面部及物体暂时出画为允许变化，转场逻辑成立。"
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "key": "f89ce09ad43650c831a9e3433f65486304a582ff8afb29a04219eaa112902b09",
+ "tag": "R07/elf3/seam/s1c2->s2c3/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5117,
+  "completion_tokens": 354,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 25.51,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s3",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c2->s2c3\", \"before\": {\"people\": \"银发紫瞳精灵耳女性（紫黑色披肩、灰色内衬）；棕色小型兽人（佩戴颈饰）\", \"objects\": \"无\", \"scene\": \"有棕榈树的沙地\"}, \"after\": {\"people\": \"银发紫瞳女性（仅见手部及袖口）；远处戴帽子斗篷人物剪影\", \"objects\": \"无\", \"scene\": \"强光放射线背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": 0.5, \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段为精灵女性与兽人，后段切至该女性手部及远处人物剪影，袖口颜色与前段服饰相近，但缺乏直接连续画面。\"}, {\"name\": \"动作和物品状态\", \"score\": 0.5, \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段为兽人欢呼、女性静坐的场景，后段突然转为伸手及强光剪影，动作状态存在可察觉的跳跃。\"}, {\"name\": \"空间与转场逻辑\", \"score\": 0.5, \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"由沙地树旁切至强光背景，属于人物视点切换允许的变化，但物理空间缺乏过渡，转场逻辑稍显突兀。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T04:43:18Z",
+ "parsed": {
+  "id": "elf3-s1c2->s2c3",
+  "before": {
+   "people": "银发紫瞳精灵耳女性（紫黑色披肩、灰色内衬）；棕色小型兽人（佩戴颈饰）",
+   "objects": "无",
+   "scene": "有棕榈树的沙地"
+  },
+  "after": {
+   "people": "银发紫瞳女性（仅见手部及袖口）；远处戴帽子斗篷人物剪影",
+   "objects": "无",
+   "scene": "强光放射线背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 0.5,
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为精灵女性与兽人，后段切至该女性手部及远处人物剪影，袖口颜色与前段服饰相近，但缺乏直接连续画面。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 0.5,
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为兽人欢呼、女性静坐的场景，后段突然转为伸手及强光剪影，动作状态存在可察觉的跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 0.5,
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "由沙地树旁切至强光背景，属于人物视点切换允许的变化，但物理空间缺乏过渡，转场逻辑稍显突兀。"
+   }
+  ],
+  "review_needed": true
+ }
+}

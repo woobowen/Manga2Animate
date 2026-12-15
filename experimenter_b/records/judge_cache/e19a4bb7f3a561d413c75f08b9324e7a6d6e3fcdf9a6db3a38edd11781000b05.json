@@ -1,0 +1,96 @@
+{
+ "key": "e19a4bb7f3a561d413c75f08b9324e7a6d6e3fcdf9a6db3a38edd11781000b05",
+ "tag": "R07/elf3/seam/s1c3->s2c2/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 348,
+  "total_tokens": 5111,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 5.5,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c3->s2c2\", \"before\": {\"people\": \"银发紫瞳精灵女性（紫袍）；棕色小兽（波奇）\", \"objects\": \"音符特效；棕榈树叶\", \"scene\": \"户外沙地，棕榈树下\"}, \"after\": {\"people\": \"主视角人物（仅见手臂，紫白条纹袖口）；远处剪影两人\", \"objects\": \"强反光/爆炸特效\", \"scene\": \"户外，强光背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"切换至新人物视点，前段人物未直接出场但场景为同一户外环境，切镜类型允许切换人物视点\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.88], \"evidence_after\": [0.12], \"reason\": \"前段结尾精灵在沙地上伸手打招呼，后段开头出现伸手阻挡强光的动作，虽同为伸手但情境完全脱节，无招呼与反应的连贯过渡\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [5.0], \"evidence_after\": [0.0], \"reason\": \"前段为日常互动场景，后段突变为强光爆炸背景，空间感跳跃明显，但切镜类型允许视点切换，属可察觉但不致命的转场\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:16:20Z",
+ "parsed": {
+  "id": "elf3-s1c3->s2c2",
+  "before": {
+   "people": "银发紫瞳精灵女性（紫袍）；棕色小兽（波奇）",
+   "objects": "音符特效；棕榈树叶",
+   "scene": "户外沙地，棕榈树下"
+  },
+  "after": {
+   "people": "主视角人物（仅见手臂，紫白条纹袖口）；远处剪影两人",
+   "objects": "强反光/爆炸特效",
+   "scene": "户外，强光背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "切换至新人物视点，前段人物未直接出场但场景为同一户外环境，切镜类型允许切换人物视点"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.88
+    ],
+    "evidence_after": [
+     0.12
+    ],
+    "reason": "前段结尾精灵在沙地上伸手打招呼，后段开头出现伸手阻挡强光的动作，虽同为伸手但情境完全脱节，无招呼与反应的连贯过渡"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为日常互动场景，后段突变为强光爆炸背景，空间感跳跃明显，但切镜类型允许视点切换，属可察觉但不致命的转场"
+   }
+  ],
+  "review_needed": true
+ }
+}

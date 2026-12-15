@@ -1,0 +1,141 @@
+{
+ "key": "4542665bb1d42111e7c8e2d797ad14a842117249484980f3b815f2c4780584fe",
+ "tag": "R07/kick/seg/WHc2w2/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9466,
+  "total_tokens": 9818,
+  "completion_tokens": 352,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8212
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 24.38,
+ "n_images": 41,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   6.5,
+   6.75,
+   7.0833,
+   7.2083,
+   7.25,
+   7.3333,
+   7.4583,
+   7.5833,
+   7.7083,
+   7.75,
+   7.8333,
+   7.9167,
+   7.9583,
+   8.0417,
+   8.1667,
+   8.25,
+   8.2917,
+   8.4167,
+   8.5417,
+   8.6667,
+   8.7083,
+   8.75,
+   8.7917,
+   8.8333,
+   8.9167,
+   8.9583,
+   9.0833,
+   9.2083,
+   9.25,
+   9.3333,
+   9.4583,
+   9.5833,
+   9.625,
+   9.75,
+   9.875,
+   10.0,
+   10.125,
+   10.2083
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [6.5, 7.25, 8.25], \"reason\": \"画面中的女孩为近景，睁大双眼、张嘴，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [8.42, 9.25, 10.0], \"reason\": \"出现一只睁大的眼睛特写（角色为金发），表现有人察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [6.5, 8.42], \"reason\": \"双马尾女孩和金发角色的发型、服饰与角色设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [6.5, 8.42, 10.21], \"reason\": \"女孩的惊恐表情特写、察觉者睁眼特写均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [6.5, 8.42, 10.21], \"reason\": \"未发现道具突变、异常色块、肢体崩坏或画面文字。\"}], \"observations\": [{\"id\": \"kick-WHc2w2-probe\", \"seen\": \"观察项仅涉及音轨，画面中未出现赶来的人，记 NA。\", \"evidence\": [6.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:23:34Z",
+ "parsed": {
+  "id": "kick-WHc2w2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     6.5,
+     7.25,
+     8.25
+    ],
+    "reason": "画面中的女孩为近景，睁大双眼、张嘴，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     8.42,
+     9.25,
+     10.0
+    ],
+    "reason": "出现一只睁大的眼睛特写（角色为金发），表现有人察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42
+    ],
+    "reason": "双马尾女孩和金发角色的发型、服饰与角色设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42,
+     10.21
+    ],
+    "reason": "女孩的惊恐表情特写、察觉者睁眼特写均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42,
+     10.21
+    ],
+    "reason": "未发现道具突变、异常色块、肢体崩坏或画面文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc2w2-probe",
+    "seen": "观察项仅涉及音轨，画面中未出现赶来的人，记 NA。",
+    "evidence": [
+     6.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

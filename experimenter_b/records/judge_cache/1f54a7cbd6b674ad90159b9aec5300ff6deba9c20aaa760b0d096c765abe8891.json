@@ -1,0 +1,134 @@
+{
+ "key": "1f54a7cbd6b674ad90159b9aec5300ff6deba9c20aaa760b0d096c765abe8891",
+ "tag": "R07/elf3/seg/s3c3/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7803,
+  "completion_tokens": 448,
+  "total_tokens": 8251,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 7547
+ },
+ "elapsed_s": 7.51,
+ "n_images": 30,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s3c3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.75, 1.25], \"reason\": \"F06/F10 可见男孩在前方奔跑，身后有多只张大嘴的生物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.88, 3.12], \"reason\": \"F19/F21 中左侧生物眼睛呈叉形，属被打倒状态。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [2.88, 3.12], \"reason\": \"F19/F21 男孩在被打倒生物旁呈跃起姿态并持剑。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.75, 3.12], \"reason\": \"人物身份与画风大体一致，但 F16-F28 男孩腿部姿态在连续帧中几乎静止，面部表情也长时间固定，动作呈现生硬。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.75, 3.12], \"reason\": \"男孩跃起或挥剑的过程仅以姿态呈现，缺少清晰的起跳与挥剑轨迹，动作完整性不足。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.12, 5.0], \"reason\": \"F16-F28 期间男孩持弓与持剑的状态切换不连贯，且腿部姿态长时间重复，存在动作衔接问题。\"}], \"observations\": [{\"id\": \"elf3-s3c3-probe\", \"seen\": \"F06-F15 可见多只张大嘴的生物追赶男孩，数量约 6 只，未逐一核对是否为 5 只。\", \"evidence\": [0.75, 1.25]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:10:20Z",
+ "parsed": {
+  "id": "elf3-s3c3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     1.25
+    ],
+    "reason": "F06/F10 可见男孩在前方奔跑，身后有多只张大嘴的生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.12
+    ],
+    "reason": "F19/F21 中左侧生物眼睛呈叉形，属被打倒状态。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.12
+    ],
+    "reason": "F19/F21 男孩在被打倒生物旁呈跃起姿态并持剑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.75,
+     3.12
+    ],
+    "reason": "人物身份与画风大体一致，但 F16-F28 男孩腿部姿态在连续帧中几乎静止，面部表情也长时间固定，动作呈现生硬。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.75,
+     3.12
+    ],
+    "reason": "男孩跃起或挥剑的过程仅以姿态呈现，缺少清晰的起跳与挥剑轨迹，动作完整性不足。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.12,
+     5.0
+    ],
+    "reason": "F16-F28 期间男孩持弓与持剑的状态切换不连贯，且腿部姿态长时间重复，存在动作衔接问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c3-probe",
+    "seen": "F06-F15 可见多只张大嘴的生物追赶男孩，数量约 6 只，未逐一核对是否为 5 只。",
+    "evidence": [
+     0.75,
+     1.25
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

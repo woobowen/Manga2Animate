@@ -1,0 +1,104 @@
+{
+ "key": "2af5c0d0c3a3f07f3c9485e1b4c87c562ffdcc488654318cd956e48369bcc3e7",
+ "tag": "R04/base/seam/s2c3->s3c3/J1-seam/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "total_tokens": 4615,
+  "completion_tokens": 425,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 43.63,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s1",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3->s3c3\", \"before\": {\"people\": \"左侧：黑色长直发齐刘海女生，白色交领上衣、深蓝百褶裙，双臂抱胸，竹剑斜靠肩后；右侧：黑色短发男生，白衬衫、戴眼镜，侧背影，面带汗滴\", \"objects\": \"竹剑（女生持有，倚在肩后）\", \"scene\": \"木质走廊/栏杆旁，蓝天白云背景\"}, \"after\": {\"people\": \"黑色长直发齐刘海女生，白色交领上衣（仅见领口），面部特写，表情由怒张转为平静\", \"objects\": \"无可见物品\", \"scene\": \"蓝天白云背景，背景淡出\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"女生为同一黑色长直发齐刘海，白色交领上衣一致；男生按允许变化可不入镜，身份服饰一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生抱胸、竹剑倚肩，后段特写只见面部，竹剑与抱胸姿势不在画面内；因对峙转特写允许取景变化，但物品状态未延续可见。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"对峙中切至女生面部特写，属正常切镜，背景淡去属允许变化，空间逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:48:52Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c3",
+  "before": {
+   "people": "左侧：黑色长直发齐刘海女生，白色交领上衣、深蓝百褶裙，双臂抱胸，竹剑斜靠肩后；右侧：黑色短发男生，白衬衫、戴眼镜，侧背影，面带汗滴",
+   "objects": "竹剑（女生持有，倚在肩后）",
+   "scene": "木质走廊/栏杆旁，蓝天白云背景"
+  },
+  "after": {
+   "people": "黑色长直发齐刘海女生，白色交领上衣（仅见领口），面部特写，表情由怒张转为平静",
+   "objects": "无可见物品",
+   "scene": "蓝天白云背景，背景淡出"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "女生为同一黑色长直发齐刘海，白色交领上衣一致；男生按允许变化可不入镜，身份服饰一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生抱胸、竹剑倚肩，后段特写只见面部，竹剑与抱胸姿势不在画面内；因对峙转特写允许取景变化，但物品状态未延续可见。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "对峙中切至女生面部特写，属正常切镜，背景淡去属允许变化，空间逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

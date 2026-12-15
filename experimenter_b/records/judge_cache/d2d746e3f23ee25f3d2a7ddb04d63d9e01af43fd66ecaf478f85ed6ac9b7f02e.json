@@ -1,0 +1,107 @@
+{
+ "key": "d2d746e3f23ee25f3d2a7ddb04d63d9e01af43fd66ecaf478f85ed6ac9b7f02e",
+ "tag": "R063/J4/s3c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10612,
+  "total_tokens": 11091,
+  "completion_tokens": 479,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 8708
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 34.7,
+ "n_images": 44,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c2\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.5, 1.42], \"reason\": \"近景中同一位齐刘海黑长发女生表情严肃，在0.5秒、1.42秒可见嘴部张开有说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.25, 5.25, 7.0], \"reason\": \"最后一个镜头中她双手在胸前横握一根棕色木刀，从3.25秒持续到7.0秒。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.25], \"reason\": \"人物身份、齐刘海黑长发、白色交领上衣及画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.25, 7.0], \"reason\": \"说话动作和双手横握木刀的动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.38, 7.0], \"reason\": \"3.38秒后脸颊出现明显红色色块并逐渐扩大，疑似不属于角色设定的红晕；未发现文字、字幕或道具突变。\"}], \"observations\": [{\"id\": \"lovehina-s3c2-probe\", \"seen\": \"3.38秒后脸颊出现红色色块并逐渐扩大；未看到“実力”文字框；无英语音频信息。\", \"evidence\": [3.38, 7.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 3.38, \"t1\": 7.0, \"region\": \"脸颊\", \"evidence\": \"少女脸颊出现明显红色色块，且随时间推移面积扩大。\", \"severity\": \"轻\", \"uncertain\": \"可能是脸红效果，但与分镜相比并无明确红晕设定\"}]}",
+ "time_utc": "2026-12-12T16:03:53Z",
+ "parsed": {
+  "id": "lovehina-s3c2",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5,
+     1.42
+    ],
+    "reason": "近景中同一位齐刘海黑长发女生表情严肃，在0.5秒、1.42秒可见嘴部张开有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.25,
+     5.25,
+     7.0
+    ],
+    "reason": "最后一个镜头中她双手在胸前横握一根棕色木刀，从3.25秒持续到7.0秒。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25
+    ],
+    "reason": "人物身份、齐刘海黑长发、白色交领上衣及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25,
+     7.0
+    ],
+    "reason": "说话动作和双手横握木刀的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.38,
+     7.0
+    ],
+    "reason": "3.38秒后脸颊出现明显红色色块并逐渐扩大，疑似不属于角色设定的红晕；未发现文字、字幕或道具突变。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c2-probe",
+    "seen": "3.38秒后脸颊出现红色色块并逐渐扩大；未看到“実力”文字框；无英语音频信息。",
+    "evidence": [
+     3.38,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 3.38,
+    "t1": 7.0,
+    "region": "脸颊",
+    "evidence": "少女脸颊出现明显红色色块，且随时间推移面积扩大。",
+    "severity": "轻",
+    "uncertain": "可能是脸红效果，但与分镜相比并无明确红晕设定"
+   }
+  ]
+ }
+}

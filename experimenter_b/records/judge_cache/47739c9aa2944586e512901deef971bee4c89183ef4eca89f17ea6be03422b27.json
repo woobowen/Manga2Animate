@@ -1,0 +1,133 @@
+{
+ "key": "47739c9aa2944586e512901deef971bee4c89183ef4eca89f17ea6be03422b27",
+ "tag": "R02d/v3/J2/a/paper/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6705,
+  "completion_tokens": 478,
+  "total_tokens": 7183,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 6449
+ },
+ "elapsed_s": 6.24,
+ "n_images": 28,
+ "meta": {
+  "video": "paper",
+  "segment": 1,
+  "rep": "a",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.75,
+   3.8333
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.75], \"reason\": \"开场有多帧齐刘海黑发女生眼睛的近景特写，眼神警觉、带有敌意。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [3.0, 3.5, 3.83], \"reason\": \"女生手握木刀，从抬臂下蹲过渡到向前挥出，身体有明显前冲发力动作，而非站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 2.75], \"reason\": \"在女生特写背景的走廊栏杆后，能看到眼镜男生趴在栏杆上露出头。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.0], \"reason\": \"女生黑长直齐刘海、白上衣深色裙，眼镜男生造型与分镜一致，画风为清晰的日式动画风格。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.0, 3.5, 3.83], \"reason\": \"从特写切换到女生持刀抬臂，再过渡到向前挥刀前冲，动作连贯完整。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [3.58, 3.83], \"reason\": \"画面中肢体结构正常，没有出现文字、字幕或物体凭空出现/消失的情况（刀袋落下为动作设计的一环）。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg1-probe\", \"seen\": \"在女生挥刀动作的后半段（约 3.58s 至 3.83s），画面右侧有深色刀袋沿斜线方向落下并移出画面。\", \"evidence\": [3.58, 3.71, 3.83]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:53:53Z",
+ "parsed": {
+  "id": "lovehina-paper-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "开场有多帧齐刘海黑发女生眼睛的近景特写，眼神警觉、带有敌意。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     3.0,
+     3.5,
+     3.83
+    ],
+    "reason": "女生手握木刀，从抬臂下蹲过渡到向前挥出，身体有明显前冲发力动作，而非站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "在女生特写背景的走廊栏杆后，能看到眼镜男生趴在栏杆上露出头。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.0
+    ],
+    "reason": "女生黑长直齐刘海、白上衣深色裙，眼镜男生造型与分镜一致，画风为清晰的日式动画风格。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.0,
+     3.5,
+     3.83
+    ],
+    "reason": "从特写切换到女生持刀抬臂，再过渡到向前挥刀前冲，动作连贯完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     3.58,
+     3.83
+    ],
+    "reason": "画面中肢体结构正常，没有出现文字、字幕或物体凭空出现/消失的情况（刀袋落下为动作设计的一环）。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg1-probe",
+    "seen": "在女生挥刀动作的后半段（约 3.58s 至 3.83s），画面右侧有深色刀袋沿斜线方向落下并移出画面。",
+    "evidence": [
+     3.58,
+     3.71,
+     3.83
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "a",
+ "facts_version": "3",
+ "backfilled": true
+}

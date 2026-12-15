@@ -1,0 +1,102 @@
+{
+ "key": "db00830dd966e8721829b3717c82175682d22da033600301d770cc54c831a35d",
+ "tag": "R07/elf3/seam/s1c1->s2c1/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 389,
+  "total_tokens": 5152,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 12.95,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c1->s2c1\", \"before\": {\"people\": \"银发紫瞳精灵耳女性，穿紫色露背长裙；棕色小兽。\", \"objects\": \"棕榈树、音符符号。\", \"scene\": \"沙滩/海岛，背景有棕榈树。\"}, \"after\": {\"people\": \"前景手部归属者为紫袖人物（据原漫画为银发精灵）；远处有黑色剪影（疑似帽子与趴伏的人/物）。\", \"objects\": \"手部、岩石边缘。\", \"scene\": \"高处的岩石平台，背景强光放射线。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"后段仅见紫袖手部，可推断为前段紫裙精灵，但面部与全身未出现，识别度低。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段小兽在旁舞蹈，后段突然切至伸手动作，中间缺少反应过渡，但人物切换允许直接切镜。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为平视沙滩场景，后段突然变为攀爬/高台视角，空间位置明显跳变。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:14:02Z",
+ "parsed": {
+  "id": "elf3-s1c1->s2c1",
+  "before": {
+   "people": "银发紫瞳精灵耳女性，穿紫色露背长裙；棕色小兽。",
+   "objects": "棕榈树、音符符号。",
+   "scene": "沙滩/海岛，背景有棕榈树。"
+  },
+  "after": {
+   "people": "前景手部归属者为紫袖人物（据原漫画为银发精灵）；远处有黑色剪影（疑似帽子与趴伏的人/物）。",
+   "objects": "手部、岩石边缘。",
+   "scene": "高处的岩石平台，背景强光放射线。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "后段仅见紫袖手部，可推断为前段紫裙精灵，但面部与全身未出现，识别度低。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段小兽在旁舞蹈，后段突然切至伸手动作，中间缺少反应过渡，但人物切换允许直接切镜。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为平视沙滩场景，后段突然变为攀爬/高台视角，空间位置明显跳变。"
+   }
+  ],
+  "review_needed": true
+ }
+}

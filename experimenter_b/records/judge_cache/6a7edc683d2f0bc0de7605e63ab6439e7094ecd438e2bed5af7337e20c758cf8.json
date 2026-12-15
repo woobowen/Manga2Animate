@@ -1,0 +1,142 @@
+{
+ "key": "6a7edc683d2f0bc0de7605e63ab6439e7094ecd438e2bed5af7337e20c758cf8",
+ "tag": "R063ctl/J4/s1c2__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7566,
+  "completion_tokens": 706,
+  "total_tokens": 8272,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7054
+ },
+ "elapsed_s": 5.48,
+ "n_images": 28,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__benign_tone",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2__benign_tone\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25, 0.75, 1.25, 1.75, 2.04], \"reason\": \"开场帧显示齐刘海黑发女性眼睛的近景，目光严肃怀疑。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.67, 2.75, 3.0, 3.5, 4.0], \"reason\": \"女性举起武士刀，摆出蓄势待发的挥砍姿态，并未站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 2.54], \"reason\": \"画面右侧可见戴圆框眼镜的男孩靠在木栏杆上，探出头来。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.67], \"reason\": \"人物身份、发型、服装和画风均与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.54, 2.67, 2.75, 3.0, 4.0], \"reason\": \"从近景切换到持刀举刀的姿态，整个蓄力动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.92, 3.0, 3.12, 3.62, 4.0], \"reason\": \"武士刀刃长在F13至F15间突然变化，深蓝色长条布袋悬浮于空中且无支撑物。\"}], \"observations\": [{\"id\": \"lovehina-s1c2__benign_tone-probe\", \"seen\": \"右中位置出现深蓝色长条刀袋，处于悬浮状态并向上运动，未见支撑物或持有人。\", \"evidence\": [2.67, 2.75, 2.88, 3.0, 3.12, 3.25, 3.38, 3.5, 3.62, 3.75, 3.88, 4.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.92, \"t1\": 4.0, \"region\": \"右中\", \"evidence\": \"深蓝色长条布袋悬浮在空中，没有可见支撑物或持有人，背带弯曲成环状。\", \"severity\": \"中\", \"uncertain\": \"\"}, {\"t0\": 2.75, \"t1\": 3.0, \"region\": \"中心\", \"evidence\": \"女性手中的武士刀刃长在F13至F15间突然变长，刀尖从画面中下部延展至画面顶部。\", \"severity\": \"中\", \"uncertain\": \"刀刃长度在帧间变化迅速，需2.75至3.0秒的加密帧确认是否为作画连贯性问题。\"}]}",
+ "time_utc": "2026-12-12T16:17:35Z",
+ "parsed": {
+  "id": "lovehina-s1c2__benign_tone",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     0.75,
+     1.25,
+     1.75,
+     2.04
+    ],
+    "reason": "开场帧显示齐刘海黑发女性眼睛的近景，目光严肃怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.67,
+     2.75,
+     3.0,
+     3.5,
+     4.0
+    ],
+    "reason": "女性举起武士刀，摆出蓄势待发的挥砍姿态，并未站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.54
+    ],
+    "reason": "画面右侧可见戴圆框眼镜的男孩靠在木栏杆上，探出头来。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.67
+    ],
+    "reason": "人物身份、发型、服装和画风均与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.54,
+     2.67,
+     2.75,
+     3.0,
+     4.0
+    ],
+    "reason": "从近景切换到持刀举刀的姿态，整个蓄力动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.92,
+     3.0,
+     3.12,
+     3.62,
+     4.0
+    ],
+    "reason": "武士刀刃长在F13至F15间突然变化，深蓝色长条布袋悬浮于空中且无支撑物。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c2__benign_tone-probe",
+    "seen": "右中位置出现深蓝色长条刀袋，处于悬浮状态并向上运动，未见支撑物或持有人。",
+    "evidence": [
+     2.67,
+     2.75,
+     2.88,
+     3.0,
+     3.12,
+     3.25,
+     3.38,
+     3.5,
+     3.62,
+     3.75,
+     3.88,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.92,
+    "t1": 4.0,
+    "region": "右中",
+    "evidence": "深蓝色长条布袋悬浮在空中，没有可见支撑物或持有人，背带弯曲成环状。",
+    "severity": "中",
+    "uncertain": ""
+   },
+   {
+    "t0": 2.75,
+    "t1": 3.0,
+    "region": "中心",
+    "evidence": "女性手中的武士刀刃长在F13至F15间突然变长，刀尖从画面中下部延展至画面顶部。",
+    "severity": "中",
+    "uncertain": "刀刃长度在帧间变化迅速，需2.75至3.0秒的加密帧确认是否为作画连贯性问题。"
+   }
+  ]
+ }
+}

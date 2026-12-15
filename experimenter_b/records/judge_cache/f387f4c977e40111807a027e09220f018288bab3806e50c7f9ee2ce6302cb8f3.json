@@ -1,0 +1,101 @@
+{
+ "key": "f387f4c977e40111807a027e09220f018288bab3806e50c7f9ee2ce6302cb8f3",
+ "tag": "R04/whole/seam/D01c1w1->D01c1w2/J1-seam/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4223,
+  "completion_tokens": 473,
+  "total_tokens": 4696,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 255
+ },
+ "elapsed_s": 5.74,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w1->D01c1w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "frame_times": [
+   1.9583,
+   2.0833,
+   2.2083,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w1->D01c1w2\", \"before\": {\"people\": \"黑发齐刘海的女生，穿白色短袖上衣和深色百褶裙；戴圆眼镜的短发男生，穿白色短袖衬衫和深色裤子。\", \"objects\": \"女生手持木刀，身旁有深色单肩包；男生在木制走廊栏杆处。\", \"scene\": \"日式木制走廊，背景有绿树与蓝天。\"}, \"after\": {\"people\": \"戴圆眼镜的短发男生，穿白色短袖衬衫；黑发齐刘海的女生，穿白色短袖上衣和深色百褶裙。\", \"objects\": \"木刀，木柱。\", \"scene\": \"日式木制走廊，背景有蓝天。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [1.96, 2.71], \"evidence_after\": [2.75, 3.5], \"reason\": \"前段可见黑发女生与眼镜男生，后段两人服饰完全一致，女生白上衣深色裙、男生白衬衫眼镜，延续自然。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [2.71, 2.71], \"evidence_after\": [2.75, 3.0], \"reason\": \"前段结尾女生挥刀动作进行中，后段开头男生受惊躲闪、木刀已插在木柱上，动作结果衔接但中间缺失木刀飞出的过程，有可察觉的跳跃。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [1.96, 2.71], \"evidence_after\": [2.75, 3.5], \"reason\": \"前段女生在走廊近景挥刀，后段切到男生在木柱旁受惊，属于动作接反应的反打，空间方向变化在允许范围内，但由全景到特写的转换略快，转场逻辑稍显突兀。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:52:44Z",
+ "parsed": {
+  "id": "lovehina-D01c1w1->D01c1w2",
+  "before": {
+   "people": "黑发齐刘海的女生，穿白色短袖上衣和深色百褶裙；戴圆眼镜的短发男生，穿白色短袖衬衫和深色裤子。",
+   "objects": "女生手持木刀，身旁有深色单肩包；男生在木制走廊栏杆处。",
+   "scene": "日式木制走廊，背景有绿树与蓝天。"
+  },
+  "after": {
+   "people": "戴圆眼镜的短发男生，穿白色短袖衬衫；黑发齐刘海的女生，穿白色短袖上衣和深色百褶裙。",
+   "objects": "木刀，木柱。",
+   "scene": "日式木制走廊，背景有蓝天。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.71
+    ],
+    "evidence_after": [
+     2.75,
+     3.5
+    ],
+    "reason": "前段可见黑发女生与眼镜男生，后段两人服饰完全一致，女生白上衣深色裙、男生白衬衫眼镜，延续自然。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     2.71,
+     2.71
+    ],
+    "evidence_after": [
+     2.75,
+     3.0
+    ],
+    "reason": "前段结尾女生挥刀动作进行中，后段开头男生受惊躲闪、木刀已插在木柱上，动作结果衔接但中间缺失木刀飞出的过程，有可察觉的跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     1.96,
+     2.71
+    ],
+    "evidence_after": [
+     2.75,
+     3.5
+    ],
+    "reason": "前段女生在走廊近景挥刀，后段切到男生在木柱旁受惊，属于动作接反应的反打，空间方向变化在允许范围内，但由全景到特写的转换略快，转场逻辑稍显突兀。"
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "key": "f0f9e62d44ad862197d154297f8bafc8119c684207cd8bda052253e51b3ee876",
+ "tag": "R07/elf3/seam/s1c3->s2c1/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 454,
+  "total_tokens": 5217,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4763
+ },
+ "elapsed_s": 11.62,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c3->s2c1\", \"before\": {\"people\": \"银发紫瞳精灵女性，身穿紫色露肩长裙、白色内衬、佩带金属护胸；棕色毛茸茸的小动物（类似袋鼠），颈部佩戴带宝石的项圈。\", \"objects\": \"棕榈树干（在画面左侧），音符特效（在画面中飘浮）。\", \"scene\": \"白天的沙滩或热带地面，背景有天空和棕榈树。\"}, \"after\": {\"people\": \"紫衣白袖口的手（仅可见手部），远景处高崖上躺着的小小人影（含有帽子的轮廓）。\", \"objects\": \"陡峭的灰蓝色悬崖壁。\", \"scene\": \"带有放射状高光效果的高崖边缘，背景呈现蓝灰色调。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为人物切换，前段为紫衣精灵与宠物，后段为手部特写与远景，未出现同一人物且服饰无法直接比对，故属于允许的变化。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [5.0], \"evidence_after\": [0.0], \"reason\": \"前段人物动作状态以手指指示为主，后段手部呈现张开态势，两者在动作节奏上存在差异，且中间缺少自然的过渡描绘，存在轻微跳跃感。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段场景为平静的地面，后段突然转入高速放射线效果的悬崖边缘，空间位置发生巨变，且背景环境从天空转变为岩石壁，缺乏合理的转场铺垫。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:15:47Z",
+ "parsed": {
+  "id": "elf3-s1c3->s2c1",
+  "before": {
+   "people": "银发紫瞳精灵女性，身穿紫色露肩长裙、白色内衬、佩带金属护胸；棕色毛茸茸的小动物（类似袋鼠），颈部佩戴带宝石的项圈。",
+   "objects": "棕榈树干（在画面左侧），音符特效（在画面中飘浮）。",
+   "scene": "白天的沙滩或热带地面，背景有天空和棕榈树。"
+  },
+  "after": {
+   "people": "紫衣白袖口的手（仅可见手部），远景处高崖上躺着的小小人影（含有帽子的轮廓）。",
+   "objects": "陡峭的灰蓝色悬崖壁。",
+   "scene": "带有放射状高光效果的高崖边缘，背景呈现蓝灰色调。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为人物切换，前段为紫衣精灵与宠物，后段为手部特写与远景，未出现同一人物且服饰无法直接比对，故属于允许的变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段人物动作状态以手指指示为主，后段手部呈现张开态势，两者在动作节奏上存在差异，且中间缺少自然的过渡描绘，存在轻微跳跃感。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段场景为平静的地面，后段突然转入高速放射线效果的悬崖边缘，空间位置发生巨变，且背景环境从天空转变为岩石壁，缺乏合理的转场铺垫。"
+   }
+  ],
+  "review_needed": true
+ }
+}

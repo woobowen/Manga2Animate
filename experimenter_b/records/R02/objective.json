@@ -1,0 +1,392 @@
+[
+ {
+  "video": "c1",
+  "sha256": "5594d4a6c32865e5f75235c8998189e849b05d85787f2d0e716ace4deede5417",
+  "info": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "n_frames": 361,
+   "duration": 15.072,
+   "has_audio": true,
+   "audio_sample_rate": 32000
+  },
+  "cuts": [
+   {
+    "t": 2.0417,
+    "frame": 49,
+    "d": 0.3992,
+    "hist": 0.6267
+   },
+   {
+    "t": 2.75,
+    "frame": 66,
+    "d": 0.2987,
+    "hist": 0.4674
+   },
+   {
+    "t": 3.5833,
+    "frame": 86,
+    "d": 0.2772,
+    "hist": 0.3707
+   },
+   {
+    "t": 7.5,
+    "frame": 180,
+    "d": 0.3502,
+    "hist": 0.2448
+   },
+   {
+    "t": 10.7917,
+    "frame": 259,
+    "d": 0.3083,
+    "hist": 0.6319
+   }
+  ],
+  "windows": {
+   "1": [
+    0.0,
+    2.75
+   ],
+   "2": [
+    2.75,
+    7.5
+   ],
+   "3": [
+    7.5,
+    15.041666666666666
+   ]
+  },
+  "static_whole": {
+   "threshold": 0.002,
+   "static_ratio": 0.8282,
+   "longest_static_s": 3.708,
+   "longest_static_at": [
+    11.292,
+    15.0
+   ],
+   "mean_motion": 0.00664,
+   "runs_over_1s": [
+    [
+     0.167,
+     2.0
+    ],
+    [
+     3.708,
+     6.208
+    ],
+    [
+     7.833,
+     9.833
+    ],
+    [
+     11.292,
+     15.0
+    ]
+   ]
+  },
+  "audio_active_ratio": 0.7409,
+  "audio_longest_quiet": [
+   0.65,
+   [
+    10.6,
+    11.25
+   ]
+  ],
+  "segments": [
+   {
+    "segment": 1,
+    "window": [
+     0.0,
+     2.75
+    ],
+    "static_ratio": 0.7188,
+    "longest_static_s": 1.833,
+    "mean_motion": 0.02595,
+    "audio_level_db": -29.14
+   },
+   {
+    "segment": 2,
+    "window": [
+     2.75,
+     7.5
+    ],
+    "static_ratio": 0.75,
+    "longest_static_s": 2.5,
+    "mean_motion": 0.00399,
+    "audio_level_db": -26.73
+   },
+   {
+    "segment": 3,
+    "window": [
+     7.5,
+     15.041666666666666
+    ],
+    "static_ratio": 0.9162,
+    "longest_static_s": 3.708,
+    "mean_motion": 0.00139,
+    "audio_level_db": -28.7
+   }
+  ]
+ },
+ {
+  "video": "c2",
+  "sha256": "5ecae31c7fa5c2181113056aec52947ddd14dd401bf470fb032e8e6904224635",
+  "info": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "n_frames": 361,
+   "duration": 15.104,
+   "has_audio": true,
+   "audio_sample_rate": 32000
+  },
+  "cuts": [
+   {
+    "t": 2.9583,
+    "frame": 71,
+    "d": 0.3902,
+    "hist": 0.5634
+   },
+   {
+    "t": 3.8333,
+    "frame": 92,
+    "d": 0.3434,
+    "hist": 0.6345
+   },
+   {
+    "t": 4.7083,
+    "frame": 113,
+    "d": 0.4034,
+    "hist": 0.5161
+   },
+   {
+    "t": 7.9167,
+    "frame": 190,
+    "d": 0.4857,
+    "hist": 0.5825
+   },
+   {
+    "t": 11.2083,
+    "frame": 269,
+    "d": 0.4465,
+    "hist": 0.5503
+   }
+  ],
+  "windows": {
+   "1": [
+    0.0,
+    3.8333
+   ],
+   "2": [
+    3.8333,
+    7.9167
+   ],
+   "3": [
+    7.9167,
+    15.041666666666666
+   ]
+  },
+  "static_whole": {
+   "threshold": 0.002,
+   "static_ratio": 0.5634,
+   "longest_static_s": 3.458,
+   "longest_static_at": [
+    11.542,
+    15.0
+   ],
+   "mean_motion": 0.00919,
+   "runs_over_1s": [
+    [
+     1.25,
+     2.833
+    ],
+    [
+     5.417,
+     6.667
+    ],
+    [
+     11.542,
+     15.0
+    ]
+   ]
+  },
+  "audio_active_ratio": 0.755,
+  "audio_longest_quiet": [
+   0.7,
+   [
+    10.9,
+    11.6
+   ]
+  ],
+  "segments": [
+   {
+    "segment": 1,
+    "window": [
+     0.0,
+     3.8333
+    ],
+    "static_ratio": 0.6556,
+    "longest_static_s": 1.583,
+    "mean_motion": 0.01563,
+    "audio_level_db": -29.83
+   },
+   {
+    "segment": 2,
+    "window": [
+     3.8333,
+     7.9167
+    ],
+    "static_ratio": 0.5729,
+    "longest_static_s": 1.25,
+    "mean_motion": 0.01219,
+    "audio_level_db": -23.91
+   },
+   {
+    "segment": 3,
+    "window": [
+     7.9167,
+     15.041666666666666
+    ],
+    "static_ratio": 0.5089,
+    "longest_static_s": 3.458,
+    "mean_motion": 0.00406,
+    "audio_level_db": -30.99
+   }
+  ]
+ },
+ {
+  "video": "paper",
+  "sha256": "0f94ca48fd7fa69b41b966a81e022b837174ec559201da628d1837f239690471",
+  "info": {
+   "width": 1280,
+   "height": 720,
+   "fps": 24.0,
+   "n_frames": 361,
+   "duration": 15.069002,
+   "has_audio": true,
+   "audio_sample_rate": 44100
+  },
+  "cuts": [
+   {
+    "t": 3.0,
+    "frame": 72,
+    "d": 0.4657,
+    "hist": 0.6667
+   },
+   {
+    "t": 3.875,
+    "frame": 93,
+    "d": 0.2412,
+    "hist": 0.2266
+   },
+   {
+    "t": 4.875,
+    "frame": 117,
+    "d": 0.291,
+    "hist": 0.4635
+   },
+   {
+    "t": 8.75,
+    "frame": 210,
+    "d": 0.3217,
+    "hist": 0.2457
+   },
+   {
+    "t": 11.5417,
+    "frame": 277,
+    "d": 0.34,
+    "hist": 0.5608
+   }
+  ],
+  "windows": {
+   "1": [
+    0.0,
+    3.875
+   ],
+   "2": [
+    3.875,
+    8.75
+   ],
+   "3": [
+    8.75,
+    15.041666666666666
+   ]
+  },
+  "static_whole": {
+   "threshold": 0.002,
+   "static_ratio": 0.8592,
+   "longest_static_s": 3.458,
+   "longest_static_at": [
+    11.542,
+    15.0
+   ],
+   "mean_motion": 0.00985,
+   "runs_over_1s": [
+    [
+     0.25,
+     2.958
+    ],
+    [
+     4.875,
+     6.125
+    ],
+    [
+     6.5,
+     8.708
+    ],
+    [
+     9.125,
+     11.083
+    ],
+    [
+     11.542,
+     15.0
+    ]
+   ]
+  },
+  "audio_active_ratio": 0.8405,
+  "audio_longest_quiet": [
+   0.3,
+   [
+    0.45,
+    0.75
+   ]
+  ],
+  "segments": [
+   {
+    "segment": 1,
+    "window": [
+     0.0,
+     3.875
+    ],
+    "static_ratio": 0.7582,
+    "longest_static_s": 2.708,
+    "mean_motion": 0.0301,
+    "audio_level_db": -29.22
+   },
+   {
+    "segment": 2,
+    "window": [
+     3.875,
+     8.75
+    ],
+    "static_ratio": 0.7739,
+    "longest_static_s": 2.208,
+    "mean_motion": 0.00607,
+    "audio_level_db": -25.35
+   },
+   {
+    "segment": 3,
+    "window": [
+     8.75,
+     15.041666666666666
+    ],
+    "static_ratio": 0.9866,
+    "longest_static_s": 3.458,
+    "mean_motion": 0.00039,
+    "audio_level_db": -29.13
+   }
+  ]
+ }
+]

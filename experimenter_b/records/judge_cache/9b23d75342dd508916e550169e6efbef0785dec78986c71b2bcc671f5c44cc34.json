@@ -1,0 +1,105 @@
+{
+ "key": "9b23d75342dd508916e550169e6efbef0785dec78986c71b2bcc671f5c44cc34",
+ "tag": "R07/kick/seam/s1c2->s2c2/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4881,
+  "completion_tokens": 443,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 35.75,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c2->s2c2\", \"before\": {\"people\": \"双马尾女孩（高领米色上衣），仅左眼及周围头发出画\", \"objects\": \"无可见圆柱体或碎片，仅有瞳孔高光\", \"scene\": \"极特写，背景暗色不可辨\"}, \"after\": {\"people\": \"双马尾女孩（高领米色上衣），正面中景，双目圆睁、嘴张开、流汗惊恐\", \"objects\": \"周围有黑色长方形碎片状速度线特效；无圆柱体出画\", \"scene\": \"放射状速度线背景，非写实空间\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为同一双马尾女孩的极特写眼部，后段切至其正面中景，发型与米色高领服饰一致；按允许切至面部，可自然衔接。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段持续惊恐睁眼，后段延续张嘴惊恐表情，情绪动作连贯；但前段结尾圆柱体已出画，后段也未出现下落圆柱体，仅靠后段表情承接险情，物态交代有可察觉的缺失。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"动作延续切镜允许切至面部，前段眼部特写切至后段面部中景属同一人物表情的反打放大，左右方向变化及背景切换在允许范围内，转场逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:00:40Z",
+ "parsed": {
+  "id": "kick-s1c2->s2c2",
+  "before": {
+   "people": "双马尾女孩（高领米色上衣），仅左眼及周围头发出画",
+   "objects": "无可见圆柱体或碎片，仅有瞳孔高光",
+   "scene": "极特写，背景暗色不可辨"
+  },
+  "after": {
+   "people": "双马尾女孩（高领米色上衣），正面中景，双目圆睁、嘴张开、流汗惊恐",
+   "objects": "周围有黑色长方形碎片状速度线特效；无圆柱体出画",
+   "scene": "放射状速度线背景，非写实空间"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为同一双马尾女孩的极特写眼部，后段切至其正面中景，发型与米色高领服饰一致；按允许切至面部，可自然衔接。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段持续惊恐睁眼，后段延续张嘴惊恐表情，情绪动作连贯；但前段结尾圆柱体已出画，后段也未出现下落圆柱体，仅靠后段表情承接险情，物态交代有可察觉的缺失。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "动作延续切镜允许切至面部，前段眼部特写切至后段面部中景属同一人物表情的反打放大，左右方向变化及背景切换在允许范围内，转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

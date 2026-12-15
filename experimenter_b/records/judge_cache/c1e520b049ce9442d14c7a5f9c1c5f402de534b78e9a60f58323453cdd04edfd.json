@@ -1,0 +1,104 @@
+{
+ "key": "c1e520b049ce9442d14c7a5f9c1c5f402de534b78e9a60f58323453cdd04edfd",
+ "tag": "R05b/seam/s1c2->s2c2/S2/t3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4321,
+  "total_tokens": 4853,
+  "completion_tokens": 532,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 38.73,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "t3",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2->s2c2\", \"before\": {\"people\": \"黑发齐刘海长发女性，白色交领上衣、深色百褶裙、深色腰带，双手持木刀/带鞘刀于头顶，张嘴喊叫，处于挥动动作中\", \"objects\": \"长柄刀（木刀/带鞘刀，金属护手，深色刀鞘）、黑色单肩包\", \"scene\": \"速度线背景，户外木制回廊/栏杆旁\"}, \"after\": {\"people\": \"黑发戴圆框眼镜男性，浅灰/白色衬衫，双手扒在木栏杆上，表情惊恐、流汗、张嘴\", \"objects\": \"木柱（左侧有一根木棒嵌入/插在柱上）、木栏杆\", \"scene\": \"木柱特写，背景为速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"UNKNOWN\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾可见女性白上衣深色裙，后段开头可见男性眼镜衬衫，两侧非同一人物，无法直接比对延续性；男女生的服饰发型与对应漫画格一致且无前后矛盾，但切换本身为换人反打，不适用延续判定。\"}, {\"name\": \"动作和物品状态\", \"score\": \"UNKNOWN\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生处于挥刀下劈动作中，后段男生惊恐扒栏杆，动作属于反应镜头；前段左侧可见长柄刀与黑色包，后段出现木柱上插入的木棒，两者对应道具不同且无法确认是否为同次挥砍的物理结果，故无法判定延续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"UNKNOWN\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为速度线背景，后段为木柱特写速度线背景，符合允许的速度线转木柱特写变化；但前段女生与后段男生不在同屏，且木柱木棒状态需后续确认，无法直接确认空间连续性。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T14:05:59Z",
+ "parsed": {
+  "id": "lovehina-s1c2->s2c2",
+  "before": {
+   "people": "黑发齐刘海长发女性，白色交领上衣、深色百褶裙、深色腰带，双手持木刀/带鞘刀于头顶，张嘴喊叫，处于挥动动作中",
+   "objects": "长柄刀（木刀/带鞘刀，金属护手，深色刀鞘）、黑色单肩包",
+   "scene": "速度线背景，户外木制回廊/栏杆旁"
+  },
+  "after": {
+   "people": "黑发戴圆框眼镜男性，浅灰/白色衬衫，双手扒在木栏杆上，表情惊恐、流汗、张嘴",
+   "objects": "木柱（左侧有一根木棒嵌入/插在柱上）、木栏杆",
+   "scene": "木柱特写，背景为速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾可见女性白上衣深色裙，后段开头可见男性眼镜衬衫，两侧非同一人物，无法直接比对延续性；男女生的服饰发型与对应漫画格一致且无前后矛盾，但切换本身为换人反打，不适用延续判定。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生处于挥刀下劈动作中，后段男生惊恐扒栏杆，动作属于反应镜头；前段左侧可见长柄刀与黑色包，后段出现木柱上插入的木棒，两者对应道具不同且无法确认是否为同次挥砍的物理结果，故无法判定延续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为速度线背景，后段为木柱特写速度线背景，符合允许的速度线转木柱特写变化；但前段女生与后段男生不在同屏，且木柱木棒状态需后续确认，无法直接确认空间连续性。"
+   }
+  ],
+  "review_needed": true
+ }
+}

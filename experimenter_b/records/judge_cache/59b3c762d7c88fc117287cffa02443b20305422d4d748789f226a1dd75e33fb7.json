@@ -1,0 +1,101 @@
+{
+ "key": "59b3c762d7c88fc117287cffa02443b20305422d4d748789f226a1dd75e33fb7",
+ "tag": "R04/base/seam/s2c3->s3c3/J1-seam/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 409,
+  "total_tokens": 4599,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4190
+ },
+ "elapsed_s": 15.49,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3->s3c3\", \"before\": {\"people\": \"左侧女性：黑色长直发齐刘海，白色上衣，深色百褶裙，身后斜挎竹剑；右侧男性：黑色短发，眼镜，后脑勺白衬衫\", \"objects\": \"竹剑（归女性），木制露台/栏杆\", \"scene\": \"室外露台，蓝天白云\"}, \"after\": {\"people\": \"女性：黑色长直发齐刘海，白色上衣领口，面部特写至肩部\", \"objects\": \"无新增；竹剑未入镜（允许）\", \"scene\": \"室外，蓝天白云（背景可淡去）\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧均为黑长直齐刘海女性，白色上衣样式一致，可确认为同一角色；男性不入镜属允许变化。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女性双手抱臂、竹剑斜挎身后；后段切至面部特写，无法看到手臂与竹剑状态，存在可察觉但非严重的信息缺失。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"对峙全景切至说话者特写，符合对峙转特写的切镜逻辑；背景同为蓝天白云，空间关系自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:48:28Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c3",
+  "before": {
+   "people": "左侧女性：黑色长直发齐刘海，白色上衣，深色百褶裙，身后斜挎竹剑；右侧男性：黑色短发，眼镜，后脑勺白衬衫",
+   "objects": "竹剑（归女性），木制露台/栏杆",
+   "scene": "室外露台，蓝天白云"
+  },
+  "after": {
+   "people": "女性：黑色长直发齐刘海，白色上衣领口，面部特写至肩部",
+   "objects": "无新增；竹剑未入镜（允许）",
+   "scene": "室外，蓝天白云（背景可淡去）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧均为黑长直齐刘海女性，白色上衣样式一致，可确认为同一角色；男性不入镜属允许变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女性双手抱臂、竹剑斜挎身后；后段切至面部特写，无法看到手臂与竹剑状态，存在可察觉但非严重的信息缺失。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "对峙全景切至说话者特写，符合对峙转特写的切镜逻辑；背景同为蓝天白云，空间关系自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

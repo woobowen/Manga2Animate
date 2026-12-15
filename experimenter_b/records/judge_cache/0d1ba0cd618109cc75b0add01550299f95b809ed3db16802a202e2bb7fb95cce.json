@@ -1,0 +1,101 @@
+{
+ "key": "0d1ba0cd618109cc75b0add01550299f95b809ed3db16802a202e2bb7fb95cce",
+ "tag": "R05b/seam/s1c3->s2c3/S2/t5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4321,
+  "completion_tokens": 458,
+  "total_tokens": 4779,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096
+  },
+  "prompt_cache_hit_tokens": 4096,
+  "prompt_cache_miss_tokens": 225
+ },
+ "elapsed_s": 7.58,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "t5",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3->s2c3\", \"before\": {\"people\": \"黑发齐刘海少女，白色上衣，深色长裙，持木刀（A01-A07）\", \"objects\": \"木刀、深色包（A01-A07）\", \"scene\": \"带木柱的走廊，速度线背景（A01-A07）\"}, \"after\": {\"people\": \"黑发戴眼镜少年，白色衬衫（B01-B07）\", \"objects\": \"木柱、飞来的木刀（B01-B07）\", \"scene\": \"木柱特写，速度线背景（B01-B07）\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为黑发齐刘海女生、白上衣深色裙；后段为黑发戴眼镜男生、白衬衫，人物性别、发型、脸部标记均不同，仅白色上衣可对应，有明显不延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生持木刀挥动，后段木刀插在木柱上且男生受惊；木刀材质与数量一致，但持有人由女生变为无人持握，动作主体由挥刀变为受惊，状态有明显变化。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为动作接反应，允许速度线转到木柱特写、不要求人物同屏；前段女生挥刀动作可接后段木刀击中木柱、男生受惊的反应，空间逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:13:10Z",
+ "parsed": {
+  "id": "lovehina-s1c3->s2c3",
+  "before": {
+   "people": "黑发齐刘海少女，白色上衣，深色长裙，持木刀（A01-A07）",
+   "objects": "木刀、深色包（A01-A07）",
+   "scene": "带木柱的走廊，速度线背景（A01-A07）"
+  },
+  "after": {
+   "people": "黑发戴眼镜少年，白色衬衫（B01-B07）",
+   "objects": "木柱、飞来的木刀（B01-B07）",
+   "scene": "木柱特写，速度线背景（B01-B07）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为黑发齐刘海女生、白上衣深色裙；后段为黑发戴眼镜男生、白衬衫，人物性别、发型、脸部标记均不同，仅白色上衣可对应，有明显不延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生持木刀挥动，后段木刀插在木柱上且男生受惊；木刀材质与数量一致，但持有人由女生变为无人持握，动作主体由挥刀变为受惊，状态有明显变化。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作接反应，允许速度线转到木柱特写、不要求人物同屏；前段女生挥刀动作可接后段木刀击中木柱、男生受惊的反应，空间逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

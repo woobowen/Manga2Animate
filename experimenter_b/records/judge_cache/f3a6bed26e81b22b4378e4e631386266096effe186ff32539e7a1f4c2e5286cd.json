@@ -1,0 +1,59 @@
+{
+ "key": "f3a6bed26e81b22b4378e4e631386266096effe186ff32539e7a1f4c2e5286cd",
+ "tag": "R07/elf3/SPEC/s2c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 525,
+  "completion_tokens": 257,
+  "total_tokens": 782,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 397
+ },
+ "elapsed_s": 2.67,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"角色3（精灵）脸颊上恰好一滴汗水\", \"status\": \"NOT_OBSERVED\", \"quote\": \"脸带红晕汗滴\", \"t0\": 1.58, \"t1\": 5.0}, {\"spec\": \"角色3（精灵）长直银白色头发，齐刘海和较长侧发\", \"status\": \"CONSISTENT\", \"quote\": \"银白长发精灵\", \"t0\": 1.58, \"t1\": 5.0}, {\"spec\": \"角色3（精灵）白皙皮肤，紫色眼睛\", \"status\": \"CONSISTENT\", \"quote\": \"紫眼，皮肤色\", \"t0\": 1.58, \"t1\": 5.0}, {\"spec\": \"角色3（精灵）明显的尖精灵耳\", \"status\": \"NOT_OBSERVED\", \"quote\": \"角色B：银白长发精灵，紫眼，戴红色吊坠耳环，皮肤色，表情从闭眼咬牙变为睁大睁圆眼张嘴惊讶，脸带红晕汗滴\", \"t0\": 1.58, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:48Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "角色3（精灵）脸颊上恰好一滴汗水",
+    "status": "NOT_OBSERVED",
+    "quote": "脸带红晕汗滴",
+    "t0": 1.58,
+    "t1": 5.0
+   },
+   {
+    "spec": "角色3（精灵）长直银白色头发，齐刘海和较长侧发",
+    "status": "CONSISTENT",
+    "quote": "银白长发精灵",
+    "t0": 1.58,
+    "t1": 5.0
+   },
+   {
+    "spec": "角色3（精灵）白皙皮肤，紫色眼睛",
+    "status": "CONSISTENT",
+    "quote": "紫眼，皮肤色",
+    "t0": 1.58,
+    "t1": 5.0
+   },
+   {
+    "spec": "角色3（精灵）明显的尖精灵耳",
+    "status": "NOT_OBSERVED",
+    "quote": "角色B：银白长发精灵，紫眼，戴红色吊坠耳环，皮肤色，表情从闭眼咬牙变为睁大睁圆眼张嘴惊讶，脸带红晕汗滴",
+    "t0": 1.58,
+    "t1": 5.0
+   }
+  ]
+ }
+}

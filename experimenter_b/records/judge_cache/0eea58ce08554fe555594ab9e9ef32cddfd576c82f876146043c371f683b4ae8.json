@@ -1,0 +1,101 @@
+{
+ "key": "0eea58ce08554fe555594ab9e9ef32cddfd576c82f876146043c371f683b4ae8",
+ "tag": "R07/elf3/seam/WHc2w2->WHc2w3/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4770,
+  "total_tokens": 5191,
+  "completion_tokens": 421,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 35.0,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2->WHc2w3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   9.7083,
+   9.8333,
+   9.9583,
+   10.0833,
+   10.2083,
+   10.3333,
+   10.4583,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.125,
+   11.25
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-WHc2w2->WHc2w3\",\n  \"before\": {\n    \"people\": \"精灵女性，银色长发、尖耳、紫色挂饰，表情由惊恐转为张嘴惊讶。\",\n    \"objects\": \"无\",\n    \"scene\": \"白色背景，带有黑色电状特效。\"\n  },\n  \"after\": {\n    \"people\": \"黑发男性剑士，蓝色服饰，手持长剑奔跑；其身后有多只绿色/红色的大嘴魔物追逐。\",\n    \"objects\": \"长剑、剑鞘。\",\n    \"scene\": \"开阔的沙土地面，背景有大量尘烟和蓝天。\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"NA\",\n      \"evidence_before\": [9.71, 10.46],\n      \"evidence_after\": [10.5, 11.25],\n      \"reason\": \"切镜类型为反应转揭示，前后分镜分别聚焦精灵女性与黑发男性剑士，属于不同场景下的不同人物，无需进行人物延续性比对。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"1\",\n      \"evidence_before\": [10.46],\n      \"evidence_after\": [10.5],\n      \"reason\": \"前段以精灵女性张嘴震惊表情为结尾，后段成功揭示了其震惊的原因（男剑士被魔物追逐的场面），符合“惊讶之后揭示追逐场面”的逻辑。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"1\",\n      \"evidence_before\": [10.46],\n      \"evidence_after\": [10.5],\n      \"reason\": \"前后两段画面完全匹配，由特写人物的表情反应自然切换至引发反应的追逐全景，空间转换合理。\"\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:32:18Z",
+ "parsed": {
+  "id": "elf3-WHc2w2->WHc2w3",
+  "before": {
+   "people": "精灵女性，银色长发、尖耳、紫色挂饰，表情由惊恐转为张嘴惊讶。",
+   "objects": "无",
+   "scene": "白色背景，带有黑色电状特效。"
+  },
+  "after": {
+   "people": "黑发男性剑士，蓝色服饰，手持长剑奔跑；其身后有多只绿色/红色的大嘴魔物追逐。",
+   "objects": "长剑、剑鞘。",
+   "scene": "开阔的沙土地面，背景有大量尘烟和蓝天。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     9.71,
+     10.46
+    ],
+    "evidence_after": [
+     10.5,
+     11.25
+    ],
+    "reason": "切镜类型为反应转揭示，前后分镜分别聚焦精灵女性与黑发男性剑士，属于不同场景下的不同人物，无需进行人物延续性比对。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     10.46
+    ],
+    "evidence_after": [
+     10.5
+    ],
+    "reason": "前段以精灵女性张嘴震惊表情为结尾，后段成功揭示了其震惊的原因（男剑士被魔物追逐的场面），符合“惊讶之后揭示追逐场面”的逻辑。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     10.46
+    ],
+    "evidence_after": [
+     10.5
+    ],
+    "reason": "前后两段画面完全匹配，由特写人物的表情反应自然切换至引发反应的追逐全景，空间转换合理。"
+   }
+  ],
+  "review_needed": false
+ }
+}

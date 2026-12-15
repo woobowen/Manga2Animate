@@ -1,0 +1,47 @@
+{
+ "key": "84db9e06993d1c7fdf7df470b3249280145ae178420650066b1a5025e0a06095",
+ "tag": "R07/kick/SPEC/s2c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 528,
+  "total_tokens": 709,
+  "completion_tokens": 181,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 7.44,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"[girl close-up] Exactly one character is visible in the center. (allowed: background people blurred or absent)\", \"status\": \"CONSISTENT\", \"quote\": \"少女身旁漂浮的黑色矩形卡片状物体，共5个，深灰/黑色，材质不确定\", \"t0\": 0.0, \"t1\": 3.12}, {\"spec\": \"[Character 1 (girl)] Black hair styled in long twin tails (allowed: extreme close-up may hide the tails)\", \"status\": \"CONSISTENT\", \"quote\": \"黑发双马尾少女，穿米色高领拉链运动外套，睁大眼睛、张嘴露出惊讶或惊恐表情，仰视角度，头部随镜头有轻微动作\", \"t0\": 0.0, \"t1\": 3.12}]}",
+ "time_utc": "2026-12-13T05:39:38Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "[girl close-up] Exactly one character is visible in the center. (allowed: background people blurred or absent)",
+    "status": "CONSISTENT",
+    "quote": "少女身旁漂浮的黑色矩形卡片状物体，共5个，深灰/黑色，材质不确定",
+    "t0": 0.0,
+    "t1": 3.12
+   },
+   {
+    "spec": "[Character 1 (girl)] Black hair styled in long twin tails (allowed: extreme close-up may hide the tails)",
+    "status": "CONSISTENT",
+    "quote": "黑发双马尾少女，穿米色高领拉链运动外套，睁大眼睛、张嘴露出惊讶或惊恐表情，仰视角度，头部随镜头有轻微动作",
+    "t0": 0.0,
+    "t1": 3.12
+   }
+  ]
+ }
+}

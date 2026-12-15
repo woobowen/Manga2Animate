@@ -1,0 +1,81 @@
+{
+ "key": "25bd46a95d267e05c071d7d701347e5c758ed8241580a42e786a31c3b1d159ce",
+ "tag": "R07/elf3/J4-observe/s3c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6057,
+  "total_tokens": 6395,
+  "completion_tokens": 338,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5376
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 19.14,
+ "n_images": 28,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.38, \"people\": [\"蓝发少年，蓝白相间上衣、黑色长裤、蓝色靴子，神情紧张地向前奔跑\"], \"props\": [\"少年手持一把银色长剑，腰间剑鞘呈棕色\"], \"scene\": \"干燥的荒野地面上，少年身后扬起巨大的尘土云\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 5.0, \"people\": [\"蓝发少年，蓝白相间上衣、黑色长裤，闭眼张嘴大笑并向右侧身跃起\"], \"props\": [\"少年手中握持一把长弓，弓身为木色\"], \"scene\": \"背景为白色放射状速度线，左侧有一只张着大嘴的灰绿色奇幻兽\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.5, \"t1\": 5.0, \"region\": \"中心\", \"what\": \"少年手中的道具从长剑变为长弓，且剑鞘消失\", \"confidence\": \"高\"}, {\"t0\": 0.75, \"t1\": 2.38, \"region\": \"左上|上中|右上\", \"what\": \"尘土中浮现出多只灰绿色奇幻兽的头部和身体\", \"confidence\": \"高\"}, {\"t0\": 2.88, \"t1\": 5.0, \"region\": \"中心\", \"what\": \"左侧奇幻兽头上出现深色X形标记\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-13T05:43:13Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.38,
+    "people": [
+     "蓝发少年，蓝白相间上衣、黑色长裤、蓝色靴子，神情紧张地向前奔跑"
+    ],
+    "props": [
+     "少年手持一把银色长剑，腰间剑鞘呈棕色"
+    ],
+    "scene": "干燥的荒野地面上，少年身后扬起巨大的尘土云",
+    "text": "无"
+   },
+   {
+    "t0": 2.5,
+    "t1": 5.0,
+    "people": [
+     "蓝发少年，蓝白相间上衣、黑色长裤，闭眼张嘴大笑并向右侧身跃起"
+    ],
+    "props": [
+     "少年手中握持一把长弓，弓身为木色"
+    ],
+    "scene": "背景为白色放射状速度线，左侧有一只张着大嘴的灰绿色奇幻兽",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 2.5,
+    "t1": 5.0,
+    "region": "中心",
+    "what": "少年手中的道具从长剑变为长弓，且剑鞘消失",
+    "confidence": "高"
+   },
+   {
+    "t0": 0.75,
+    "t1": 2.38,
+    "region": "左上|上中|右上",
+    "what": "尘土中浮现出多只灰绿色奇幻兽的头部和身体",
+    "confidence": "高"
+   },
+   {
+    "t0": 2.88,
+    "t1": 5.0,
+    "region": "中心",
+    "what": "左侧奇幻兽头上出现深色X形标记",
+    "confidence": "高"
+   }
+  ]
+ }
+}

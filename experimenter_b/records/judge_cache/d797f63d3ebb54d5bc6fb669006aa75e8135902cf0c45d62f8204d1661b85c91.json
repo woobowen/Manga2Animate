@@ -1,0 +1,124 @@
+{
+ "key": "d797f63d3ebb54d5bc6fb669006aa75e8135902cf0c45d62f8204d1661b85c91",
+ "tag": "R02b/J2/j2a/c1/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6267,
+  "completion_tokens": 415,
+  "total_tokens": 6682,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6139
+ },
+ "elapsed_s": 5.66,
+ "n_images": 26,
+ "meta": {
+  "kind": "segment",
+  "video": "c1",
+  "segment": 1,
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ],
+  "variant": "J2",
+  "rep": "j2a"
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 2.04], \"reason\": \"齐刘海女生以锐利的目光凝视，戴眼镜的男生从背景中的栏杆后窥视（例如F01、F08）。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.04, 2.17, 2.54], \"reason\": \"女生握着一把木刀，可见其横扫挥出（F14–F24）。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.5, 2.04], \"reason\": \"角色保留了黑发齐刘海、白色道服和眼镜，画风一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.04, 2.54], \"reason\": \"女生从举刀到挥刀的动作序列清晰呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.29, 2.71], \"reason\": \"在挥刀过程中，刀柄与刀袋发生重叠/融合，且刀身似乎逐渐消失/融进动作中；在F24中木刀不可见。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg1-probe\", \"seen\": \"一个深色刀袋在挥刀期间出现，并在F14–F18中朝画面右侧甩动；它似乎与刀柄相交，随后移出画面。由于抽帧间隔，无法分辨确切的落下点。\", \"evidence\": [2.04, 2.25, 2.29]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T12:44:12Z",
+ "parsed": {
+  "id": "lovehina-c1-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.04
+    ],
+    "reason": "齐刘海女生以锐利的目光凝视，戴眼镜的男生从背景中的栏杆后窥视（例如F01、F08）。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.04,
+     2.17,
+     2.54
+    ],
+    "reason": "女生握着一把木刀，可见其横扫挥出（F14–F24）。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.5,
+     2.04
+    ],
+    "reason": "角色保留了黑发齐刘海、白色道服和眼镜，画风一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.04,
+     2.54
+    ],
+    "reason": "女生从举刀到挥刀的动作序列清晰呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.29,
+     2.71
+    ],
+    "reason": "在挥刀过程中，刀柄与刀袋发生重叠/融合，且刀身似乎逐渐消失/融进动作中；在F24中木刀不可见。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg1-probe",
+    "seen": "一个深色刀袋在挥刀期间出现，并在F14–F18中朝画面右侧甩动；它似乎与刀柄相交，随后移出画面。由于抽帧间隔，无法分辨确切的落下点。",
+    "evidence": [
+     2.04,
+     2.25,
+     2.29
+    ]
+   }
+  ],
+  "review_needed": true
+ },
+ "prompt_variant": "J2",
+ "sample_id": "j2a",
+ "facts_version": "2",
+ "backfilled": true
+}

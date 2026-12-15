@@ -1,0 +1,109 @@
+{
+ "key": "4f4d98adc99bca07ed0f835511016fe1809ae08144a8cee252c490dabfeb766c",
+ "tag": "R063ctl/J4/s1c2__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7097,
+  "completion_tokens": 460,
+  "total_tokens": 7557,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 6585
+ },
+ "elapsed_s": 5.1,
+ "n_images": 28,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__freeze",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2__freeze\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"开场帧显示齐刘海黑发女生眼睛近景，目光警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.75, 3.25], \"reason\": \"女生手持木刀前冲挥出，并非站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 2.42], \"reason\": \"画面右侧可见躲在栏杆后露出头的眼镜男生。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.75], \"reason\": \"人物身份、发型服饰、画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.67, 4.0], \"reason\": \"挥刀动作从起手到挥出完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.67, 4.0], \"reason\": \"挥刀时刀柄与刀身连接处出现异常，画面中同时可见金属刀身和木刀柄，疑似道具不一致。\"}], \"observations\": [{\"id\": \"lovehina-s1c2__freeze-probe\", \"seen\": \"深色刀袋落下，位于画面右侧，有带子连接。\", \"evidence\": [2.67, 4.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.67, \"t1\": 4.0, \"region\": \"女生手持武器\", \"evidence\": \"金属刀身与木刀柄同时存在，连接异常。\", \"severity\": \"中\", \"uncertain\": \"是否为设定中的木刀尚不确定，需对照角色设定。\"}]}",
+ "time_utc": "2026-12-12T16:17:48Z",
+ "parsed": {
+  "id": "lovehina-s1c2__freeze",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "开场帧显示齐刘海黑发女生眼睛近景，目光警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.25
+    ],
+    "reason": "女生手持木刀前冲挥出，并非站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.42
+    ],
+    "reason": "画面右侧可见躲在栏杆后露出头的眼镜男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "人物身份、发型服饰、画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.67,
+     4.0
+    ],
+    "reason": "挥刀动作从起手到挥出完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.67,
+     4.0
+    ],
+    "reason": "挥刀时刀柄与刀身连接处出现异常，画面中同时可见金属刀身和木刀柄，疑似道具不一致。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c2__freeze-probe",
+    "seen": "深色刀袋落下，位于画面右侧，有带子连接。",
+    "evidence": [
+     2.67,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.67,
+    "t1": 4.0,
+    "region": "女生手持武器",
+    "evidence": "金属刀身与木刀柄同时存在，连接异常。",
+    "severity": "中",
+    "uncertain": "是否为设定中的木刀尚不确定，需对照角色设定。"
+   }
+  ]
+ }
+}

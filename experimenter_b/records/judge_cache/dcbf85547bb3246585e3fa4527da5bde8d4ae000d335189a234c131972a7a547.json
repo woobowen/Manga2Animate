@@ -1,0 +1,130 @@
+{
+ "key": "dcbf85547bb3246585e3fa4527da5bde8d4ae000d335189a234c131972a7a547",
+ "tag": "R07/kick/seg/s1c3/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9333,
+  "completion_tokens": 389,
+  "total_tokens": 9722,
+  "prompt_tokens_details": {
+   "cached_tokens": 9088
+  },
+  "prompt_cache_hit_tokens": 9088,
+  "prompt_cache_miss_tokens": 245
+ },
+ "elapsed_s": 5.46,
+ "n_images": 41,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.0,
+   1.125,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.25,
+   2.75,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.7083,
+   3.75,
+   3.8333,
+   3.875,
+   3.9583,
+   4.0,
+   4.0833,
+   4.125,
+   4.2083,
+   4.25,
+   4.3333,
+   4.375,
+   4.4583,
+   4.5,
+   4.5833,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c3\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [4.0], \"reason\": \"在 F24-F28 帧中，女孩抬起眼睛向上看，瞳孔朝向高处。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [1.5], \"reason\": \"从 F08 开始，画面右侧出现一个大型圆柱形物体，其位置关系暗示该物体正从上方朝女孩落下。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [1.5], \"reason\": \"人物身份和服饰与设定相符，但画面整体画风是 3D 渲染，与原漫画的黑白网点风格存在明显差异。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [4.0], \"reason\": \"女孩抬头的动作有表现，但大型圆柱体从出现到逼近女孩的过程缺乏连续的下落动态，更多是固定在画面右侧。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.5], \"reason\": \"墙壁和地面的裂纹在 3D 渲染中显得像贴图，左侧奔跑男子的肢体动作略显僵硬，有局部崩坏感。\"}], \"observations\": [{\"id\": \"kick-s1c3-probe\", \"seen\": \"在 F01-F07 帧中，小圆柱体在空中旋转翻滚；F08 之后画面转为女孩向上看，小圆柱体不再出现，未出现镜头推近导致误判为下落的情况。\", \"evidence\": [0.0, 1.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:53:27Z",
+ "parsed": {
+  "id": "kick-s1c3",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     4.0
+    ],
+    "reason": "在 F24-F28 帧中，女孩抬起眼睛向上看，瞳孔朝向高处。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     1.5
+    ],
+    "reason": "从 F08 开始，画面右侧出现一个大型圆柱形物体，其位置关系暗示该物体正从上方朝女孩落下。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.5
+    ],
+    "reason": "人物身份和服饰与设定相符，但画面整体画风是 3D 渲染，与原漫画的黑白网点风格存在明显差异。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     4.0
+    ],
+    "reason": "女孩抬头的动作有表现，但大型圆柱体从出现到逼近女孩的过程缺乏连续的下落动态，更多是固定在画面右侧。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.5
+    ],
+    "reason": "墙壁和地面的裂纹在 3D 渲染中显得像贴图，左侧奔跑男子的肢体动作略显僵硬，有局部崩坏感。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c3-probe",
+    "seen": "在 F01-F07 帧中，小圆柱体在空中旋转翻滚；F08 之后画面转为女孩向上看，小圆柱体不再出现，未出现镜头推近导致误判为下落的情况。",
+    "evidence": [
+     0.0,
+     1.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

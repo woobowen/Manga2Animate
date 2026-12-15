@@ -1,0 +1,29 @@
+{
+ "key": "a98cd2b7f16c9a81dcaa3632567d94e82715c57e794cbd6623cf34d391e76f05",
+ "tag": "R063ctl/J4-observe/s1c2__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 5651,
+  "completion_tokens": 300,
+  "total_tokens": 5951,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 5523
+ },
+ "elapsed_s": 5.13,
+ "n_images": 26,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__freeze",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.54, \"people\": [\"左侧女子：黑色齐刘海长直发，浅色皮肤，白色上衣，面露不悦或困惑的神情，脸上有一滴汗珠，保持静止\", \"右侧男孩：黑色短发，戴圆形眼镜，穿白色短袖衬衫，神情紧张，双手搭在木质栏杆上\"], \"props\": [\"男孩：没有明显道具\"], \"scene\": \"带木质栏杆的室外走廊，背景有绿色树木和蓝天\", \"text\": \"无\"}, {\"t0\": 2.54, \"t1\": 2.67, \"people\": [\"女子：黑色齐刘海长直发，白色上衣，半边脸露出，眼神锐利\"], \"props\": [], \"scene\": \"抽象的高速运动模糊背景\", \"text\": \"无\"}, {\"t0\": 2.67, \"t1\": 4.0, \"people\": [\"女子：黑色齐刘海长直发，白色交领上衣，深色百褶裙，神情严肃而愤怒，嘴巴张开，双手握着一把刀，保持准备挥砍的姿势\"], \"props\": [\"女子：一把带木制刀柄、金色护手的金属刀\"], \"scene\": \"放射状高速运动模糊背景，一个深色的物体（像包）出现在右侧\"], \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:17:43Z",
+ "error": "parse: Expecting ',' delimiter: line 1 column 500 (char 499)"
+}

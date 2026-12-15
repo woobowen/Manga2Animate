@@ -1,0 +1,95 @@
+{
+ "key": "dc09d6ba8515307ada9b875462196289a799100de24aa2bb8ed16485068a442d",
+ "tag": "R07/elf3/J4/s2c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10055,
+  "total_tokens": 10411,
+  "completion_tokens": 356,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 8357
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 19.78,
+ "n_images": 39,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.46], \"reason\": \"视频中可见一只张开五指的右手掌伸向画面中央，形成挥手招呼的动作。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.71, 1.96, 4.83], \"reason\": \"尖耳银发女孩近景中双眼圆睁、嘴巴张开，并有汗滴，呈现惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.71], \"reason\": \"角色身份、银发紫眼尖耳与红色耳坠等设定与画风一致，未见明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.96], \"reason\": \"挥手招呼与女孩惊愕反应均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 1.71], \"reason\": \"未发现道具突变、异常色块、肢体崩坏或画面文字。\"}], \"observations\": [{\"id\": \"elf3-s2c2-probe\", \"seen\": \"远处山丘上可见黑色人形剪影，背景有放射状线条。\", \"evidence\": [0.0, 1.46]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:41:27Z",
+ "parsed": {
+  "id": "elf3-s2c2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.46
+    ],
+    "reason": "视频中可见一只张开五指的右手掌伸向画面中央，形成挥手招呼的动作。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.71,
+     1.96,
+     4.83
+    ],
+    "reason": "尖耳银发女孩近景中双眼圆睁、嘴巴张开，并有汗滴，呈现惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.71
+    ],
+    "reason": "角色身份、银发紫眼尖耳与红色耳坠等设定与画风一致，未见明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.96
+    ],
+    "reason": "挥手招呼与女孩惊愕反应均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.71
+    ],
+    "reason": "未发现道具突变、异常色块、肢体崩坏或画面文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c2-probe",
+    "seen": "远处山丘上可见黑色人形剪影，背景有放射状线条。",
+    "evidence": [
+     0.0,
+     1.46
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

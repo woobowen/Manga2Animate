@@ -1,0 +1,108 @@
+{
+ "key": "e9b5098397a4892518ade5f91314301bcb8578db25b45a2f765db36df08513f1",
+ "tag": "R063ctl/SPEC/s2c3__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 851,
+  "completion_tokens": 579,
+  "total_tokens": 1430,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 723
+ },
+ "elapsed_s": 2.73,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__reverse"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 3: one wooden pillar\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": null, \"t1\": null}, {\"spec\": \"clip 3: one horizontal wooden ledge\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": null, \"t1\": null}, {\"spec\": \"clip 3: the tip of one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：女性手持，1把，木制，浅棕色；女性左肩后方露出一截木刀鞘，1个，木制，深棕色\", \"t0\": 0.0, \"t1\": 2.62}, {\"spec\": \"clip 3: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"男性：黑色短发杂乱，戴圆框眼镜，白色衬衫，只露背影，面部侧向一边，可见汗珠\", \"t0\": 0.0, \"t1\": 2.62}, {\"spec\": \"clip 3: terrified expression with wide, dot-like eyes\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": null, \"t1\": null}, {\"spec\": \"clip 3: sweat drops\", \"status\": \"CONSISTENT\", \"quote\": \"可见汗珠\", \"t0\": 0.0, \"t1\": 2.62}, {\"spec\": \"clip 4: one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：1把，木制，浅棕色，插在左侧木柱上\", \"t0\": 3.12, \"t1\": 4.0}, {\"spec\": \"clip 4: one small stick\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": null, \"t1\": null}, {\"spec\": \"clip 4: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"男性：黑色短发杂乱，戴圆框眼镜，白色衬衫，表情惊恐，眼睛睁大，张嘴，双手抓着木栏杆\", \"t0\": 3.12, \"t1\": 4.0}, {\"spec\": \"clip 4: spiky hair standing on end\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": null, \"t1\": null}, {\"spec\": \"clip 4: one small stick hits the back of his head\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": null, \"t1\": null}]}",
+ "time_utc": "2026-12-12T16:29:06Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: one wooden pillar",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": null,
+    "t1": null
+   },
+   {
+    "spec": "clip 3: one horizontal wooden ledge",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": null,
+    "t1": null
+   },
+   {
+    "spec": "clip 3: the tip of one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "木刀：女性手持，1把，木制，浅棕色；女性左肩后方露出一截木刀鞘，1个，木制，深棕色",
+    "t0": 0.0,
+    "t1": 2.62
+   },
+   {
+    "spec": "clip 3: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "男性：黑色短发杂乱，戴圆框眼镜，白色衬衫，只露背影，面部侧向一边，可见汗珠",
+    "t0": 0.0,
+    "t1": 2.62
+   },
+   {
+    "spec": "clip 3: terrified expression with wide, dot-like eyes",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": null,
+    "t1": null
+   },
+   {
+    "spec": "clip 3: sweat drops",
+    "status": "CONSISTENT",
+    "quote": "可见汗珠",
+    "t0": 0.0,
+    "t1": 2.62
+   },
+   {
+    "spec": "clip 4: one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "木刀：1把，木制，浅棕色，插在左侧木柱上",
+    "t0": 3.12,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: one small stick",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": null,
+    "t1": null
+   },
+   {
+    "spec": "clip 4: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "男性：黑色短发杂乱，戴圆框眼镜，白色衬衫，表情惊恐，眼睛睁大，张嘴，双手抓着木栏杆",
+    "t0": 3.12,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: spiky hair standing on end",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": null,
+    "t1": null
+   },
+   {
+    "spec": "clip 4: one small stick hits the back of his head",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": null,
+    "t1": null
+   }
+  ]
+ }
+}

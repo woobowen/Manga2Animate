@@ -1,0 +1,92 @@
+{
+  "kind": "budget_draft_pending_user_confirmation_not_spending_authorization",
+  "based_on_template": "configs/pilot_budget.example.json",
+  "plan_version": "Plan v2",
+  "current_turn_paid_execution_enabled": false,
+  "wave_id": "W01",
+  "selected_experiment_ids": [
+    "D01",
+    "D05"
+  ],
+  "selection_note": "D05 only after D01 outputs are inspected (handoff §5.2); D05's split pool doubles as the S01 pool (2 positions x K=2, all combinations legal).",
+  "currency": "CNY",
+  "currency_note": "用户于2026-12-11确认金额单位为人民币：视频≤200元，视频+生图（及其他付费API）≤300元",
+  "project_caps": {
+    "max_total_amount": 300,
+    "video_max_amount": 200,
+    "non_video_max_amount": 100
+  },
+  "ledger_budget": {
+    "currency": "CNY",
+    "max_total_amount": 300,
+    "operations": {
+      "video": {
+        "max_amount": 200,
+        "max_concurrent": 3
+      },
+      "image": {
+        "max_amount": null
+      },
+      "understanding": {
+        "max_amount": null
+      },
+      "review": {
+        "max_amount": null
+      }
+    },
+    "note": "null per-operation caps mean only the project total applies; fill once the image/LLM provider is chosen"
+  },
+  "w01_caps": {
+    "max_new_video_tasks": 6,
+    "max_new_output_seconds": 60,
+    "max_video_amount": 65,
+    "max_quality_regenerations": 0,
+    "max_concurrent_paid_tasks": 3,
+    "max_image_generation_tasks": null,
+    "max_understanding_or_review_requests": null
+  },
+  "w01_estimate": {
+    "price_source": "https://ark.volcengine.com/docs/model-pricing (updated 2026-05-27, read 2026-12-11)",
+    "backend": "doubao-seedance-2-0-260128, 720p, 16:9, generate_audio=true",
+    "items": [
+      {
+        "card": "D01",
+        "route": "B0 ref (provider channel: Volcengine instead of BytePlus)",
+        "tasks": 2,
+        "seconds_each": 15,
+        "cny": 29.81
+      },
+      {
+        "card": "D05",
+        "route": "B1 split, unit 1 (8 s) K=2",
+        "tasks": 2,
+        "seconds_each": 8,
+        "cny": 15.9
+      },
+      {
+        "card": "D05",
+        "route": "B1 split, unit 2 (7 s) K=2",
+        "tasks": 2,
+        "seconds_each": 7,
+        "cny": 13.91
+      }
+    ],
+    "video_total_cny": 59.62,
+    "mini_alternative_total_cny": 29.81,
+    "not_included": [
+      "剧本/分镜：W01直接复用论文现成的 script.json 与 storyboard.png，I=0、L=0",
+      "审核：人工 + ecnu-max 抽帧（费用未知）；Gemini 原生视频评审待账号"
+    ],
+    "dryrun_reference": "records/W01_dryrun_lovehina/W01_dryrun_requests.json (6 tasks, 60 s, 59.62 CNY)"
+  },
+  "open_questions": [
+    "ecnu-max 是否收费、是否计入300元",
+    "Gemini 账号申请中（生图与原生视频评审）",
+    "火山方舟账户需余额≥200元才能开通 Seedance 2.x，并需要 API Key",
+    "A 确认选材 lovehina 与上下两行拆分"
+  ],
+  "reserved_amount": 0,
+  "actual_spent_amount": 0,
+  "authorized_budget_reference": null,
+  "story_proposal": "lovehina（论文评测数据，待A确认）"
+}

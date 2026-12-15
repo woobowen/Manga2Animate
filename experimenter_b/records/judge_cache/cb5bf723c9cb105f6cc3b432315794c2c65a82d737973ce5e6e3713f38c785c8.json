@@ -1,0 +1,102 @@
+{
+ "key": "cb5bf723c9cb105f6cc3b432315794c2c65a82d737973ce5e6e3713f38c785c8",
+ "tag": "R07/elf3/seam/s1c1->s2c2/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 386,
+  "total_tokens": 5149,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 7.34,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c1->s2c2\", \"before\": {\"people\": \"银发紫瞳精灵耳女性，紫白配色长袍；棕色小鸟型魔兽，腹部浅色\", \"objects\": \"无特殊物品\", \"scene\": \"有棕榈树和沙地的室外场景\"}, \"after\": {\"people\": \"画面右侧为带紫色袖口的手；远处有带帽人物与另一人的黑色剪影\", \"objects\": \"无特殊物品\", \"scene\": \"强光放射状背景，远景地平线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为人物切换，前后段展示不同人物；前段为精灵女性，后段为局部手臂及远景剪影，无同一人物跨切延续要求。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"人物切换不要求同一动作或物品状态跨切延续；前段女性保持指引和对话姿态，后段为伸手动作，不存在需匹配的同一物品状态。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段处于光照正常的沙滩场景，后段突变为强光放射背景且出现远处剪影，空间与转场逻辑存在明显矛盾。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:14:18Z",
+ "parsed": {
+  "id": "elf3-s1c1->s2c2",
+  "before": {
+   "people": "银发紫瞳精灵耳女性，紫白配色长袍；棕色小鸟型魔兽，腹部浅色",
+   "objects": "无特殊物品",
+   "scene": "有棕榈树和沙地的室外场景"
+  },
+  "after": {
+   "people": "画面右侧为带紫色袖口的手；远处有带帽人物与另一人的黑色剪影",
+   "objects": "无特殊物品",
+   "scene": "强光放射状背景，远景地平线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为人物切换，前后段展示不同人物；前段为精灵女性，后段为局部手臂及远景剪影，无同一人物跨切延续要求。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "人物切换不要求同一动作或物品状态跨切延续；前段女性保持指引和对话姿态，后段为伸手动作，不存在需匹配的同一物品状态。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段处于光照正常的沙滩场景，后段突变为强光放射背景且出现远处剪影，空间与转场逻辑存在明显矛盾。"
+   }
+  ],
+  "review_needed": true
+ }
+}

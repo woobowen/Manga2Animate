@@ -1,0 +1,61 @@
+{
+ "key": "920fc55e35baf76602efe00ece9950e0e2e8f7c46751786504cff63e46aa676f",
+ "tag": "R063ctl/L1/s2c1__benign_crf32/1.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3100,
+  "total_tokens": 3334,
+  "completion_tokens": 234,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2581
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.2,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__benign_crf32",
+  "t": 1.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.75, \"content\": \"青年男性和长发女性面对面，木柱和木梁上有横梁\"}, {\"t\": 0.88, \"content\": \"一根木棍从画面左侧飞向青年头部，击中他的头发，该区域出现运动模糊\"}, {\"t\": 1.0, \"content\": \"木棍继续向右侧移动，青年头发被弹开\"}, {\"t\": 1.12, \"content\": \"木棍离开前景，青年头发恢复形状\"}, {\"t\": 1.25, \"content\": \"画面稳定，女性站立并拿着木刀\"}], \"verdict\": \"LEGAL\", \"t0\": 0.75, \"t1\": 1.25, \"region\": \"中心画面及左侧飞入的木棍\", \"evidence\": \"分镜图中明确显示木棍飞向青年头部；视频中木棍从左向右移动并伴有合理运动模糊，无凭空出现或消失\", \"reason\": \"该变化符合分镜表现意图，属于正常动作与运动模糊，而非生成错误\"}",
+ "time_utc": "2026-12-12T16:26:44Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.75,
+    "content": "青年男性和长发女性面对面，木柱和木梁上有横梁"
+   },
+   {
+    "t": 0.88,
+    "content": "一根木棍从画面左侧飞向青年头部，击中他的头发，该区域出现运动模糊"
+   },
+   {
+    "t": 1.0,
+    "content": "木棍继续向右侧移动，青年头发被弹开"
+   },
+   {
+    "t": 1.12,
+    "content": "木棍离开前景，青年头发恢复形状"
+   },
+   {
+    "t": 1.25,
+    "content": "画面稳定，女性站立并拿着木刀"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 0.75,
+  "t1": 1.25,
+  "region": "中心画面及左侧飞入的木棍",
+  "evidence": "分镜图中明确显示木棍飞向青年头部；视频中木棍从左向右移动并伴有合理运动模糊，无凭空出现或消失",
+  "reason": "该变化符合分镜表现意图，属于正常动作与运动模糊，而非生成错误"
+ }
+}

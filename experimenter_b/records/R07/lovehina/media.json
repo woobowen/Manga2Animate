@@ -1,0 +1,76 @@
+{
+ "spliced": {
+  "111": {
+   "methods": [
+    "first"
+   ],
+   "file": "media/W02/compare/path_111__s1c1_s2c1_s3c1.mp4",
+   "sha256": "e73f84095b04314cf177f3112ddab5d395e504ce65fa046868476680532a5d2c",
+   "frames": 363,
+   "seam_frames": [
+    97,
+    194
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    5.14,
+    -4.8
+   ]
+  },
+  "211": {
+   "methods": [
+    "J2+J1 DP"
+   ],
+   "file": "media/W02/compare/path_211__s1c2_s2c1_s3c1.mp4",
+   "sha256": "34ffe100d9255a78c449614d859a21441890fffe2d3d4277abd7aafde2046081",
+   "frames": 363,
+   "seam_frames": [
+    97,
+    194
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    3.27,
+    -4.8
+   ]
+  },
+  "331": {
+   "methods": [
+    "J3+J1 DP"
+   ],
+   "file": "media/W02/compare/path_331__s1c3_s2c3_s3c1.mp4",
+   "sha256": "b97ad6e265f6471d4e86f0832c12c4e9296416a75dba13ed7242a1d58cbd5c4d",
+   "frames": 363,
+   "seam_frames": [
+    97,
+    194
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    5.62,
+    -5.69
+   ]
+  },
+  "321": {
+   "methods": [
+    "DINO only",
+    "J3+DINO equal",
+    "VRLV (main)"
+   ],
+   "file": "media/W02/compare/path_321__s1c3_s2c2_s3c1.mp4",
+   "sha256": "e2099747863017a52b08352f131cad31989712dad9c18469e993d1f3c300ca69",
+   "frames": 363,
+   "seam_frames": [
+    97,
+    194
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    3.35,
+    -3.71
+   ]
+  }
+ },
+ "whole_pick": "D01c1",
+ "questionnaire": "records/R066/compare.json"
+}

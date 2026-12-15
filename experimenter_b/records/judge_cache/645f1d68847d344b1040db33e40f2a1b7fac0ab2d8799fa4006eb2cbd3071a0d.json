@@ -1,0 +1,101 @@
+{
+ "key": "645f1d68847d344b1040db33e40f2a1b7fac0ab2d8799fa4006eb2cbd3071a0d",
+ "tag": "R04/base/seam/s2c2->s3c2/J1-seam/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 452,
+  "total_tokens": 4642,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 222
+ },
+ "elapsed_s": 5.55,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2->s3c2\", \"before\": {\"people\": \"短发戴眼镜男生（白衬衫，背影/侧脸，身体前倾）；黑长直齐刘海女生（白色短袖上衣、深蓝百褶裙，双臂交叉，身上斜靠一根木刀/长棍）\", \"objects\": \"木刀/长棍（斜置，女生手臂处支撑）；木柱/门框（左侧边缘）\", \"scene\": \"户外，蓝天白云，木质结构旁\"}, \"after\": {\"people\": \"黑长直齐刘海女生（白色上衣，近景，无木刀交叉臂，低头嘴微张）\", \"objects\": \"无可见物品（木刀未入镜）\", \"scene\": \"户外，蓝天白云（背景淡化）\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": 1, \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后段女生均为黑长直齐刘海、白色上衣，发型、服饰特征连贯一致，没有换人。\"}, {\"name\": \"动作和物品状态\", \"score\": 0.5, \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双臂交叉站立，斜靠的木刀是显著道具；后段女生双臂放下，木刀完全出画。作为对峙转特写，背景和构图改变允许，但木刀消失和动作变化使状态有一定跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": 1, \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为对峙全景，后段切入女生面部特写，左右视角调整和背景淡去均属允许的变化，女生仍位于同一户外空间，转场自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:46:28Z",
+ "parsed": {
+  "id": "lovehina-s2c2->s3c2",
+  "before": {
+   "people": "短发戴眼镜男生（白衬衫，背影/侧脸，身体前倾）；黑长直齐刘海女生（白色短袖上衣、深蓝百褶裙，双臂交叉，身上斜靠一根木刀/长棍）",
+   "objects": "木刀/长棍（斜置，女生手臂处支撑）；木柱/门框（左侧边缘）",
+   "scene": "户外，蓝天白云，木质结构旁"
+  },
+  "after": {
+   "people": "黑长直齐刘海女生（白色上衣，近景，无木刀交叉臂，低头嘴微张）",
+   "objects": "无可见物品（木刀未入镜）",
+   "scene": "户外，蓝天白云（背景淡化）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 1,
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段女生均为黑长直齐刘海、白色上衣，发型、服饰特征连贯一致，没有换人。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 0.5,
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双臂交叉站立，斜靠的木刀是显著道具；后段女生双臂放下，木刀完全出画。作为对峙转特写，背景和构图改变允许，但木刀消失和动作变化使状态有一定跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 1,
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为对峙全景，后段切入女生面部特写，左右视角调整和背景淡去均属允许的变化，女生仍位于同一户外空间，转场自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

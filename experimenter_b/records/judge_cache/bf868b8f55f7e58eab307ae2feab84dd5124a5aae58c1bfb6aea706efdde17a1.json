@@ -1,0 +1,98 @@
+{
+ "key": "bf868b8f55f7e58eab307ae2feab84dd5124a5aae58c1bfb6aea706efdde17a1",
+ "tag": "R07/kick/seam/WHc1w1->WHc1w2/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4441,
+  "completion_tokens": 457,
+  "total_tokens": 4898,
+  "prompt_tokens_details": {
+   "cached_tokens": 4224
+  },
+  "prompt_cache_hit_tokens": 4224,
+  "prompt_cache_miss_tokens": 217
+ },
+ "elapsed_s": 7.39,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w1->WHc1w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   5.2083,
+   5.3333,
+   5.4583,
+   5.5833,
+   5.7083,
+   5.8333,
+   5.9583,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w1->WHc1w2\", \"before\": {\"people\": \"双马尾女孩（黑色双马尾、浅米色拉链立领外套、深色百褶裙、黑色长袜），处于惊恐状态，仰头看向上方；画面左侧边缘有部分男性角色（深色西装）跑动\", \"objects\": \"巨大的金属圆柱体（表面有裂纹）向右侧倾倒，地砖有裂缝\", \"scene\": \"室内铺瓷砖地面，天花板有裂纹，处于险情发生中\"}, \"after\": {\"people\": \"双马尾女孩（黑色双马尾、浅米色拉链立领外套、深色百褶裙、黑色长袜），面部特写，表情维持惊恐、张嘴、额头冒汗\", \"objects\": \"金属圆柱体暂时出画\", \"scene\": \"室内背景（天花板网格），为女孩面部特写\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [5.96], \"evidence_after\": [6.0], \"reason\": \"前段结尾和后段开头均为同一双马尾女孩，发型、浅米色外套、深色内搭均完全一致，服饰延续自然。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [5.96, 5.9], \"evidence_after\": [6.0, 6.5], \"reason\": \"前段A06-A07圆柱体下落险情中女孩已经呈现惊恐表情，后段连续面部特写延续了该惊恐状态（张嘴、冒汗、目光向上），符合动作延续切镜逻辑，圆柱体暂时出画属于允许变化。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [5.96], \"evidence_after\": [6.0], \"reason\": \"动作延续切镜，由危险瞬间切至女孩面部特写，背景因切至面部而改变，属于允许变化，空间转场逻辑顺畅，无跳变。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:22:11Z",
+ "parsed": {
+  "id": "kick-WHc1w1->WHc1w2",
+  "before": {
+   "people": "双马尾女孩（黑色双马尾、浅米色拉链立领外套、深色百褶裙、黑色长袜），处于惊恐状态，仰头看向上方；画面左侧边缘有部分男性角色（深色西装）跑动",
+   "objects": "巨大的金属圆柱体（表面有裂纹）向右侧倾倒，地砖有裂缝",
+   "scene": "室内铺瓷砖地面，天花板有裂纹，处于险情发生中"
+  },
+  "after": {
+   "people": "双马尾女孩（黑色双马尾、浅米色拉链立领外套、深色百褶裙、黑色长袜），面部特写，表情维持惊恐、张嘴、额头冒汗",
+   "objects": "金属圆柱体暂时出画",
+   "scene": "室内背景（天花板网格），为女孩面部特写"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     5.96
+    ],
+    "evidence_after": [
+     6.0
+    ],
+    "reason": "前段结尾和后段开头均为同一双马尾女孩，发型、浅米色外套、深色内搭均完全一致，服饰延续自然。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     5.96,
+     5.9
+    ],
+    "evidence_after": [
+     6.0,
+     6.5
+    ],
+    "reason": "前段A06-A07圆柱体下落险情中女孩已经呈现惊恐表情，后段连续面部特写延续了该惊恐状态（张嘴、冒汗、目光向上），符合动作延续切镜逻辑，圆柱体暂时出画属于允许变化。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     5.96
+    ],
+    "evidence_after": [
+     6.0
+    ],
+    "reason": "动作延续切镜，由危险瞬间切至女孩面部特写，背景因切至面部而改变，属于允许变化，空间转场逻辑顺畅，无跳变。"
+   }
+  ],
+  "review_needed": false
+ }
+}

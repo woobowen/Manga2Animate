@@ -1,0 +1,51 @@
+{
+ "key": "1d37ae00f861adba752a6c24d205234a9562571071bf1f1b3fba3916e7792663",
+ "tag": "R07devctl/L1b/s3c1__benign_crf32/5.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3192,
+  "completion_tokens": 199,
+  "total_tokens": 3391,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 3064
+ },
+ "elapsed_s": 4.1,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__benign_crf32",
+  "t": 5.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 4.75, \"content\": \"框内区域为角色右侧的纯白背景，无任何物体或人物部位。\"}, {\"t\": 5.0, \"content\": \"框内仍为纯白背景，无变化。\"}, {\"t\": 5.25, \"content\": \"框内仍为纯白背景，无变化。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 4.75, \"t1\": 5.25, \"region\": \"画面右中（x 868–914, y 225–270）\", \"evidence\": \"标记框仅覆盖角色右侧纯白背景，未见任何物体、道具或肢体异常。\", \"reason\": \"该区域对应分镜格中的空白背景，视频与分镜一致，框内无实际内容且无多出物体，属合法差异。\"}",
+ "time_utc": "2026-12-13T03:22:56Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 4.75,
+    "content": "框内区域为角色右侧的纯白背景，无任何物体或人物部位。"
+   },
+   {
+    "t": 5.0,
+    "content": "框内仍为纯白背景，无变化。"
+   },
+   {
+    "t": 5.25,
+    "content": "框内仍为纯白背景，无变化。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 4.75,
+  "t1": 5.25,
+  "region": "画面右中（x 868–914, y 225–270）",
+  "evidence": "标记框仅覆盖角色右侧纯白背景，未见任何物体、道具或肢体异常。",
+  "reason": "该区域对应分镜格中的空白背景，视频与分镜一致，框内无实际内容且无多出物体，属合法差异。"
+ }
+}

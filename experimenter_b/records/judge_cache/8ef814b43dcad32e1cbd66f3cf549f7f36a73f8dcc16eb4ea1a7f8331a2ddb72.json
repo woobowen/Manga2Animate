@@ -1,0 +1,68 @@
+{
+ "key": "8ef814b43dcad32e1cbd66f3cf549f7f36a73f8dcc16eb4ea1a7f8331a2ddb72",
+ "tag": "R07/elf3/SPEC/s2c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 572,
+  "total_tokens": 855,
+  "completion_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 6.05,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 3 (elf) shock close-up: exactly one drop of sweat drips down her cheek\", \"status\": \"NOT_OBSERVED\", \"quote\": \"面部有阴影线和汗珠\", \"t0\": 1.58, \"t1\": 5.0}, {\"spec\": \"Character 3 (elf): long straight silver-white hair with neat bangs and longer sidelocks\", \"status\": \"CONSISTENT\", \"quote\": \"银灰色长直发精灵耳女性\", \"t0\": 1.58, \"t1\": 5.0}, {\"spec\": \"Character 3 (elf): fair skin\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"Character 3 (elf): purple eyes\", \"status\": \"CONSISTENT\", \"quote\": \"紫瞳\", \"t0\": 1.58, \"t1\": 5.0}, {\"spec\": \"Character 3 (elf): prominent pointed elf ears\", \"status\": \"CONSISTENT\", \"quote\": \"尖耳戴金色耳环和红色坠饰\", \"t0\": 1.58, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:53Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 3 (elf) shock close-up: exactly one drop of sweat drips down her cheek",
+    "status": "NOT_OBSERVED",
+    "quote": "面部有阴影线和汗珠",
+    "t0": 1.58,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 3 (elf): long straight silver-white hair with neat bangs and longer sidelocks",
+    "status": "CONSISTENT",
+    "quote": "银灰色长直发精灵耳女性",
+    "t0": 1.58,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 3 (elf): fair skin",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "Character 3 (elf): purple eyes",
+    "status": "CONSISTENT",
+    "quote": "紫瞳",
+    "t0": 1.58,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 3 (elf): prominent pointed elf ears",
+    "status": "CONSISTENT",
+    "quote": "尖耳戴金色耳环和红色坠饰",
+    "t0": 1.58,
+    "t1": 5.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "key": "aaed3cb6de4f6c3b31b66193a624c3b3929352c9be9b0f07e933246acc286519",
+ "tag": "R07/elf3/seam/s2c3->s3c3/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 339,
+  "total_tokens": 5106,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 10.24,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3->s3c3\", \"before\": {\"people\": \"银发紫瞳精灵女性，穿深色/紫色系服装，惊讶表情，汗滴\", \"objects\": \"无\", \"scene\": \"极近景面部特写，背景为浅色\"}, \"after\": {\"people\": \"黑发蓝衣男性剑士，手持长剑奔跑\", \"objects\": \"剑、背后尘土云、逐渐出现的多只绿色魔物\", \"scene\": \"户外沙地，背景为大量尘土云\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜为反应转揭示，前后为不同人物，不适用连续性检查。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为静止惊讶反应，后段揭示追逐场面和魔物出现，符合反应转揭示的逻辑。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"从人物惊讶特写切至其视野所见的追逐场景，空间转场自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:19:25Z",
+ "parsed": {
+  "id": "elf3-s2c3->s3c3",
+  "before": {
+   "people": "银发紫瞳精灵女性，穿深色/紫色系服装，惊讶表情，汗滴",
+   "objects": "无",
+   "scene": "极近景面部特写，背景为浅色"
+  },
+  "after": {
+   "people": "黑发蓝衣男性剑士，手持长剑奔跑",
+   "objects": "剑、背后尘土云、逐渐出现的多只绿色魔物",
+   "scene": "户外沙地，背景为大量尘土云"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜为反应转揭示，前后为不同人物，不适用连续性检查。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为静止惊讶反应，后段揭示追逐场面和魔物出现，符合反应转揭示的逻辑。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "从人物惊讶特写切至其视野所见的追逐场景，空间转场自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

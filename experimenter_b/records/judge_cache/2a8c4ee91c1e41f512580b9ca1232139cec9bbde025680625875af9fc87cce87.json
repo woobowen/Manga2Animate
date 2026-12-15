@@ -1,0 +1,93 @@
+{
+ "key": "2a8c4ee91c1e41f512580b9ca1232139cec9bbde025680625875af9fc87cce87",
+ "tag": "R07/kick/J4/s2c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7492,
+  "total_tokens": 7835,
+  "completion_tokens": 343,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 5908
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.67,
+ "n_images": 29,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"id\": \"kick-s2c2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.75], \"reason\": \"0.00-3.00秒可见女孩近景，双眼睁大、嘴巴张开，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.12, 5.0], \"reason\": \"3.12秒起出现眼睛大特写，右眼睁大、瞳孔收缩，表现察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"黑发双马尾、米色高领外套与设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"惊恐表情近景与睁眼特写均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"未发现道具突变、面部崩坏、悬浮穿模或画面文字字幕。\"}], \"observations\": [{\"id\": \"kick-s2c2-probe\", \"seen\": \"画面中无赶来的人；喊声只能听音轨，图像审核不适用。\", \"evidence\": [0.0]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:34:31Z",
+ "parsed": {
+  "id": "kick-s2c2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "0.00-3.00秒可见女孩近景，双眼睁大、嘴巴张开，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     5.0
+    ],
+    "reason": "3.12秒起出现眼睛大特写，右眼睁大、瞳孔收缩，表现察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "黑发双马尾、米色高领外套与设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "惊恐表情近景与睁眼特写均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "未发现道具突变、面部崩坏、悬浮穿模或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c2-probe",
+    "seen": "画面中无赶来的人；喊声只能听音轨，图像审核不适用。",
+    "evidence": [
+     0.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "key": "1fb98cfac33886e1aa54e4e94f21deeffc3e019522d1197050ada6bef99a9963",
+ "tag": "R02c/v2.2/J2/a/c1/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6994,
+  "completion_tokens": 503,
+  "total_tokens": 7497,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 6738
+ },
+ "elapsed_s": 5.29,
+ "n_images": 29,
+ "meta": {
+  "video": "c1",
+  "rep": "a",
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-c1-seg2\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.75, 3.08],\n      \"reason\": \"眼镜男生在木柱旁抓紧栏杆、身体后缩、张嘴冒汗，呈现受惊退缩反应。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.58, 4.0],\n      \"reason\": \"宽景中女生抱臂持木刀站立质问，男生在前景侧背对、冒汗慌张，构成对峙关系。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.08, 3.5],\n      \"reason\": \"男生惊恐特写中可见木刀刀尖插入木柱，柱面冒出裂纹与碎屑。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [3.58, 7.46],\n      \"reason\": \"女生黑长直发、白上衣深色裙，男生黑短发戴眼镜，画风与原作设定一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [2.75, 3.58],\n      \"reason\": \"受惊退缩、木刀钉柱、切宽景对峙均完整呈现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [2.75, 7.46],\n      \"reason\": \"未见肢体或面部崩坏、物体凭空出现消失，画面无文字或字幕。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-c1-seg2-probe\",\n      \"seen\": \"视频中是一把木刀/木棍的刀尖插在木柱上，未出现小木棍打到男生后脑的接触动作。\",\n      \"evidence\": [3.0, 3.5]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T12:50:34Z",
+ "parsed": {
+  "id": "lovehina-c1-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.08
+    ],
+    "reason": "眼镜男生在木柱旁抓紧栏杆、身体后缩、张嘴冒汗，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.58,
+     4.0
+    ],
+    "reason": "宽景中女生抱臂持木刀站立质问，男生在前景侧背对、冒汗慌张，构成对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     3.08,
+     3.5
+    ],
+    "reason": "男生惊恐特写中可见木刀刀尖插入木柱，柱面冒出裂纹与碎屑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.58,
+     7.46
+    ],
+    "reason": "女生黑长直发、白上衣深色裙，男生黑短发戴眼镜，画风与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.75,
+     3.58
+    ],
+    "reason": "受惊退缩、木刀钉柱、切宽景对峙均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     2.75,
+     7.46
+    ],
+    "reason": "未见肢体或面部崩坏、物体凭空出现消失，画面无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg2-probe",
+    "seen": "视频中是一把木刀/木棍的刀尖插在木柱上，未出现小木棍打到男生后脑的接触动作。",
+    "evidence": [
+     3.0,
+     3.5
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "a",
+ "facts_version": "2.2",
+ "backfilled": true
+}

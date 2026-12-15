@@ -1,0 +1,98 @@
+{
+ "key": "6efe081b407b521d971dcfb9789995add88dacfb3232c304c21eaf2115a4b4bb",
+ "tag": "R05b/seam/s2c3->s3c2/S2/t1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "total_tokens": 4739,
+  "completion_tokens": 447,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 32.34,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t1",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3->s3c2\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣、深色百褶裙，双臂交叉抱胸，腰后别着一把木刀；男生：黑色刺猬头，戴眼镜，穿浅灰上衣，背对镜头\", \"objects\": \"木刀（插在女生腰后，归女生所有）、木栏杆（男生身前）、木柱（画面右侧）\", \"scene\": \"晴天，蓝天白云，木质走廊/阳台，有木柱和栏杆\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣（衣领可见），未入镜其他人物\", \"objects\": \"无可见道具\", \"scene\": \"晴天，蓝天白云，背景虚化\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25], \"evidence_after\": [0.0], \"reason\": \"两侧女生均为黑色长直发齐刘海、白色上衣，发型与服饰一致；后段为特写，裙摆和木刀不在画面内属正常取景范围变化。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25], \"evidence_after\": [0.0], \"reason\": \"前段女生双臂交叉抱胸、腰后别着木刀；后段为近景说话镜头，手臂与木刀均未入镜，无法确认动作与物品状态是否延续，存在可察觉的衔接信息缺失。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25], \"evidence_after\": [0.0], \"reason\": \"切镜类型为对峙转特写，允许换角度与淡去背景；前段为男生视角看女生，后段切至女生近景，背景由木质走廊淡化为蓝天，符合特写转场逻辑。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:08:59Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c2",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，白色上衣、深色百褶裙，双臂交叉抱胸，腰后别着一把木刀；男生：黑色刺猬头，戴眼镜，穿浅灰上衣，背对镜头",
+   "objects": "木刀（插在女生腰后，归女生所有）、木栏杆（男生身前）、木柱（画面右侧）",
+   "scene": "晴天，蓝天白云，木质走廊/阳台，有木柱和栏杆"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，白色上衣（衣领可见），未入镜其他人物",
+   "objects": "无可见道具",
+   "scene": "晴天，蓝天白云，背景虚化"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "两侧女生均为黑色长直发齐刘海、白色上衣，发型与服饰一致；后段为特写，裙摆和木刀不在画面内属正常取景范围变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段女生双臂交叉抱胸、腰后别着木刀；后段为近景说话镜头，手臂与木刀均未入镜，无法确认动作与物品状态是否延续，存在可察觉的衔接信息缺失。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "切镜类型为对峙转特写，允许换角度与淡去背景；前段为男生视角看女生，后段切至女生近景，背景由木质走廊淡化为蓝天，符合特写转场逻辑。"
+   }
+  ],
+  "review_needed": false
+ }
+}

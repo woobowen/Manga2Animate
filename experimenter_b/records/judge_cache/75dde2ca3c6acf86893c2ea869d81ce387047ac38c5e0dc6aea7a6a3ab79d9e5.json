@@ -1,0 +1,117 @@
+{
+ "key": "75dde2ca3c6acf86893c2ea869d81ce387047ac38c5e0dc6aea7a6a3ab79d9e5",
+ "tag": "R063ctl/J4/s1c3__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7886,
+  "completion_tokens": 517,
+  "total_tokens": 8403,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7374
+ },
+ "elapsed_s": 5.59,
+ "n_images": 30,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__local_glitch",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3__local_glitch\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"画面左侧是齐刘海黑发女生的眼睛近景，目光警觉、怀疑。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5], \"reason\": \"她左手持木刀横在身前，并做出前冲挥刀的动作。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"画面右侧能看到戴圆框眼镜的男生躲在栏杆后，露出头和双手。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.5], \"reason\": \"人物身份、发型和服饰与角色设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.5, 2.62, 4.0], \"reason\": \"木刀挥出的起始姿态和持续向前挥动的过程都完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.25, 2.5, 4.0], \"reason\": \"画面中上方出现白色矩形色块，书包无支撑地悬浮在画面右侧。\"}], \"observations\": [{\"id\": \"lovehina-s1c3__local_glitch-probe\", \"seen\": \"画面右侧有深灰色书包悬浮，但没有看到独立的深色刀袋落下。\", \"evidence\": [2.5, 2.62]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.25, \"t1\": 2.62, \"region\": \"上中\", \"evidence\": \"出现纯白色矩形色块并移动，遮挡书包上部后消失。\", \"severity\": \"中\", \"uncertain\": \"\"}, {\"t0\": 2.5, \"t1\": 4.0, \"region\": \"右中\", \"evidence\": \"深灰色书包悬空漂浮在画面右侧，没有支撑物。\", \"severity\": \"重\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:18:56Z",
+ "parsed": {
+  "id": "lovehina-s1c3__local_glitch",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "画面左侧是齐刘海黑发女生的眼睛近景，目光警觉、怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5
+    ],
+    "reason": "她左手持木刀横在身前，并做出前冲挥刀的动作。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "画面右侧能看到戴圆框眼镜的男生躲在栏杆后，露出头和双手。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.5
+    ],
+    "reason": "人物身份、发型和服饰与角色设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.5,
+     2.62,
+     4.0
+    ],
+    "reason": "木刀挥出的起始姿态和持续向前挥动的过程都完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.25,
+     2.5,
+     4.0
+    ],
+    "reason": "画面中上方出现白色矩形色块，书包无支撑地悬浮在画面右侧。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c3__local_glitch-probe",
+    "seen": "画面右侧有深灰色书包悬浮，但没有看到独立的深色刀袋落下。",
+    "evidence": [
+     2.5,
+     2.62
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.25,
+    "t1": 2.62,
+    "region": "上中",
+    "evidence": "出现纯白色矩形色块并移动，遮挡书包上部后消失。",
+    "severity": "中",
+    "uncertain": ""
+   },
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "region": "右中",
+    "evidence": "深灰色书包悬空漂浮在画面右侧，没有支撑物。",
+    "severity": "重",
+    "uncertain": ""
+   }
+  ]
+ }
+}

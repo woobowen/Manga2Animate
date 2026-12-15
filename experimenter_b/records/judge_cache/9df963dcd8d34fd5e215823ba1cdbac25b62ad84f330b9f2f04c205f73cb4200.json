@@ -1,0 +1,94 @@
+{
+ "key": "9df963dcd8d34fd5e215823ba1cdbac25b62ad84f330b9f2f04c205f73cb4200",
+ "tag": "R063ctl/SPEC/s2c2__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 554,
+  "completion_tokens": 493,
+  "total_tokens": 1047,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 426
+ },
+ "elapsed_s": 2.7,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__benign_zoom"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 3: 一根木柱（数量：1；材质：木）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一条水平木梁（数量：1；材质：木）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一把木剑的剑尖（数量：1；材质：木）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一副眼镜（数量：1副）\", \"status\": \"CONSISTENT\", \"quote\": \"圆框眼镜\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 3: 惊恐表情，睁大的圆点状眼睛和汗滴\", \"status\": \"CONSISTENT\", \"quote\": \"张大嘴惊恐表情\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 4: 一把木剑（数量：1；材质：木）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一根小木棍（数量：1）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一副眼镜（数量：1副）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 刺猬头因一根小木棍击中后脑而竖起\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:28:53Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: 一根木柱（数量：1；材质：木）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一条水平木梁（数量：1；材质：木）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一把木剑的剑尖（数量：1；材质：木）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一副眼镜（数量：1副）",
+    "status": "CONSISTENT",
+    "quote": "圆框眼镜",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: 惊恐表情，睁大的圆点状眼睛和汗滴",
+    "status": "CONSISTENT",
+    "quote": "张大嘴惊恐表情",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 4: 一把木剑（数量：1；材质：木）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一根小木棍（数量：1）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一副眼镜（数量：1副）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 刺猬头因一根小木棍击中后脑而竖起",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

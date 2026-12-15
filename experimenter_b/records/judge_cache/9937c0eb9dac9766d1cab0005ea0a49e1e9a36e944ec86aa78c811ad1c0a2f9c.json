@@ -1,0 +1,62 @@
+{
+ "key": "9937c0eb9dac9766d1cab0005ea0a49e1e9a36e944ec86aa78c811ad1c0a2f9c",
+ "tag": "R07/elf3/L1/s1c3/4.25/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3082,
+  "total_tokens": 3360,
+  "completion_tokens": 278,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2556
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 11.37,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "t": 4.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 4.0, \"content\": \"精灵少女坐在地上指向前方，棕色小兽在音乐符号旁跳舞\"}, {\"t\": 4.12, \"content\": \"小兽继续弹跳，脸部、爪子和身体的形状正常，无明显变形\"}, {\"t\": 4.25, \"content\": \"小兽略微旋转，四肢和尾巴随动作自然移动\"}, {\"t\": 4.38, \"content\": \"小兽挥动手臂，爪子与身体的连接正常，无异常色块或消失部件\"}, {\"t\": 4.5, \"content\": \"小兽再次落地，表情和身体结构完整，音乐符号飘浮位置自然\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 4.0, \"t1\": 4.5, \"region\": \"中心偏右，小兽及其周围音乐符号\", \"evidence\": \"4.00s–4.50s 之间小兽的跳舞动作连续，肢体、尾巴、表情和音乐符号均未出现凭空出现、消失或变形，符合分镜 Panel 2 的跳舞场景。\", \"reason\": \"框内变化仅为角色正常的小幅度跳舞动作和音乐符号飘动，没有生成错误迹象。\"}",
+ "time_utc": "2026-12-13T05:43:58Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 4.0,
+    "content": "精灵少女坐在地上指向前方，棕色小兽在音乐符号旁跳舞"
+   },
+   {
+    "t": 4.12,
+    "content": "小兽继续弹跳，脸部、爪子和身体的形状正常，无明显变形"
+   },
+   {
+    "t": 4.25,
+    "content": "小兽略微旋转，四肢和尾巴随动作自然移动"
+   },
+   {
+    "t": 4.38,
+    "content": "小兽挥动手臂，爪子与身体的连接正常，无异常色块或消失部件"
+   },
+   {
+    "t": 4.5,
+    "content": "小兽再次落地，表情和身体结构完整，音乐符号飘浮位置自然"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 4.0,
+  "t1": 4.5,
+  "region": "中心偏右，小兽及其周围音乐符号",
+  "evidence": "4.00s–4.50s 之间小兽的跳舞动作连续，肢体、尾巴、表情和音乐符号均未出现凭空出现、消失或变形，符合分镜 Panel 2 的跳舞场景。",
+  "reason": "框内变化仅为角色正常的小幅度跳舞动作和音乐符号飘动，没有生成错误迹象。"
+ }
+}

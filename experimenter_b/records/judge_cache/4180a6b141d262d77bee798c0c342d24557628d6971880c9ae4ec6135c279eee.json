@@ -1,0 +1,101 @@
+{
+ "key": "4180a6b141d262d77bee798c0c342d24557628d6971880c9ae4ec6135c279eee",
+ "tag": "R063ctl/J3/s1c3__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7449,
+  "completion_tokens": 543,
+  "total_tokens": 7992,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7065
+ },
+ "elapsed_s": 5.46,
+ "n_images": 31,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__benign_crf32"
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-s1c3__benign_crf32\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S1-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 2.38],\n      \"reason\": \"从开场到 2.38 秒，画面清晰呈现齐刘海黑发女生眼睛的近景特写，眼神警觉且带有怀疑感。\"\n    },\n    {\n      \"id\": \"lovehina-S1-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.5, 4.0],\n      \"reason\": \"女生手持木刀，双臂展开呈挥砍或前冲的姿态，并非站立不动。\"\n    },\n    {\n      \"id\": \"lovehina-S1-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 2.38],\n      \"reason\": \"从 0.0 秒到 2.38 秒，画面右侧可见眼镜男生躲在栏杆后探出半个头。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 4.0],\n      \"reason\": \"角色身份、发型、服饰以及画风均与设定一致，没有出现明显崩坏。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"0.5\",\n      \"evidence\": [2.5, 4.0],\n      \"reason\": \"木刀挥出的起手动作完整，但整个视频没有呈现挥砍的后续与收尾动作，动作完成度不足。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 4.0],\n      \"reason\": \"画面未发现肢体或面部崩坏、物体凭空出现或消失，也没有出现文字或字幕。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-s1c3__benign_crf32-probe\",\n      \"seen\": \"从 2.5 秒开始，画面中出现一个深色刀袋正往下落，在 4.0 秒时已落到画面右下角。\",\n      \"evidence\": [2.5, 3.0, 3.5, 4.0]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T16:09:41Z",
+ "parsed": {
+  "id": "lovehina-s1c3__benign_crf32",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "从开场到 2.38 秒，画面清晰呈现齐刘海黑发女生眼睛的近景特写，眼神警觉且带有怀疑感。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "女生手持木刀，双臂展开呈挥砍或前冲的姿态，并非站立不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "从 0.0 秒到 2.38 秒，画面右侧可见眼镜男生躲在栏杆后探出半个头。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.0
+    ],
+    "reason": "角色身份、发型、服饰以及画风均与设定一致，没有出现明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "木刀挥出的起手动作完整，但整个视频没有呈现挥砍的后续与收尾动作，动作完成度不足。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.0
+    ],
+    "reason": "画面未发现肢体或面部崩坏、物体凭空出现或消失，也没有出现文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c3__benign_crf32-probe",
+    "seen": "从 2.5 秒开始，画面中出现一个深色刀袋正往下落，在 4.0 秒时已落到画面右下角。",
+    "evidence": [
+     2.5,
+     3.0,
+     3.5,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

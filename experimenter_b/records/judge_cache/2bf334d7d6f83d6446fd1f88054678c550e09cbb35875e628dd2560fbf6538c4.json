@@ -1,0 +1,51 @@
+{
+ "key": "2bf334d7d6f83d6446fd1f88054678c550e09cbb35875e628dd2560fbf6538c4",
+ "tag": "R07dev/L1b/s1c1/1.25/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3224,
+  "completion_tokens": 247,
+  "total_tokens": 3471,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3224
+ },
+ "elapsed_s": 6.55,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "t": 1.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.0, \"content\": \"框内是背景区域：左侧为黑色角色头发，中间是白色天空与绿色山丘/树丛轮廓，右侧是走廊木柱。\"}, {\"t\": 1.25, \"content\": \"山丘和木柱保持静止，无物体进出或异常形变。\"}, {\"t\": 1.5, \"content\": \"该区域内容与前几帧一致，仅为静态背景。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 1.0, \"t1\": 1.5, \"region\": \"画面中心偏右，x685–822，y270–360\", \"evidence\": \"各帧中框内均为头发、天空、绿色山丘和木柱构成的背景，未出现错误新增物或闪烁。分镜 Panel 1 中对应背景也包含天空、绿植和木柱，差异属机位/构图范围。\", \"reason\": \"框内为动画静态背景，与分镜对应背景在内容上不矛盾，且前后帧稳定，属于合法差异。\"}",
+ "time_utc": "2026-12-13T03:18:57Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.0,
+    "content": "框内是背景区域：左侧为黑色角色头发，中间是白色天空与绿色山丘/树丛轮廓，右侧是走廊木柱。"
+   },
+   {
+    "t": 1.25,
+    "content": "山丘和木柱保持静止，无物体进出或异常形变。"
+   },
+   {
+    "t": 1.5,
+    "content": "该区域内容与前几帧一致，仅为静态背景。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 1.0,
+  "t1": 1.5,
+  "region": "画面中心偏右，x685–822，y270–360",
+  "evidence": "各帧中框内均为头发、天空、绿色山丘和木柱构成的背景，未出现错误新增物或闪烁。分镜 Panel 1 中对应背景也包含天空、绿植和木柱，差异属机位/构图范围。",
+  "reason": "框内为动画静态背景，与分镜对应背景在内容上不矛盾，且前后帧稳定，属于合法差异。"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "key": "9f886e5e76b87b8c6051b69c9f568a91a2768f196a8ef8f30ede1c669889cdf4",
+ "tag": "R063ctl/SPEC/s3c3__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 501,
+  "completion_tokens": 96,
+  "total_tokens": 597,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 501
+ },
+ "elapsed_s": 1.69,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__benign_crf32"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"女性，1把，木质，棕色木刀\", \"t0\": 3.38, \"t1\": 7.0}, {\"spec\": \"one small text box\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:29:19Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "女性，1把，木质，棕色木刀",
+    "t0": 3.38,
+    "t1": 7.0
+   },
+   {
+    "spec": "one small text box",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

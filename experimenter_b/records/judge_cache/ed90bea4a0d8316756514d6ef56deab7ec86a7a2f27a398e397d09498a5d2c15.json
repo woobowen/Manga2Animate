@@ -1,0 +1,101 @@
+{
+ "key": "ed90bea4a0d8316756514d6ef56deab7ec86a7a2f27a398e397d09498a5d2c15",
+ "tag": "R05b/seam/s2c3->s3c3/S2/t5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "completion_tokens": 479,
+  "total_tokens": 4771,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 4164
+ },
+ "elapsed_s": 5.81,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t5",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3->s3c3\", \"before\": {\"people\": \"黑发齐刘海女生（古铜色皮肤、白色上衣、深色百褶裙、双手抱臂、木刀斜挎于肩后）；黑发男生（眼镜、白色上衣、背对镜头、位于画面右前方）\", \"objects\": \"木刀（女生持有，斜挎于肩后）；木制栏杆/立柱（画面右侧、男生身前）\", \"scene\": \"户外木制走廊/平台，蓝天白云背景，栏杆和木柱可见\"}, \"after\": {\"people\": \"黑发齐刘海女生（白色上衣、深色百褶裙，近景面部，表情严肃、嘴微张）\", \"objects\": \"无可见道具（木刀未入镜）\", \"scene\": \"蓝天白云背景，无建筑或栏杆元素\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后段女生均为黑发齐刘海、白色上衣，发型和服饰一致；后段为近景特写，百褶裙未入镜属正常构图变化，无冲突。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双手抱臂、木刀斜挎肩后；后段切为近景，双手和木刀均未入镜，无法确认木刀是否仍在其手中或肩上，存在可察觉但不严重的不连续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为对峙转特写，允许换角度和淡去背景；后段背景简化为蓝天白云，符合特写构图，空间逻辑可接。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:14:17Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c3",
+  "before": {
+   "people": "黑发齐刘海女生（古铜色皮肤、白色上衣、深色百褶裙、双手抱臂、木刀斜挎于肩后）；黑发男生（眼镜、白色上衣、背对镜头、位于画面右前方）",
+   "objects": "木刀（女生持有，斜挎于肩后）；木制栏杆/立柱（画面右侧、男生身前）",
+   "scene": "户外木制走廊/平台，蓝天白云背景，栏杆和木柱可见"
+  },
+  "after": {
+   "people": "黑发齐刘海女生（白色上衣、深色百褶裙，近景面部，表情严肃、嘴微张）",
+   "objects": "无可见道具（木刀未入镜）",
+   "scene": "蓝天白云背景，无建筑或栏杆元素"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段女生均为黑发齐刘海、白色上衣，发型和服饰一致；后段为近景特写，百褶裙未入镜属正常构图变化，无冲突。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双手抱臂、木刀斜挎肩后；后段切为近景，双手和木刀均未入镜，无法确认木刀是否仍在其手中或肩上，存在可察觉但不严重的不连续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为对峙转特写，允许换角度和淡去背景；后段背景简化为蓝天白云，符合特写构图，空间逻辑可接。"
+   }
+  ],
+  "review_needed": false
+ }
+}

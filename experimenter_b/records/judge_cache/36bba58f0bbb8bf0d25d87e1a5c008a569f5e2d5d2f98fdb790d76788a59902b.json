@@ -1,0 +1,94 @@
+{
+ "key": "36bba58f0bbb8bf0d25d87e1a5c008a569f5e2d5d2f98fdb790d76788a59902b",
+ "tag": "R07/elf3/J4/s2c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10102,
+  "total_tokens": 10456,
+  "completion_tokens": 354,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 8357
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 21.64,
+ "n_images": 39,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.46], \"reason\": \"画面右侧可见一只张开五指、掌心朝前的挥手手掌，持续到约1.46秒。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.71, 1.96], \"reason\": \"尖耳银发女孩眼部特写，双眼睁大发紫、张嘴且脸颊有汗珠，呈惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.58], \"reason\": \"人物为银发尖耳精灵，画风与设定一致，无崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.71], \"reason\": \"挥手动作持续出现且表情由闭眼皱眉完整转为惊愕。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"未发现肢体崩坏、道具突变或文字字幕等异常。\"}], \"observations\": [{\"id\": \"elf3-s2c2-probe\", \"seen\": \"画面左侧远处出现黑色人形剪影，帽状轮廓，旁边有较小黑色剪影。\", \"evidence\": [0.0, 1.17]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:41:53Z",
+ "parsed": {
+  "id": "elf3-s2c2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.46
+    ],
+    "reason": "画面右侧可见一只张开五指、掌心朝前的挥手手掌，持续到约1.46秒。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.71,
+     1.96
+    ],
+    "reason": "尖耳银发女孩眼部特写，双眼睁大发紫、张嘴且脸颊有汗珠，呈惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.58
+    ],
+    "reason": "人物为银发尖耳精灵，画风与设定一致，无崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.71
+    ],
+    "reason": "挥手动作持续出现且表情由闭眼皱眉完整转为惊愕。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "未发现肢体崩坏、道具突变或文字字幕等异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c2-probe",
+    "seen": "画面左侧远处出现黑色人形剪影，帽状轮廓，旁边有较小黑色剪影。",
+    "evidence": [
+     0.0,
+     1.17
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

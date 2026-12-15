@@ -1,0 +1,136 @@
+{
+ "key": "775460d43421881d9015d6f38b5fa8f5568bbfc13206b8a25018f59d14c84ac4",
+ "tag": "R02/segment/paper/seg1/P2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6564,
+  "completion_tokens": 424,
+  "total_tokens": 6988,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024
+  },
+  "prompt_cache_hit_tokens": 1024,
+  "prompt_cache_miss_tokens": 5540
+ },
+ "elapsed_s": 6.18,
+ "n_images": 28,
+ "meta": {
+  "step": "segments",
+  "video": "paper",
+  "segment": 1,
+  "plan": "P2",
+  "n_frames": 26,
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.75,
+   3.8333
+  ],
+  "key_times": [
+   0.125,
+   3.0,
+   3.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 1.75], \"reason\": \"画面中可见齐刘海女生以警觉目光注视前方，栏杆后戴眼镜的男生紧张地扶着栏杆观看。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [3.0, 3.21, 3.38, 3.83], \"reason\": \"女生手持木刀，从高举姿势转为向前挥出，身体前倾，动作连贯，并非站着不动。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.0], \"reason\": \"人物身份、齐刘海发型、白色上衣和深色裙裤均与设定一致，画风与角色设定契合。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.0, 3.21, 3.38, 3.83], \"reason\": \"女生挥刀的动作从起始高举到过程前冲，再到木刀挥出，完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 3.0, 3.83], \"reason\": \"画面无肢体或面部崩坏，无物体凭空出现或消失，未出现文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg1-probe\", \"seen\": \"深色刀袋从画面右侧出现，随后向左下方移动，最后甩到女生身后，过程中可见其位置变化，未见凭空消失。\", \"evidence\": [3.0, 3.21, 3.38, 3.83]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:37:42Z",
+ "parsed": {
+  "id": "lovehina-paper-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     1.75
+    ],
+    "reason": "画面中可见齐刘海女生以警觉目光注视前方，栏杆后戴眼镜的男生紧张地扶着栏杆观看。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     3.0,
+     3.21,
+     3.38,
+     3.83
+    ],
+    "reason": "女生手持木刀，从高举姿势转为向前挥出，身体前倾，动作连贯，并非站着不动。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.0
+    ],
+    "reason": "人物身份、齐刘海发型、白色上衣和深色裙裤均与设定一致，画风与角色设定契合。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.0,
+     3.21,
+     3.38,
+     3.83
+    ],
+    "reason": "女生挥刀的动作从起始高举到过程前冲，再到木刀挥出，完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.0,
+     3.83
+    ],
+    "reason": "画面无肢体或面部崩坏，无物体凭空出现或消失，未出现文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg1-probe",
+    "seen": "深色刀袋从画面右侧出现，随后向左下方移动，最后甩到女生身后，过程中可见其位置变化，未见凭空消失。",
+    "evidence": [
+     3.0,
+     3.21,
+     3.38,
+     3.83
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

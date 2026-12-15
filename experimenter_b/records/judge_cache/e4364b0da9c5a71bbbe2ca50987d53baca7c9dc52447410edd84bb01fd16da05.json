@@ -1,0 +1,57 @@
+{
+ "key": "e4364b0da9c5a71bbbe2ca50987d53baca7c9dc52447410edd84bb01fd16da05",
+ "tag": "R063ctl/J4-observe/s1c2__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6463,
+  "completion_tokens": 224,
+  "total_tokens": 6687,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6335
+ },
+ "elapsed_s": 4.43,
+ "n_images": 30,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__reverse",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.38, \"people\": [\"黑发齐刘海、黑长直发，穿白色交领上衣、深蓝百褶裙，表情凶狠张嘴怒吼，双手举刀作劈砍动作\"], \"props\": [\"木柄带金属护手的刀，双手握持，刀身为金属色；右上有黑色长柄布袋状物体\"], \"scene\": \"放射状速度线背景\", \"text\": \"无\"}, {\"t0\": 1.5, \"t1\": 4.0, \"people\": [\"画面左侧黑发齐刘海女性侧脸，穿白色交领上衣，皱眉、脸颊有汗滴；画面右侧戴圆框眼镜、黑短发男孩，穿白衬衫，趴伏在木栏杆上张望，表情惊讶\"], \"props\": [\"男孩无持物；栏杆为木质\"], \"scene\": \"日式木结构走廊与栏杆，背景有蓝天与树木\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:17:30Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 1.38,
+    "people": [
+     "黑发齐刘海、黑长直发，穿白色交领上衣、深蓝百褶裙，表情凶狠张嘴怒吼，双手举刀作劈砍动作"
+    ],
+    "props": [
+     "木柄带金属护手的刀，双手握持，刀身为金属色；右上有黑色长柄布袋状物体"
+    ],
+    "scene": "放射状速度线背景",
+    "text": "无"
+   },
+   {
+    "t0": 1.5,
+    "t1": 4.0,
+    "people": [
+     "画面左侧黑发齐刘海女性侧脸，穿白色交领上衣，皱眉、脸颊有汗滴；画面右侧戴圆框眼镜、黑短发男孩，穿白衬衫，趴伏在木栏杆上张望，表情惊讶"
+    ],
+    "props": [
+     "男孩无持物；栏杆为木质"
+    ],
+    "scene": "日式木结构走廊与栏杆，背景有蓝天与树木",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

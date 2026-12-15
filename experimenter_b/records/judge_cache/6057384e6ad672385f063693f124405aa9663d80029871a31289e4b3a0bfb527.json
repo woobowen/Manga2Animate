@@ -1,0 +1,113 @@
+{
+ "key": "6057384e6ad672385f063693f124405aa9663d80029871a31289e4b3a0bfb527",
+ "tag": "R063/J4/s1c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7091,
+  "total_tokens": 7706,
+  "completion_tokens": 615,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 5660
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 58.44,
+ "n_images": 28,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.42], \"reason\": \"F01到F10：齐刘海黑发女生的眼部近景，眼神警觉/怀疑。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PARTIAL\", \"evidence\": [2.67, 3.38], \"reason\": \"F12-F21：女生手持木刀摆出架势、张嘴怒喝，但只显示准备/蓄力；到最后可见的帧F26，没有明确显示她在画面中向前冲刺或挥出，由于挥击可能落在最后可见帧之后，判PARTIAL。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 2.42], \"reason\": \"F01到F10：戴眼镜的男生在栏杆后面探出头，从右侧可见。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.67, 3.38], \"reason\": \"女生的角色设定在各个镜头中基本一致，但她的动作镜头里能看到木刀，而分镜第2格里她握的是一把木刀（或空手），并且肩部/持刀-刀鞘关系看起来不一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.67, 3.38], \"reason\": \"蓄力动作已显示（举刀、喊叫），但实际挥砍在可见帧内没有明确完成。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.75, 3.38], \"reason\": \"黑色刀袋在前景中始终无支撑地悬浮，不与任何人物或物体相连；同时女生从空手转为持刀，前一个镜头没有清楚显示刀来自何处，因此存在道具连续性/悬浮问题。\"}], \"observations\": [{\"id\": \"lovehina-s1c2-probe\", \"seen\": \"深色刀袋被看到从前景落下/悬浮，从F12到F26始终可见；没有看到它在画面外被任何人持有或支撑。\", \"evidence\": [2.67, 4.0]}], \"review_needed\": true, \"defects\": [{\"t0\": 2.75, \"t1\": 4.0, \"region\": \"画面右前景\", \"evidence\": \"黑色刀袋从F12到F26无支撑地悬浮。\", \"severity\": \"中\", \"uncertain\": \"分镜中有落下的刀袋，但视频没有显示它落下或与任何人产生连接。\"}]}",
+ "time_utc": "2026-12-12T16:00:52Z",
+ "parsed": {
+  "id": "lovehina-s1c2",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.42
+    ],
+    "reason": "F01到F10：齐刘海黑发女生的眼部近景，眼神警觉/怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     2.67,
+     3.38
+    ],
+    "reason": "F12-F21：女生手持木刀摆出架势、张嘴怒喝，但只显示准备/蓄力；到最后可见的帧F26，没有明确显示她在画面中向前冲刺或挥出，由于挥击可能落在最后可见帧之后，判PARTIAL。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.42
+    ],
+    "reason": "F01到F10：戴眼镜的男生在栏杆后面探出头，从右侧可见。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.67,
+     3.38
+    ],
+    "reason": "女生的角色设定在各个镜头中基本一致，但她的动作镜头里能看到木刀，而分镜第2格里她握的是一把木刀（或空手），并且肩部/持刀-刀鞘关系看起来不一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.67,
+     3.38
+    ],
+    "reason": "蓄力动作已显示（举刀、喊叫），但实际挥砍在可见帧内没有明确完成。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.75,
+     3.38
+    ],
+    "reason": "黑色刀袋在前景中始终无支撑地悬浮，不与任何人物或物体相连；同时女生从空手转为持刀，前一个镜头没有清楚显示刀来自何处，因此存在道具连续性/悬浮问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c2-probe",
+    "seen": "深色刀袋被看到从前景落下/悬浮，从F12到F26始终可见；没有看到它在画面外被任何人持有或支撑。",
+    "evidence": [
+     2.67,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 2.75,
+    "t1": 4.0,
+    "region": "画面右前景",
+    "evidence": "黑色刀袋从F12到F26无支撑地悬浮。",
+    "severity": "中",
+    "uncertain": "分镜中有落下的刀袋，但视频没有显示它落下或与任何人产生连接。"
+   }
+  ]
+ }
+}

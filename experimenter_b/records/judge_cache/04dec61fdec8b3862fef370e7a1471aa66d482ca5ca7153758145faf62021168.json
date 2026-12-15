@@ -1,0 +1,104 @@
+{
+ "key": "04dec61fdec8b3862fef370e7a1471aa66d482ca5ca7153758145faf62021168",
+ "tag": "R07/elf3/J4/s2c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9875,
+  "total_tokens": 10322,
+  "completion_tokens": 447,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 8357
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.93,
+ "n_images": 39,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.92], \"reason\": \"画面中可见一只手张开手掌，向画面左侧做出招呼的动作。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.71, 1.83, 2.25], \"reason\": \"尖耳女孩的近景中眼睛睁大、嘴巴微张，并带有汗滴，符合惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.71, 4.83], \"reason\": \"角色为银发尖耳、紫瞳、戴红色耳坠，画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.71], \"reason\": \"挥手招呼和近景惊愕反应均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 1.46], \"reason\": \"F18前后景别切换时，原先张开的手掌在F18的近景中突然从画面中消失，属于道具/肢体衔接上的局部问题。\"}], \"observations\": [{\"id\": \"elf3-s2c2-probe\", \"seen\": \"远处山丘上有一个带角的小黑影，旁边有一只小鸟状轮廓；画外伸出手掌招呼。\", \"evidence\": [0.0, 0.92]}], \"review_needed\": false, \"defects\": [{\"t0\": 1.46, \"t1\": 1.58, \"region\": \"画面左侧\", \"evidence\": \"F17中张开的手掌和远处黑影同时可见，F18切至近景后手掌无过渡地消失，画面内只剩女孩面部。\", \"severity\": \"轻\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-13T05:41:30Z",
+ "parsed": {
+  "id": "elf3-s2c2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "画面中可见一只手张开手掌，向画面左侧做出招呼的动作。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.71,
+     1.83,
+     2.25
+    ],
+    "reason": "尖耳女孩的近景中眼睛睁大、嘴巴微张，并带有汗滴，符合惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.71,
+     4.83
+    ],
+    "reason": "角色为银发尖耳、紫瞳、戴红色耳坠，画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.71
+    ],
+    "reason": "挥手招呼和近景惊愕反应均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     1.46
+    ],
+    "reason": "F18前后景别切换时，原先张开的手掌在F18的近景中突然从画面中消失，属于道具/肢体衔接上的局部问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c2-probe",
+    "seen": "远处山丘上有一个带角的小黑影，旁边有一只小鸟状轮廓；画外伸出手掌招呼。",
+    "evidence": [
+     0.0,
+     0.92
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 1.46,
+    "t1": 1.58,
+    "region": "画面左侧",
+    "evidence": "F17中张开的手掌和远处黑影同时可见，F18切至近景后手掌无过渡地消失，画面内只剩女孩面部。",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

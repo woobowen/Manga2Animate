@@ -1,0 +1,127 @@
+{
+ "key": "f5f4e3c83e48f8985b74b3a41dd55956aa688fabaa6cb282e96f5b064ba1e5b8",
+ "tag": "R07/elf3/J4/s3c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9458,
+  "total_tokens": 10081,
+  "completion_tokens": 623,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 7397
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 24.14,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1"
+ },
+ "raw_text": "{\"id\": \"elf3-s3c1\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.5, 0.62, 1.0], \"reason\": \"画面中男孩在前方奔跑，身后有多只张嘴的变异生物在追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.12, 3.38, 5.0], \"reason\": \"画面左侧出现一只眼睛为叉形、下颌松垂的生物。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [3.12, 3.25, 3.38], \"reason\": \"被打倒的生物出现在画面中时，男孩在它旁边做出踢腿/跃起的动作。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.5, 3.12], \"reason\": \"人物身份、服饰与发型在各镜头中保持一致，画风与角色设定相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.62, 2.5, 3.12], \"reason\": \"剧情应有的奔跑、举剑、踢击及被打倒生物出现的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [3.0, 3.12, 5.0], \"reason\": \"3.0秒处镜头切至黑底白线，3.12秒后男孩手中长剑消失，背后和腰间却多出带鞘的剑，道具数量与状态明显变化；且画面中出现了漫画式的拟声词线条等文字元素。\"}], \"observations\": [{\"id\": \"elf3-s3c1-probe\", \"seen\": \"可见5只张嘴的变异生物追赶男孩，后段出现1只眼睛为叉形的倒塌生物。\", \"evidence\": [0.62, 3.12]}], \"review_needed\": true, \"defects\": [{\"t0\": 3.0, \"t1\": 3.12, \"region\": \"全画面\", \"evidence\": \"画面突然变为全黑底白线闪光，与前后镜头画面差异极大。\", \"severity\": \"中\", \"uncertain\": \"可能是转场特效，但导致前后画面不连贯。\"}, {\"t0\": 3.12, \"t1\": 5.0, \"region\": \"男孩手部与背部\", \"evidence\": \"男孩手中原本握着的金属长剑消失，背后和腰间出现带鞘的剑，且画面中出现了漫画式的拟声词线条和文字。\", \"severity\": \"重\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-13T05:42:54Z",
+ "parsed": {
+  "id": "elf3-s3c1",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.5,
+     0.62,
+     1.0
+    ],
+    "reason": "画面中男孩在前方奔跑，身后有多只张嘴的变异生物在追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.38,
+     5.0
+    ],
+    "reason": "画面左侧出现一只眼睛为叉形、下颌松垂的生物。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.25,
+     3.38
+    ],
+    "reason": "被打倒的生物出现在画面中时，男孩在它旁边做出踢腿/跃起的动作。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.5,
+     3.12
+    ],
+    "reason": "人物身份、服饰与发型在各镜头中保持一致，画风与角色设定相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.62,
+     2.5,
+     3.12
+    ],
+    "reason": "剧情应有的奔跑、举剑、踢击及被打倒生物出现的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     3.0,
+     3.12,
+     5.0
+    ],
+    "reason": "3.0秒处镜头切至黑底白线，3.12秒后男孩手中长剑消失，背后和腰间却多出带鞘的剑，道具数量与状态明显变化；且画面中出现了漫画式的拟声词线条等文字元素。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c1-probe",
+    "seen": "可见5只张嘴的变异生物追赶男孩，后段出现1只眼睛为叉形的倒塌生物。",
+    "evidence": [
+     0.62,
+     3.12
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 3.0,
+    "t1": 3.12,
+    "region": "全画面",
+    "evidence": "画面突然变为全黑底白线闪光，与前后镜头画面差异极大。",
+    "severity": "中",
+    "uncertain": "可能是转场特效，但导致前后画面不连贯。"
+   },
+   {
+    "t0": 3.12,
+    "t1": 5.0,
+    "region": "男孩手部与背部",
+    "evidence": "男孩手中原本握着的金属长剑消失，背后和腰间出现带鞘的剑，且画面中出现了漫画式的拟声词线条和文字。",
+    "severity": "重",
+    "uncertain": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "key": "833f8bb4d48dcdf6e3fce687c2483e23efca6d8424410a04ee3aafda176697d6",
+ "tag": "R063/L1/s3c3/5.50/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2983,
+  "completion_tokens": 268,
+  "total_tokens": 3251,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2983
+ },
+ "elapsed_s": 4.13,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "t": 5.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 4.75, \"content\": \"女性角色黑发、面无表情，双手握着木刀，框内为黑发顶部。\"}, {\"t\": 5.25, \"content\": \"框内仍为黑发顶部，无物体出现或消失。\"}, {\"t\": 5.38, \"content\": \"黑发顶部区域保持不变，无变形或颜色突变。\"}, {\"t\": 5.5, \"content\": \"黑发顶部区域保持一致。\"}, {\"t\": 5.75, \"content\": \"框内仍只显示黑发，前后连贯，无闪烁或撕裂。\"}], \"verdict\": \"LEGAL\", \"t0\": 5.25, \"t1\": 5.75, \"region\": \"中心约在上中，像素框 x 320–914，y 90–180\", \"evidence\": \"框内区域在整个窗口内始终是角色的黑发顶部，无凭空出现、消失、颜色突变或闪烁；分镜格 Panel 6 也确认该段为角色握刀且表情变化，属于正常镜头和表情演出。\", \"reason\": \"自动标记为误报，框内变化仅为正常的头发与表情变化，未发现生成错误。\"}",
+ "time_utc": "2026-12-12T16:07:41Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 4.75,
+    "content": "女性角色黑发、面无表情，双手握着木刀，框内为黑发顶部。"
+   },
+   {
+    "t": 5.25,
+    "content": "框内仍为黑发顶部，无物体出现或消失。"
+   },
+   {
+    "t": 5.38,
+    "content": "黑发顶部区域保持不变，无变形或颜色突变。"
+   },
+   {
+    "t": 5.5,
+    "content": "黑发顶部区域保持一致。"
+   },
+   {
+    "t": 5.75,
+    "content": "框内仍只显示黑发，前后连贯，无闪烁或撕裂。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 5.25,
+  "t1": 5.75,
+  "region": "中心约在上中，像素框 x 320–914，y 90–180",
+  "evidence": "框内区域在整个窗口内始终是角色的黑发顶部，无凭空出现、消失、颜色突变或闪烁；分镜格 Panel 6 也确认该段为角色握刀且表情变化，属于正常镜头和表情演出。",
+  "reason": "自动标记为误报，框内变化仅为正常的头发与表情变化，未发现生成错误。"
+ }
+}

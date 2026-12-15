@@ -1,0 +1,111 @@
+{
+ "key": "7535c11bf6ee9c48236974f256dd4a5a957cfb7a0a1dff070beffb11e63a93d0",
+ "tag": "R02b/J2/drop_key/seg3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3419,
+  "completion_tokens": 386,
+  "total_tokens": 3805,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152
+  },
+  "prompt_cache_hit_tokens": 1152,
+  "prompt_cache_miss_tokens": 2267
+ },
+ "elapsed_s": 5.09,
+ "n_images": 12,
+ "meta": {
+  "kind": "segment",
+  "video": "c1",
+  "segment": 3,
+  "variant": "J2",
+  "rep": "drop_key",
+  "frame_times": [
+   8.75,
+   9.25,
+   11.75,
+   12.25,
+   12.75,
+   13.25,
+   13.75,
+   14.25,
+   14.75,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [8.75, 9.25], \"reason\": \"同一黑发女生以严肃表情说话，眉毛下压、嘴巴张开，与‘严肃警告’一致。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.75, 12.25, 13.25, 14.25, 15.0], \"reason\": \"收尾画面中，她双手在胸前横持一根长木剑/长形道具。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [8.75, 11.75], \"reason\": \"人物身份、黑长直齐刘海发型、白色上衣以及动画画风均与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [8.75, 11.75, 15.0], \"reason\": \"严肃警告的说话动作与胸前横持长形道具的动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [11.75, 15.0], \"reason\": \"人物面部和肢体无可见崩坏，道具有明确手部握持，未见文字或字幕出现。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg3-probe\", \"seen\": \"画面中可见脸红效果，但未出现‘実力’文字框；音轨不在画面审核范围内。\", \"evidence\": [11.75, 15.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:45:13Z",
+ "parsed": {
+  "id": "lovehina-c1-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     8.75,
+     9.25
+    ],
+    "reason": "同一黑发女生以严肃表情说话，眉毛下压、嘴巴张开，与‘严肃警告’一致。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.75,
+     12.25,
+     13.25,
+     14.25,
+     15.0
+    ],
+    "reason": "收尾画面中，她双手在胸前横持一根长木剑/长形道具。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.75,
+     11.75
+    ],
+    "reason": "人物身份、黑长直齐刘海发型、白色上衣以及动画画风均与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     8.75,
+     11.75,
+     15.0
+    ],
+    "reason": "严肃警告的说话动作与胸前横持长形道具的动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     11.75,
+     15.0
+    ],
+    "reason": "人物面部和肢体无可见崩坏，道具有明确手部握持，未见文字或字幕出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg3-probe",
+    "seen": "画面中可见脸红效果，但未出现‘実力’文字框；音轨不在画面审核范围内。",
+    "evidence": [
+     11.75,
+     15.0
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "drop_key",
+ "facts_version": "2",
+ "backfilled": true
+}

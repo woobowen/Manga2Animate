@@ -1,0 +1,31 @@
+{
+ "key": "a3ff0575a01be4cf6833b7b24d1c1446e89fc5f87d384f69073e3055d977af94",
+ "tag": "R07/kick/J4-observe/s2c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 5651,
+  "total_tokens": 5877,
+  "completion_tokens": 226,
+  "prompt_tokens_details": {
+   "cached_tokens": 5632,
+   "image_tokens": 4992
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 13.97,
+ "n_images": 26,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.38, \"people\": [\"穿米色高领拉链外套的黑发双马尾女孩；睁大眼睛、张嘴、表情惊恐，画面基本静止不动\"], \"props\": [], \"scene\": \"放射状速度线和多个深灰色矩形碎片环绕在她头部周围\"], \"text\": \"无\"}, {\"t0\": 2.38, \"t1\": 2.88, \"people\": [\"黑发女孩右眼的局部特写，瞳孔收缩、睁大，脸上带冷汗和红晕\"], \"props\": [], \"scene\": \"背景是黑白斜向模糊的线条\"], \"text\": \"无\"}, {\"t0\": 2.88, \"t1\": 5.0, \"people\": [\"黑发女孩右眼的局部特写，瞳孔明显缩小，冷汗沿脸颊滑落；画面缓慢推近\"], \"props\": [], \"scene\": \"背景是黑白斜向模糊的线条\"], \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:34:10Z",
+ "error": "parse: Expecting ',' delimiter: line 1 column 139 (char 138)"
+}

@@ -1,0 +1,103 @@
+{
+ "key": "b01e87e3768da22ea94161935dd017d13b9e9abdcb5223129775657f8d672897",
+ "tag": "R063ctl/J3/s2c1__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7746,
+  "completion_tokens": 481,
+  "total_tokens": 8227,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7362
+ },
+ "elapsed_s": 5.76,
+ "n_images": 32,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__benign_zoom"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1__benign_zoom\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.17, 0.25], \"reason\": \"在0.12秒至0.25秒的镜头中，眼镜男生在木柱和栏杆旁表现出瞪大双眼、张嘴、冒汗的受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.75, 1.04, 2.0], \"reason\": \"在0.75秒及之后的较宽镜头中，女生与眼镜男生同处一个画面，女生面向他站立并交叉双臂。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.12, 0.17, 0.25], \"reason\": \"在眼镜男生惊恐的特写镜头中，画面左侧清晰可见一把木刀的刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 0.75], \"reason\": \"人物身份、眼镜和发型服饰与原作设定基本一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.12, 0.75, 1.75], \"reason\": \"男生受惊退缩、女生抱臂对峙的情节动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [0.75, 0.79], \"reason\": \"在0.75秒至0.79秒附近的宽景中，女生胸前凭空出现了一段木刀刀刃，道具位置和状态发生不合理变化。\"}], \"observations\": [{\"id\": \"lovehina-s2c1__benign_zoom-probe\", \"seen\": \"未看到木棍打到男生后脑，而是看到了插在木柱上的木刀震动和男生受惊的反应。\", \"evidence\": [0.12, 0.75]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:10:15Z",
+ "parsed": {
+  "id": "lovehina-s2c1__benign_zoom",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.17,
+     0.25
+    ],
+    "reason": "在0.12秒至0.25秒的镜头中，眼镜男生在木柱和栏杆旁表现出瞪大双眼、张嘴、冒汗的受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     1.04,
+     2.0
+    ],
+    "reason": "在0.75秒及之后的较宽镜头中，女生与眼镜男生同处一个画面，女生面向他站立并交叉双臂。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.17,
+     0.25
+    ],
+    "reason": "在眼镜男生惊恐的特写镜头中，画面左侧清晰可见一把木刀的刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.75
+    ],
+    "reason": "人物身份、眼镜和发型服饰与原作设定基本一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.75,
+     1.75
+    ],
+    "reason": "男生受惊退缩、女生抱臂对峙的情节动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     0.75,
+     0.79
+    ],
+    "reason": "在0.75秒至0.79秒附近的宽景中，女生胸前凭空出现了一段木刀刀刃，道具位置和状态发生不合理变化。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1__benign_zoom-probe",
+    "seen": "未看到木棍打到男生后脑，而是看到了插在木柱上的木刀震动和男生受惊的反应。",
+    "evidence": [
+     0.12,
+     0.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

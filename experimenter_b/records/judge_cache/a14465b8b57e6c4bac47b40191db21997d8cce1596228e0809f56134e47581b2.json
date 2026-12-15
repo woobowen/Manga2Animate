@@ -1,0 +1,105 @@
+{
+ "key": "a14465b8b57e6c4bac47b40191db21997d8cce1596228e0809f56134e47581b2",
+ "tag": "R07/elf3/seam/s2c2->s3c3/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5214,
+  "completion_tokens": 447,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 36.65,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2->s3c3\", \"before\": {\"people\": \"精灵女性，银色长直发，尖耳，戴红色耳坠，紫色眼睛，穿紫色上衣；表情极其惊讶，睁大双眼、张嘴、流汗\", \"objects\": \"无\", \"scene\": \"特写镜头，背景为白色/空白，表现人物面部\"}, \"after\": {\"people\": \"黑发男性，穿蓝色上衣和黑色裤子，双手持剑；周围有多个灰绿色、大嘴、尖牙的四足生物\", \"objects\": \"剑（男性持有），生物群（跟随男性）\", \"scene\": \"户外砂石地，背景有大量扬起的沙尘，生物从尘雾中涌出\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为反应转揭示，前后段出现了不同的人物（精灵女性与黑发男性），因此人物及服饰延续性不适用。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为精灵的惊讶反应特写，无动作或物品；后段为男性持剑奔跑并被怪物追逐的动作场面，因切镜类型为反应转揭示，动作和物品状态不连续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段以精灵惊讶的特写结束，后段切至男性被怪物追逐的远景，符合“反应转揭示”的切镜逻辑，即通过角色的反应来揭示其所看到的场景，空间和转场逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:47:42Z",
+ "parsed": {
+  "id": "elf3-s2c2->s3c3",
+  "before": {
+   "people": "精灵女性，银色长直发，尖耳，戴红色耳坠，紫色眼睛，穿紫色上衣；表情极其惊讶，睁大双眼、张嘴、流汗",
+   "objects": "无",
+   "scene": "特写镜头，背景为白色/空白，表现人物面部"
+  },
+  "after": {
+   "people": "黑发男性，穿蓝色上衣和黑色裤子，双手持剑；周围有多个灰绿色、大嘴、尖牙的四足生物",
+   "objects": "剑（男性持有），生物群（跟随男性）",
+   "scene": "户外砂石地，背景有大量扬起的沙尘，生物从尘雾中涌出"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为反应转揭示，前后段出现了不同的人物（精灵女性与黑发男性），因此人物及服饰延续性不适用。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为精灵的惊讶反应特写，无动作或物品；后段为男性持剑奔跑并被怪物追逐的动作场面，因切镜类型为反应转揭示，动作和物品状态不连续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段以精灵惊讶的特写结束，后段切至男性被怪物追逐的远景，符合“反应转揭示”的切镜逻辑，即通过角色的反应来揭示其所看到的场景，空间和转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "key": "f682d2472ecc64e56a6e4633ec087c71909f6ce1b86f836a4484562439176deb",
+ "tag": "R07/elf3/J4/s2c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10032,
+  "total_tokens": 10408,
+  "completion_tokens": 376,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 8357
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 21.94,
+ "n_images": 39,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 3.79], \"reason\": \"画面中可见一只张开五指、掌心朝向镜头的手，持续呈现招呼姿态。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.92, 4.42], \"reason\": \"尖耳银发女孩近景中睁大双眼、微微张嘴，脸上有汗滴，呈惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.92], \"reason\": \"男孩的手和银发精灵女孩的发型、精灵耳、紫色眼睛与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.92], \"reason\": \"挥手招呼的手臂保持张开手掌姿态，女孩惊愕反应完整出现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 4.42], \"reason\": \"逐帧检查未见肢体或面部崩坏、道具突变、悬浮穿模或字幕文字。\"}], \"observations\": [{\"id\": \"elf3-s2c1-probe\", \"seen\": \"远处山丘上有一个带帽檐的黑色剪影小人，顶部有白色小点冒出；画面中无完整喊话者男孩，仅有其伸出的手。\", \"evidence\": [0.0, 3.79]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:41:28Z",
+ "parsed": {
+  "id": "elf3-s2c1",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     3.79
+    ],
+    "reason": "画面中可见一只张开五指、掌心朝向镜头的手，持续呈现招呼姿态。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.92,
+     4.42
+    ],
+    "reason": "尖耳银发女孩近景中睁大双眼、微微张嘴，脸上有汗滴，呈惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "男孩的手和银发精灵女孩的发型、精灵耳、紫色眼睛与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "挥手招呼的手臂保持张开手掌姿态，女孩惊愕反应完整出现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.42
+    ],
+    "reason": "逐帧检查未见肢体或面部崩坏、道具突变、悬浮穿模或字幕文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c1-probe",
+    "seen": "远处山丘上有一个带帽檐的黑色剪影小人，顶部有白色小点冒出；画面中无完整喊话者男孩，仅有其伸出的手。",
+    "evidence": [
+     0.0,
+     3.79
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

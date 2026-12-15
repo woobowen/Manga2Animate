@@ -1,0 +1,122 @@
+{
+ "key": "54c3bb0af6559d472f053564384f1bf5956a6d25c63bac5ad1ae9270a47a4d67",
+ "tag": "R02b/J2/j2a/c2/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6470,
+  "completion_tokens": 388,
+  "total_tokens": 6858,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 6214
+ },
+ "elapsed_s": 5.63,
+ "n_images": 27,
+ "meta": {
+  "kind": "segment",
+  "video": "c2",
+  "segment": 1,
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4583,
+   3.5833,
+   3.7083,
+   3.75,
+   3.7917
+  ],
+  "variant": "J2",
+  "rep": "j2a"
+ },
+ "raw_text": "{\"id\": \"lovehina-c2-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25], \"reason\": \"前景女生齐刘海、眼神警觉，背景栏杆后眼镜男生神情紧张。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.96, 3.79], \"reason\": \"女生手持木刀，从举臂到挥出的姿态持续变化，并非站立不动。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.79], \"reason\": \"黑发齐刘海穿白衣蓝裙的女生和戴眼镜男生身份、服饰与画风保持一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.96, 3.79], \"reason\": \"视频展示了女生举刀挥出的过程，但挥刀后的落点和结果未在帧中明确呈现，只能看到挥出前中段。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 3.79], \"reason\": \"面部、肢体无崩坏，未见刀袋凭空消失或出现，画面无文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-c2-seg1-probe\", \"seen\": \"从2.96秒起可见深色刀袋位于画面右侧，3.08秒到3.79秒间刀袋位置相对运动，但未拍到其完全落地的过程。\", \"evidence\": [2.96, 3.79]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T12:45:19Z",
+ "parsed": {
+  "id": "lovehina-c2-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25
+    ],
+    "reason": "前景女生齐刘海、眼神警觉，背景栏杆后眼镜男生神情紧张。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.96,
+     3.79
+    ],
+    "reason": "女生手持木刀，从举臂到挥出的姿态持续变化，并非站立不动。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.79
+    ],
+    "reason": "黑发齐刘海穿白衣蓝裙的女生和戴眼镜男生身份、服饰与画风保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.96,
+     3.79
+    ],
+    "reason": "视频展示了女生举刀挥出的过程，但挥刀后的落点和结果未在帧中明确呈现，只能看到挥出前中段。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.79
+    ],
+    "reason": "面部、肢体无崩坏，未见刀袋凭空消失或出现，画面无文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg1-probe",
+    "seen": "从2.96秒起可见深色刀袋位于画面右侧，3.08秒到3.79秒间刀袋位置相对运动，但未拍到其完全落地的过程。",
+    "evidence": [
+     2.96,
+     3.79
+    ]
+   }
+  ],
+  "review_needed": true
+ },
+ "prompt_variant": "J2",
+ "sample_id": "j2a",
+ "facts_version": "2",
+ "backfilled": true
+}

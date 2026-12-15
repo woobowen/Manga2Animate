@@ -1,0 +1,121 @@
+{
+ "key": "fc60b9532bdde07f7b346e2d992079cc6a9f7096e8ffd8ad1c2e9d0330d92b71",
+ "tag": "R02/seam/12/c1->paper",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4217,
+  "completion_tokens": 582,
+  "total_tokens": 4799,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4217
+ },
+ "elapsed_s": 6.96,
+ "n_images": 17,
+ "meta": {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "c1",
+  "b": "paper",
+  "same_video": false,
+  "frame_times": [
+   1.9583,
+   2.0833,
+   2.2083,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t001.958_n0047.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.083_n0050.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.208_n0053.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.333_n0056.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.458_n0059.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.583_n0062.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.708_n0065.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t003.875_n0093.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.000_n0096.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.125_n0099.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.250_n0102.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.375_n0105.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.500_n0108.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.625_n0111.jpg"
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-seam12-c1-paper\", \"before\": {\"people\": \"黑发齐刘海长发女生，穿白色上衣和深色百褶裙，表情愤怒，正在挥动木剑；黑发戴圆框眼镜男生，穿白色衬衫，在天台上抓着栏杆，表情惊讶。\", \"objects\": \"女生右手握木剑，左臂挂深蓝色包，包随挥动动作摆动；男生面前有木制围栏。\", \"scene\": \"日间天台，有木制栏杆和木柱，可见天空和树木。\"}, \"after\": {\"people\": \"黑发戴眼镜男生，穿白色衬衫，趴在木柱后的栏杆上，表情极度惊慌、满头大汗；黑发齐刘海长发女生仅在首帧近景出现，面无表情瞪视前方。\", \"objects\": \"一根木剑尖击中并嵌入男生面前的木柱，木屑飞溅，旁边有围栏横梁。\", \"scene\": \"日间天台木柱旁，可见天空，画面聚焦木柱，背景为天空。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [2.08, 2.58], \"evidence_after\": [4.0, 4.62], \"reason\": \"两侧均出现戴眼镜的男生，发型、眼镜、白色衬衫一致；女生黑发齐刘海特征一致，且转场允许人物不同屏、允许速度线转木柱特写。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [2.33, 2.71], \"evidence_after\": [3.88, 4.12], \"reason\": \"前段结尾女生正挥动木剑，后段开头木剑嵌入木柱，动作时间线可接。但后段木剑尖嵌在木柱中，木质剑刃似乎穿透木柱，与正常钝木剑的物理状态略有不符；且前段剑被包带缠绕，后段未见包出现在木柱旁。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [1.96, 2.71], \"evidence_after\": [3.88, 4.0], \"reason\": \"前段结尾女生在开阔天台挥剑，后段开头木剑击中男生面前的木柱。但前段男生在天台栏杆后，后段木柱旁边背景云层位置大幅变化，木柱位于画面左前，前段栏杆为横向排列，空间布局存在轻微跳变；不过属于动作接反应允许的场景切换。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:38:58Z",
+ "parsed": {
+  "id": "lovehina-seam12-c1-paper",
+  "before": {
+   "people": "黑发齐刘海长发女生，穿白色上衣和深色百褶裙，表情愤怒，正在挥动木剑；黑发戴圆框眼镜男生，穿白色衬衫，在天台上抓着栏杆，表情惊讶。",
+   "objects": "女生右手握木剑，左臂挂深蓝色包，包随挥动动作摆动；男生面前有木制围栏。",
+   "scene": "日间天台，有木制栏杆和木柱，可见天空和树木。"
+  },
+  "after": {
+   "people": "黑发戴眼镜男生，穿白色衬衫，趴在木柱后的栏杆上，表情极度惊慌、满头大汗；黑发齐刘海长发女生仅在首帧近景出现，面无表情瞪视前方。",
+   "objects": "一根木剑尖击中并嵌入男生面前的木柱，木屑飞溅，旁边有围栏横梁。",
+   "scene": "日间天台木柱旁，可见天空，画面聚焦木柱，背景为天空。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     2.08,
+     2.58
+    ],
+    "evidence_after": [
+     4.0,
+     4.62
+    ],
+    "reason": "两侧均出现戴眼镜的男生，发型、眼镜、白色衬衫一致；女生黑发齐刘海特征一致，且转场允许人物不同屏、允许速度线转木柱特写。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     2.33,
+     2.71
+    ],
+    "evidence_after": [
+     3.88,
+     4.12
+    ],
+    "reason": "前段结尾女生正挥动木剑，后段开头木剑嵌入木柱，动作时间线可接。但后段木剑尖嵌在木柱中，木质剑刃似乎穿透木柱，与正常钝木剑的物理状态略有不符；且前段剑被包带缠绕，后段未见包出现在木柱旁。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     1.96,
+     2.71
+    ],
+    "evidence_after": [
+     3.88,
+     4.0
+    ],
+    "reason": "前段结尾女生在开阔天台挥剑，后段开头木剑击中男生面前的木柱。但前段男生在天台栏杆后，后段木柱旁边背景云层位置大幅变化，木柱位于画面左前，前段栏杆为横向排列，空间布局存在轻微跳变；不过属于动作接反应允许的场景切换。"
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1-seam",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

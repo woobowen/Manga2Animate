@@ -1,0 +1,141 @@
+{
+ "key": "d9d6731ccc295299e2d712a4e87c7c0646e7c576876a941d8b4bc2cadb1ac5df",
+ "tag": "R02b/J2/j2a/paper/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6673,
+  "total_tokens": 7148,
+  "completion_tokens": 475,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5660
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.57,
+ "n_images": 28,
+ "meta": {
+  "kind": "segment",
+  "video": "paper",
+  "segment": 1,
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.75,
+   3.8333
+  ],
+  "variant": "J2",
+  "rep": "j2a"
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01-F14画面左侧显示齐刘海女生锐利警觉的目光，右侧栏杆后可见戴眼镜、神情紧张的男生。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [3.0, 3.12, 3.21, 3.25, 3.33, 3.38, 3.46, 3.5, 3.58], \"reason\": \"F15起女生双手握持木刀高举，F16-F23身体前倾、张口呐喊并向前挥击，呈现猛然出手动作。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.0], \"reason\": \"女生齐刘海黑长直、白上衣深色裙，男生眼镜发型均与设定一致，画风统一无崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.0, 3.12, 3.21, 3.25, 3.33, 3.38, 3.46, 3.5, 3.58], \"reason\": \"从举刀预备到前冲挥出动作完整连贯，起始、过程、结果均有帧覆盖。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 3.0], \"reason\": \"全片无肢体面部崩坏，深色刀袋由画面内出现后移动，无凭空消失或文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg1-probe\", \"seen\": \"F15起深色刀袋出现在画面右侧，F16-F23随身体动作向右移动，F24起移出画面边缘。\", \"evidence\": [3.0, 3.12, 3.21, 3.58, 3.71]}]}",
+ "time_utc": "2026-12-12T12:46:48Z",
+ "parsed": {
+  "id": "lovehina-paper-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01-F14画面左侧显示齐刘海女生锐利警觉的目光，右侧栏杆后可见戴眼镜、神情紧张的男生。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     3.0,
+     3.12,
+     3.21,
+     3.25,
+     3.33,
+     3.38,
+     3.46,
+     3.5,
+     3.58
+    ],
+    "reason": "F15起女生双手握持木刀高举，F16-F23身体前倾、张口呐喊并向前挥击，呈现猛然出手动作。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.0
+    ],
+    "reason": "女生齐刘海黑长直、白上衣深色裙，男生眼镜发型均与设定一致，画风统一无崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.0,
+     3.12,
+     3.21,
+     3.25,
+     3.33,
+     3.38,
+     3.46,
+     3.5,
+     3.58
+    ],
+    "reason": "从举刀预备到前冲挥出动作完整连贯，起始、过程、结果均有帧覆盖。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.0
+    ],
+    "reason": "全片无肢体面部崩坏，深色刀袋由画面内出现后移动，无凭空消失或文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg1-probe",
+    "seen": "F15起深色刀袋出现在画面右侧，F16-F23随身体动作向右移动，F24起移出画面边缘。",
+    "evidence": [
+     3.0,
+     3.12,
+     3.21,
+     3.58,
+     3.71
+    ]
+   }
+  ]
+ },
+ "prompt_variant": "J2",
+ "sample_id": "j2a",
+ "facts_version": "2",
+ "backfilled": true
+}

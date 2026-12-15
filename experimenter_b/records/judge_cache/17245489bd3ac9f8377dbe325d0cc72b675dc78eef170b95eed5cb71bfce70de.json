@@ -1,0 +1,133 @@
+{
+ "key": "17245489bd3ac9f8377dbe325d0cc72b675dc78eef170b95eed5cb71bfce70de",
+ "tag": "R04/dispute/seg/s2c2/P2/J2/s8",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8017,
+  "completion_tokens": 430,
+  "total_tokens": 8447,
+  "prompt_tokens_details": {
+   "cached_tokens": 7808
+  },
+  "prompt_cache_hit_tokens": 7808,
+  "prompt_cache_miss_tokens": 209
+ },
+ "elapsed_s": 6.43,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s8",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s8",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01中眼镜男生在木柱旁张嘴、流汗、双手扶柱，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.17], \"reason\": \"F13宽景中女生抱臂站立面向男生，两人同处一个画面。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01惊恐特写中可见一根木刀刀尖斜插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0], \"reason\": \"眼镜男生与黑发女生发型服饰符合设定，画风一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [1.25], \"reason\": \"受惊与对峙均发生，但F15-F18出现木棍飞向男生后脑的画面，与木刀插柱的定格呈现有一定错位，动作连贯性局部存疑。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [1.25], \"reason\": \"F15-F18一根木棍凭空出现在半空并飞向男生，随后消失，物体运动不符合物理连贯性。\"}], \"observations\": [{\"id\": \"lovehina-s2c2-probe\", \"seen\": \"F15-F18出现一根短木棍从上方飞向男生后脑，但未见明确接触；未见原漫画木刀震动拟声表现。\", \"evidence\": [1.17, 1.29, 1.42, 1.75]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:49:41Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01中眼镜男生在木柱旁张嘴、流汗、双手扶柱，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.17
+    ],
+    "reason": "F13宽景中女生抱臂站立面向男生，两人同处一个画面。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01惊恐特写中可见一根木刀刀尖斜插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0
+    ],
+    "reason": "眼镜男生与黑发女生发型服饰符合设定，画风一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.25
+    ],
+    "reason": "受惊与对峙均发生，但F15-F18出现木棍飞向男生后脑的画面，与木刀插柱的定格呈现有一定错位，动作连贯性局部存疑。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     1.25
+    ],
+    "reason": "F15-F18一根木棍凭空出现在半空并飞向男生，随后消失，物体运动不符合物理连贯性。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "F15-F18出现一根短木棍从上方飞向男生后脑，但未见明确接触；未见原漫画木刀震动拟声表现。",
+    "evidence": [
+     1.17,
+     1.29,
+     1.42,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "key": "d5e39ec9c5c3709d979aff373c5b336ef03afecd6c93bef60767b7ef10021711",
+ "tag": "R07/elf3/seg/s2c1/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9612,
+  "total_tokens": 10009,
+  "completion_tokens": 397,
+  "prompt_tokens_details": {
+   "cached_tokens": 9472,
+   "image_tokens": 8357
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.45,
+ "n_images": 39,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.0833,
+   1.2083,
+   1.25,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.25,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4167,
+   3.4583,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 3.92], \"reason\": \"从0.00秒到3.92秒，一只张开的手掌始终举在画面右侧，掌心朝向镜头，做出招呼动作。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.92, 5.0], \"reason\": \"尖耳女孩的近景从3.92秒持续到5.00秒，眼睛睁大、嘴巴微张，脸颊上有汗珠，呈现惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.92, 5.0], \"reason\": \"尖耳、银白发和紫色眼睛与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"张开手掌挥手和惊愕特写都完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 3.92], \"reason\": \"从0.00秒到3.92秒，张开的手掌上出现额外线条和形状（类似小伤口或污渍），与分镜中干净的手掌不一致。\"}], \"observations\": [{\"id\": \"elf3-s2c1-probe\", \"seen\": \"远处山丘上有一个黑色剪影，轮廓类似鸟或带角的形状，旁边还有一个较小的圆形黑影；未出现画外男孩的可见形象。\", \"evidence\": [0.0, 3.92]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:09:00Z",
+ "parsed": {
+  "id": "elf3-s2c1",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "从0.00秒到3.92秒，一只张开的手掌始终举在画面右侧，掌心朝向镜头，做出招呼动作。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.92,
+     5.0
+    ],
+    "reason": "尖耳女孩的近景从3.92秒持续到5.00秒，眼睛睁大、嘴巴微张，脸颊上有汗珠，呈现惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.92,
+     5.0
+    ],
+    "reason": "尖耳、银白发和紫色眼睛与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "张开手掌挥手和惊愕特写都完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "从0.00秒到3.92秒，张开的手掌上出现额外线条和形状（类似小伤口或污渍），与分镜中干净的手掌不一致。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c1-probe",
+    "seen": "远处山丘上有一个黑色剪影，轮廓类似鸟或带角的形状，旁边还有一个较小的圆形黑影；未出现画外男孩的可见形象。",
+    "evidence": [
+     0.0,
+     3.92
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

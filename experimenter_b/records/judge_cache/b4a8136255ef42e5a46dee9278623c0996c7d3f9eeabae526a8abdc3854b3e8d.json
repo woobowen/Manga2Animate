@@ -1,0 +1,131 @@
+{
+ "key": "b4a8136255ef42e5a46dee9278623c0996c7d3f9eeabae526a8abdc3854b3e8d",
+ "tag": "R07/elf3/seg/s2c3/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9003,
+  "completion_tokens": 403,
+  "total_tokens": 9406,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 8747
+ },
+ "elapsed_s": 6.44,
+ "n_images": 36,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.4167,
+   0.5417,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.25,
+   2.75,
+   3.25,
+   3.75,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.5417,
+   4.6667,
+   4.75,
+   4.7917,
+   4.9167,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.42], \"reason\": \"从 0.00 秒起可见一只五指张开的手掌朝向山丘上的剪影伸出，呈挥手招呼状，并持续到约 1.42 秒。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.42, 4.25], \"reason\": \"尖耳女孩的近景从约 1.42 秒开始，双眼圆睁、瞳孔缩小、脸颊挂汗、嘴张开，呈现惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.42], \"reason\": \"银发紫瞳尖耳女孩及男孩剪影的画风、服饰与角色设定一致，未见明显偏差。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.42], \"reason\": \"挥手招呼的伸手动作与女孩惊愕表情的变化均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 4.25], \"reason\": \"逐帧检查未见肢体或面部崩坏、道具凭空出现消失、悬浮穿模或画面文字字幕。\"}], \"observations\": [{\"id\": \"elf3-s2c3-probe\", \"seen\": \"远处山丘顶部可见一个戴宽檐帽的黑色人形剪影，并非鸟状轮廓，也无明显角；画外男孩只闻其手，未见其人。\", \"evidence\": [0.0, 1.42]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:42:14Z",
+ "parsed": {
+  "id": "elf3-s2c3",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.42
+    ],
+    "reason": "从 0.00 秒起可见一只五指张开的手掌朝向山丘上的剪影伸出，呈挥手招呼状，并持续到约 1.42 秒。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.42,
+     4.25
+    ],
+    "reason": "尖耳女孩的近景从约 1.42 秒开始，双眼圆睁、瞳孔缩小、脸颊挂汗、嘴张开，呈现惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.42
+    ],
+    "reason": "银发紫瞳尖耳女孩及男孩剪影的画风、服饰与角色设定一致，未见明显偏差。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.42
+    ],
+    "reason": "挥手招呼的伸手动作与女孩惊愕表情的变化均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.25
+    ],
+    "reason": "逐帧检查未见肢体或面部崩坏、道具凭空出现消失、悬浮穿模或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c3-probe",
+    "seen": "远处山丘顶部可见一个戴宽檐帽的黑色人形剪影，并非鸟状轮廓，也无明显角；画外男孩只闻其手，未见其人。",
+    "evidence": [
+     0.0,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "key": "786b4f76acc4f5a1e2a00553cb56a44327fca7d25c920c45e2d1bdb293269b3d",
+ "tag": "R07devctl/L1b/s1c2__benign_zoom/1.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3199,
+  "total_tokens": 3376,
+  "completion_tokens": 177,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2580
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 9.62,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__benign_zoom",
+  "t": 1.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.75, \"content\": \"框内为黑色头发边缘、木制栏杆柱、淡蓝天空及绿色树丛/灌木，含一条细长发丝\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.75, \"t1\": 1.25, \"region\": \"中心下中区域，x 502–685，y 405–675\", \"evidence\": \"标记区域在各帧中均为静态背景（树丛、栏杆、头发边缘），无新增物体、无闪烁或撕裂，与分镜Panel 1中的背景环境一致\", \"reason\": \"检测到的区域属于背景细节与构图差异，未出现剧情中不存在的道具或持续矛盾，也无短时错误，判定为合法差异\"}",
+ "time_utc": "2026-12-13T03:21:07Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.75,
+    "content": "框内为黑色头发边缘、木制栏杆柱、淡蓝天空及绿色树丛/灌木，含一条细长发丝"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.75,
+  "t1": 1.25,
+  "region": "中心下中区域，x 502–685，y 405–675",
+  "evidence": "标记区域在各帧中均为静态背景（树丛、栏杆、头发边缘），无新增物体、无闪烁或撕裂，与分镜Panel 1中的背景环境一致",
+  "reason": "检测到的区域属于背景细节与构图差异，未出现剧情中不存在的道具或持续矛盾，也无短时错误，判定为合法差异"
+ }
+}

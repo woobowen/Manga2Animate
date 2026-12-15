@@ -1,0 +1,6971 @@
+{
+ "segment": {
+  "frozen": {
+   "within_sd": 0.1667,
+   "between_sd": 0.0,
+   "icc_single": 0.0,
+   "reliability_k3": 0.0
+  },
+  "new": {
+   "within_sd": 0.1361,
+   "between_sd": 0.0555,
+   "icc_single": 0.143,
+   "reliability_k3": 0.333
+  },
+  "frozen_5": {
+   "within_sd": 0.1291,
+   "between_sd": 0.0,
+   "icc_single": 0.0,
+   "reliability_k3": 0.0
+  },
+  "new_5": {
+   "within_sd": 0.1279,
+   "between_sd": 0.0667,
+   "icc_single": 0.214,
+   "reliability_k3": 0.449
+  },
+  "means_frozen": {
+   "s1c1": 0.833,
+   "s1c2": 0.889,
+   "s1c3": 0.833,
+   "s2c1": 0.889,
+   "s2c2": 0.833,
+   "s2c3": 0.778,
+   "s3c1": 0.889,
+   "s3c2": 0.889,
+   "s3c3": 0.889
+  },
+  "means_new": {
+   "s1c1": 0.667,
+   "s1c2": 0.611,
+   "s1c3": 0.778,
+   "s2c1": 0.722,
+   "s2c2": 0.778,
+   "s2c3": 0.833,
+   "s3c1": 0.889,
+   "s3c2": 0.889,
+   "s3c3": 0.833
+  }
+ },
+ "seam": {
+  "frozen": {
+   "within_sd": 0.1094,
+   "between_sd": 0.0,
+   "icc_single": 0.0,
+   "reliability_k3": 0.0
+  },
+  "new": {
+   "within_sd": 0.1468,
+   "between_sd": 0.0943,
+   "icc_single": 0.292,
+   "reliability_k3": 0.553
+  },
+  "frozen_5": {
+   "within_sd": 0.1109,
+   "between_sd": 0.0219,
+   "icc_single": 0.038,
+   "reliability_k3": 0.105
+  },
+  "new_5": {
+   "within_sd": 0.1731,
+   "between_sd": 0.039,
+   "icc_single": 0.048,
+   "reliability_k3": 0.132
+  },
+  "means_frozen": {
+   "s1c1->s2c1": 0.778,
+   "s1c1->s2c2": 0.778,
+   "s1c1->s2c3": 0.833,
+   "s1c2->s2c1": 0.944,
+   "s1c2->s2c2": 0.861,
+   "s1c2->s2c3": 0.806,
+   "s1c3->s2c1": 0.722,
+   "s1c3->s2c2": 0.778,
+   "s1c3->s2c3": 0.833,
+   "s2c1->s3c1": 0.833,
+   "s2c1->s3c2": 0.833,
+   "s2c1->s3c3": 0.833,
+   "s2c2->s3c1": 0.889,
+   "s2c2->s3c2": 0.778,
+   "s2c2->s3c3": 0.889,
+   "s2c3->s3c1": 0.889,
+   "s2c3->s3c2": 0.833,
+   "s2c3->s3c3": 0.722
+  },
+  "means_new": {
+   "s1c1->s2c1": 0.833,
+   "s1c1->s2c2": 0.944,
+   "s1c1->s2c3": 0.861,
+   "s1c2->s2c1": 0.5,
+   "s1c2->s2c2": 0.625,
+   "s1c2->s2c3": 0.611,
+   "s1c3->s2c1": 0.667,
+   "s1c3->s2c2": 0.778,
+   "s1c3->s2c3": 0.611,
+   "s2c1->s3c1": 0.889,
+   "s2c1->s3c2": 0.722,
+   "s2c1->s3c3": 0.833,
+   "s2c2->s3c1": 0.722,
+   "s2c2->s3c2": 0.833,
+   "s2c2->s3c3": 0.917,
+   "s2c3->s3c1": 0.889,
+   "s2c3->s3c2": 0.889,
+   "s2c3->s3c3": 0.833
+  }
+ },
+ "integrity_J3": {
+  "s1c1": [
+   1.0,
+   0.0,
+   0.5,
+   0.0,
+   0.0
+  ],
+  "s1c2": [
+   0.5,
+   0.5,
+   0.0,
+   0.0,
+   0.5
+  ],
+  "s1c3": [
+   0.5,
+   1.0,
+   0.5,
+   1.0,
+   0.5
+  ],
+  "s2c1": [
+   0.5,
+   0.0,
+   0.5,
+   0.5,
+   1.0
+  ],
+  "s2c2": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "s2c3": [
+   1.0,
+   0.5,
+   0.5,
+   1.0,
+   0.5
+  ],
+  "s3c1": [
+   1.0,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "s3c2": [
+   1.0,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "s3c3": [
+   0.5,
+   0.5,
+   0.5,
+   0.0,
+   0.5
+  ]
+ },
+ "rows": [
+  {
+   "unit": "s1c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t1",
+   "key": "e9c1f7b3d8977aef76ba9dfff3215ad65adeaef6628a893e516c8e57a81c7807",
+   "tag": "R05b/seg/s1c1/P2/J3/t1",
+   "cached": false,
+   "elapsed_s": 8.59,
+   "usage": {
+    "prompt_tokens": 7031,
+    "completion_tokens": 479,
+    "total_tokens": 7510,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 6903
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "视频帧0.00至2.38秒清晰呈现齐刘海黑发女生的眼部近景，眼神警觉。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5,
+       2.92
+      ],
+      "evidence_on_frames": true,
+      "reason": "视频帧2.50秒起女生单手高举，随后2.75秒可见其手持木刀进入挥砍姿态。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "视频帧1.25秒清晰可见戴眼镜的男生躲在木栏杆后露出头部。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t2",
+   "key": "f6cfd5f144e92a2d9393eded4679a4f24e06343865fdd695a646fcdd63eb158e",
+   "tag": "R05b/seg/s1c1/P2/J3/t2",
+   "cached": false,
+   "elapsed_s": 8.73,
+   "usage": {
+    "prompt_tokens": 7031,
+    "completion_tokens": 561,
+    "total_tokens": 7592,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 6903
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.25,
+       0.75,
+       1.25,
+       1.75,
+       2.0,
+       2.12,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "从0.00秒起，齐刘海黑发女生的面部近景持续可见，她的目光警觉并带有怀疑。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5,
+       2.62,
+       2.75,
+       2.88,
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "从2.50秒起，她抬起手臂并握紧木刀，摆出挥出的姿势，而不仅仅是站着。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.25,
+       0.75,
+       1.25,
+       1.75,
+       2.0,
+       2.12,
+       2.25,
+       2.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "从0.00秒到2.38秒，画面右侧可以看到一名戴眼镜的男生躲在栏杆后面，只露出头。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t3",
+   "key": "8391afef89ef127afe260e72950cf9c063d98ad49391830af24f2ad5fe8ce962",
+   "tag": "R05b/seg/s1c1/P2/J3/t3",
+   "cached": false,
+   "elapsed_s": 10.28,
+   "usage": {
+    "prompt_tokens": 7031,
+    "completion_tokens": 463,
+    "total_tokens": 7494,
+    "prompt_tokens_details": {
+     "cached_tokens": 6784
+    },
+    "prompt_cache_hit_tokens": 6784,
+    "prompt_cache_miss_tokens": 247
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场近景显示齐刘海黑发女生的眼睛，目光警觉、带有怀疑。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5,
+       2.75,
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "女生手持木刀，抬臂前冲、身体前倾作挥出姿势，并非站立不动。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25,
+       2.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面中可见戴眼镜的男生躲在栏杆后，露着头向外张望。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t1",
+   "key": "7df5c0f4ac2411fba189d4dc80c366cba831a2a4a0b4e294b22e5645c8ed1824",
+   "tag": "R05b/seg/s1c2/P2/J3/t1",
+   "cached": false,
+   "elapsed_s": 6.35,
+   "usage": {
+    "prompt_tokens": 6828,
+    "completion_tokens": 450,
+    "total_tokens": 7278,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 6444
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01 显示齐刘海黑发女生的眼部近景，目光向画面右侧的男生方向警觉地斜视。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PARTIAL",
+      "evidence": [
+       2.67,
+       3.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F12 至 F26 中她双手握木刀摆出举刀挥砍姿势并前倾，但视频在挥出后即结束，未呈现完整砍击动作。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01 中一名戴眼镜的男生从木栏杆后探出头来。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t2",
+   "key": "c038df3cfc3683b9384e639019d47515b99dfe5eac1f198e791c3845f270a109",
+   "tag": "R05b/seg/s1c2/P2/J3/t2",
+   "cached": false,
+   "elapsed_s": 44.33,
+   "usage": {
+    "prompt_tokens": 6828,
+    "total_tokens": 7252,
+    "completion_tokens": 424,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 5660
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01–F10 持续呈现齐刘海黑发女生的眼睛近景，眼神警觉怀疑。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.54,
+       4.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F12 起女生举起木刀并向前挥出，F17–F26 保持攻击姿态，并非站着不动。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01–F10 可见戴眼镜的男生躲在栏杆后露出头。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t3",
+   "key": "7beddbb80addb6e2db97ab1ce07c6461b03e6b01667b5b4de65dfc2a6d41a0a6",
+   "tag": "R05b/seg/s1c2/P2/J3/t3",
+   "cached": false,
+   "elapsed_s": 8.21,
+   "usage": {
+    "prompt_tokens": 6828,
+    "completion_tokens": 413,
+    "total_tokens": 7241,
+    "prompt_tokens_details": {
+     "cached_tokens": 6656
+    },
+    "prompt_cache_hit_tokens": 6656,
+    "prompt_cache_miss_tokens": 172
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01 显示齐刘海黑发女生眼睛的近景，目光看向一侧，显得警觉。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F12–F26 显示她手持木刀，手臂高举成攻击姿势，身体前倾。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01–F10 显示栏杆后面有一个戴眼镜的男孩探头。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t1",
+   "key": "b0016086b7aedbf5254eb363f41e9f8fc8b22d14e6d4224652f67667ae42aa80",
+   "tag": "R05b/seg/s1c3/P2/J3/t1",
+   "cached": false,
+   "elapsed_s": 49.09,
+   "usage": {
+    "prompt_tokens": 7234,
+    "total_tokens": 7637,
+    "completion_tokens": 403,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 6044
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场为齐刘海黑发女生眼睛的近景，目光警觉地看向侧方。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PARTIAL",
+      "evidence": [
+       2.5,
+       2.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "女生手持木刀做出前冲、挥刀的动作，但挥动停在准备姿势，没有完整挥出。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧栏杆后可见戴眼镜的男生露出头来。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t2",
+   "key": "3a567038a3baa0937ff07eb50fdd67d7a11271aff608d71f43bc873fefae644f",
+   "tag": "R05b/seg/s1c3/P2/J3/t2",
+   "cached": false,
+   "elapsed_s": 67.43,
+   "usage": {
+    "prompt_tokens": 7234,
+    "total_tokens": 7598,
+    "completion_tokens": 364,
+    "prompt_tokens_details": {
+     "cached_tokens": 7168,
+     "image_tokens": 6044
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场帧F01显示齐刘海黑发女生眼睛近景，目光警觉。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F10起女生手持木刀做出挥刀前冲动作，而非站立不动。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01-F09画面右侧可见躲在栏杆后露出头的眼镜男生。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t3",
+   "key": "544d9cfc13dd5acf1232fe64b5d078c61912f0d6b5b06ee25d5961cef4fdd4f6",
+   "tag": "R05b/seg/s1c3/P2/J3/t3",
+   "cached": false,
+   "elapsed_s": 60.83,
+   "usage": {
+    "prompt_tokens": 7234,
+    "total_tokens": 7768,
+    "completion_tokens": 534,
+    "prompt_tokens_details": {
+     "cached_tokens": 7168,
+     "image_tokens": 6044
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": " काले बालों वाली लड़की का चेहरा क्लोज-अप में है, आँखें संकरी और सतर्क हैं।"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "लड़की लकड़ी की तलवार लेकर झुकी हुई मुद्रा में है, जो हमले की तैयारी दर्शाती है।"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "चश्मे वाला लड़का रेलिंग के पीछे से सिर निकाले दिखाई दे रहा है।"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t1",
+   "key": "936c606a9c1a7c5b50fd8f774c740960b58adc95be43e9416d255a1d54ffefcb",
+   "tag": "R05b/seg/s2c1/P2/J3/t1",
+   "cached": false,
+   "elapsed_s": 6.54,
+   "usage": {
+    "prompt_tokens": 7736,
+    "completion_tokens": 417,
+    "total_tokens": 8153,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 7480
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.25,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F03-F08可见眼镜男生面对木柱、表情惊恐、身体后退的姿态。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.79,
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F13-F15宽景中女生与眼镜男生同框，双手抱臂面向他站立。"
+     },
+     "lovehina-S2-F3": {
+      "status": "UNKNOWN",
+      "evidence": [
+       0.25,
+       0.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "惊恐特写F02-F10中可见木柱上的木刀刀尖，但木刀是否与柱面接触或被镜头裁掉无法确认，需0.12-0.62秒加密帧核对刀尖与木柱的完整接触关系。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 1,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t2",
+   "key": "4a4795530107f17cc3f83b1251e9b28360581d0967b330fa67a01469c443edb5",
+   "tag": "R05b/seg/s2c1/P2/J3/t2",
+   "cached": false,
+   "elapsed_s": 5.73,
+   "usage": {
+    "prompt_tokens": 7736,
+    "completion_tokens": 462,
+    "total_tokens": 8198,
+    "prompt_tokens_details": {
+     "cached_tokens": 7552
+    },
+    "prompt_cache_hit_tokens": 7552,
+    "prompt_cache_miss_tokens": 184
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "F02 起，眼镜男生在木柱旁靠栏杆，张嘴瞪眼、带汗，呈受惊退缩反应。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.79,
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F13–F24 的宽景里，女生与男生同处一画面，女生抱臂站立并面向他。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "F02–F10 男生惊恐特写中，木刀刀尖插在左侧木柱上清晰可见。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t3",
+   "key": "f0f0f75de18058844f2e760a2924c1368ab620f05e48f447b36585c87bcd88d9",
+   "tag": "R05b/seg/s2c1/P2/J3/t3",
+   "cached": false,
+   "elapsed_s": 42.6,
+   "usage": {
+    "prompt_tokens": 7736,
+    "total_tokens": 8378,
+    "completion_tokens": 642,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 6439
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "MISSING",
+      "evidence": [],
+      "evidence_on_frames": null,
+      "reason": ""
+     },
+     "lovehina-S2-F2": {
+      "status": "MISSING",
+      "evidence": [],
+      "evidence_on_frames": null,
+      "reason": ""
+     },
+     "lovehina-S2-F3": {
+      "status": "MISSING",
+      "evidence": [],
+      "evidence_on_frames": null,
+      "reason": ""
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 0,
+    "fact_unknown": 3,
+    "located_ratio": null,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s2c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t1",
+   "key": "c144795559a0c98bf334acb9a8fcdddfbe652bf88f2a606383eb1f6bee916c27",
+   "tag": "R05b/seg/s2c2/P2/J3/t1",
+   "cached": false,
+   "elapsed_s": 27.83,
+   "usage": {
+    "prompt_tokens": 8142,
+    "total_tokens": 8645,
+    "completion_tokens": 503,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 6823
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01至F11中，眼镜男生在木柱旁张嘴瞪眼、冒汗，表现受惊退缩。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.04,
+       1.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "F12至F24宽镜头中，女生与男生同处画面，女生站立、抱臂并面向他。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01至F11特写中可见木刀刀尖插在木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t2",
+   "key": "9b9379012bb84fd98346f1a4290cbbf737d364989a3960aeccbf591bd4bce3a3",
+   "tag": "R05b/seg/s2c2/P2/J3/t2",
+   "cached": false,
+   "elapsed_s": 6.7,
+   "usage": {
+    "prompt_tokens": 8142,
+    "completion_tokens": 429,
+    "total_tokens": 8571,
+    "prompt_tokens_details": {
+     "cached_tokens": 7936
+    },
+    "prompt_cache_hit_tokens": 7936,
+    "prompt_cache_miss_tokens": 206
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.92
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼镜男生在木柱旁、双手紧抓横栏，流汗并张嘴，呈受惊退缩反应。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.04,
+       4.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽景中女生与眼镜男生同处一个画面，女生抱臂站立并面向他。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.92
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼镜男生惊恐特写里可见木刀刀尖插在木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s2c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t3",
+   "key": "f0b1e31a3ce6e65a847d8d183fa81b0ea38a7d99fc083e5a6012dcf17ff57af0",
+   "tag": "R05b/seg/s2c2/P2/J3/t3",
+   "cached": false,
+   "elapsed_s": 6.71,
+   "usage": {
+    "prompt_tokens": 8142,
+    "completion_tokens": 544,
+    "total_tokens": 8686,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 7758
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01 至 F11 画面显示，戴眼镜的男生在木柱旁冒汗、瞪大双眼、张嘴缩身，表现出受惊退缩的反应。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.04,
+       4.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F13 至 F32 的较宽镜头中，女生与眼镜男生同处一个画面，女生面向男生并抱臂站立。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01 的男生惊恐特写中，左侧木柱上插有一根木刀的刀尖。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s2c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t1",
+   "key": "4595994e044da6d39a1f459e94c3c485d7d2eb5b753bcf37e9630b3804e2c6d3",
+   "tag": "R05b/seg/s2c3/P2/J3/t1",
+   "cached": false,
+   "elapsed_s": 31.11,
+   "usage": {
+    "prompt_tokens": 7939,
+    "total_tokens": 8382,
+    "completion_tokens": 443,
+    "prompt_tokens_details": {
+     "cached_tokens": 512,
+     "image_tokens": 6631
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "F02-F04 中眼镜男生双手抓栏杆、瞪大眼张嘴冒汗，呈现受惊退缩反应。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.17,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F13-F19 宽景中女生抱臂站在男生对面，二人同框且面向男生。"
+     },
+     "lovehina-S2-F3": {
+      "status": "FAIL",
+      "evidence": [
+       0.12,
+       0.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "F02-F04 特写中木刀刀尖插在左侧木柱上，而男生位于画面右侧，并非惊恐特写中同时可见柱上刀尖与男生脸部特写的构图。"
+     }
+    },
+    "fact_fail": true,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t2",
+   "key": "28c7612393f7a03a34c1546993e49a71d6db87536416c7aed6ba1edcbb44e110",
+   "tag": "R05b/seg/s2c3/P2/J3/t2",
+   "cached": false,
+   "elapsed_s": 43.09,
+   "usage": {
+    "prompt_tokens": 7939,
+    "total_tokens": 8470,
+    "completion_tokens": 531,
+    "prompt_tokens_details": {
+     "cached_tokens": 7936,
+     "image_tokens": 6631
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.25,
+       0.92
+      ],
+      "evidence_on_frames": true,
+      "reason": "特写帧中眼镜男生在木柱旁闭眼、张嘴、冒汗并后退，随后在宽景帧中仍显汗水，符合受惊退缩。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.92,
+       1.42,
+       2.0
+      ],
+      "evidence_on_frames": false,
+      "reason": "F12 起宽景帧中女生与眼镜男生同框，女生抱臂面向他站立。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "特写帧中可见木刀刀尖插在木柱上，仅部分可见。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 0.667,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s2c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t3",
+   "key": "249185a4448759bc39c89cbd08a7facd0491aefb41fd790a139437df96c65f68",
+   "tag": "R05b/seg/s2c3/P2/J3/t3",
+   "cached": false,
+   "elapsed_s": 47.12,
+   "usage": {
+    "prompt_tokens": 7939,
+    "total_tokens": 8523,
+    "completion_tokens": 584,
+    "prompt_tokens_details": {
+     "cached_tokens": 7936,
+     "image_tokens": 6631
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.5,
+       1.04
+      ],
+      "evidence_on_frames": true,
+      "reason": "01-11帧显示眼镜男生在木柱旁惊恐万分、冒汗退缩；12帧起可见其背对女生、仍在紧张状态。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.17,
+       2.33,
+       4.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽镜头（如F14、F20、F31）中女生长发白衣、抱臂面向眼镜男生，二人同处一个画面。"
+     },
+     "lovehina-S2-F3": {
+      "status": "UNKNOWN",
+      "evidence": [
+       0.0,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "特写镜头中木刀仅显示在木柱上，刀尖部分被画框截断，无法看清是否有刀尖插入木柱；需要0.0-1.0秒之间的更密集帧才能判断插入点。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 1,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s3c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t1",
+   "key": "684aed02fa720fceea512eb4d035499f71e61d44cb0784e73b4a9517f7204f6f",
+   "tag": "R05b/seg/s3c1/P2/J3/t1",
+   "cached": false,
+   "elapsed_s": 5.16,
+   "usage": {
+    "prompt_tokens": 8026,
+    "completion_tokens": 376,
+    "total_tokens": 8402,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 7770
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25,
+       2.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面中女生齐刘海、黑色长发，表情严肃，在0.0s、1.25s、2.5s等帧可见嘴部开合说话。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.37,
+       3.5,
+       4.12,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "从3.37s起，可见她双手在胸前横握一根长木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s3c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t2",
+   "key": "9df20d5e629f5c637b2828b0f369084bf6477c42e5efae9a4450ab0ca4e62dbf",
+   "tag": "R05b/seg/s3c1/P2/J3/t2",
+   "cached": false,
+   "elapsed_s": 25.56,
+   "usage": {
+    "prompt_tokens": 8026,
+    "total_tokens": 8440,
+    "completion_tokens": 414,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 6788
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.75,
+       2.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01 至 F16 均为齐刘海黑长发女生近景，表情严肃，嘴部有明显开合说话的动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.38,
+       4.0,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "最后一个镜头中，她双手在胸前横握一根长木刀，F19 至 F32 持续可见。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s3c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t3",
+   "key": "32045fde5fb3ca26883fd78c1fc136b235e99b3b81b17a5ac88aaa08bc0a20d6",
+   "tag": "R05b/seg/s3c1/P2/J3/t3",
+   "cached": false,
+   "elapsed_s": 7.38,
+   "usage": {
+    "prompt_tokens": 8026,
+    "completion_tokens": 393,
+    "total_tokens": 8419,
+    "prompt_tokens_details": {
+     "cached_tokens": 7808
+    },
+    "prompt_cache_hit_tokens": 7808,
+    "prompt_cache_miss_tokens": 218
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25,
+       2.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01-F16近景中为同一齐刘海黑长发女生，表情严肃，嘴部有明显开合说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.38,
+       5.25,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F19-F32中她双手在胸前横握一根带护手的木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s3c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t1",
+   "key": "b627bd0dc97fdb17723d704a7e8341f81e46fe0b903a083b8711d6fc292f8c22",
+   "tag": "R05b/seg/s3c2/P2/J3/t1",
+   "cached": false,
+   "elapsed_s": 9.07,
+   "usage": {
+    "prompt_tokens": 10056,
+    "completion_tokens": 377,
+    "total_tokens": 10433,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 9672
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.5,
+       0.62,
+       1.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01-F22 均为同一齐刘海黑长发女生近景，F01 可见张口说话，表情严肃。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.25,
+       3.38,
+       4.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F31 起至结尾均可见她双手在胸前横握一根木色长形木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s3c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t2",
+   "key": "4cd7fb8adc8423f82a0fcff312a165fb40dce7bbbfab22f77f13f828f4529ecc",
+   "tag": "R05b/seg/s3c2/P2/J3/t2",
+   "cached": false,
+   "elapsed_s": 5.22,
+   "usage": {
+    "prompt_tokens": 10056,
+    "completion_tokens": 387,
+    "total_tokens": 10443,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 9672
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.04,
+       3.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "近景中为同一齐刘海黑长发女生，表情严肃，嘴部有开合说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.25,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "最后一个镜头中她双手在胸前横握一根木刀长形道具。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s3c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t3",
+   "key": "e20bfd4b5a2e24072ee72b292e046522ad48847499f58a718c01d3acbe64ce6c",
+   "tag": "R05b/seg/s3c2/P2/J3/t3",
+   "cached": false,
+   "elapsed_s": 8.03,
+   "usage": {
+    "prompt_tokens": 10056,
+    "completion_tokens": 433,
+    "total_tokens": 10489,
+    "prompt_tokens_details": {
+     "cached_tokens": 9856
+    },
+    "prompt_cache_hit_tokens": 9856,
+    "prompt_cache_miss_tokens": 200
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.5,
+       1.17,
+       1.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01至F22近景中可见同一齐刘海黑长发女生，表情严肃，嘴部有明显张合说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.25,
+       3.38,
+       3.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F31起可见她双手在胸前横握一根木质长刀/木刀，该状态在最后镜头持续。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s3c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t1",
+   "key": "1a4f9e26c5f8e75e70dc6c68a92e444deacf9e643e601997a8f557eacf4ff96c",
+   "tag": "R05b/seg/s3c3/P2/J3/t1",
+   "cached": false,
+   "elapsed_s": 34.52,
+   "usage": {
+    "prompt_tokens": 9650,
+    "total_tokens": 10006,
+    "completion_tokens": 356,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 8324
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25,
+       2.88
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01/F04/F16 等帧中为齐刘海黑长发女生，表情严肃，嘴巴张开有说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.5,
+       4.29,
+       5.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F22 起至结尾，她双手在胸前横握一根带护手的长形木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s3c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t2",
+   "key": "6ecda89ddccdf9cc8b42e2e99b0585439e58d1e72042fa37091c58f8064c3325",
+   "tag": "R05b/seg/s3c3/P2/J3/t2",
+   "cached": false,
+   "elapsed_s": 35.13,
+   "usage": {
+    "prompt_tokens": 9650,
+    "total_tokens": 10144,
+    "completion_tokens": 494,
+    "prompt_tokens_details": {
+     "cached_tokens": 512,
+     "image_tokens": 8324
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "从0.00s到3.00s的近景中，该女生可见齐刘海黑长发且表情严肃，并在多个时间点（如0.00s、1.25s）可见嘴部动作，符合事实。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.5,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "从3.50s到7.00s，她双手在胸前横握着一根木质长形道具（木刀），符合事实。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s3c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t3",
+   "key": "6096b4f91636066a407fb6f83b278f21b4c5fad9e1bd2add5660511608878ced",
+   "tag": "R05b/seg/s3c3/P2/J3/t3",
+   "cached": false,
+   "elapsed_s": 7.11,
+   "usage": {
+    "prompt_tokens": 9650,
+    "completion_tokens": 438,
+    "total_tokens": 10088,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 9266
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25,
+       2.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面中为同一位齐刘海黑长发女生，表情严肃，在0.00s、1.25s、2.62s等帧中可见嘴部张开说话。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.5,
+       4.29,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "最后一个镜头（3.50s起至7.00s）中，她双手在胸前横握一根木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "ccc98378a995f5c4c86d700cd11adbde6207a9acf707fb1f7f199a777688446f",
+   "tag": "R05b/seam/s1c1->s2c1/S2/t1",
+   "cached": false,
+   "elapsed_s": 42.27,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4950,
+    "completion_tokens": 629,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "748aefc3489b7204331039ac901e61a88fd118a0ba9ca0345fd48f1152a5ee7e",
+   "tag": "R05b/seam/s1c1->s2c1/S2/t2",
+   "cached": false,
+   "elapsed_s": 34.08,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4939,
+    "completion_tokens": 618,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "125c11f6bb3b9f789788695d4a1e8b6132cd93708211ac606487de0aae1ba577",
+   "tag": "R05b/seam/s1c1->s2c1/S2/t3",
+   "cached": false,
+   "elapsed_s": 31.53,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4885,
+    "completion_tokens": 564,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "a0c78f984907783a3141cf769a33f3942ff905fffd15a1aee4347b22ade089e5",
+   "tag": "R05b/seam/s1c1->s2c2/S2/t1",
+   "cached": false,
+   "elapsed_s": 36.14,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4767,
+    "completion_tokens": 446,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [
+      "人物及服饰延续"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "acd0a00eec9390be53231cfc3331cc297096abea8845e65167225e94ce7812cd",
+   "tag": "R05b/seam/s1c1->s2c2/S2/t2",
+   "cached": false,
+   "elapsed_s": 10.6,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 708,
+    "total_tokens": 5029,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4321
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "84b7de0917855eaa8a1cfcf052cc06e68d221f44d002ba5f73cba5d48042a4c2",
+   "tag": "R05b/seam/s1c1->s2c2/S2/t3",
+   "cached": false,
+   "elapsed_s": 31.03,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4792,
+    "completion_tokens": 471,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [
+      "人物及服饰延续"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "87ac3d7136e8d7f32d56c52e53c3f7870990807066a39009abf95f5fad2da38a",
+   "tag": "R05b/seam/s1c1->s2c3/S2/t1",
+   "cached": false,
+   "elapsed_s": 5.88,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 488,
+    "total_tokens": 4809,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4193
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [
+      "人物及服饰延续"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "c4bee91bc6a005a1b2e2c7add3658b9c611827efd33791d300228ab58905bad9",
+   "tag": "R05b/seam/s1c1->s2c3/S2/t2",
+   "cached": false,
+   "elapsed_s": 32.7,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4867,
+    "completion_tokens": 546,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "4385965a0ffcbcb0acacc5ede4106c1dfb1269c7c041167a127e11432810780a",
+   "tag": "R05b/seam/s1c1->s2c3/S2/t3",
+   "cached": false,
+   "elapsed_s": 23.57,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4793,
+    "completion_tokens": 472,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.75,
+    "items": {
+     "score": 0.75,
+     "values": {
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [
+      "人物及服饰延续"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c2->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "c0943d856a3d5d6d6c65d102185acbbfc28b47624d844d544fe50ba7e3efd747",
+   "tag": "R05b/seam/s1c2->s2c1/S2/t1",
+   "cached": false,
+   "elapsed_s": 59.46,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 5109,
+    "completion_tokens": 788,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.0,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c2->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "64bac0d1996d5813b3cc70f80ba7b14aff6ecddc0fd4d4b253dece6e38a98602",
+   "tag": "R05b/seam/s1c2->s2c1/S2/t2",
+   "cached": false,
+   "elapsed_s": 9.68,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 576,
+    "total_tokens": 4897,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4193
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.0,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c2->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "c4464d3dc2700949667a5e62a8a66b9de38fc8bc2221caa3f3bed9f2f238bd0b",
+   "tag": "R05b/seam/s1c2->s2c1/S2/t3",
+   "cached": false,
+   "elapsed_s": 40.6,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4806,
+    "completion_tokens": 485,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.0,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c2->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "fcf9820f49cb870139d230a155023e1d28f65076a4e1580d7f079cacd9523726",
+   "tag": "R05b/seam/s1c2->s2c2/S2/t1",
+   "cached": false,
+   "elapsed_s": 47.64,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4869,
+    "completion_tokens": 548,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.75,
+    "items": {
+     "score": 0.75,
+     "values": {
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [
+      "人物及服饰延续"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c2->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "0e7701857378bcf09798bb1614f5336ac61b2a4b9fe560409828ed97edf1b33c",
+   "tag": "R05b/seam/s1c2->s2c2/S2/t2",
+   "cached": false,
+   "elapsed_s": 6.12,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 512,
+    "total_tokens": 4833,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4193
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [
+      "人物及服饰延续"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c2->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "c1e520b049ce9442d14c7a5f9c1c5f402de534b78e9a60f58323453cdd04edfd",
+   "tag": "R05b/seam/s1c2->s2c2/S2/t3",
+   "cached": false,
+   "elapsed_s": 38.73,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4853,
+    "completion_tokens": 532,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": null,
+    "items": {
+     "score": null,
+     "values": {},
+     "unknown": [
+      "人物及服饰延续",
+      "动作和物品状态",
+      "空间与转场逻辑"
+     ],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c2->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "89e6a57fcf2f02674ad88101210d87704c6c5b95138554997a7c1098eea06796",
+   "tag": "R05b/seam/s1c2->s2c3/S2/t1",
+   "cached": false,
+   "elapsed_s": 8.17,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 744,
+    "total_tokens": 5065,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4193
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.3333,
+    "items": {
+     "score": 0.3333,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 0.0,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c2->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "0aa36d2032264a4e6d1186e0ebadff419e59ddf449322579c7f6ab3086620a22",
+   "tag": "R05b/seam/s1c2->s2c3/S2/t2",
+   "cached": false,
+   "elapsed_s": 27.53,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4690,
+    "completion_tokens": 369,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [
+      "人物及服饰延续"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c2->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "d8c0564193ba60b426fa40067513e6294764f158a7108975d1f04c6536a0c13f",
+   "tag": "R05b/seam/s1c2->s2c3/S2/t3",
+   "cached": false,
+   "elapsed_s": 43.91,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4892,
+    "completion_tokens": 571,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c3->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "bd5b0a2767720d69c6f3d4259ed68021d0ccc8de52d61c74116089f3f17cb7e2",
+   "tag": "R05b/seam/s1c3->s2c1/S2/t1",
+   "cached": false,
+   "elapsed_s": 9.76,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 592,
+    "total_tokens": 4913,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4193
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c3->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "9557483b6584be177a2752273b0c36406c5c4dfd2afcecfddc52b2ab40865101",
+   "tag": "R05b/seam/s1c3->s2c1/S2/t2",
+   "cached": false,
+   "elapsed_s": 12.25,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 737,
+    "total_tokens": 5058,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "ad4270e601a6a067b0969dba8d2488bd90450c4d0a965fde50730fe6fefa1e6e",
+   "tag": "R05b/seam/s1c3->s2c1/S2/t3",
+   "cached": false,
+   "elapsed_s": 9.22,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 782,
+    "total_tokens": 5103,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "1a13f52b7067365ef36fef864a3c883fcceaf74a4f23ae78edb36aa0d78d4074",
+   "tag": "R05b/seam/s1c3->s2c2/S2/t1",
+   "cached": false,
+   "elapsed_s": 6.14,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 483,
+    "total_tokens": 4804,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4193
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.75,
+    "items": {
+     "score": 0.75,
+     "values": {
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [
+      "人物及服饰延续"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "3788754ba6af365b90ab620f7c2511c43326bead46336cf79255606026fd5518",
+   "tag": "R05b/seam/s1c3->s2c2/S2/t2",
+   "cached": false,
+   "elapsed_s": 30.56,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4778,
+    "completion_tokens": 457,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.75,
+    "items": {
+     "score": 0.75,
+     "values": {
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [
+      "人物及服饰延续"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "03cfca6cff28b30b26abb8e65cf3a809fa93004e109b5db1ac98b1735b19955a",
+   "tag": "R05b/seam/s1c3->s2c2/S2/t3",
+   "cached": false,
+   "elapsed_s": 30.25,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4820,
+    "completion_tokens": 499,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "d9839d292d36d94f525230fb1f819370bc63e5c8175949b4d703006173a3f4c8",
+   "tag": "R05b/seam/s1c3->s2c3/S2/t1",
+   "cached": false,
+   "elapsed_s": 5.96,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 522,
+    "total_tokens": 4843,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4193
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.0,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c3->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "c7ed12ef2d09498a159c2171649de71e4b0f755904831365745f5267453feebc",
+   "tag": "R05b/seam/s1c3->s2c3/S2/t2",
+   "cached": false,
+   "elapsed_s": 34.29,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4856,
+    "completion_tokens": 535,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "3afa36f83aec94a7d3f771d7e16892ab45663d7197ebfb6482b41839836a1790",
+   "tag": "R05b/seam/s1c3->s2c3/S2/t3",
+   "cached": false,
+   "elapsed_s": 36.97,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4809,
+    "completion_tokens": 488,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s2c1->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "9b0612f0964d8343046f26f687c452167d3a1e3a475d3e482e443f3ba6360f15",
+   "tag": "R05b/seam/s2c1->s3c1/S2/t1",
+   "cached": false,
+   "elapsed_s": 5.68,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 444,
+    "total_tokens": 4736,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4164
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "d7e79334cac15ce5481be752b7a958bd4c34b77c3462355c02fefe53f182cef4",
+   "tag": "R05b/seam/s2c1->s3c1/S2/t2",
+   "cached": false,
+   "elapsed_s": 6.22,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 499,
+    "total_tokens": 4791,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "b4ae387440bbcb028fbd9ab5beb9c67d742a8498f18d3ba73cc16febc0e555b2",
+   "tag": "R05b/seam/s2c1->s3c1/S2/t3",
+   "cached": false,
+   "elapsed_s": 5.88,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 422,
+    "total_tokens": 4714,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [
+      "动作和物品状态"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "d35906a06330dec860391d271e6af7a7b1f24a427e7882af557b05d1b151082e",
+   "tag": "R05b/seam/s2c1->s3c2/S2/t1",
+   "cached": false,
+   "elapsed_s": 6.01,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 444,
+    "total_tokens": 4736,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4164
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "739d1a26f7fb6de2a84681eca7132cee24558cf08818c7b28a1e50a872c16615",
+   "tag": "R05b/seam/s2c1->s3c2/S2/t2",
+   "cached": false,
+   "elapsed_s": 36.13,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 4766,
+    "completion_tokens": 474,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "2a6d2e475c90159fed04dd85b87850f316b1b21ca46638095dda8b10f59548bf",
+   "tag": "R05b/seam/s2c1->s3c2/S2/t3",
+   "cached": false,
+   "elapsed_s": 35.07,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 4733,
+    "completion_tokens": 441,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 0.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s2c1->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "fb797b71d84c3a6fc70d214b915a37cb4d7ef833578f14234d0678130f7940c2",
+   "tag": "R05b/seam/s2c1->s3c3/S2/t1",
+   "cached": false,
+   "elapsed_s": 6.48,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 601,
+    "total_tokens": 4893,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4164
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "cd2d8e8f6b8c75f76279ed406ce2b71f731033e5903b30f3abb9de1d9fe66acf",
+   "tag": "R05b/seam/s2c1->s3c3/S2/t2",
+   "cached": false,
+   "elapsed_s": 6.05,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 580,
+    "total_tokens": 4872,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "372d6796bbc60da98038b7b864bd656be618ee16925a362be8d40be6f0c9592b",
+   "tag": "R05b/seam/s2c1->s3c3/S2/t3",
+   "cached": false,
+   "elapsed_s": 6.28,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 498,
+    "total_tokens": 4790,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "85187a340a9b124499ec08df74797cd66f8374392c5cb092390f75da7f05ab0a",
+   "tag": "R05b/seam/s2c2->s3c1/S2/t1",
+   "cached": false,
+   "elapsed_s": 6.17,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 615,
+    "total_tokens": 4907,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4164
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "860b7be1755d3222a1e4137748c0f534264bf1398bebc0b61743d24a671c09c3",
+   "tag": "R05b/seam/s2c2->s3c1/S2/t2",
+   "cached": false,
+   "elapsed_s": 6.46,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 613,
+    "total_tokens": 4905,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "b33fe6773e39353a16bc9614f049b2b708c2ff93b6dbbadc1b6c3383f7c3f1e6",
+   "tag": "R05b/seam/s2c2->s3c1/S2/t3",
+   "cached": false,
+   "elapsed_s": 37.69,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 4791,
+    "completion_tokens": 499,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "08f9f32805a45045ed5d483567f4b06aa74bad362b55d155eb42c77f6784efa5",
+   "tag": "R05b/seam/s2c2->s3c2/S2/t1",
+   "cached": false,
+   "elapsed_s": 8.84,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 417,
+    "total_tokens": 4709,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4164
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "f26eaf207beef0810c3b55c93f898cdc579c4adc22ec66157fe5e004e41301a0",
+   "tag": "R05b/seam/s2c2->s3c2/S2/t2",
+   "cached": false,
+   "elapsed_s": 32.95,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 4736,
+    "completion_tokens": 444,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "23ccbdc95ae95f8f33113a038ce17490bda66514e0663513964c62746f7e6b0b",
+   "tag": "R05b/seam/s2c2->s3c2/S2/t3",
+   "cached": false,
+   "elapsed_s": 5.55,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 498,
+    "total_tokens": 4790,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "8ffeb4d075aaa2033af74cfb89e9865b2a027b01a7d6516f050d827a1e8e6096",
+   "tag": "R05b/seam/s2c2->s3c3/S2/t1",
+   "cached": false,
+   "elapsed_s": 5.66,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 427,
+    "total_tokens": 4719,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4164
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [
+      "动作和物品状态"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "77959ed677057e4800ec4d3b5ebf5b8969714d1eb08bf3da300b3332cfffc8fb",
+   "tag": "R05b/seam/s2c2->s3c3/S2/t2",
+   "cached": false,
+   "elapsed_s": 6.4,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 507,
+    "total_tokens": 4799,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": "parse: unbalanced JSON object in reply",
+   "summary": null
+  },
+  {
+   "unit": "s2c2->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "78ab6632752a282af270108064e207cf6a93ad57dfc7a1528b222ee41c9bab0c",
+   "tag": "R05b/seam/s2c2->s3c3/S2/t3",
+   "cached": false,
+   "elapsed_s": 5.58,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 423,
+    "total_tokens": 4715,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "faa96c05fa886b2f3d348be6d33653f34c7ea6c97829ff7fd06eda32b2636774",
+   "tag": "R05b/seam/s2c3->s3c1/S2/t1",
+   "cached": false,
+   "elapsed_s": 38.44,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 4801,
+    "completion_tokens": 509,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "b5ece7de73ecf707b0d696d27c69cf0305a5fe27578e6e85d9d9ab93a695256a",
+   "tag": "R05b/seam/s2c3->s3c1/S2/t2",
+   "cached": false,
+   "elapsed_s": 35.78,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 4806,
+    "completion_tokens": 514,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "6d433c3d38217374df59abfe8f3868dcbb387f1404f3f4fdc7437e217cf0b368",
+   "tag": "R05b/seam/s2c3->s3c1/S2/t3",
+   "cached": false,
+   "elapsed_s": 6.19,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 499,
+    "total_tokens": 4791,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4164
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "6efe081b407b521d971dcfb9789995add88dacfb3232c304c21eaf2115a4b4bb",
+   "tag": "R05b/seam/s2c3->s3c2/S2/t1",
+   "cached": false,
+   "elapsed_s": 32.34,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 4739,
+    "completion_tokens": 447,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "0ad99ce3c6b7a322d4905574f6ffd08458d3d6a87c4b2156129e4c48f0466b03",
+   "tag": "R05b/seam/s2c3->s3c2/S2/t2",
+   "cached": false,
+   "elapsed_s": 7.36,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 505,
+    "total_tokens": 4797,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4164
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "00ce6af6a6f398536d9aa669f89e84fb70340bfe2790b47817673e819e394c8e",
+   "tag": "R05b/seam/s2c3->s3c2/S2/t3",
+   "cached": false,
+   "elapsed_s": 6.61,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 474,
+    "total_tokens": 4766,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4164
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t1",
+   "key": "a6c24989203d66c02fe696d89ae8a74000ab22b2e21eef6b8ca67652908c8b72",
+   "tag": "R05b/seam/s2c3->s3c3/S2/t1",
+   "cached": false,
+   "elapsed_s": 24.69,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 4712,
+    "completion_tokens": 420,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t2",
+   "key": "d9e211ae22b01a0fefe07eb70e6cf142edc8d40bffb6692d2f6ced5bdbc123ce",
+   "tag": "R05b/seam/s2c3->s3c3/S2/t2",
+   "cached": false,
+   "elapsed_s": 35.5,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 4878,
+    "completion_tokens": 586,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t3",
+   "key": "c13251762f95a507757b1c673593398e5113c1794ac1aa91b8d25225bec95371",
+   "tag": "R05b/seam/s2c3->s3c3/S2/t3",
+   "cached": false,
+   "elapsed_s": 38.44,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 5029,
+    "completion_tokens": 737,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t4",
+   "key": "8dccf90cae967031ad9c321650e1455b45ee4c7e9f9787af84b54f02e5b33455",
+   "tag": "R05b/seg/s1c1/P2/J3/t4",
+   "cached": false,
+   "elapsed_s": 5.25,
+   "usage": {
+    "prompt_tokens": 7031,
+    "completion_tokens": 350,
+    "total_tokens": 7381,
+    "prompt_tokens_details": {
+     "cached_tokens": 6784
+    },
+    "prompt_cache_hit_tokens": 6784,
+    "prompt_cache_miss_tokens": 247
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01 起即可见齐刘海黑发女生眼睛近景，目光警觉。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5,
+       2.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "F10 手臂举起，F11 起持木刀前冲挥出，非站立不动。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01 至 F09 栏杆后可见露头的眼镜男生。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t5",
+   "key": "fe22fd7e04aaf5767b3aebbb694343ace68210d0f7a3232255b628f75be2f274",
+   "tag": "R05b/seg/s1c1/P2/J3/t5",
+   "cached": false,
+   "elapsed_s": 29.53,
+   "usage": {
+    "prompt_tokens": 7031,
+    "total_tokens": 7459,
+    "completion_tokens": 428,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 5852
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场特写齐刘海黑发女生的眼睛，目光警觉怀疑。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5,
+       2.75,
+       4.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "女生举起木刀、跨步前冲并做出挥出姿态，并非站着不动。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧可见躲在木栏杆后面、露出头的眼镜男生。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t4",
+   "key": "47193738b452bc28efc8326fd1a0e86a8006f0b7bdeafcd97e70e4aa0ccbc912",
+   "tag": "R05b/seg/s1c2/P2/J3/t4",
+   "cached": false,
+   "elapsed_s": 26.47,
+   "usage": {
+    "prompt_tokens": 6828,
+    "total_tokens": 7219,
+    "completion_tokens": 391,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 5660
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场有齐刘海黑发女生眼睛的近景，目光警觉或怀疑。"
+     },
+     "lovehina-S1-F2": {
+      "status": "FAIL",
+      "evidence": [
+       2.67
+      ],
+      "evidence_on_frames": true,
+      "reason": "女生手持的是金属刀而非木刀，虽然后续有挥刀动作，但道具不符。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面里能看到躲在栏杆后面、露出头的眼镜男生。"
+     }
+    },
+    "fact_fail": true,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t5",
+   "key": "8558d50c406917e980ee5ae75148ecddc21b8822fbe8c853bd8115a8890e5c1c",
+   "tag": "R05b/seg/s1c2/P2/J3/t5",
+   "cached": false,
+   "elapsed_s": 7.26,
+   "usage": {
+    "prompt_tokens": 6828,
+    "completion_tokens": 538,
+    "total_tokens": 7366,
+    "prompt_tokens_details": {
+     "cached_tokens": 6656
+    },
+    "prompt_cache_hit_tokens": 6656,
+    "prompt_cache_miss_tokens": 172
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01和F04均显示齐刘海黑发女生眼睛的近景，眼神警觉。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.67,
+       3.0,
+       3.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F12到F22显示女生双手握木刀，摆出前冲/挥砍的动作，而不是站着不动。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01和F04显示眼镜男生躲在木栏杆后面，露出头部。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t4",
+   "key": "df3694a9fb593b5cc3b225d2b9c488fa2a6c9f6ffdb79bf2171593bde29bbd6a",
+   "tag": "R05b/seg/s1c3/P2/J3/t4",
+   "cached": false,
+   "elapsed_s": 5.6,
+   "usage": {
+    "prompt_tokens": 7234,
+    "completion_tokens": 407,
+    "total_tokens": 7641,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 6850
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场0-2.38秒近景特写显示齐刘海黑发女生，眼神警觉怀疑。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5,
+       4.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "2.5秒起女生手持木刀前倾挥出，呈现猛然出手姿态。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "前段画面右侧可见眼镜男生躲在栏杆后露出头。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t5",
+   "key": "7fa9b4a0ef03d067922e5a93b4ece9f75605845b17b2688b396b2abf7e9e2083",
+   "tag": "R05b/seg/s1c3/P2/J3/t5",
+   "cached": false,
+   "elapsed_s": 5.66,
+   "usage": {
+    "prompt_tokens": 7234,
+    "completion_tokens": 370,
+    "total_tokens": 7604,
+    "prompt_tokens_details": {
+     "cached_tokens": 7040
+    },
+    "prompt_cache_hit_tokens": 7040,
+    "prompt_cache_miss_tokens": 194
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01 画面中可见齐刘海黑发女生眼部近景，目光警觉。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F10 女生手持木刀，进入前冲挥出的动作姿态。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F04 画面右侧可见戴眼镜男生躲在栏杆后露出头。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t4",
+   "key": "e6645de4efbc5bd21688cc4d699b108a8b56a9949049f7c2a99992c04e842550",
+   "tag": "R05b/seg/s2c1/P2/J3/t4",
+   "cached": false,
+   "elapsed_s": 8.54,
+   "usage": {
+    "prompt_tokens": 7736,
+    "completion_tokens": 630,
+    "total_tokens": 8366,
+    "prompt_tokens_details": {
+     "cached_tokens": 7552
+    },
+    "prompt_cache_hit_tokens": 7552,
+    "prompt_cache_miss_tokens": 184
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.17,
+       0.25,
+       0.29,
+       0.38,
+       0.42,
+       0.5,
+       0.54,
+       0.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼镜男生在木柱旁张大嘴、流汗，表现出明显的受惊退缩反应。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.67,
+       0.75,
+       0.79,
+       0.92,
+       1.04,
+       1.17,
+       1.25,
+       1.75,
+       2.25,
+       2.5,
+       2.62,
+       2.75,
+       2.88,
+       3.0,
+       3.12,
+       3.25,
+       3.38,
+       3.5,
+       3.75,
+       4.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽镜头中女生与眼镜男生同处一个画面，女生抱臂站立面向他。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.17,
+       0.25,
+       0.29,
+       0.38,
+       0.42,
+       0.5,
+       0.54,
+       0.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼镜男生惊恐的特写镜头中，可见木刀刀尖插在木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s2c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t5",
+   "key": "38111de2c46cdeeb64543601d9d54007c76c2db938d964ae46d02ba2d2c66437",
+   "tag": "R05b/seg/s2c1/P2/J3/t5",
+   "cached": false,
+   "elapsed_s": 23.02,
+   "usage": {
+    "prompt_tokens": 7736,
+    "total_tokens": 8141,
+    "completion_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 6439
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "戴眼镜的男生在木柱、栏杆旁瞪大双眼、张口惊恐地退缩。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.75,
+       1.04
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽景中女生与男生同框，女生抱臂面向他站立。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "男生惊恐特写中可见木刀刀尖插在木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t4",
+   "key": "8a98b35f0d010a6d0b22c7a05c07a82cd41cd088700318cfe2d16ad4f5ce35aa",
+   "tag": "R05b/seg/s2c2/P2/J3/t4",
+   "cached": false,
+   "elapsed_s": 22.34,
+   "usage": {
+    "prompt_tokens": 8142,
+    "total_tokens": 8671,
+    "completion_tokens": 529,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 6823
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.92
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面中戴眼镜的男生在木柱旁露出惊恐的表情并向后缩，双手抓住栏杆，表现出受惊退缩的反应。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.04,
+       1.17,
+       3.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "在较宽的镜头里，女生与男生同处一个画面中，女生面向男生站立、抱臂。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "在男生惊恐的特写镜头中，可以看到一把木刀的刀尖插在画面左侧的木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t5",
+   "key": "8206423ba0f636392810203171d8c5523c73b48a4b89fc8e16f9116878ff1383",
+   "tag": "R05b/seg/s2c2/P2/J3/t5",
+   "cached": false,
+   "elapsed_s": 6.15,
+   "usage": {
+    "prompt_tokens": 8142,
+    "completion_tokens": 532,
+    "total_tokens": 8674,
+    "prompt_tokens_details": {
+     "cached_tokens": 7936
+    },
+    "prompt_cache_hit_tokens": 7936,
+    "prompt_cache_miss_tokens": 206
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼镜男生在木柱旁张嘴冒汗、面露惊恐，双手扶住横木，呈现受惊退缩的反应。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.04
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽景中女生与眼镜男生同框，女生抱臂站立、面向他。"
+     },
+     "lovehina-S2-F3": {
+      "status": "FAIL",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "男生惊恐特写中可见木刀刀尖插在木柱上，但不是惊恐特写与木刀同框的正脸关系？——错误修正：F01木柱上有插入物且男生惊恐同框，此条应判PASS；重新核对：F01画面左侧木柱插着木刀，男生惊恐同框，故为PASS。"
+     }
+    },
+    "fact_fail": true,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s2c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t4",
+   "key": "02ce5b36c7e15a63f8a69ce20d4b649339637bd25544e8f0a736a3352d07caa4",
+   "tag": "R05b/seg/s2c3/P2/J3/t4",
+   "cached": false,
+   "elapsed_s": 7.01,
+   "usage": {
+    "prompt_tokens": 7939,
+    "completion_tokens": 565,
+    "total_tokens": 8504,
+    "prompt_tokens_details": {
+     "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 7555
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.25,
+       0.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "在F02至F04中，眼镜男在木柱旁表现出明显的震惊和恐惧表情。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.04,
+       1.25,
+       1.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "在F13和F15中，较宽的镜头显示女生与眼镜男在同一个画面中，抱着手臂面对他。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.25,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "在F01至F11中，眼镜男的特写镜头显示一把木刀的刀尖插在木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t5",
+   "key": "c677f1d6d8b0265f7bf7144bc4a5dc8ec5486881bd50aa76b154811f0df5124f",
+   "tag": "R05b/seg/s2c3/P2/J3/t5",
+   "cached": false,
+   "elapsed_s": 6.14,
+   "usage": {
+    "prompt_tokens": 7939,
+    "completion_tokens": 481,
+    "total_tokens": 8420,
+    "prompt_tokens_details": {
+     "cached_tokens": 7805
+    },
+    "prompt_cache_hit_tokens": 7805,
+    "prompt_cache_miss_tokens": 134
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.25,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼镜男生在木柱和栏杆旁面露惊恐，张嘴并冒汗退缩。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.92,
+       1.42,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽镜头中女生站立抱臂面向眼镜男生，与其同处一个画面。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.25,
+       0.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼镜男生惊恐特写时画面左侧可见一根木棍的端部插在木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s3c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t4",
+   "key": "a3962288e09a664ccea61a57ed1e6f5f76557feafd7fb32b6fe9db217f0b5c5e",
+   "tag": "R05b/seg/s3c1/P2/J3/t4",
+   "cached": false,
+   "elapsed_s": 5.02,
+   "usage": {
+    "prompt_tokens": 8026,
+    "completion_tokens": 374,
+    "total_tokens": 8400,
+    "prompt_tokens_details": {
+     "cached_tokens": 7808
+    },
+    "prompt_cache_hit_tokens": 7808,
+    "prompt_cache_miss_tokens": 218
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25,
+       2.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "近景中同一名齐刘海黑长发女生表情严肃，多帧可见嘴部张合在说话。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.38,
+       3.75,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "结尾镜头中她双手在胸前横握一根木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s3c1",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t5",
+   "key": "ec32676d29558ad4016ac9b8941940e14559158e369ee645c25afc3ed7d84ddd",
+   "tag": "R05b/seg/s3c1/P2/J3/t5",
+   "cached": false,
+   "elapsed_s": 5.25,
+   "usage": {
+    "prompt_tokens": 8026,
+    "completion_tokens": 407,
+    "total_tokens": 8433,
+    "prompt_tokens_details": {
+     "cached_tokens": 7808
+    },
+    "prompt_cache_hit_tokens": 7808,
+    "prompt_cache_miss_tokens": 218
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.25,
+       0.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01–F03 中可见齐刘海黑长发女生近景，表情严肃，嘴部张开有说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.38,
+       3.5,
+       4.0,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F19–F32 中她双手在胸前横握一根长木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s3c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t4",
+   "key": "564fca99fb443dd21eff930cb70517ded8bc47fd7216567051a69f938cec80ef",
+   "tag": "R05b/seg/s3c2/P2/J3/t4",
+   "cached": false,
+   "elapsed_s": 6.27,
+   "usage": {
+    "prompt_tokens": 10056,
+    "completion_tokens": 429,
+    "total_tokens": 10485,
+    "prompt_tokens_details": {
+     "cached_tokens": 9856
+    },
+    "prompt_cache_hit_tokens": 9856,
+    "prompt_cache_miss_tokens": 200
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.5,
+       1.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "帧 F01–F22 显示同一齐刘海黑长发女生，皱眉严肃，嘴部张开闭合做出说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.25,
+       4.75,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "帧 F31–F42 中她双手在胸前横握一根木色长形木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s3c2",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t5",
+   "key": "82b50ce7a5081796c88cae2adee96cd8f58381e8f5c6227ec962ca9cbe7a2a19",
+   "tag": "R05b/seg/s3c2/P2/J3/t5",
+   "cached": false,
+   "elapsed_s": 19.39,
+   "usage": {
+    "prompt_tokens": 10056,
+    "total_tokens": 10514,
+    "completion_tokens": 458,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 8708
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.5,
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "特写帧显示同一位齐刘海黑长发女生，表情严肃，嘴巴在0.5s和1.25s处张开，呈现说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.25,
+       3.75,
+       4.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "最后一组镜头中，她双手在胸前横握一根木刀，动作在3.25s至4.25s清晰可见。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s3c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t4",
+   "key": "60480838062e2c59a7ad7d46db4dd7184cd1df996b923bba3ebd84817647f4f3",
+   "tag": "R05b/seg/s3c3/P2/J3/t4",
+   "cached": false,
+   "elapsed_s": 5.67,
+   "usage": {
+    "prompt_tokens": 9650,
+    "completion_tokens": 441,
+    "total_tokens": 10091,
+    "prompt_tokens_details": {
+     "cached_tokens": 9472
+    },
+    "prompt_cache_hit_tokens": 9472,
+    "prompt_cache_miss_tokens": 178
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25,
+       3.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01–F21 近景中均为齐刘海黑长发女生，表情严肃，F01、F04、F21 可见张嘴说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.5,
+       4.25,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F22 起双手在胸前横握木刀，直至 F40 均保持该姿势。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s3c3",
+   "kind": "segment",
+   "plan": "P2",
+   "sample": "t5",
+   "key": "6e2f02f6506f753ee0fc19f50cf2a2c4e60f53fa249d791e343d0f3e678fc308",
+   "tag": "R05b/seg/s3c3/P2/J3/t5",
+   "cached": false,
+   "elapsed_s": 17.25,
+   "usage": {
+    "prompt_tokens": 9650,
+    "total_tokens": 10022,
+    "completion_tokens": 372,
+    "prompt_tokens_details": {
+     "cached_tokens": 512,
+     "image_tokens": 8324
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F04–F09 均为同一齐刘海黑长发女生近景，表情严肃，嘴张开呈说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "F22 起可见她双手在胸前横握一根木质长形道具（木刀），持续到末帧。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c1->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "9ad421482ba763f1e193d902af6307f6d21a58e9451f170c7f3cdb945b1bb226",
+   "tag": "R05b/seam/s1c1->s2c1/S2/t4",
+   "cached": false,
+   "elapsed_s": 7.4,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 598,
+    "total_tokens": 4919,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4193
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "7d4a95571982e183ccc2e966b891b85d8a9bf2524ef7e2214a73b3be889f538d",
+   "tag": "R05b/seam/s1c1->s2c1/S2/t5",
+   "cached": false,
+   "elapsed_s": 7.56,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 652,
+    "total_tokens": 4973,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.3333,
+    "items": {
+     "score": 0.3333,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 0.0,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c1->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "a7dfd79e5fa826c9679a78e706dd5ea2f37dffd7b57e3788eeb0f73b21b77878",
+   "tag": "R05b/seam/s1c1->s2c2/S2/t4",
+   "cached": false,
+   "elapsed_s": 9.49,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 526,
+    "total_tokens": 4847,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c1->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "37a39fea1eac0a928f5d14d2d91bf57bbf7506b406250cb74d03ac6e3983b840",
+   "tag": "R05b/seam/s1c1->s2c2/S2/t5",
+   "cached": false,
+   "elapsed_s": 8.05,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 504,
+    "total_tokens": 4825,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.3333,
+    "items": {
+     "score": 0.3333,
+     "values": {
+      "人物及服饰延续": 0.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c1->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "70cb9dbc0b590ea36a82c99f06c0ae2908b580121e2bf06c50dda45d8e2a6c2e",
+   "tag": "R05b/seam/s1c1->s2c3/S2/t4",
+   "cached": false,
+   "elapsed_s": 6.9,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 594,
+    "total_tokens": 4915,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c1->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "1a59f100e8232330d0e1028486bdcedf547dde7c1c8f7af0957fd6e7077f3769",
+   "tag": "R05b/seam/s1c1->s2c3/S2/t5",
+   "cached": false,
+   "elapsed_s": 52.92,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4970,
+    "completion_tokens": 649,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c2->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "96cb07f9f63caffeac1daeb3493b7dceb8ee218bfabd2d98bb917eb21ebcabc3",
+   "tag": "R05b/seam/s1c2->s2c1/S2/t4",
+   "cached": false,
+   "elapsed_s": 6.06,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 465,
+    "total_tokens": 4786,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c2->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "3086bacfceba388627ca67a035161cb10888f347b2f8e45ecba4f10906364053",
+   "tag": "R05b/seam/s1c2->s2c1/S2/t5",
+   "cached": false,
+   "elapsed_s": 53.19,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4953,
+    "completion_tokens": 632,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c2->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "325585f4e6a17f3e0cdcb068ebea1c2e5209837259e5edc77bc83119a712ffd7",
+   "tag": "R05b/seam/s1c2->s2c2/S2/t4",
+   "cached": false,
+   "elapsed_s": 8.05,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 518,
+    "total_tokens": 4839,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c2->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "9f3703fae376b1ceecffaacc15b58289591e67cd4dcd539cce502aa715dd2872",
+   "tag": "R05b/seam/s1c2->s2c2/S2/t5",
+   "cached": false,
+   "elapsed_s": 9.35,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 493,
+    "total_tokens": 4814,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c2->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "5622a1e38a779e6e90ca751e16dd94d4585b4bc96d211f299a0f62c409909749",
+   "tag": "R05b/seam/s1c2->s2c3/S2/t4",
+   "cached": false,
+   "elapsed_s": 33.53,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4803,
+    "completion_tokens": 482,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c2->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "0d11f1d6b8e6dbf2120fe8c32d4a20565fe6c4afa3080019cef6eca0a4649dbc",
+   "tag": "R05b/seam/s1c2->s2c3/S2/t5",
+   "cached": false,
+   "elapsed_s": 46.57,
+   "usage": {
+    "prompt_tokens": 4321,
+    "total_tokens": 4813,
+    "completion_tokens": 492,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096,
+     "image_tokens": 3633
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.25,
+    "items": {
+     "score": 0.25,
+     "values": {
+      "动作和物品状态": 0.0,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [
+      "人物及服饰延续"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s1c3->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "0135426da966ef245fad018e4ca77277478d5ab4da59e048488bb61e027c6998",
+   "tag": "R05b/seam/s1c3->s2c1/S2/t4",
+   "cached": false,
+   "elapsed_s": 8.51,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 552,
+    "total_tokens": 4873,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3->s2c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "e11819945a418906360e893bf949cdb43cb57a2ef0edfe50757de1c7fa68494b",
+   "tag": "R05b/seam/s1c3->s2c1/S2/t5",
+   "cached": false,
+   "elapsed_s": 6.93,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 571,
+    "total_tokens": 4892,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "09deee688ee57b747c1057279972e1d64e68c519a399643bb7b68bf59740c125",
+   "tag": "R05b/seam/s1c3->s2c2/S2/t4",
+   "cached": false,
+   "elapsed_s": 8.58,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 564,
+    "total_tokens": 4885,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [
+      "人物及服饰延续"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3->s2c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "a59d8bbc152e26b6f53663b406b1f72e11c0600fd6011faeae872d9b93ed820f",
+   "tag": "R05b/seam/s1c3->s2c2/S2/t5",
+   "cached": false,
+   "elapsed_s": 6.77,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 500,
+    "total_tokens": 4821,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "51f381d8d31ae1098f7e5977d83f99dd8dce5a04e9ac680b047bb235bd08a64c",
+   "tag": "R05b/seam/s1c3->s2c3/S2/t4",
+   "cached": false,
+   "elapsed_s": 5.94,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 433,
+    "total_tokens": 4754,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.75,
+    "items": {
+     "score": 0.75,
+     "values": {
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [
+      "人物及服饰延续"
+     ],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s1c3->s2c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "0d1ba0cd618109cc75b0add01550299f95b809ed3db16802a202e2bb7fb95cce",
+   "tag": "R05b/seam/s1c3->s2c3/S2/t5",
+   "cached": false,
+   "elapsed_s": 7.58,
+   "usage": {
+    "prompt_tokens": 4321,
+    "completion_tokens": 458,
+    "total_tokens": 4779,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 225
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物及服饰延续": 0.5,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "4968c7dedd8e5955c13894f446932ba843dbf9655d2b4a3a3bc3084ffd443fee",
+   "tag": "R05b/seam/s2c1->s3c1/S2/t4",
+   "cached": false,
+   "elapsed_s": 6.03,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 478,
+    "total_tokens": 4770,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "2e977362b63f158d742f5a2a73e61c0acb8e234bdd1a54bdd0698bed9776440f",
+   "tag": "R05b/seam/s2c1->s3c1/S2/t5",
+   "cached": false,
+   "elapsed_s": 6.17,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 444,
+    "total_tokens": 4736,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "204b239c07b55236fed27060852ef1a4a28b4683ee971572c714b792675acc7a",
+   "tag": "R05b/seam/s2c1->s3c2/S2/t4",
+   "cached": false,
+   "elapsed_s": 6.55,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 534,
+    "total_tokens": 4826,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "0c0668dd1561c2f9ab2d46fead5facbdca89a9ad2ffd0d83dbf75b0b41968e5a",
+   "tag": "R05b/seam/s2c1->s3c2/S2/t5",
+   "cached": false,
+   "elapsed_s": 7.0,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 444,
+    "total_tokens": 4736,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "babb602a0a16cf0772282dd02ffe6897133787d9e6ea4e463cba332461d0d622",
+   "tag": "R05b/seam/s2c1->s3c3/S2/t4",
+   "cached": false,
+   "elapsed_s": 10.02,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 639,
+    "total_tokens": 4931,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "825c962272d2958d2be7c174e909e70d69479a81c832bab9e435d1c0b37fc9a7",
+   "tag": "R05b/seam/s2c1->s3c3/S2/t5",
+   "cached": false,
+   "elapsed_s": 6.59,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 628,
+    "total_tokens": 4920,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "db3abd4fe90f230de57b0bffd617d0820975630e59aa7cba3d71410056d5e75c",
+   "tag": "R05b/seam/s2c2->s3c1/S2/t4",
+   "cached": false,
+   "elapsed_s": 26.52,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 4739,
+    "completion_tokens": 447,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "69c08cb07e9d7287fe5fb805433ee281df52af58258011958a048d7401c9e9b5",
+   "tag": "R05b/seam/s2c2->s3c1/S2/t5",
+   "cached": false,
+   "elapsed_s": 7.37,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 554,
+    "total_tokens": 4846,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "be1c569230570e84368a496b78b280ad7371a8a6dd387cffc8faafdd4a60b513",
+   "tag": "R05b/seam/s2c2->s3c2/S2/t4",
+   "cached": false,
+   "elapsed_s": 11.0,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 482,
+    "total_tokens": 4774,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "2dd37318f580bdc2e481cb3f15af72d8ca066d9a420b06974d25b3ca611fbf6c",
+   "tag": "R05b/seam/s2c2->s3c2/S2/t5",
+   "cached": false,
+   "elapsed_s": 8.35,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 494,
+    "total_tokens": 4786,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s2c2->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "81d871d9f35cf200c651f3eee9621d05a39290e4ab6a4a9e6bace5ba7863e10e",
+   "tag": "R05b/seam/s2c2->s3c3/S2/t4",
+   "cached": false,
+   "elapsed_s": 22.72,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 4769,
+    "completion_tokens": 477,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c2->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "75de8301d8bf26cf85df879ec32dec861805d7f1e3637cb85eb90e8ad6c100ff",
+   "tag": "R05b/seam/s2c2->s3c3/S2/t5",
+   "cached": false,
+   "elapsed_s": 5.83,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 410,
+    "total_tokens": 4702,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 1.0,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "7b5f8f3649dbb6d32c9c5abc24b3564edd55d4d6bc56fde437fd87171c97b153",
+   "tag": "R05b/seam/s2c3->s3c1/S2/t4",
+   "cached": false,
+   "elapsed_s": 19.28,
+   "usage": {
+    "prompt_tokens": 4292,
+    "total_tokens": 4830,
+    "completion_tokens": 538,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 3609
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c1",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "a6fa50a8966429480d1da8dd4339120d823e1007cf91f4318a68c4931e4e80fa",
+   "tag": "R05b/seam/s2c3->s3c1/S2/t5",
+   "cached": false,
+   "elapsed_s": 5.71,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 467,
+    "total_tokens": 4759,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "9b9599f92f2349423efa9a15a0272aa6b57ee43dcb4e0fcf99067663611031e8",
+   "tag": "R05b/seam/s2c3->s3c2/S2/t4",
+   "cached": false,
+   "elapsed_s": 8.84,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 587,
+    "total_tokens": 4879,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c2",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "f7aec9be236a58c30046e44970010a728984f486e84b41052e8cc1a77f771a21",
+   "tag": "R05b/seam/s2c3->s3c2/S2/t5",
+   "cached": false,
+   "elapsed_s": 7.5,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 554,
+    "total_tokens": 4846,
+    "prompt_tokens_details": {
+     "cached_tokens": 4096
+    },
+    "prompt_cache_hit_tokens": 4096,
+    "prompt_cache_miss_tokens": 196
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t4",
+   "key": "1cbcfc6360d826eedf9ec5077a7553beac7b4cce486315c3bd17f9030643030d",
+   "tag": "R05b/seam/s2c3->s3c3/S2/t4",
+   "cached": false,
+   "elapsed_s": 6.63,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 475,
+    "total_tokens": 4767,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4164
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3->s3c3",
+   "kind": "seam",
+   "plan": "seam",
+   "sample": "t5",
+   "key": "ed90bea4a0d8316756514d6ef56deab7ec86a7a2f27a398e397d09498a5d2c15",
+   "tag": "R05b/seam/s2c3->s3c3/S2/t5",
+   "cached": false,
+   "elapsed_s": 5.81,
+   "usage": {
+    "prompt_tokens": 4292,
+    "completion_tokens": 479,
+    "total_tokens": 4771,
+    "prompt_tokens_details": {
+     "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 4164
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "e": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物及服饰延续": 1.0,
+      "动作和物品状态": 0.5,
+      "空间与转场逻辑": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  }
+ ]
+}

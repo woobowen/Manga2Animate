@@ -1,0 +1,133 @@
+{
+ "key": "6b90ec2b587f13cec4147ac58ff4c3480c3ee43bedbafc013eddd754a7054103",
+ "tag": "R02c/v2.2/J2/c/paper/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7197,
+  "total_tokens": 7623,
+  "completion_tokens": 426,
+  "prompt_tokens_details": {
+   "cached_tokens": 7168,
+   "image_tokens": 6055
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 16.72,
+ "n_images": 30,
+ "meta": {
+  "video": "paper",
+  "rep": "c",
+  "frame_times": [
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75,
+   7.125,
+   7.625,
+   8.125,
+   8.625,
+   8.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.0], \"reason\": \"戴眼镜的男生在木柱旁，神情惊恐，双手抓着栏杆。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [5.0, 6.5], \"reason\": \"较宽视角中，女生抱臂、神态严厉如质问，男生背对镜头冒汗慌张。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.0], \"reason\": \"男生惊恐特写中可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.0, 5.0], \"reason\": \"人物身份、眼镜与黑发、女生制服长裙及画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.0, 6.5], \"reason\": \"受惊退缩、宽景对峙完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [6.2, 6.6], \"reason\": \"男生头顶出现木棍碎片凭空悬浮，且悬停多帧，有物体运动不自然的问题。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg2-probe\", \"seen\": \"宽景中男生头顶附近有断裂木棍碎片悬浮，未见小木棍打到后脑，也没有木刀震动拟声效果；碎片约从 6.12s 起出现在头顶上方并长时间悬停。\", \"evidence\": [6.12, 6.5, 8.71]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:51:34Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.0
+    ],
+    "reason": "戴眼镜的男生在木柱旁，神情惊恐，双手抓着栏杆。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     5.0,
+     6.5
+    ],
+    "reason": "较宽视角中，女生抱臂、神态严厉如质问，男生背对镜头冒汗慌张。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.0
+    ],
+    "reason": "男生惊恐特写中可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.0,
+     5.0
+    ],
+    "reason": "人物身份、眼镜与黑发、女生制服长裙及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.0,
+     6.5
+    ],
+    "reason": "受惊退缩、宽景对峙完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     6.2,
+     6.6
+    ],
+    "reason": "男生头顶出现木棍碎片凭空悬浮，且悬停多帧，有物体运动不自然的问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "宽景中男生头顶附近有断裂木棍碎片悬浮，未见小木棍打到后脑，也没有木刀震动拟声效果；碎片约从 6.12s 起出现在头顶上方并长时间悬停。",
+    "evidence": [
+     6.12,
+     6.5,
+     8.71
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "c",
+ "facts_version": "2.2",
+ "backfilled": true
+}

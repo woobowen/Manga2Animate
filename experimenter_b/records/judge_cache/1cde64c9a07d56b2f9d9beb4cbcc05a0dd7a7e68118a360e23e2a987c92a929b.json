@@ -1,0 +1,119 @@
+{
+ "key": "1cde64c9a07d56b2f9d9beb4cbcc05a0dd7a7e68118a360e23e2a987c92a929b",
+ "tag": "R07/kick/seg/s3c1/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6719,
+  "completion_tokens": 361,
+  "total_tokens": 7080,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6591
+ },
+ "elapsed_s": 5.02,
+ "n_images": 28,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c1\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.88], \"reason\": \"在1.88秒时，可见一个浅色头发、穿西装打领带的男生抬起腿做出高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.0], \"reason\": \"在2.00秒时，他的脚已接触到大型圆柱形物体，物体上出现裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [1.88], \"reason\": \"男子身份及画风与设定一致，但动作时双腿比例与空间关系有轻微不自然。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.88, 2.0], \"reason\": \"从抬腿到踢中圆柱体并使其产生裂纹，动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.12, 2.5], \"reason\": \"主体完整，但裂纹与速度线在连续帧中有重叠错位，画面整体基本稳定。\"}], \"observations\": [{\"id\": \"kick-s3c1-probe\", \"seen\": \"约1.88秒开始接近，2.00秒脚接触圆柱形物体并产生裂纹；未观察到物体明显偏转，也未看到女孩脱险的明确画面。\", \"evidence\": [1.88, 2.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:55:15Z",
+ "parsed": {
+  "id": "kick-s3c1",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.88
+    ],
+    "reason": "在1.88秒时，可见一个浅色头发、穿西装打领带的男生抬起腿做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0
+    ],
+    "reason": "在2.00秒时，他的脚已接触到大型圆柱形物体，物体上出现裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.88
+    ],
+    "reason": "男子身份及画风与设定一致，但动作时双腿比例与空间关系有轻微不自然。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.88,
+     2.0
+    ],
+    "reason": "从抬腿到踢中圆柱体并使其产生裂纹，动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.12,
+     2.5
+    ],
+    "reason": "主体完整，但裂纹与速度线在连续帧中有重叠错位，画面整体基本稳定。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c1-probe",
+    "seen": "约1.88秒开始接近，2.00秒脚接触圆柱形物体并产生裂纹；未观察到物体明显偏转，也未看到女孩脱险的明确画面。",
+    "evidence": [
+     1.88,
+     2.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

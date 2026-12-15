@@ -1,0 +1,80 @@
+{
+ "key": "eb8b58922815eebd293870c96f3870da43908dc0e51f663bbf57b6306204ce08",
+ "tag": "R063ctl/J4-observe/s3c3__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8493,
+  "completion_tokens": 313,
+  "total_tokens": 8806,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 8365
+ },
+ "elapsed_s": 4.57,
+ "n_images": 40,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__benign_crf32",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"黑长直齐刘海女性，白色上衣，表情愤怒张嘴说话，视线略微偏左\"], \"props\": [], \"scene\": \"蓝天白云背景，人物特写\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 3.38, \"people\": [\"黑长直齐刘海女性，白色交领上衣，表情严肃闭嘴，正面站立\"], \"props\": [], \"scene\": \"纯白背景，人物半身正面\", \"text\": \"无\"}, {\"t0\": 3.38, \"t1\": 7.0, \"people\": [\"黑长直齐刘海女性，白色交领上衣，表情愤怒/脸红，双手持刀\"], \"props\": [\"女性，1把，木质，棕色木刀\"], \"scene\": \"纯白背景，人物半身正面特写\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 3.38, \"t1\": 3.5, \"region\": \"下中\", \"what\": \"木刀从画面下方出现，刀柄逐渐完整露出\", \"confidence\": \"中\"}, {\"t0\": 4.79, \"t1\": 6.75, \"region\": \"中心\", \"what\": \"人物脸颊出现红色色块，且逐渐加深\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:23:33Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.12,
+    "people": [
+     "黑长直齐刘海女性，白色上衣，表情愤怒张嘴说话，视线略微偏左"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景，人物特写",
+    "text": "无"
+   },
+   {
+    "t0": 3.12,
+    "t1": 3.38,
+    "people": [
+     "黑长直齐刘海女性，白色交领上衣，表情严肃闭嘴，正面站立"
+    ],
+    "props": [],
+    "scene": "纯白背景，人物半身正面",
+    "text": "无"
+   },
+   {
+    "t0": 3.38,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海女性，白色交领上衣，表情愤怒/脸红，双手持刀"
+    ],
+    "props": [
+     "女性，1把，木质，棕色木刀"
+    ],
+    "scene": "纯白背景，人物半身正面特写",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 3.38,
+    "t1": 3.5,
+    "region": "下中",
+    "what": "木刀从画面下方出现，刀柄逐渐完整露出",
+    "confidence": "中"
+   },
+   {
+    "t0": 4.79,
+    "t1": 6.75,
+    "region": "中心",
+    "what": "人物脸颊出现红色色块，且逐渐加深",
+    "confidence": "高"
+   }
+  ]
+ }
+}

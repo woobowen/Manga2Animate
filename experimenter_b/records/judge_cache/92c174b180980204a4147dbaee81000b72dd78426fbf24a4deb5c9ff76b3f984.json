@@ -1,0 +1,47 @@
+{
+ "key": "92c174b180980204a4147dbaee81000b72dd78426fbf24a4deb5c9ff76b3f984",
+ "tag": "R063/SPEC/s3c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 509,
+  "total_tokens": 607,
+  "completion_tokens": 98,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 2.97,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"少女：1把木刀，木质，棕褐色\", \"t0\": 3.25, \"t1\": 4.75}, {\"spec\": \"one small text box\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:14:30Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "少女：1把木刀，木质，棕褐色",
+    "t0": 3.25,
+    "t1": 4.75
+   },
+   {
+    "spec": "one small text box",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

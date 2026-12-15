@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>W02 选片路径对比</title>
+<style>
+:root { --bg: #f6f5f1; --fg: #1d2a2c; --muted: #5b6b6c; --card: #ffffff; --line: #d8ddd8; --accent: #0b6b62; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #161b1c; --fg: #e6ecea; --muted: #9fb0ae; --card: #1f2627; --line: #34403f; --accent: #5cc2b5; } }
+:root[data-theme="dark"] { --bg: #161b1c; --fg: #e6ecea; --muted: #9fb0ae; --card: #1f2627; --line: #34403f; --accent: #5cc2b5; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.6 system-ui, "Microsoft YaHei", sans-serif; }
+main { max-width: 1400px; margin: auto; padding: 16px; }
+h1 { font-size: 22px; margin: 8px 0; }
+p { margin: 6px 0; color: var(--muted); }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+button { font: inherit; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+input[type=range] { flex: 1; min-width: 160px; accent-color: var(--accent); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+article { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+article h2 { font-size: 16px; margin: 10px 12px 4px; }
+article p { margin: 0 12px 10px; font-size: 13px; }
+video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+.marks { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.marks button { font-size: 13px; padding: 3px 10px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Love Hina W02：四条选片路径的有声拼接</h1>
+<p>同一批 9 条候选按不同方法拼成 15.1 秒成片。默认静音同步播放，单个播放器可开声音。说明文字是模型和我（Claude）的复核，不是人工评分；人工评价请用匿名问卷。</p>
+<div class="tools">
+  <button class="primary" id="play">同步播放</button>
+  <button id="pause">暂停</button>
+  <input type="range" id="bar" min="0" max="15.1" step="0.01" value="0" aria-label="时间">
+  <span id="clock">0.00 秒</span>
+</div>
+<div class="marks" id="marks"></div>
+<div class="grid" id="grid"></div>
+</main>
+<script>
+const base = "../../media/W02/compare/";
+const paths = [
+  { code: "111", file: "path_111__s1c1_s2c1_s3c1.mp4", why: "首条（不评审）。" },
+  { code: "211", file: "path_211__s1c2_s2c1_s3c1.mp4", why: "第二阶段报告主路径（J2+J1 DP）。s1c2：脸部三角色块（0–2.6 秒），约 2.7 秒起手持金属刀。" },
+  { code: "321", file: "path_321__s1c3_s2c2_s3c1.mp4", why: "DINOv2 有序局部匹配逐段挑选；J3+J1 DP 划分 B 同此。s2c2 先给男生惊恐特写，再接木刀飞来。" },
+  { code: "331", file: "path_331__s1c3_s2c3_s3c1.mp4", why: "J3+J1 DP 划分 A。s2c3 第二个镜头人物左右与分镜相反（合法变化）。" }
+];
+const marks = [[0.5, "第一段：盯视"], [3.0, "第一段：挥刀（s1c2 金属刀）"], [4.3, "第一段→第二段接缝"], [5.2, "木刀插柱"], [6.0, "木刀打头"], [8.1, "第二段→第三段接缝"], [12.5, "横握木刀"]];
+const grid = document.getElementById("grid"), bar = document.getElementById("bar"), clock = document.getElementById("clock");
+const vids = [];
+for (const p of paths) {
+  const a = document.createElement("article");
+  a.innerHTML = `<video preload="metadata" controls muted src="${base + p.file}"></video><h2>路径 ${p.code}</h2><p>${p.why}</p>`;
+  grid.appendChild(a);
+  vids.push(a.querySelector("video"));
+}
+const pauseAll = () => vids.forEach(v => v.pause());
+const seek = t => { pauseAll(); vids.forEach(v => { v.currentTime = t; }); bar.value = t; clock.textContent = Number(t).toFixed(2) + " 秒"; };
+document.getElementById("play").onclick = () => { const t = vids[0].currentTime; vids.forEach(v => { v.currentTime = t; v.play(); }); };
+document.getElementById("pause").onclick = pauseAll;
+bar.oninput = () => seek(bar.value);
+vids[0].ontimeupdate = () => { bar.value = vids[0].currentTime; clock.textContent = vids[0].currentTime.toFixed(2) + " 秒"; };
+const mk = document.getElementById("marks");
+for (const [t, label] of marks) { const b = document.createElement("button"); b.textContent = `${t.toFixed(1)} 秒 · ${label}`; b.onclick = () => seek(t); mk.appendChild(b); }
+</script>
+</body>
+</html>

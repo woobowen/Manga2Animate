@@ -1,0 +1,102 @@
+{
+ "key": "8467b9af2245ff5a4f7822e4a0790482d2cd4cc480716818d1f49f2f15ccbeae",
+ "tag": "R07/kick/seam/s1c2->s2c3/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "completion_tokens": 434,
+  "total_tokens": 4872,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4438
+ },
+ "elapsed_s": 9.28,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c2->s2c3\", \"before\": {\"people\": \"双马尾黑发女孩，穿浅色立领外套，面部惊恐表情（仅眼部特写）\", \"objects\": \"无可见物品，仅有速度线和拟声词\", \"scene\": \"面部特写，背景为放射状速度线\"}, \"after\": {\"people\": \"同一双马尾黑发女孩，穿浅色立领外套，面部惊恐、张嘴、冒汗\", \"objects\": \"无可见物品，仅放射状速度线和拟声词\", \"scene\": \"面部中景，背景为放射状速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧均为同一双马尾黑发女孩、浅色立领外套，发型服饰完全延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾仅眼部特写，眼睛圆睁、瞳孔缩小；后段开头切至面部中景，展现张嘴、冒汗的惊恐表情。动作情绪延续，但由眼部局部突然切换至完整面部，景别跳变略可察觉；且前段圆柱体险情切至面部表情后，圆柱体暂未出画，符合允许切至面部、物体暂时出画。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"动作延续切镜合理，由眼部特写切至受惊面部，空间逻辑连贯，属于同一场景内的表情延续。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:00:49Z",
+ "parsed": {
+  "id": "kick-s1c2->s2c3",
+  "before": {
+   "people": "双马尾黑发女孩，穿浅色立领外套，面部惊恐表情（仅眼部特写）",
+   "objects": "无可见物品，仅有速度线和拟声词",
+   "scene": "面部特写，背景为放射状速度线"
+  },
+  "after": {
+   "people": "同一双马尾黑发女孩，穿浅色立领外套，面部惊恐、张嘴、冒汗",
+   "objects": "无可见物品，仅放射状速度线和拟声词",
+   "scene": "面部中景，背景为放射状速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧均为同一双马尾黑发女孩、浅色立领外套，发型服饰完全延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾仅眼部特写，眼睛圆睁、瞳孔缩小；后段开头切至面部中景，展现张嘴、冒汗的惊恐表情。动作情绪延续，但由眼部局部突然切换至完整面部，景别跳变略可察觉；且前段圆柱体险情切至面部表情后，圆柱体暂未出画，符合允许切至面部、物体暂时出画。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "动作延续切镜合理，由眼部特写切至受惊面部，空间逻辑连贯，属于同一场景内的表情延续。"
+   }
+  ],
+  "review_needed": false
+ }
+}

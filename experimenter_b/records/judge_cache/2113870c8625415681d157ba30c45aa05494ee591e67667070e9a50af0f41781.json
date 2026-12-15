@@ -1,0 +1,139 @@
+{
+ "key": "2113870c8625415681d157ba30c45aa05494ee591e67667070e9a50af0f41781",
+ "tag": "R07/kick/seg/WHc2w2/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9341,
+  "total_tokens": 9751,
+  "completion_tokens": 410,
+  "prompt_tokens_details": {
+   "cached_tokens": 9216,
+   "image_tokens": 8212
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 25.25,
+ "n_images": 41,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   6.5,
+   6.75,
+   7.0833,
+   7.2083,
+   7.25,
+   7.3333,
+   7.4583,
+   7.5833,
+   7.7083,
+   7.75,
+   7.8333,
+   7.9167,
+   7.9583,
+   8.0417,
+   8.1667,
+   8.25,
+   8.2917,
+   8.4167,
+   8.5417,
+   8.6667,
+   8.7083,
+   8.75,
+   8.7917,
+   8.8333,
+   8.9167,
+   8.9583,
+   9.0833,
+   9.2083,
+   9.25,
+   9.3333,
+   9.4583,
+   9.5833,
+   9.625,
+   9.75,
+   9.875,
+   10.0,
+   10.125,
+   10.2083
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [6.5, 7.08, 8.29], \"reason\": \"在6.50s–8.29s期间，双马尾女孩的近景显示其双眼睁大、嘴巴张开的惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PARTIAL\", \"evidence\": [8.42, 9.75], \"reason\": \"在8.42s–10.12s期间出现了睁大眼睛的特写，眉头紧皱；但人物是浅棕色短发的男性角色，画面中无法确认头发是否为黑色，因此未能完全满足‘黑色头发’的细节要求，且无法仅凭单帧确认其身份。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [6.5, 8.42], \"reason\": \"女孩的双马尾、外套以及男性角色的刺猬头与漫画设定一致，画风为符合角色设定的动画风格。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [6.5, 8.42], \"reason\": \"女孩的惊恐表情与男性角色睁眼察觉险情的特写均已完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [6.5, 8.42], \"reason\": \"人物面部与肢体均无崩坏，画面中未出现文字或字幕。\"}], \"observations\": [{\"id\": \"kick-WHc2w2-probe\", \"seen\": \"图像中未显示喊声文字，无法判断画外音；画面中未出现赶来的人。\", \"evidence\": [6.5, 10.21]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:24:19Z",
+ "parsed": {
+  "id": "kick-WHc2w2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     6.5,
+     7.08,
+     8.29
+    ],
+    "reason": "在6.50s–8.29s期间，双马尾女孩的近景显示其双眼睁大、嘴巴张开的惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     8.42,
+     9.75
+    ],
+    "reason": "在8.42s–10.12s期间出现了睁大眼睛的特写，眉头紧皱；但人物是浅棕色短发的男性角色，画面中无法确认头发是否为黑色，因此未能完全满足‘黑色头发’的细节要求，且无法仅凭单帧确认其身份。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42
+    ],
+    "reason": "女孩的双马尾、外套以及男性角色的刺猬头与漫画设定一致，画风为符合角色设定的动画风格。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42
+    ],
+    "reason": "女孩的惊恐表情与男性角色睁眼察觉险情的特写均已完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42
+    ],
+    "reason": "人物面部与肢体均无崩坏，画面中未出现文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc2w2-probe",
+    "seen": "图像中未显示喊声文字，无法判断画外音；画面中未出现赶来的人。",
+    "evidence": [
+     6.5,
+     10.21
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

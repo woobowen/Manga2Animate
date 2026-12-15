@@ -1,0 +1,61 @@
+{
+ "key": "2c329956bc4c482ee904ae30a89091f88b4b78a0ea7555780abd6ddcedab9aca",
+ "tag": "R063/L1/s1c1/2.25/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3109,
+  "total_tokens": 3410,
+  "completion_tokens": 301,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2595
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 33.69,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "t": 2.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.0, \"content\": \"戴眼镜的男孩在阳台栏杆后，双手搭在栏杆上，表情紧张，身穿白衬衫和深色裤子。\"}, {\"t\": 2.12, \"content\": \"男孩基本没有变化，依旧张着嘴、扶着栏杆。\"}, {\"t\": 2.25, \"content\": \"男孩的姿势与表情保持不变，仍在原位。\"}, {\"t\": 2.38, \"content\": \"男孩的嘴闭合，表情略放松，但动作未变。\"}, {\"t\": 2.5, \"content\": \"画面切到新镜头，框内区域变成白色背景上的黑色速度线，左侧可见被裁切的部分手臂/头发。\"}], \"verdict\": \"LEGAL\", \"t0\": 2.0, \"t1\": 2.5, \"region\": \"右中，x 685–1097，y 270–630\", \"evidence\": \"在 2.38s 到 2.50s 之间，完整画面从 Panel 1（女孩面部特写/男孩在阳台）切到 Panel 2（女孩挥动木剑）。框内旧内容被完全替换，这是分镜格所示的正常镜头切换。\", \"reason\": \"该变化是分镜格明确呈现的合法镜头切换，并非物体凭空出现/消失或生成错误。\"}",
+ "time_utc": "2026-12-12T16:06:22Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.0,
+    "content": "戴眼镜的男孩在阳台栏杆后，双手搭在栏杆上，表情紧张，身穿白衬衫和深色裤子。"
+   },
+   {
+    "t": 2.12,
+    "content": "男孩基本没有变化，依旧张着嘴、扶着栏杆。"
+   },
+   {
+    "t": 2.25,
+    "content": "男孩的姿势与表情保持不变，仍在原位。"
+   },
+   {
+    "t": 2.38,
+    "content": "男孩的嘴闭合，表情略放松，但动作未变。"
+   },
+   {
+    "t": 2.5,
+    "content": "画面切到新镜头，框内区域变成白色背景上的黑色速度线，左侧可见被裁切的部分手臂/头发。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 2.0,
+  "t1": 2.5,
+  "region": "右中，x 685–1097，y 270–630",
+  "evidence": "在 2.38s 到 2.50s 之间，完整画面从 Panel 1（女孩面部特写/男孩在阳台）切到 Panel 2（女孩挥动木剑）。框内旧内容被完全替换，这是分镜格所示的正常镜头切换。",
+  "reason": "该变化是分镜格明确呈现的合法镜头切换，并非物体凭空出现/消失或生成错误。"
+ }
+}

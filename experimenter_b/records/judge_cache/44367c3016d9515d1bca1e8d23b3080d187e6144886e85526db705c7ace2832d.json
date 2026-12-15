@@ -1,0 +1,126 @@
+{
+ "key": "44367c3016d9515d1bca1e8d23b3080d187e6144886e85526db705c7ace2832d",
+ "tag": "R02c/J2/a/paper/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7189,
+  "completion_tokens": 409,
+  "total_tokens": 7598,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 6933
+ },
+ "elapsed_s": 6.16,
+ "n_images": 30,
+ "meta": {
+  "video": "paper",
+  "rep": "a",
+  "frame_times": [
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75,
+   7.125,
+   7.625,
+   8.125,
+   8.625,
+   8.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.0], \"reason\": \"F02-F08显示眼镜男生在木柱/栏杆旁冒汗、咬牙并往回缩，表现出受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [5.0], \"reason\": \"F09起转到较宽视角，女生抱双臂皱眉质问，男生背对画面冒汗慌张，形成对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.0], \"reason\": \"F02-F08中木刀插在木柱上、刀身留在柱上，位置在眼镜男生脸旁。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [4.0], \"reason\": \"人物身份、发型和服饰大体符合，但画风为彩色简化动画，与漫画线稿存在差异。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.0, 5.0], \"reason\": \"受惊退缩和转身对峙的动作都已发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [4.0], \"reason\": \"未见肢体或面部崩坏，也无物体凭空出现消失或画面文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg2-probe\", \"seen\": \"F18-F28出现小木棍在男生后脑附近折断弹开，但未清楚显示木棍与头部接触。\", \"evidence\": [6.12, 6.38]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:49:41Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.0
+    ],
+    "reason": "F02-F08显示眼镜男生在木柱/栏杆旁冒汗、咬牙并往回缩，表现出受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     5.0
+    ],
+    "reason": "F09起转到较宽视角，女生抱双臂皱眉质问，男生背对画面冒汗慌张，形成对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.0
+    ],
+    "reason": "F02-F08中木刀插在木柱上、刀身留在柱上，位置在眼镜男生脸旁。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     4.0
+    ],
+    "reason": "人物身份、发型和服饰大体符合，但画风为彩色简化动画，与漫画线稿存在差异。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.0,
+     5.0
+    ],
+    "reason": "受惊退缩和转身对峙的动作都已发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     4.0
+    ],
+    "reason": "未见肢体或面部崩坏，也无物体凭空出现消失或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "F18-F28出现小木棍在男生后脑附近折断弹开，但未清楚显示木棍与头部接触。",
+    "evidence": [
+     6.12,
+     6.38
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "a",
+ "facts_version": "2.1",
+ "backfilled": true
+}

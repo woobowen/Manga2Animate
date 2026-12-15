@@ -1,0 +1,112 @@
+{
+ "key": "b91bcd26f0eb3e2392c4d1159b9a0f90d9a8dbee037ef341825401388769f4f7",
+ "tag": "R063ctl/J4/s2c3__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8548,
+  "completion_tokens": 639,
+  "total_tokens": 9187,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 8036
+ },
+ "elapsed_s": 7.67,
+ "n_images": 33,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__benign_zoom",
+  "stage": "compare"
+ },
+ "raw_text": "```json\n{\n  \"id\": \"lovehina-s2c3__benign_zoom\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 0.12],\n      \"reason\": \"戴眼镜男生扒着木梁，从闭眼咬牙变为瞪大眼睛张嘴的惊恐表情，并有退缩动作。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.92, 1.04],\n      \"reason\": \"宽镜头中，黑发女生抱臂面向背对镜头的眼镜男生站立。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 0.79],\n      \"reason\": \"男生惊恐特写画面左侧清晰可见一根木刀的刀尖插在木柱上。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 0.92],\n      \"reason\": \"戴眼镜男生的黑发、圆框眼镜、浅灰衬衫，以及女生的齐刘海、白衣深蓝百褶裙造型在画风上与角色设定一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 0.12, 0.92],\n      \"reason\": \"男生完整的受惊退缩表情变化，以及女生抱臂站立对话的场面均完整发生。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [1.17, 1.42],\n      \"reason\": \"F14中男生头后方木柱上凭空出现了一根悬空的斜向木刺，F17至后续画面中该木刺又消失。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-s2c3__benign_zoom-probe\",\n      \"seen\": \"未出现木棍打到男生后脑；而是男生在特写中受惊，之后在宽景中背对女生冒汗，木柱上出现了不连贯的木刺。\",\n      \"evidence\": [0.0, 1.17, 1.42]\n    }\n  ],\n  \"review_needed\": false,\n  \"defects\": [\n    {\n      \"t0\": 1.17,\n      \"t1\": 1.42,\n      \"region\": \"右上木柱\",\n      \"evidence\": \"画面中男生头后方的木柱上悬浮出现一根木刺，随后消失，无支撑且与前后帧不连贯。\",\n      \"severity\": \"中\",\n      \"uncertain\": \"\"\n    }\n  ]\n}\n```",
+ "time_utc": "2026-12-12T16:20:45Z",
+ "parsed": {
+  "id": "lovehina-s2c3__benign_zoom",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12
+    ],
+    "reason": "戴眼镜男生扒着木梁，从闭眼咬牙变为瞪大眼睛张嘴的惊恐表情，并有退缩动作。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     1.04
+    ],
+    "reason": "宽镜头中，黑发女生抱臂面向背对镜头的眼镜男生站立。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.79
+    ],
+    "reason": "男生惊恐特写画面左侧清晰可见一根木刀的刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "戴眼镜男生的黑发、圆框眼镜、浅灰衬衫，以及女生的齐刘海、白衣深蓝百褶裙造型在画风上与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.12,
+     0.92
+    ],
+    "reason": "男生完整的受惊退缩表情变化，以及女生抱臂站立对话的场面均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.42
+    ],
+    "reason": "F14中男生头后方木柱上凭空出现了一根悬空的斜向木刺，F17至后续画面中该木刺又消失。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3__benign_zoom-probe",
+    "seen": "未出现木棍打到男生后脑；而是男生在特写中受惊，之后在宽景中背对女生冒汗，木柱上出现了不连贯的木刺。",
+    "evidence": [
+     0.0,
+     1.17,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 1.17,
+    "t1": 1.42,
+    "region": "右上木柱",
+    "evidence": "画面中男生头后方的木柱上悬浮出现一根木刺，随后消失，无支撑且与前后帧不连贯。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

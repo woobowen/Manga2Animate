@@ -1,0 +1,102 @@
+{
+ "key": "977a141c5fdaca2ae6041e882fb6916b7bf6399f00cfeca1576ea305c17543ee",
+ "tag": "R07/kick/seam/s1c1->s2c1/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "completion_tokens": 445,
+  "total_tokens": 4883,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4438
+ },
+ "elapsed_s": 6.2,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1->s2c1\", \"before\": {\"people\": \"双马尾深色头发女孩，穿着浅色立领外套，脸部特写，眼睛瞪大、瞳孔缩小，表情惊恐，左脸颊有汗珠\", \"objects\": \"无可见道具\", \"scene\": \"未知，仅见女孩脸部特写，背景为模糊的浅色墙面\"}, \"after\": {\"people\": \"双马尾深色头发女孩，穿着浅色立领外套，正面近景，眼睛瞪大、瞳孔缩小，表情惊恐，脸部有汗珠\", \"objects\": \"无可见道具\", \"scene\": \"受惊效果背景，带有放射状线条和矩形浮块\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后两段均为同一双马尾深色头发女孩，穿着相同的浅色立领外套，发型和服饰完全一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾女孩呈现极度惊恐的表情，眼睛瞪大、瞳孔缩小；后段开头延续了相同的惊恐表情，面部朝向和情绪状态自然衔接。允许切至面部及物体暂时出画，因此圆柱体不在后段画面中不构成问题。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为动作延续，前段以女孩惊恐面部特写结束，后段以女孩正面近景的惊恐表情开始，视角由极特写拉远至近景，符合动作延续的剪辑逻辑，时空连贯。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:56:49Z",
+ "parsed": {
+  "id": "kick-s1c1->s2c1",
+  "before": {
+   "people": "双马尾深色头发女孩，穿着浅色立领外套，脸部特写，眼睛瞪大、瞳孔缩小，表情惊恐，左脸颊有汗珠",
+   "objects": "无可见道具",
+   "scene": "未知，仅见女孩脸部特写，背景为模糊的浅色墙面"
+  },
+  "after": {
+   "people": "双马尾深色头发女孩，穿着浅色立领外套，正面近景，眼睛瞪大、瞳孔缩小，表情惊恐，脸部有汗珠",
+   "objects": "无可见道具",
+   "scene": "受惊效果背景，带有放射状线条和矩形浮块"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后两段均为同一双马尾深色头发女孩，穿着相同的浅色立领外套，发型和服饰完全一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾女孩呈现极度惊恐的表情，眼睛瞪大、瞳孔缩小；后段开头延续了相同的惊恐表情，面部朝向和情绪状态自然衔接。允许切至面部及物体暂时出画，因此圆柱体不在后段画面中不构成问题。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作延续，前段以女孩惊恐面部特写结束，后段以女孩正面近景的惊恐表情开始，视角由极特写拉远至近景，符合动作延续的剪辑逻辑，时空连贯。"
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "key": "5f9a25538cf40fd74fd3085cb5d97f55396e055ce13b525019c1ca4734dc5de1",
+ "tag": "R07/elf3/J4/s3c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8517,
+  "completion_tokens": 502,
+  "total_tokens": 9019,
+  "prompt_tokens_details": {
+   "cached_tokens": 640
+  },
+  "prompt_cache_hit_tokens": 640,
+  "prompt_cache_miss_tokens": 7877
+ },
+ "elapsed_s": 5.84,
+ "n_images": 30,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3"
+ },
+ "raw_text": "{\"id\": \"elf3-s3c3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.75, 2.0], \"reason\": \"主角在前方奔跑，身后烟尘中多只张大红嘴的生物追出。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.75, 2.88], \"reason\": \"画面左侧生物头上出现黑色×形标记，嘴张开。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PARTIAL\", \"evidence\": [2.5, 2.75, 2.88], \"reason\": \"男孩在生物旁边跃起，但手中武器为弓，未见挥剑动作。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.5, 2.62], \"reason\": \"人物身份和画风大体一致，但男孩武器从剑变为弓，不符设定。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.5, 2.75, 2.88], \"reason\": \"男孩跃起动作可见，但应有的挥剑动作未完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.5, 2.62, 2.75], \"reason\": \"武器由剑变为弓，腰间剑鞘消失，背景突变并出现文字状线条。\"}], \"observations\": [{\"id\": \"elf3-s3c3-probe\", \"seen\": \"烟尘中有多只绿色小恐龙追出，其中一只头上有黑色×形标记；主角先奔跑后跃起，武器变为弓。\", \"evidence\": [1.75, 2.5, 2.88]}], \"review_needed\": true, \"defects\": [{\"t0\": 2.5, \"t1\": 5.0, \"region\": \"中心/主角手部\", \"evidence\": \"主角手中武器从剑突然变成弓，腰间剑鞘消失，背景从烟尘突变为白色放射状线条。\", \"severity\": \"重\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-13T05:43:16Z",
+ "parsed": {
+  "id": "elf3-s3c3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     2.0
+    ],
+    "reason": "主角在前方奔跑，身后烟尘中多只张大红嘴的生物追出。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     2.88
+    ],
+    "reason": "画面左侧生物头上出现黑色×形标记，嘴张开。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PARTIAL",
+    "evidence": [
+     2.5,
+     2.75,
+     2.88
+    ],
+    "reason": "男孩在生物旁边跃起，但手中武器为弓，未见挥剑动作。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     2.62
+    ],
+    "reason": "人物身份和画风大体一致，但男孩武器从剑变为弓，不符设定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     2.75,
+     2.88
+    ],
+    "reason": "男孩跃起动作可见，但应有的挥剑动作未完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.5,
+     2.62,
+     2.75
+    ],
+    "reason": "武器由剑变为弓，腰间剑鞘消失，背景突变并出现文字状线条。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c3-probe",
+    "seen": "烟尘中有多只绿色小恐龙追出，其中一只头上有黑色×形标记；主角先奔跑后跃起，武器变为弓。",
+    "evidence": [
+     1.75,
+     2.5,
+     2.88
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 2.5,
+    "t1": 5.0,
+    "region": "中心/主角手部",
+    "evidence": "主角手中武器从剑突然变成弓，腰间剑鞘消失，背景从烟尘突变为白色放射状线条。",
+    "severity": "重",
+    "uncertain": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "key": "96cb07f9f63caffeac1daeb3493b7dceb8ee218bfabd2d98bb917eb21ebcabc3",
+ "tag": "R05b/seam/s1c2->s2c1/S2/t4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4321,
+  "completion_tokens": 465,
+  "total_tokens": 4786,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096
+  },
+  "prompt_cache_hit_tokens": 4096,
+  "prompt_cache_miss_tokens": 225
+ },
+ "elapsed_s": 6.06,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "t4",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2->s2c1\", \"before\": {\"people\": \"黑发齐刘海长发的女生，白上衣深蓝袴裙，双手持木刀高举，表情愤怒\", \"objects\": \"木刀(女生手持)，深色刀鞘/竹剑袋(右侧悬空)\", \"scene\": \"室内道场，木地板，速度线背景\"}, \"after\": {\"people\": \"戴眼镜的短发男生，白衬衫，趴在木栏杆上，表情惊恐；黑发齐刘海女生，白上衣深蓝袴裙，站在后方，双臂交叉，木刀插在身后腰间\", \"objects\": \"木刀(插在木柱/栏杆上，后出现在女生腰间)，木柱，木栏杆\", \"scene\": \"木制走廊/栏杆处，室外蓝天白云\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25], \"evidence_after\": [0.12, 0.75], \"reason\": \"两侧人物（女生：黑发齐刘海、白上衣、深蓝袴裙；男生：短发、白衬衫、眼镜）的发型与服饰一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.62, 0.75], \"reason\": \"前段女生高举木刀劈下（动作），后段切到木刀击中木柱及男生受惊反应，再切到女生收势抱臂、木刀靠身，动作因果（劈砍→击中→受惊）连贯自然，无断裂。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25], \"evidence_after\": [0.0, 0.75], \"reason\": \"动作接反应切镜合理，前段动作发生地（道场/走廊）与后段击中的木柱、男生的位置空间关系能被转场逻辑解释。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:11:58Z",
+ "parsed": {
+  "id": "lovehina-s1c2->s2c1",
+  "before": {
+   "people": "黑发齐刘海长发的女生，白上衣深蓝袴裙，双手持木刀高举，表情愤怒",
+   "objects": "木刀(女生手持)，深色刀鞘/竹剑袋(右侧悬空)",
+   "scene": "室内道场，木地板，速度线背景"
+  },
+  "after": {
+   "people": "戴眼镜的短发男生，白衬衫，趴在木栏杆上，表情惊恐；黑发齐刘海女生，白上衣深蓝袴裙，站在后方，双臂交叉，木刀插在身后腰间",
+   "objects": "木刀(插在木柱/栏杆上，后出现在女生腰间)，木柱，木栏杆",
+   "scene": "木制走廊/栏杆处，室外蓝天白云"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25
+    ],
+    "evidence_after": [
+     0.12,
+     0.75
+    ],
+    "reason": "两侧人物（女生：黑发齐刘海、白上衣、深蓝袴裙；男生：短发、白衬衫、眼镜）的发型与服饰一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.62,
+     0.75
+    ],
+    "reason": "前段女生高举木刀劈下（动作），后段切到木刀击中木柱及男生受惊反应，再切到女生收势抱臂、木刀靠身，动作因果（劈砍→击中→受惊）连贯自然，无断裂。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "动作接反应切镜合理，前段动作发生地（道场/走廊）与后段击中的木柱、男生的位置空间关系能被转场逻辑解释。"
+   }
+  ],
+  "review_needed": false
+ }
+}

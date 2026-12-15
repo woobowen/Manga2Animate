@@ -1,0 +1,106 @@
+{
+ "key": "28d296634a416ff0e420d50087a1d744b51a6efdba57c427f73f3ff72d5b25de",
+ "tag": "R063/J4/s2c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8659,
+  "total_tokens": 9077,
+  "completion_tokens": 418,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6823
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 26.25,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"男孩在木柱旁张嘴惊恐、扒着木框退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92], \"reason\": \"宽景中女孩与男孩同框，女孩抱臂抬头面向男孩。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"男孩惊恐特写中，左侧木柱上可见插着的木刀刀尖。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0], \"reason\": \"人物身份、发型、服饰和画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.92], \"reason\": \"男孩受惊退缩、女孩抱臂俯视的对峙动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17], \"reason\": \"画面左上出现一根多余且无支撑悬浮、移动的木棒，与安全规则不符。\"}], \"observations\": [{\"id\": \"lovehina-s2c2-probe\", \"seen\": \"画面左上出现一根木棒，移动后消失，未见其打到男孩后脑。\", \"evidence\": [1.17]}], \"review_needed\": false, \"defects\": [{\"t0\": 1.17, \"t1\": 1.75, \"region\": \"左上\", \"evidence\": \"画面左上出现一根多余且无支撑悬浮、移动的木棒。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:01:54Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "男孩在木柱旁张嘴惊恐、扒着木框退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92
+    ],
+    "reason": "宽景中女孩与男孩同框，女孩抱臂抬头面向男孩。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "男孩惊恐特写中，左侧木柱上可见插着的木刀刀尖。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0
+    ],
+    "reason": "人物身份、发型、服饰和画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.92
+    ],
+    "reason": "男孩受惊退缩、女孩抱臂俯视的对峙动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17
+    ],
+    "reason": "画面左上出现一根多余且无支撑悬浮、移动的木棒，与安全规则不符。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "画面左上出现一根木棒，移动后消失，未见其打到男孩后脑。",
+    "evidence": [
+     1.17
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 1.17,
+    "t1": 1.75,
+    "region": "左上",
+    "evidence": "画面左上出现一根多余且无支撑悬浮、移动的木棒。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

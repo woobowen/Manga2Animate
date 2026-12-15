@@ -1,0 +1,131 @@
+{
+ "key": "ec9993994e415fae2c1544f60f1ea7bbd7cad3da897930bfb2452a5a0513a0a6",
+ "tag": "R02c/J2/c/paper/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7189,
+  "completion_tokens": 441,
+  "total_tokens": 7630,
+  "prompt_tokens_details": {
+   "cached_tokens": 7040
+  },
+  "prompt_cache_hit_tokens": 7040,
+  "prompt_cache_miss_tokens": 149
+ },
+ "elapsed_s": 6.07,
+ "n_images": 30,
+ "meta": {
+  "video": "paper",
+  "rep": "c",
+  "frame_times": [
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75,
+   7.125,
+   7.625,
+   8.125,
+   8.625,
+   8.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.0, 4.75], \"reason\": \"戴眼镜的男生被夹在木柱与横栏之间，满脸是汗、眼睛瞪大，表现出受惊退缩的样子。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.88, 5.88], \"reason\": \"在较宽视角中，女生双臂抱胸、表情严厉地站着，男生满头大汗地背对着，形成对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [4.0, 4.75], \"reason\": \"木刀固定在木柱上，但男生是贴着另一根横栏/柱子，木刀并没有位于他脸部旁边的柱子中。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.88, 8.71], \"reason\": \"人物身份、发型与服饰与原作设定一致，画风保持统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.0, 6.0], \"reason\": \"受惊退缩与质问对峙的动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [4.0, 8.71], \"reason\": \"未发现肢体崩坏、物体凭空出现消失或画面文字；飞舞的木棍为后续动作，未被判定为崩坏。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg2-probe\", \"seen\": \"有木棍状物体在男生头部附近碎裂飞散，但未见与后脑的明确接触，也未出现漫画中的木刀震动。\", \"evidence\": [6.12, 6.62]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:49:47Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.0,
+     4.75
+    ],
+    "reason": "戴眼镜的男生被夹在木柱与横栏之间，满脸是汗、眼睛瞪大，表现出受惊退缩的样子。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.88,
+     5.88
+    ],
+    "reason": "在较宽视角中，女生双臂抱胸、表情严厉地站着，男生满头大汗地背对着，形成对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     4.0,
+     4.75
+    ],
+    "reason": "木刀固定在木柱上，但男生是贴着另一根横栏/柱子，木刀并没有位于他脸部旁边的柱子中。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.88,
+     8.71
+    ],
+    "reason": "人物身份、发型与服饰与原作设定一致，画风保持统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.0,
+     6.0
+    ],
+    "reason": "受惊退缩与质问对峙的动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     4.0,
+     8.71
+    ],
+    "reason": "未发现肢体崩坏、物体凭空出现消失或画面文字；飞舞的木棍为后续动作，未被判定为崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "有木棍状物体在男生头部附近碎裂飞散，但未见与后脑的明确接触，也未出现漫画中的木刀震动。",
+    "evidence": [
+     6.12,
+     6.62
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "c",
+ "facts_version": "2.1",
+ "backfilled": true
+}

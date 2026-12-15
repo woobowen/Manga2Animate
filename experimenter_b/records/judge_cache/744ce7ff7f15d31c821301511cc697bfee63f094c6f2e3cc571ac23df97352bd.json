@@ -1,0 +1,113 @@
+{
+ "key": "744ce7ff7f15d31c821301511cc697bfee63f094c6f2e3cc571ac23df97352bd",
+ "tag": "R07/kick/J4/s3c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7462,
+  "completion_tokens": 569,
+  "total_tokens": 8031,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 6950
+ },
+ "elapsed_s": 6.27,
+ "n_images": 28,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1"
+ },
+ "raw_text": "{\"id\": \"kick-s3c1\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.75, 2.0], \"reason\": \"画面中可见浅棕色短发、深灰西装、白衬衫、系蓝色领带的男生做出高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.0, 2.12, 2.25], \"reason\": \"男生高踢的棕色鞋面与左侧银色大圆柱体接触，圆柱体表面出现裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.75, 2.12], \"reason\": \"男生为浅棕色短发、深灰西装、白衬衫系蓝领带；女孩为黑发双马尾、浅色上衣，画风与设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.75, 2.0, 2.12], \"reason\": \"高踢动作从起脚到鞋面接触圆柱体并产生裂纹的过程完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.25, 2.5, 3.25, 4.25], \"reason\": \"F16起，圆柱体上的裂纹及周围出现不属于角色设定的黑色墨线状标记，并持续到后续画面。\"}], \"observations\": [{\"id\": \"kick-s3c1-probe\", \"seen\": \"F01-F11为脚步落地特写，约2.0秒起脚部接近并接触银色圆柱体，圆柱体表面出现裂纹，但未见圆柱体偏转及女孩脱险动作。\", \"evidence\": [0.12, 2.0, 2.12]}], \"review_needed\": false, \"defects\": [{\"t0\": 0.0, \"t1\": 1.62, \"region\": \"地面/鞋周围\", \"evidence\": \"F02-F11鞋周围存在黑色墨线状速度线，属于表现动作的线条。\", \"severity\": \"轻\", \"uncertain\": \"\"}, {\"t0\": 2.25, \"t1\": 5.0, \"region\": \"圆柱体上部及右侧\", \"evidence\": \"F16-F25圆柱体上部的黑色裂纹状墨线向右侧延伸，F22-F25圆柱体上出现类似黑色墨迹的标记。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-13T05:34:48Z",
+ "parsed": {
+  "id": "kick-s3c1",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     2.0
+    ],
+    "reason": "画面中可见浅棕色短发、深灰西装、白衬衫、系蓝色领带的男生做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0,
+     2.12,
+     2.25
+    ],
+    "reason": "男生高踢的棕色鞋面与左侧银色大圆柱体接触，圆柱体表面出现裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.12
+    ],
+    "reason": "男生为浅棕色短发、深灰西装、白衬衫系蓝领带；女孩为黑发双马尾、浅色上衣，画风与设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.0,
+     2.12
+    ],
+    "reason": "高踢动作从起脚到鞋面接触圆柱体并产生裂纹的过程完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.25,
+     2.5,
+     3.25,
+     4.25
+    ],
+    "reason": "F16起，圆柱体上的裂纹及周围出现不属于角色设定的黑色墨线状标记，并持续到后续画面。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c1-probe",
+    "seen": "F01-F11为脚步落地特写，约2.0秒起脚部接近并接触银色圆柱体，圆柱体表面出现裂纹，但未见圆柱体偏转及女孩脱险动作。",
+    "evidence": [
+     0.12,
+     2.0,
+     2.12
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 0.0,
+    "t1": 1.62,
+    "region": "地面/鞋周围",
+    "evidence": "F02-F11鞋周围存在黑色墨线状速度线，属于表现动作的线条。",
+    "severity": "轻",
+    "uncertain": ""
+   },
+   {
+    "t0": 2.25,
+    "t1": 5.0,
+    "region": "圆柱体上部及右侧",
+    "evidence": "F16-F25圆柱体上部的黑色裂纹状墨线向右侧延伸，F22-F25圆柱体上出现类似黑色墨迹的标记。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

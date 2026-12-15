@@ -1,0 +1,105 @@
+{
+ "key": "6f7ef871eec7d7a41a1dffd01d459d201e781cd10e9d5f4cb94724e45a8692ae",
+ "tag": "R07/kick/seam/s1c1->s2c1/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4903,
+  "completion_tokens": 465,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 28.94,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1->s2c1\", \"before\": {\"people\": \"前段仅见女孩左眼及部分黑发双马尾，面部神态为瞳孔紧缩、带汗珠的惊恐瞪眼。\", \"objects\": \"画面中无其他可见物品，落下的圆柱体已在面部特写前出画。\", \"scene\": \"背景为浅灰白色，推测为室内/走廊墙面，但已被特写虚化。\"}, \"after\": {\"people\": \"后段女孩正面完整出镜，黑发双马尾，身穿浅米色高领拉链外套，面部呈现张嘴惊恐表情，并有放射状速度线框。\", \"objects\": \"无归属物体出镜，仅有漫画式情绪背景框。\", \"scene\": \"纯白背景嵌黑色速度线，为角色反应特写。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段特写中的黑发、双马尾及肤色特征与后段女孩一致，服饰延续可对应漫画原作中的浅色外套。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为静止的极度惊恐瞪眼特写，后段为同表情延续的定格，符合动作延续切镜；落下的圆柱体在前段特写中已出画，允许物体暂时出画，不构成冲突。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段已放大至眼部特写，后段切至正面面部全景，属于同一空间的紧接切镜，符合“允许切至面部”的约定，转场逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:57:33Z",
+ "parsed": {
+  "id": "kick-s1c1->s2c1",
+  "before": {
+   "people": "前段仅见女孩左眼及部分黑发双马尾，面部神态为瞳孔紧缩、带汗珠的惊恐瞪眼。",
+   "objects": "画面中无其他可见物品，落下的圆柱体已在面部特写前出画。",
+   "scene": "背景为浅灰白色，推测为室内/走廊墙面，但已被特写虚化。"
+  },
+  "after": {
+   "people": "后段女孩正面完整出镜，黑发双马尾，身穿浅米色高领拉链外套，面部呈现张嘴惊恐表情，并有放射状速度线框。",
+   "objects": "无归属物体出镜，仅有漫画式情绪背景框。",
+   "scene": "纯白背景嵌黑色速度线，为角色反应特写。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段特写中的黑发、双马尾及肤色特征与后段女孩一致，服饰延续可对应漫画原作中的浅色外套。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为静止的极度惊恐瞪眼特写，后段为同表情延续的定格，符合动作延续切镜；落下的圆柱体在前段特写中已出画，允许物体暂时出画，不构成冲突。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段已放大至眼部特写，后段切至正面面部全景，属于同一空间的紧接切镜，符合“允许切至面部”的约定，转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

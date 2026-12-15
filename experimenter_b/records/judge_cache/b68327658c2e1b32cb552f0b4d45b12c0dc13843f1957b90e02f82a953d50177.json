@@ -1,0 +1,79 @@
+{
+ "key": "b68327658c2e1b32cb552f0b4d45b12c0dc13843f1957b90e02f82a953d50177",
+ "tag": "R063ctl/J4-observe/s2c2__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6869,
+  "total_tokens": 7203,
+  "completion_tokens": 334,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6144
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 12.5,
+ "n_images": 32,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__freeze",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.79, \"people\": [\"少年：黑色短发，戴圆框眼镜，白色衬衫，惊恐表情，嘴巴张开，双手抓住前方木制边缘\"], \"props\": [\"少年：无\", \"画面左侧：1 根木色木棒\"], \"scene\": \"室内，木制结构旁，背景为白色竖线\", \"text\": \"无\"}, {\"t0\": 0.92, \"t1\": 4.0, \"people\": [\"少女：黑色长直发齐刘海，白色短袖上衣，深色百褶裙，表情严肃，双臂交叉站立\", \"少年：黑色短发，戴圆框眼镜，白色衬衫，头部背对镜头\"], \"props\": [\"少女：1 根木色木棒（扛在左肩）\", \"少年：无\", \"画面左上：1 根木色木棒（在空中）\"], \"scene\": \"室外，蓝天白云，左侧有木制结构\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 1.17, \"t1\": 2.42, \"region\": \"左上\", \"what\": \"一根木棒在少年头部上方悬浮/出现，随后消失\", \"confidence\": \"高\"}, {\"t0\": 1.25, \"t1\": 1.42, \"region\": \"左上\", \"what\": \"木棒数量从 0 变为 1，且与少年头部有重叠\", \"confidence\": \"中\"}]}",
+ "time_utc": "2026-12-12T16:20:32Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 0.79,
+    "people": [
+     "少年：黑色短发，戴圆框眼镜，白色衬衫，惊恐表情，嘴巴张开，双手抓住前方木制边缘"
+    ],
+    "props": [
+     "少年：无",
+     "画面左侧：1 根木色木棒"
+    ],
+    "scene": "室内，木制结构旁，背景为白色竖线",
+    "text": "无"
+   },
+   {
+    "t0": 0.92,
+    "t1": 4.0,
+    "people": [
+     "少女：黑色长直发齐刘海，白色短袖上衣，深色百褶裙，表情严肃，双臂交叉站立",
+     "少年：黑色短发，戴圆框眼镜，白色衬衫，头部背对镜头"
+    ],
+    "props": [
+     "少女：1 根木色木棒（扛在左肩）",
+     "少年：无",
+     "画面左上：1 根木色木棒（在空中）"
+    ],
+    "scene": "室外，蓝天白云，左侧有木制结构",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 1.17,
+    "t1": 2.42,
+    "region": "左上",
+    "what": "一根木棒在少年头部上方悬浮/出现，随后消失",
+    "confidence": "高"
+   },
+   {
+    "t0": 1.25,
+    "t1": 1.42,
+    "region": "左上",
+    "what": "木棒数量从 0 变为 1，且与少年头部有重叠",
+    "confidence": "中"
+   }
+  ]
+ }
+}

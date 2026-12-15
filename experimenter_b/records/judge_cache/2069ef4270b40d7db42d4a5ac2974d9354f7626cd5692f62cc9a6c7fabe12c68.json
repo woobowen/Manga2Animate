@@ -1,0 +1,55 @@
+{
+ "key": "2069ef4270b40d7db42d4a5ac2974d9354f7626cd5692f62cc9a6c7fabe12c68",
+ "tag": "R07/kick/J4-observe/s2c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 5651,
+  "total_tokens": 5831,
+  "completion_tokens": 180,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 4992
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 9.29,
+ "n_images": 26,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"女孩：黑色双马尾，黑色刘海，浅灰绿色高领拉链外套，表情惊恐，张嘴，眼睛睁大，脸上有汗珠，头部基本不动\"], \"props\": [], \"scene\": \"白色背景，放射状集中线，周围漂浮多个白边深色矩形框\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 5.0, \"people\": [\"女孩：黑色头发，黑色刘海，右眼大特写，眼睛睁大，瞳孔小，脸上有汗珠\"], \"props\": [], \"scene\": \"左侧为黑白横向模糊速度线，右侧为女孩眼部特写\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:34:28Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.12,
+    "people": [
+     "女孩：黑色双马尾，黑色刘海，浅灰绿色高领拉链外套，表情惊恐，张嘴，眼睛睁大，脸上有汗珠，头部基本不动"
+    ],
+    "props": [],
+    "scene": "白色背景，放射状集中线，周围漂浮多个白边深色矩形框",
+    "text": "无"
+   },
+   {
+    "t0": 3.12,
+    "t1": 5.0,
+    "people": [
+     "女孩：黑色头发，黑色刘海，右眼大特写，眼睛睁大，瞳孔小，脸上有汗珠"
+    ],
+    "props": [],
+    "scene": "左侧为黑白横向模糊速度线，右侧为女孩眼部特写",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

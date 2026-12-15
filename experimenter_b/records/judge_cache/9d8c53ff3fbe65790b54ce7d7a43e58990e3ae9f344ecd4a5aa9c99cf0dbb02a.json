@@ -1,0 +1,101 @@
+{
+ "key": "9d8c53ff3fbe65790b54ce7d7a43e58990e3ae9f344ecd4a5aa9c99cf0dbb02a",
+ "tag": "R04/base/seam/s2c1->s3c1/J1-seam/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 425,
+  "total_tokens": 4615,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 222
+ },
+ "elapsed_s": 6.9,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1->s3c1\", \"before\": {\"people\": \"前景男生：黑色短发、戴眼镜、白色衬衫；对面女生：黑色长直发齐刘海、白色短袖上衣、深色百褶裙，双臂交叉，手持木刀\", \"objects\": \"木刀（女生手持，斜靠肩部），木质栏杆（男生扶靠）\", \"scene\": \"户外木质廊檐下，蓝天白云\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海、白色上衣，张嘴说话\", \"objects\": \"无可见物品（木刀未入镜）\", \"scene\": \"蓝天白云背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后段女生均为黑色长直发齐刘海，穿白色上衣，发型与服饰特征一致，身份可确认相同。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双臂交叉持木刀站立，后段切为特写后木刀和交叉手臂均未入镜，虽因特写景别可解释，但物品状态在画面中缺失，有轻微不连贯。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为对峙转特写，从男生视角的中景反打切至女生面部特写，背景由廊檐变为蓝天符合特写取景逻辑，转场自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:45:06Z",
+ "parsed": {
+  "id": "lovehina-s2c1->s3c1",
+  "before": {
+   "people": "前景男生：黑色短发、戴眼镜、白色衬衫；对面女生：黑色长直发齐刘海、白色短袖上衣、深色百褶裙，双臂交叉，手持木刀",
+   "objects": "木刀（女生手持，斜靠肩部），木质栏杆（男生扶靠）",
+   "scene": "户外木质廊檐下，蓝天白云"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海、白色上衣，张嘴说话",
+   "objects": "无可见物品（木刀未入镜）",
+   "scene": "蓝天白云背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段女生均为黑色长直发齐刘海，穿白色上衣，发型与服饰特征一致，身份可确认相同。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双臂交叉持木刀站立，后段切为特写后木刀和交叉手臂均未入镜，虽因特写景别可解释，但物品状态在画面中缺失，有轻微不连贯。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为对峙转特写，从男生视角的中景反打切至女生面部特写，背景由廊檐变为蓝天符合特写取景逻辑，转场自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

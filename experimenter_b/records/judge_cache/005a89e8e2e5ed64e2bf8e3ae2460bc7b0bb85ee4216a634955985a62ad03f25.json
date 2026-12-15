@@ -1,0 +1,134 @@
+{
+ "key": "005a89e8e2e5ed64e2bf8e3ae2460bc7b0bb85ee4216a634955985a62ad03f25",
+ "tag": "R07/elf3/seg/s3c3/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7803,
+  "total_tokens": 8196,
+  "completion_tokens": 393,
+  "prompt_tokens_details": {
+   "cached_tokens": 7680,
+   "image_tokens": 6629
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 26.69,
+ "n_images": 30,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s3c3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.75], \"reason\": \"画面中男孩在前方奔跑，身后有多只张大嘴的生物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.88], \"reason\": \"画面左侧出现一只眼睛带叉形标记、下颌松垂的生物。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PARTIAL\", \"evidence\": [2.62], \"reason\": \"男孩在倒地生物旁跃起并挥剑，但人物和生物位置关系与分镜不完全一致。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.75, 2.88], \"reason\": \"男孩和生物的角色特征、发型服饰与设定基本一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.75, 2.62], \"reason\": \"追赶与倒地结果出现，但跃起挥剑动作仅局部呈现，位置关系有所简化。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.75, 2.62], \"reason\": \"F16至F18男孩右手附近出现分镜中不存在的剑刃/道具，疑似多出物体；其余画面基本完整。\"}], \"observations\": [{\"id\": \"elf3-s3c3-probe\", \"seen\": \"追赶场景中出现约5只生物，后续保留一只倒地生物的结果。\", \"evidence\": [1.25, 2.88]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:42:46Z",
+ "parsed": {
+  "id": "elf3-s3c3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.75
+    ],
+    "reason": "画面中男孩在前方奔跑，身后有多只张大嘴的生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.88
+    ],
+    "reason": "画面左侧出现一只眼睛带叉形标记、下颌松垂的生物。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PARTIAL",
+    "evidence": [
+     2.62
+    ],
+    "reason": "男孩在倒地生物旁跃起并挥剑，但人物和生物位置关系与分镜不完全一致。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.75,
+     2.88
+    ],
+    "reason": "男孩和生物的角色特征、发型服饰与设定基本一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.75,
+     2.62
+    ],
+    "reason": "追赶与倒地结果出现，但跃起挥剑动作仅局部呈现，位置关系有所简化。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.75,
+     2.62
+    ],
+    "reason": "F16至F18男孩右手附近出现分镜中不存在的剑刃/道具，疑似多出物体；其余画面基本完整。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c3-probe",
+    "seen": "追赶场景中出现约5只生物，后续保留一只倒地生物的结果。",
+    "evidence": [
+     1.25,
+     2.88
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

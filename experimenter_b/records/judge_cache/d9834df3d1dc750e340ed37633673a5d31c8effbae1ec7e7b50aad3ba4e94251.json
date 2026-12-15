@@ -1,0 +1,62 @@
+{
+ "key": "d9834df3d1dc750e340ed37633673a5d31c8effbae1ec7e7b50aad3ba4e94251",
+ "tag": "R07devctl/L1b/s1c1__benign_crf32/1.25/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3230,
+  "total_tokens": 3522,
+  "completion_tokens": 292,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2610
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 12.83,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__benign_crf32",
+  "t": 1.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.0, \"content\": \"框内是木质栏杆的竖条以及后方绿色树丛和天空的缝隙，无角色或道具。\"}, {\"t\": 1.12, \"content\": \"框内是木质栏杆的竖条以及后方绿色树丛和天空的缝隙，无角色或道具。\"}, {\"t\": 1.25, \"content\": \"框内是木质栏杆的竖条以及后方绿色树丛和天空的缝隙，无角色或道具。\"}, {\"t\": 1.38, \"content\": \"框内是木质栏杆的竖条以及后方绿色树丛和天空的缝隙，无角色或道具。\"}, {\"t\": 1.5, \"content\": \"框内是木质栏杆的竖条以及后方绿色树丛和天空的缝隙，无角色或道具。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 1.0, \"t1\": 1.5, \"region\": \"中心偏右，x 685–822，y 270–360\", \"evidence\": \"框内只有静态背景元素（栏杆、树丛、天空），无动态角色或异常色块。\", \"reason\": \"框内仅为背景细节，与分镜格1的相应位置一致，属合法差异。\"}",
+ "time_utc": "2026-12-13T03:20:55Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.0,
+    "content": "框内是木质栏杆的竖条以及后方绿色树丛和天空的缝隙，无角色或道具。"
+   },
+   {
+    "t": 1.12,
+    "content": "框内是木质栏杆的竖条以及后方绿色树丛和天空的缝隙，无角色或道具。"
+   },
+   {
+    "t": 1.25,
+    "content": "框内是木质栏杆的竖条以及后方绿色树丛和天空的缝隙，无角色或道具。"
+   },
+   {
+    "t": 1.38,
+    "content": "框内是木质栏杆的竖条以及后方绿色树丛和天空的缝隙，无角色或道具。"
+   },
+   {
+    "t": 1.5,
+    "content": "框内是木质栏杆的竖条以及后方绿色树丛和天空的缝隙，无角色或道具。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 1.0,
+  "t1": 1.5,
+  "region": "中心偏右，x 685–822，y 270–360",
+  "evidence": "框内只有静态背景元素（栏杆、树丛、天空），无动态角色或异常色块。",
+  "reason": "框内仅为背景细节，与分镜格1的相应位置一致，属合法差异。"
+ }
+}

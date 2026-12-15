@@ -1,0 +1,95 @@
+{
+ "key": "031f3a5dd3ad32326525f8c7b3248ca18e2103d1b852ffe23c895ff172c3d1e9",
+ "tag": "R063ctl/J3/s3c1__orig/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8030,
+  "completion_tokens": 499,
+  "total_tokens": 8529,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7646
+ },
+ "elapsed_s": 7.53,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__orig"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1__orig\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 2.12], \"reason\": \"F01–F16 均为同一位齐刘海黑长发女生近景，表情严肃，嘴部有张合说话的动作（如 F01 张口、F03 微张、F10 抿嘴）。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.38, 4.0, 7.0], \"reason\": \"F19 起最后一镜中，她双手在胸前横握一根木色长形道具（木刀），直至 F32 保持不变。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [3.25, 4.0], \"reason\": \"人物身份、黑长发齐刘海与服饰基本一致，但 F17 起面部出现漫画没有的大片红晕色块，且 F18 起多出粗黑垂发条、领口线条异常，与角色设定有局部偏差。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.38, 7.0], \"reason\": \"说话动作在 F01–F16 完整发生，F19–F32 双手横握木刀姿势完整持续到结尾。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.25, 4.0, 7.0], \"reason\": \"F17 起角色脸上出现不属于角色设定的红晕色块，F18 起双肩出现无支撑的粗黑发条穿过衣领，属面部/物体异常；未发现文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-s3c1__orig-probe\", \"seen\": \"画面中未见“実力”文字框或对话框，也未出现英文字幕；F17 起脸部出现明显红晕。\", \"evidence\": [3.25, 4.0, 7.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:12:35Z",
+ "parsed": {
+  "id": "lovehina-s3c1__orig",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.12
+    ],
+    "reason": "F01–F16 均为同一位齐刘海黑长发女生近景，表情严肃，嘴部有张合说话的动作（如 F01 张口、F03 微张、F10 抿嘴）。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.38,
+     4.0,
+     7.0
+    ],
+    "reason": "F19 起最后一镜中，她双手在胸前横握一根木色长形道具（木刀），直至 F32 保持不变。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     3.25,
+     4.0
+    ],
+    "reason": "人物身份、黑长发齐刘海与服饰基本一致，但 F17 起面部出现漫画没有的大片红晕色块，且 F18 起多出粗黑垂发条、领口线条异常，与角色设定有局部偏差。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.38,
+     7.0
+    ],
+    "reason": "说话动作在 F01–F16 完整发生，F19–F32 双手横握木刀姿势完整持续到结尾。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.25,
+     4.0,
+     7.0
+    ],
+    "reason": "F17 起角色脸上出现不属于角色设定的红晕色块，F18 起双肩出现无支撑的粗黑发条穿过衣领，属面部/物体异常；未发现文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1__orig-probe",
+    "seen": "画面中未见“実力”文字框或对话框，也未出现英文字幕；F17 起脸部出现明显红晕。",
+    "evidence": [
+     3.25,
+     4.0,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

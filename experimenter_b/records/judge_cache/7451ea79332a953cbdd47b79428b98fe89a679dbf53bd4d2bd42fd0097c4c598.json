@@ -1,0 +1,140 @@
+{
+ "key": "7451ea79332a953cbdd47b79428b98fe89a679dbf53bd4d2bd42fd0097c4c598",
+ "tag": "R07/elf3/seg/s3c1/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8490,
+  "total_tokens": 8977,
+  "completion_tokens": 487,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7397
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 35.63,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "```json\n{\n  \"id\": \"elf3-s3c1\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.5, 2.38],\n      \"reason\": \"视频帧 0.50s 至 2.38s 清晰展示男孩在前方奔跑，身后有一群张大嘴的生物在追赶。\"\n    },\n    {\n      \"id\": \"elf3-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.12],\n      \"reason\": \"视频帧 3.12s 及其后画面出现一只眼睛标记为叉形（X）的生物。\"\n    },\n    {\n      \"id\": \"elf3-S3-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.12, 5.0],\n      \"reason\": \"在被打倒的生物出现的画面期间（3.12s 起），男孩在它旁边处于跃起姿态。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 3.12],\n      \"reason\": \"人物身份、发型服饰及画风与角色设定一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.5, 3.12],\n      \"reason\": \"完整呈现了奔跑被追赶及最后跃起并伴随生物倒地的动作结果。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [1.0, 4.0],\n      \"reason\": \"画面无明显肢体或面部崩坏，物体未凭空消失，无字幕干扰。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-s3c1-probe\",\n      \"seen\": \"追赶的生物数量约为 5-6 只，展示了生物张大嘴追赶以及最后被击倒（眼睛叉形）的结果。\",\n      \"evidence\": [0.5, 3.12]\n    }\n  ],\n  \"review_needed\": false\n}\n```",
+ "time_utc": "2026-12-13T05:13:15Z",
+ "parsed": {
+  "id": "elf3-s3c1",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.5,
+     2.38
+    ],
+    "reason": "视频帧 0.50s 至 2.38s 清晰展示男孩在前方奔跑，身后有一群张大嘴的生物在追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12
+    ],
+    "reason": "视频帧 3.12s 及其后画面出现一只眼睛标记为叉形（X）的生物。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     5.0
+    ],
+    "reason": "在被打倒的生物出现的画面期间（3.12s 起），男孩在它旁边处于跃起姿态。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "人物身份、发型服饰及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.5,
+     3.12
+    ],
+    "reason": "完整呈现了奔跑被追赶及最后跃起并伴随生物倒地的动作结果。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     1.0,
+     4.0
+    ],
+    "reason": "画面无明显肢体或面部崩坏，物体未凭空消失，无字幕干扰。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c1-probe",
+    "seen": "追赶的生物数量约为 5-6 只，展示了生物张大嘴追赶以及最后被击倒（眼睛叉形）的结果。",
+    "evidence": [
+     0.5,
+     3.12
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

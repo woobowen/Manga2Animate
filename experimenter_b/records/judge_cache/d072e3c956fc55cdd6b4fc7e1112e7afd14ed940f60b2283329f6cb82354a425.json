@@ -1,0 +1,105 @@
+{
+ "key": "d072e3c956fc55cdd6b4fc7e1112e7afd14ed940f60b2283329f6cb82354a425",
+ "tag": "R07/kick/seam/s1c2->s2c1/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4913,
+  "completion_tokens": 475,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 36.62,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c2->s2c1\", \"before\": {\"people\": \"黑发双马尾少女，肤色偏深，浅色高领拉链外套，左眼大特写，表情惊恐、瞳孔收缩\", \"objects\": \"无可见物体（圆柱体已出画）；背景为面部皮肤与头发\", \"scene\": \"面部特写，无环境背景\"}, \"after\": {\"people\": \"同一黑发双马尾少女，肤色偏深，浅色高领拉链外套，正面中景，双眼圆睁、嘴张开、额头有汗，表情惊恐\", \"objects\": \"无归属物体；背景有放射状速度线和矩形碎片/速度块\", \"scene\": \"抽象速度线背景，无具体环境\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧均为同一黑发双马尾、肤色偏深、浅色高领外套的少女，发型与服饰特征完全一致，无冲突。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾为左眼大特写，后段开头拉为面部中景，属允许的切至面部；惊恐表情延续，但前段圆柱体落下的险情物体已出画，后段未再出现，物体状态无直接延续证据，有可察觉但不严重的断裂。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"由极近眼部特写切至面部中景，景别变化较大，但切镜类型为动作延续且允许切至面部；背景由皮肤变为放射速度线，属抽象转场，空间连续性可接受但略跳。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:59:30Z",
+ "parsed": {
+  "id": "kick-s1c2->s2c1",
+  "before": {
+   "people": "黑发双马尾少女，肤色偏深，浅色高领拉链外套，左眼大特写，表情惊恐、瞳孔收缩",
+   "objects": "无可见物体（圆柱体已出画）；背景为面部皮肤与头发",
+   "scene": "面部特写，无环境背景"
+  },
+  "after": {
+   "people": "同一黑发双马尾少女，肤色偏深，浅色高领拉链外套，正面中景，双眼圆睁、嘴张开、额头有汗，表情惊恐",
+   "objects": "无归属物体；背景有放射状速度线和矩形碎片/速度块",
+   "scene": "抽象速度线背景，无具体环境"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧均为同一黑发双马尾、肤色偏深、浅色高领外套的少女，发型与服饰特征完全一致，无冲突。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾为左眼大特写，后段开头拉为面部中景，属允许的切至面部；惊恐表情延续，但前段圆柱体落下的险情物体已出画，后段未再出现，物体状态无直接延续证据，有可察觉但不严重的断裂。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "由极近眼部特写切至面部中景，景别变化较大，但切镜类型为动作延续且允许切至面部；背景由皮肤变为放射速度线，属抽象转场，空间连续性可接受但略跳。"
+   }
+  ],
+  "review_needed": false
+ }
+}

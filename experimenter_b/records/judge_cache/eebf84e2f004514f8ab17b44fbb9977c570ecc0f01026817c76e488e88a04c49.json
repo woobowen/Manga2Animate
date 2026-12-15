@@ -1,0 +1,139 @@
+{
+ "key": "eebf84e2f004514f8ab17b44fbb9977c570ecc0f01026817c76e488e88a04c49",
+ "tag": "R07/elf3/seg/s2c2/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9487,
+  "total_tokens": 9881,
+  "completion_tokens": 394,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8357
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.53,
+ "n_images": 39,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.2917,
+   0.4167,
+   0.5417,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.0833,
+   1.1667,
+   1.2083,
+   1.25,
+   1.2917,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.25,
+   2.75,
+   3.25,
+   3.75,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.25,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.58], \"reason\": \"画面中从开始持续到约1.58秒，可以看到一只张开五指的手掌举在远处山丘剪影前，呈招呼姿态。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.71, 2.25, 4.08], \"reason\": \"1.71秒起切至尖耳女孩近景，可见其瞪大双眼、张嘴及脸颊流汗的惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.71, 4.08], \"reason\": \"尖耳女孩的银发、紫瞳、长耳及饰品与设定一致，画风无明显偏差。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.58, 1.71], \"reason\": \"挥手手掌位置稳定可见，女孩近景惊愕表情完整呈现，符合本段节拍。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 4.08], \"reason\": \"手掌结构完整，女孩五官无崩坏，画面无文字或物体凭空出现消失现象。\"}], \"observations\": [{\"id\": \"elf3-s2c2-probe\", \"seen\": \"远处山丘上有一个黑色带角/尖顶轮廓的剪影，其左下方另有一个较小的鸟状黑色轮廓。\", \"evidence\": [0.0, 1.58]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:12:34Z",
+ "parsed": {
+  "id": "elf3-s2c2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.58
+    ],
+    "reason": "画面中从开始持续到约1.58秒，可以看到一只张开五指的手掌举在远处山丘剪影前，呈招呼姿态。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.71,
+     2.25,
+     4.08
+    ],
+    "reason": "1.71秒起切至尖耳女孩近景，可见其瞪大双眼、张嘴及脸颊流汗的惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.71,
+     4.08
+    ],
+    "reason": "尖耳女孩的银发、紫瞳、长耳及饰品与设定一致，画风无明显偏差。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.58,
+     1.71
+    ],
+    "reason": "挥手手掌位置稳定可见，女孩近景惊愕表情完整呈现，符合本段节拍。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.08
+    ],
+    "reason": "手掌结构完整，女孩五官无崩坏，画面无文字或物体凭空出现消失现象。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c2-probe",
+    "seen": "远处山丘上有一个黑色带角/尖顶轮廓的剪影，其左下方另有一个较小的鸟状黑色轮廓。",
+    "evidence": [
+     0.0,
+     1.58
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

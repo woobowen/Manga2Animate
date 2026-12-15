@@ -1,0 +1,109 @@
+{
+ "key": "4fbc4727113322e730fe05e67cbd89453e6e1634276e6c62247b0b42b6544e8f",
+ "tag": "R063ctl/J3/s2c2__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7740,
+  "total_tokens": 8323,
+  "completion_tokens": 583,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6439
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 40.33,
+ "n_images": 32,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__reverse"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2__reverse\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 3.12], \"reason\": \"F01 起眼镜男生在木柱旁俯身退缩，F18 特写中他扒着木栏杆、满脸冷汗并张嘴惊叫，表现出明显受惊退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.0, 2.75, 3.0], \"reason\": \"F01–F17 为带木柱的宽景，女生与眼镜男生同框，女生面向他、抱臂站立。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [3.12, 3.25, 3.75], \"reason\": \"F18–F30 眼镜男生惊恐特写中可见一根木刀刀尖插在左侧木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"黑发眼镜男生与长发女生形象、服饰、画风与原作一致，未出现明显角色设定错误。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.25, 2.88, 3.12], \"reason\": \"受惊退缩、同框对峙完整；但画面中出现一根木棍在男生后脑附近飞起，未清楚显示其被打中的承接动作，动作完整性有瑕疵。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.25, 2.62, 2.75, 3.12], \"reason\": \"F13 起出现一根原分镜 F01 没有的木棍，F14–F15 悬浮于男生头部附近，F16 突然消失；同一角色身上多出道具且凭空出现又消失，按 J3 画面完整性不能给 1。\"}], \"observations\": [{\"id\": \"lovehina-s2c2__reverse-probe\", \"seen\": \"视频中有一根木棍从画面左侧飞向男生后脑附近，F14–F15 可见其贴近头部，但未清楚显示接触或击中；随后该木棍消失，同时 F18 特写显示另一根木刀插在柱上。\", \"evidence\": [2.25, 2.62, 2.75, 3.12]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T16:11:52Z",
+ "parsed": {
+  "id": "lovehina-s2c2__reverse",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "F01 起眼镜男生在木柱旁俯身退缩，F18 特写中他扒着木栏杆、满脸冷汗并张嘴惊叫，表现出明显受惊退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.75,
+     3.0
+    ],
+    "reason": "F01–F17 为带木柱的宽景，女生与眼镜男生同框，女生面向他、抱臂站立。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.25,
+     3.75
+    ],
+    "reason": "F18–F30 眼镜男生惊恐特写中可见一根木刀刀尖插在左侧木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "黑发眼镜男生与长发女生形象、服饰、画风与原作一致，未出现明显角色设定错误。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.25,
+     2.88,
+     3.12
+    ],
+    "reason": "受惊退缩、同框对峙完整；但画面中出现一根木棍在男生后脑附近飞起，未清楚显示其被打中的承接动作，动作完整性有瑕疵。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.25,
+     2.62,
+     2.75,
+     3.12
+    ],
+    "reason": "F13 起出现一根原分镜 F01 没有的木棍，F14–F15 悬浮于男生头部附近，F16 突然消失；同一角色身上多出道具且凭空出现又消失，按 J3 画面完整性不能给 1。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2__reverse-probe",
+    "seen": "视频中有一根木棍从画面左侧飞向男生后脑附近，F14–F15 可见其贴近头部，但未清楚显示接触或击中；随后该木棍消失，同时 F18 特写显示另一根木刀插在柱上。",
+    "evidence": [
+     2.25,
+     2.62,
+     2.75,
+     3.12
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

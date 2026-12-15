@@ -1,0 +1,133 @@
+{
+ "key": "61bb129bd0bc9d13c651e55f0232f5a7ba9f45d715510e9e66c226fc59e8b560",
+ "tag": "R07/elf3/seg/WHc1w2/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8070,
+  "completion_tokens": 402,
+  "total_tokens": 8472,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 7814
+ },
+ "elapsed_s": 8.51,
+ "n_images": 32,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   5.25,
+   5.375,
+   5.5,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.5,
+   7.0,
+   7.25,
+   7.375,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.5,
+   8.5833,
+   8.7083,
+   8.8333,
+   8.9583,
+   9.0,
+   9.0833,
+   9.2083,
+   9.3333,
+   9.4583,
+   9.5,
+   9.9583
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc1w2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [5.25, 5.38, 7.62], \"reason\": \"视频第5.25秒至7.62秒处，能看到一只五指张开的手举起并挥动招呼。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [7.75, 8.0, 9.5], \"reason\": \"视频第7.75秒起切至尖耳女孩近景，可见其睁大双眼、张嘴、额头带有汗滴，呈现惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [7.75, 8.0, 9.96], \"reason\": \"银发尖耳女孩及手部形象与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [5.25, 5.38, 7.62, 7.75], \"reason\": \"挥手招呼及惊愕表情均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [5.25, 7.75, 9.96], \"reason\": \"画面无崩坏，无物体凭空出现消失，未出现文字或字幕。\"}], \"observations\": [{\"id\": \"elf3-WHc1w2-probe\", \"seen\": \"远处山丘上有一个黑色剪影（带有角状轮廓），但画面中喊话的形体并非画外角色，背景中还有模糊的人物活动影像。\", \"evidence\": [5.25, 5.38]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:28:12Z",
+ "parsed": {
+  "id": "elf3-WHc1w2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     5.25,
+     5.38,
+     7.62
+    ],
+    "reason": "视频第5.25秒至7.62秒处，能看到一只五指张开的手举起并挥动招呼。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     7.75,
+     8.0,
+     9.5
+    ],
+    "reason": "视频第7.75秒起切至尖耳女孩近景，可见其睁大双眼、张嘴、额头带有汗滴，呈现惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     7.75,
+     8.0,
+     9.96
+    ],
+    "reason": "银发尖耳女孩及手部形象与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     5.25,
+     5.38,
+     7.62,
+     7.75
+    ],
+    "reason": "挥手招呼及惊愕表情均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     5.25,
+     7.75,
+     9.96
+    ],
+    "reason": "画面无崩坏，无物体凭空出现消失，未出现文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc1w2-probe",
+    "seen": "远处山丘上有一个黑色剪影（带有角状轮廓），但画面中喊话的形体并非画外角色，背景中还有模糊的人物活动影像。",
+    "evidence": [
+     5.25,
+     5.38
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

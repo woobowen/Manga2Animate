@@ -1,0 +1,63 @@
+{
+ "key": "40a4a1dba4b793a2c1cb6ffec77aa4ca2d4d073c289c1d442e64783c1556e2f7",
+ "tag": "R07/elf3/J4-observe/s1c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6869,
+  "total_tokens": 7093,
+  "completion_tokens": 224,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 6144
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 14.68,
+ "n_images": 32,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.46, \"people\": [\"黑发带浅色挑染的男孩，穿蓝色立领上衣，面带微笑，表情由微笑变为张嘴说话\"], \"props\": [\"左肩有灰色肩甲，肩甲上有棕色十字纹样\", \"肩部有棕色皮带\", \"背后有灰色弧形道具（疑似背带或武器柄）\"], \"scene\": \"白色背景\", \"text\": \"无\"}, {\"t0\": 2.58, \"t1\": 5.0, \"people\": [\"银发紫瞳的长耳精灵女孩，穿紫色长袍，坐在地上，右手食指指向右侧\", \"棕色小兽，站在沙地上，张嘴开心，双手举起\"], \"props\": [\"小兽脖子佩戴项圈\", \"小兽右侧有两个黑色音符符头\"], \"scene\": \"沙滩，左侧有棕榈树树干和绿叶，地面有沙土和阴影\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:40:03Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.46,
+    "people": [
+     "黑发带浅色挑染的男孩，穿蓝色立领上衣，面带微笑，表情由微笑变为张嘴说话"
+    ],
+    "props": [
+     "左肩有灰色肩甲，肩甲上有棕色十字纹样",
+     "肩部有棕色皮带",
+     "背后有灰色弧形道具（疑似背带或武器柄）"
+    ],
+    "scene": "白色背景",
+    "text": "无"
+   },
+   {
+    "t0": 2.58,
+    "t1": 5.0,
+    "people": [
+     "银发紫瞳的长耳精灵女孩，穿紫色长袍，坐在地上，右手食指指向右侧",
+     "棕色小兽，站在沙地上，张嘴开心，双手举起"
+    ],
+    "props": [
+     "小兽脖子佩戴项圈",
+     "小兽右侧有两个黑色音符符头"
+    ],
+    "scene": "沙滩，左侧有棕榈树树干和绿叶，地面有沙土和阴影",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

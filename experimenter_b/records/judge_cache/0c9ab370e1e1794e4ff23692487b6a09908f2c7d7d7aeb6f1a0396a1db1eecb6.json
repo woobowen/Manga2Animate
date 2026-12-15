@@ -1,0 +1,134 @@
+{
+ "key": "0c9ab370e1e1794e4ff23692487b6a09908f2c7d7d7aeb6f1a0396a1db1eecb6",
+ "tag": "R07/elf3/seg/s2c1/P2/J3/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9612,
+  "completion_tokens": 379,
+  "total_tokens": 9991,
+  "prompt_tokens_details": {
+   "cached_tokens": 9472
+  },
+  "prompt_cache_hit_tokens": 9472,
+  "prompt_cache_miss_tokens": 140
+ },
+ "elapsed_s": 5.08,
+ "n_images": 39,
+ "prompt_variant": "J3",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.0833,
+   1.2083,
+   1.25,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.25,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4167,
+   3.4583,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25], \"reason\": \"从 0.00s 到 3.92s，画面显示一只张开的手掌挥动招呼。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.92, 4.29], \"reason\": \"从 3.92s 到 4.29s，尖耳女孩的近景显示眼睛睁大、嘴巴张开、脸上有汗珠。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.92], \"reason\": \"银发尖耳女孩和伸出的手与漫画角色设计一致，画风符合设定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.92], \"reason\": \"挥手动作清晰可见，并叠加了女孩惊愕的近景反应。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 3.92], \"reason\": \"所有帧均未发现多余肢体、面部崩坏、道具凭空出现或消失、文字/字幕等问题。\"}], \"observations\": [{\"id\": \"elf3-s2c1-probe\", \"seen\": \"远处山丘上有黑色小剪影，形状为有角的人物轮廓，与分镜第 3 格相符；画外喊话者为男孩。\", \"evidence\": [0.0, 1.25]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:08:46Z",
+ "parsed": {
+  "id": "elf3-s2c1",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25
+    ],
+    "reason": "从 0.00s 到 3.92s，画面显示一只张开的手掌挥动招呼。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.92,
+     4.29
+    ],
+    "reason": "从 3.92s 到 4.29s，尖耳女孩的近景显示眼睛睁大、嘴巴张开、脸上有汗珠。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "银发尖耳女孩和伸出的手与漫画角色设计一致，画风符合设定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "挥手动作清晰可见，并叠加了女孩惊愕的近景反应。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "所有帧均未发现多余肢体、面部崩坏、道具凭空出现或消失、文字/字幕等问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c1-probe",
+    "seen": "远处山丘上有黑色小剪影，形状为有角的人物轮廓，与分镜第 3 格相符；画外喊话者为男孩。",
+    "evidence": [
+     0.0,
+     1.25
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

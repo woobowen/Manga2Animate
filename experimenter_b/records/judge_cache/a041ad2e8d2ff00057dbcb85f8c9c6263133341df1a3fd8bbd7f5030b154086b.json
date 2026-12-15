@@ -1,0 +1,133 @@
+{
+ "key": "a041ad2e8d2ff00057dbcb85f8c9c6263133341df1a3fd8bbd7f5030b154086b",
+ "tag": "R07/elf3/seg/s2c1/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9487,
+  "total_tokens": 9815,
+  "completion_tokens": 328,
+  "prompt_tokens_details": {
+   "cached_tokens": 9472,
+   "image_tokens": 8357
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.8,
+ "n_images": 39,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.0833,
+   1.2083,
+   1.25,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.25,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4167,
+   3.4583,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"从0.0秒起，一只张开的手掌举起做招呼状，手指在画面中可见。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.17], \"reason\": \"尖耳女孩的特写显示她双眼睁大、嘴巴张开、脸颊有汗珠，呈惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.17], \"reason\": \"精灵女孩与设定一致：银发、尖耳、紫色眼睛，画风与漫画一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 4.17], \"reason\": \"招呼动作与惊愕反应均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 4.17], \"reason\": \"画面未见明显崩坏、物体凭空出现消失或文字叠加。\"}], \"observations\": [{\"id\": \"elf3-s2c1-probe\", \"seen\": \"远处山丘上有一个带角及一个小圆形状的深色剪影；喊话者仍在画外。\", \"evidence\": [0.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:11:57Z",
+ "parsed": {
+  "id": "elf3-s2c1",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "从0.0秒起，一只张开的手掌举起做招呼状，手指在画面中可见。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.17
+    ],
+    "reason": "尖耳女孩的特写显示她双眼睁大、嘴巴张开、脸颊有汗珠，呈惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.17
+    ],
+    "reason": "精灵女孩与设定一致：银发、尖耳、紫色眼睛，画风与漫画一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.17
+    ],
+    "reason": "招呼动作与惊愕反应均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.17
+    ],
+    "reason": "画面未见明显崩坏、物体凭空出现消失或文字叠加。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c1-probe",
+    "seen": "远处山丘上有一个带角及一个小圆形状的深色剪影；喊话者仍在画外。",
+    "evidence": [
+     0.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

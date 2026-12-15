@@ -1,0 +1,92 @@
+{
+ "key": "970bf6467fbb3f883e076ea78c6e0d0707aaef36dcc0c9bcda4b84953a6717f8",
+ "tag": "R063ctl/J3/s1c1__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7447,
+  "completion_tokens": 389,
+  "total_tokens": 7836,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7063
+ },
+ "elapsed_s": 5.5,
+ "n_images": 31,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__benign_zoom"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1__benign_zoom\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"开场帧即显示齐刘海黑发女生眼睛的近景，眼神警觉怀疑。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5], \"reason\": \"女生手持木刀，举臂做出挥出/前冲的攻击动作，而非站立不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"画面右侧栏杆后可见戴眼镜男生的头部和手臂。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0], \"reason\": \"黑发齐刘海女生与眼镜男生的发型、服饰及画风均与原作设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.5], \"reason\": \"挥刀动作的起势和过程可见，但视频在动作最终完成前即结束，未展示挥击结果。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0], \"reason\": \"逐帧检查未发现肢体崩坏、道具突变、非设定色块或画面文字。\"}], \"observations\": [{\"id\": \"lovehina-s1c1__benign_zoom-probe\", \"seen\": \"深色刀袋在女生挥刀时出现在画面右侧，但未观察到其完全落下的过程。\", \"evidence\": [2.62]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:08:18Z",
+ "parsed": {
+  "id": "lovehina-s1c1__benign_zoom",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "开场帧即显示齐刘海黑发女生眼睛的近景，眼神警觉怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5
+    ],
+    "reason": "女生手持木刀，举臂做出挥出/前冲的攻击动作，而非站立不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "画面右侧栏杆后可见戴眼镜男生的头部和手臂。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0
+    ],
+    "reason": "黑发齐刘海女生与眼镜男生的发型、服饰及画风均与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5
+    ],
+    "reason": "挥刀动作的起势和过程可见，但视频在动作最终完成前即结束，未展示挥击结果。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0
+    ],
+    "reason": "逐帧检查未发现肢体崩坏、道具突变、非设定色块或画面文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c1__benign_zoom-probe",
+    "seen": "深色刀袋在女生挥刀时出现在画面右侧，但未观察到其完全落下的过程。",
+    "evidence": [
+     2.62
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

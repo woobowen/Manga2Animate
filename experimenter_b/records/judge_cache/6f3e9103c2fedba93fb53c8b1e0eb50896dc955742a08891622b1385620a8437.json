@@ -1,0 +1,101 @@
+{
+ "key": "6f3e9103c2fedba93fb53c8b1e0eb50896dc955742a08891622b1385620a8437",
+ "tag": "R063ctl/SPEC/s2c2__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 556,
+  "completion_tokens": 518,
+  "total_tokens": 1074,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 428
+ },
+ "elapsed_s": 2.48,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__benign_crf32"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 3: 恰好一根木柱\", \"status\": \"CONSISTENT\", \"quote\": \"室内，木制柱子与栏杆\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 3: 恰好一条水平木栏杆\", \"status\": \"CONSISTENT\", \"quote\": \"室内，木制柱子与栏杆\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 3: 恰好一把木剑的剑尖\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"男性，黑色短发，戴圆框眼镜\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 3: 惊恐表情，睁大的点状眼睛和汗滴\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 恰好一把木剑\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 恰好一根小棍\", \"status\": \"CONSISTENT\", \"quote\": \"空中出现一根木棍（从画面左侧飞入）\", \"t0\": 0.92, \"t1\": 4.0}, {\"spec\": \"clip 4: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"男性，黑色短发，戴圆框眼镜\", \"t0\": 0.92, \"t1\": 4.0}, {\"spec\": \"clip 4: 刺状头发竖起\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一根小棍击中后脑\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:28:53Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: 恰好一根木柱",
+    "status": "CONSISTENT",
+    "quote": "室内，木制柱子与栏杆",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: 恰好一条水平木栏杆",
+    "status": "CONSISTENT",
+    "quote": "室内，木制柱子与栏杆",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: 恰好一把木剑的剑尖",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "男性，黑色短发，戴圆框眼镜",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: 惊恐表情，睁大的点状眼睛和汗滴",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 恰好一把木剑",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 恰好一根小棍",
+    "status": "CONSISTENT",
+    "quote": "空中出现一根木棍（从画面左侧飞入）",
+    "t0": 0.92,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "男性，黑色短发，戴圆框眼镜",
+    "t0": 0.92,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: 刺状头发竖起",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一根小棍击中后脑",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

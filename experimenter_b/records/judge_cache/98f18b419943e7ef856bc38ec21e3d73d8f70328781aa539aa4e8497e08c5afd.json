@@ -1,0 +1,140 @@
+{
+ "key": "98f18b419943e7ef856bc38ec21e3d73d8f70328781aa539aa4e8497e08c5afd",
+ "tag": "R07/kick/seg/WHc2w3/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9768,
+  "total_tokens": 10114,
+  "completion_tokens": 346,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8596
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.57,
+ "n_images": 43,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   10.25,
+   10.375,
+   10.5,
+   10.5833,
+   10.625,
+   10.7083,
+   10.75,
+   10.8333,
+   10.875,
+   10.9583,
+   11.0,
+   11.0833,
+   11.2083,
+   11.2917,
+   11.3333,
+   11.4167,
+   11.4583,
+   11.5,
+   11.5417,
+   11.6667,
+   11.7917,
+   11.9167,
+   11.9583,
+   12.0,
+   12.0417,
+   12.0833,
+   12.1667,
+   12.2083,
+   12.2917,
+   12.3333,
+   12.4583,
+   12.5,
+   12.5833,
+   12.7083,
+   12.8333,
+   13.0,
+   13.5,
+   14.0,
+   14.5,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [11.79, 12.33], \"reason\": \"F21起可见浅发、西装领带男生身体腾空踢出高腿。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.79, 12.08], \"reason\": \"F21至F26鞋底与金属大圆柱体接触，桶壁出现裂痕。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [11.79, 14.5], \"reason\": \"人物发型、西装领带及画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [11.79, 12.33], \"reason\": \"高踢腿完整发生，脚踢中圆柱体并出现破裂。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [10.25, 15.0], \"reason\": \"画面无崩坏、凭空出现消失或字幕文字。\"}], \"observations\": [{\"id\": \"kick-WHc2w3-probe\", \"seen\": \"落地特写约10.5秒踩地，约11.79秒起踢中圆柱体并破裂；未见物体偏转和女孩脱险。\", \"evidence\": [10.5, 11.79]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:24:53Z",
+ "parsed": {
+  "id": "kick-WHc2w3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     11.79,
+     12.33
+    ],
+    "reason": "F21起可见浅发、西装领带男生身体腾空踢出高腿。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.79,
+     12.08
+    ],
+    "reason": "F21至F26鞋底与金属大圆柱体接触，桶壁出现裂痕。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     11.79,
+     14.5
+    ],
+    "reason": "人物发型、西装领带及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     11.79,
+     12.33
+    ],
+    "reason": "高踢腿完整发生，脚踢中圆柱体并出现破裂。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     10.25,
+     15.0
+    ],
+    "reason": "画面无崩坏、凭空出现消失或字幕文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc2w3-probe",
+    "seen": "落地特写约10.5秒踩地，约11.79秒起踢中圆柱体并破裂；未见物体偏转和女孩脱险。",
+    "evidence": [
+     10.5,
+     11.79
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

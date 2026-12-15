@@ -1,0 +1,120 @@
+{
+ "key": "0887eb345b71b9abffcf316d7e9a27889b54c81976f68355cf78cdd95fa40872",
+ "tag": "R02/seam/12/c2->paper",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4217,
+  "completion_tokens": 597,
+  "total_tokens": 4814,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4217
+ },
+ "elapsed_s": 7.03,
+ "n_images": 17,
+ "meta": {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "c2",
+  "b": "paper",
+  "same_video": false,
+  "frame_times": [
+   3.0417,
+   3.1667,
+   3.2917,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.7917,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.042_n0073.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.167_n0076.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.292_n0079.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.417_n0082.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.542_n0085.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.667_n0088.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg1/S_tail_0.75s_8fps/t003.792_n0091.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t003.875_n0093.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.000_n0096.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.125_n0099.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.250_n0102.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.375_n0105.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.500_n0108.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/paper/seg2/S_head_0.75s_8fps/t004.625_n0111.jpg"
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-seam12-c2-paper\", \"before\": {\"people\": \"黑发齐刘海高马尾少女，穿白色交领上衣和深色百褶裙，处于挥剑下劈动作的末段；背景中有一名戴眼镜、穿白衬衫的黑发少年，趴在木质栏杆后。\", \"objects\": \"少女右手握木刀（竹剑/木剑）挥下，左手边有一个深色单肩包正在下落。\", \"scene\": \"木质回廊/露天走廊，背景是速度线和木质结构。\"}, \"after\": {\"people\": \"戴圆框眼镜、穿白衬衫的黑发少年，双手扒住木栏杆，表情极度惊恐、流汗；后段 B01 有少女的脸部特写（黑发齐刘海），但很快切走。\", \"objects\": \"木刀（或类似木棍）的末端嵌在木柱上，木柱表面有裂纹和碎屑；少年双手紧抓木栏杆。\", \"scene\": \"木质回廊，木柱和栏杆细节，蓝天白云背景。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [3.04], \"evidence_after\": [3.88, 4.0], \"reason\": \"前段主要动作主体是黑发少女（白上衣、深色裙），后段 B01 有少女脸部特写，确认是同一人物；但后段的反应主体切换为戴眼镜的黑发少年，前段结尾少年仅作为背景出现，主导人物从少女变为少年的反应，对“动作接反应”的剪辑意图来说可以接受，但人物主导权有明显切换。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [3.04, 3.79], \"evidence_after\": [4.0, 4.12], \"reason\": \"前段少女高举木刀下劈，后段木刀末端嵌在木柱上并造成木柱开裂，完美承接了“挥刀劈下”的动作结果，物体的物理状态（木刀嵌入、木屑飞溅）自然对应，没有矛盾。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.04, 3.79], \"evidence_after\": [3.88, 4.0], \"reason\": \"前段背景为速度线，后段切入木柱特写和少年受惊反应，符合“动作接反应”的切镜类型，且允许速度线转为木柱特写、不要求人物同屏；空间上从少女挥刀的动作空间切到受惊反应的空间，逻辑合理。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:39:30Z",
+ "parsed": {
+  "id": "lovehina-seam12-c2-paper",
+  "before": {
+   "people": "黑发齐刘海高马尾少女，穿白色交领上衣和深色百褶裙，处于挥剑下劈动作的末段；背景中有一名戴眼镜、穿白衬衫的黑发少年，趴在木质栏杆后。",
+   "objects": "少女右手握木刀（竹剑/木剑）挥下，左手边有一个深色单肩包正在下落。",
+   "scene": "木质回廊/露天走廊，背景是速度线和木质结构。"
+  },
+  "after": {
+   "people": "戴圆框眼镜、穿白衬衫的黑发少年，双手扒住木栏杆，表情极度惊恐、流汗；后段 B01 有少女的脸部特写（黑发齐刘海），但很快切走。",
+   "objects": "木刀（或类似木棍）的末端嵌在木柱上，木柱表面有裂纹和碎屑；少年双手紧抓木栏杆。",
+   "scene": "木质回廊，木柱和栏杆细节，蓝天白云背景。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     3.04
+    ],
+    "evidence_after": [
+     3.88,
+     4.0
+    ],
+    "reason": "前段主要动作主体是黑发少女（白上衣、深色裙），后段 B01 有少女脸部特写，确认是同一人物；但后段的反应主体切换为戴眼镜的黑发少年，前段结尾少年仅作为背景出现，主导人物从少女变为少年的反应，对“动作接反应”的剪辑意图来说可以接受，但人物主导权有明显切换。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.04,
+     3.79
+    ],
+    "evidence_after": [
+     4.0,
+     4.12
+    ],
+    "reason": "前段少女高举木刀下劈，后段木刀末端嵌在木柱上并造成木柱开裂，完美承接了“挥刀劈下”的动作结果，物体的物理状态（木刀嵌入、木屑飞溅）自然对应，没有矛盾。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.04,
+     3.79
+    ],
+    "evidence_after": [
+     3.88,
+     4.0
+    ],
+    "reason": "前段背景为速度线，后段切入木柱特写和少年受惊反应，符合“动作接反应”的切镜类型，且允许速度线转为木柱特写、不要求人物同屏；空间上从少女挥刀的动作空间切到受惊反应的空间，逻辑合理。"
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1-seam",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

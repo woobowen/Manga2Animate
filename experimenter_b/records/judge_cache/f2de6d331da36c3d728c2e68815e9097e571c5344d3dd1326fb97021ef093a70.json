@@ -1,0 +1,136 @@
+{
+ "key": "f2de6d331da36c3d728c2e68815e9097e571c5344d3dd1326fb97021ef093a70",
+ "tag": "R04/base/seg/s2c2/P2/J2/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8017,
+  "completion_tokens": 384,
+  "total_tokens": 8401,
+  "prompt_tokens_details": {
+   "cached_tokens": 7808
+  },
+  "prompt_cache_hit_tokens": 7808,
+  "prompt_cache_miss_tokens": 209
+ },
+ "elapsed_s": 7.4,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s4",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\":\"lovehina-s2c2\",\"facts\":[{\"id\":\"lovehina-S2-F1\",\"status\":\"PASS\",\"evidence\":[0.0],\"reason\":\"F01–F11 中戴眼镜的男生在木柱旁张大嘴、冒汗，清楚表现出受惊退缩。\"},{\"id\":\"lovehina-S2-F2\",\"status\":\"PASS\",\"evidence\":[1.17,2.42],\"reason\":\"F12–F32 的宽景中女生与戴眼镜男生同框，女生站立并抱臂面对他。\"},{\"id\":\"lovehina-S2-F3\",\"status\":\"PASS\",\"evidence\":[0.0],\"reason\":\"F01–F11 的惊恐特写中可见木刀的刀尖插在木柱上。\"}],\"items\":[{\"name\":\"人物与画风\",\"score\":\"1\",\"evidence\":[0.0,1.17],\"reason\":\"男生眼镜、女生黑长直与制服画风均与原作设定一致。\"},{\"name\":\"动作完成\",\"score\":\"1\",\"evidence\":[0.0,1.42],\"reason\":\"男生受惊反应持续，随后切到女生抱臂对峙的宽景，本段动作完整发生。\"},{\"name\":\"画面完整性\",\"score\":\"0.5\",\"evidence\":[1.25,1.42],\"reason\":\"宽景中木棍从柱上脱出并在空中移动，画面物体衔接略显跳跃，但无明显肢体崩坏或字幕。\"}],\"observations\":[{\"id\":\"lovehina-s2c2-probe\",\"seen\":\"宽景中木棍脱出并飞向男生后脑方向，但画面未直接表现击中或接触；特写中木刀原为插在柱上。\",\"evidence\":[1.25,1.42,1.75]}],\"review_needed\":false}",
+ "time_utc": "2026-12-12T13:38:29Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01–F11 中戴眼镜的男生在木柱旁张大嘴、冒汗，清楚表现出受惊退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.17,
+     2.42
+    ],
+    "reason": "F12–F32 的宽景中女生与戴眼镜男生同框，女生站立并抱臂面对他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01–F11 的惊恐特写中可见木刀的刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.17
+    ],
+    "reason": "男生眼镜、女生黑长直与制服画风均与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.42
+    ],
+    "reason": "男生受惊反应持续，随后切到女生抱臂对峙的宽景，本段动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.25,
+     1.42
+    ],
+    "reason": "宽景中木棍从柱上脱出并在空中移动，画面物体衔接略显跳跃，但无明显肢体崩坏或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "宽景中木棍脱出并飞向男生后脑方向，但画面未直接表现击中或接触；特写中木刀原为插在柱上。",
+    "evidence": [
+     1.25,
+     1.42,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

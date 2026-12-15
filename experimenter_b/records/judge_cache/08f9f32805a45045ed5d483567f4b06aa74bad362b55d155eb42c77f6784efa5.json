@@ -1,0 +1,101 @@
+{
+ "key": "08f9f32805a45045ed5d483567f4b06aa74bad362b55d155eb42c77f6784efa5",
+ "tag": "R05b/seam/s2c2->s3c2/S2/t1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "completion_tokens": 417,
+  "total_tokens": 4709,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 4164
+ },
+ "elapsed_s": 8.84,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t1",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2->s3c2\", \"before\": {\"people\": \"左侧为黑发短刺男生（戴圆框眼镜，白色衬衫）背对镜头，右侧为黑长直齐刘海女生（白色半袖衬衫、深色百褶裙）抱臂，木剑斜挎于背后\", \"objects\": \"木剑一把（女生背后），木梁（场景内）\", \"scene\": \"户外晴天，蓝天白云，左侧有木造建筑结构\"}, \"after\": {\"people\": \"黑长直齐刘海女生（白色衬衫，仅可见上半身）近景，眉间微蹙，开口说话\", \"objects\": \"无可见道具\", \"scene\": \"户外蓝天白云背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后段女生均为黑长直齐刘海、白色衬衫，发型与服饰一致，身份可辨认。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生抱臂且木剑在背后，后段特写中双臂与木剑均不入镜，虽可由特写景别解释，但道具状态无法直接延续确认。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"对峙转特写，由中景切至女生近景，男生不入镜、背景淡去均属允许变化，空间逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:07:55Z",
+ "parsed": {
+  "id": "lovehina-s2c2->s3c2",
+  "before": {
+   "people": "左侧为黑发短刺男生（戴圆框眼镜，白色衬衫）背对镜头，右侧为黑长直齐刘海女生（白色半袖衬衫、深色百褶裙）抱臂，木剑斜挎于背后",
+   "objects": "木剑一把（女生背后），木梁（场景内）",
+   "scene": "户外晴天，蓝天白云，左侧有木造建筑结构"
+  },
+  "after": {
+   "people": "黑长直齐刘海女生（白色衬衫，仅可见上半身）近景，眉间微蹙，开口说话",
+   "objects": "无可见道具",
+   "scene": "户外蓝天白云背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段女生均为黑长直齐刘海、白色衬衫，发型与服饰一致，身份可辨认。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生抱臂且木剑在背后，后段特写中双臂与木剑均不入镜，虽可由特写景别解释，但道具状态无法直接延续确认。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "对峙转特写，由中景切至女生近景，男生不入镜、背景淡去均属允许变化，空间逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

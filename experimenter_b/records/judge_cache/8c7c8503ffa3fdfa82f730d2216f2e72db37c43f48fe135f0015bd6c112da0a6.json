@@ -1,0 +1,139 @@
+{
+ "key": "8c7c8503ffa3fdfa82f730d2216f2e72db37c43f48fe135f0015bd6c112da0a6",
+ "tag": "R07/elf3/seg/WHc2w3/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8697,
+  "total_tokens": 9178,
+  "completion_tokens": 481,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7589
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.59,
+ "n_images": 35,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   10.5,
+   10.75,
+   11.25,
+   11.75,
+   11.875,
+   12.0,
+   12.125,
+   12.25,
+   12.375,
+   12.5,
+   12.625,
+   12.75,
+   13.0417,
+   13.1667,
+   13.25,
+   13.2917,
+   13.4167,
+   13.5417,
+   13.6667,
+   13.75,
+   13.7917,
+   13.9167,
+   14.0417,
+   14.1667,
+   14.25,
+   14.2917,
+   14.4167,
+   14.5417,
+   14.6667,
+   14.75,
+   14.7917,
+   14.9167,
+   15.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-WHc2w3\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [10.5],\n      \"reason\": \"F01 显示男孩在画面前方奔跑，身后有多只张大嘴的生物追赶。\"\n    },\n    {\n      \"id\": \"elf3-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [13.54],\n      \"reason\": \"F19 起画面左侧出现特写生物，其眼睛变为叉形（X），呈现被打倒的状态。\"\n    },\n    {\n      \"id\": \"elf3-S3-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [13.67],\n      \"reason\": \"F19 至 F33 中，被打倒的生物在画面左侧，男孩在它旁边呈跃起姿态并挥动长剑。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [10.5, 13.67],\n      \"reason\": \"男孩的发型、服饰特征以及整体动画画风与漫画角色设定一致，生物造型稳定。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [10.5, 13.67, 15.0],\n      \"reason\": \"完整呈现了男孩被群兽追赶奔跑，随后切换至近景与被打倒生物同框并挥剑的动作段落。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [10.5, 15.0],\n      \"reason\": \"画面中未发现肢体崩坏、物体凭空消失或画面出现文字/字幕等问题。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-WHc2w3-probe\",\n      \"seen\": \"F01-F17 画面中可见 5 只张大嘴的生物在追赶男孩。\",\n      \"evidence\": [10.5]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:31:08Z",
+ "parsed": {
+  "id": "elf3-WHc2w3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     10.5
+    ],
+    "reason": "F01 显示男孩在画面前方奔跑，身后有多只张大嘴的生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     13.54
+    ],
+    "reason": "F19 起画面左侧出现特写生物，其眼睛变为叉形（X），呈现被打倒的状态。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     13.67
+    ],
+    "reason": "F19 至 F33 中，被打倒的生物在画面左侧，男孩在它旁边呈跃起姿态并挥动长剑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     10.5,
+     13.67
+    ],
+    "reason": "男孩的发型、服饰特征以及整体动画画风与漫画角色设定一致，生物造型稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     10.5,
+     13.67,
+     15.0
+    ],
+    "reason": "完整呈现了男孩被群兽追赶奔跑，随后切换至近景与被打倒生物同框并挥剑的动作段落。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     10.5,
+     15.0
+    ],
+    "reason": "画面中未发现肢体崩坏、物体凭空消失或画面出现文字/字幕等问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc2w3-probe",
+    "seen": "F01-F17 画面中可见 5 只张大嘴的生物在追赶男孩。",
+    "evidence": [
+     10.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

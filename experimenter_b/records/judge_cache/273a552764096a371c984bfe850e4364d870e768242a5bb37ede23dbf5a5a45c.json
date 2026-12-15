@@ -1,0 +1,59 @@
+{
+ "key": "273a552764096a371c984bfe850e4364d870e768242a5bb37ede23dbf5a5a45c",
+ "tag": "R07/kick/SPEC/s1c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 665,
+  "completion_tokens": 332,
+  "total_tokens": 997,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 665
+ },
+ "elapsed_s": 2.23,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"[falling object (first shot)] Exactly one main object (the spinning cylinder) is visible in the center\", \"status\": \"CONSISTENT\", \"quote\": \"灰色金属罐：1个，金属，灰色，居中旋转\", \"t0\": 0.0, \"t1\": 1.75}, {\"spec\": \"[falling object] A massive, cracked cylindrical object is falling from the upper right, surrounded by falling debris\", \"status\": \"CONSISTENT\", \"quote\": \"巨大金属圆柱：1个，金属，灰色带裂纹，悬于女孩上方\", \"t0\": 1.88, \"t1\": 4.0}, {\"spec\": \"[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right\", \"status\": \"CONSISTENT\", \"quote\": \"男子A：棕发，西装领带，张嘴奔跑；女孩：黑发双马尾，米色外套深色裙，站立面露担忧；男子B：棕发，西装领带，蹲下抱头\", \"t0\": 1.88, \"t1\": 4.0}, {\"spec\": \"[Character 1 (girl)] Black hair styled in long twin tails\", \"status\": \"CONSISTENT\", \"quote\": \"女孩：黑发双马尾，米色外套深色裙，站立面露担忧\", \"t0\": 1.88, \"t1\": 4.0}]}",
+ "time_utc": "2026-12-13T05:39:17Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "[falling object (first shot)] Exactly one main object (the spinning cylinder) is visible in the center",
+    "status": "CONSISTENT",
+    "quote": "灰色金属罐：1个，金属，灰色，居中旋转",
+    "t0": 0.0,
+    "t1": 1.75
+   },
+   {
+    "spec": "[falling object] A massive, cracked cylindrical object is falling from the upper right, surrounded by falling debris",
+    "status": "CONSISTENT",
+    "quote": "巨大金属圆柱：1个，金属，灰色带裂纹，悬于女孩上方",
+    "t0": 1.88,
+    "t1": 4.0
+   },
+   {
+    "spec": "[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right",
+    "status": "CONSISTENT",
+    "quote": "男子A：棕发，西装领带，张嘴奔跑；女孩：黑发双马尾，米色外套深色裙，站立面露担忧；男子B：棕发，西装领带，蹲下抱头",
+    "t0": 1.88,
+    "t1": 4.0
+   },
+   {
+    "spec": "[Character 1 (girl)] Black hair styled in long twin tails",
+    "status": "CONSISTENT",
+    "quote": "女孩：黑发双马尾，米色外套深色裙，站立面露担忧",
+    "t0": 1.88,
+    "t1": 4.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "key": "9ded8181f757da0a301ab6197989d9e8f6fe8c8fc6bcea40592325695ff5f0e3",
+ "tag": "R07/elf3/seam/s1c1->s2c2/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 449,
+  "total_tokens": 5212,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4763
+ },
+ "elapsed_s": 6.18,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c1->s2c2\", \"before\": {\"people\": \"银发紫瞳尖耳女性（紫色披风、浅紫内搭、盘坐）、小型棕色兽人（站立、张嘴笑、拍手）\", \"objects\": \"无\", \"scene\": \"沙地，左侧棕榈树与棕榈叶，白色背景\"}, \"after\": {\"people\": \"画面前景一只手（紫色袖口），远处强光中一个黑色小人影（疑似爬行或摔倒）\", \"objects\": \"无\", \"scene\": \"强光放射线背景，无具体环境细节\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"UNKNOWN\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段可见银发女与棕色兽人，后段仅露出紫色袖口的手臂及远处剪影；虽袖口颜色与前段女性服饰相近，但无法从后段确认人物身份与服饰延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女性持续平稳地指向右下方、兽人原地拍手；后段突然变为一只手伸向强光中正在爬行/摔倒的剪影，动作状态与前段招呼互动的稳定状态发生突变，缺少过渡。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为沙地棕榈树下的中景双人互动，后段切至无环境参照的放射线强光背景加前景手部特写；空间由具体环境变为抽象特效空间，直接拼接产生空间跳变。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:14:08Z",
+ "parsed": {
+  "id": "elf3-s1c1->s2c2",
+  "before": {
+   "people": "银发紫瞳尖耳女性（紫色披风、浅紫内搭、盘坐）、小型棕色兽人（站立、张嘴笑、拍手）",
+   "objects": "无",
+   "scene": "沙地，左侧棕榈树与棕榈叶，白色背景"
+  },
+  "after": {
+   "people": "画面前景一只手（紫色袖口），远处强光中一个黑色小人影（疑似爬行或摔倒）",
+   "objects": "无",
+   "scene": "强光放射线背景，无具体环境细节"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段可见银发女与棕色兽人，后段仅露出紫色袖口的手臂及远处剪影；虽袖口颜色与前段女性服饰相近，但无法从后段确认人物身份与服饰延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女性持续平稳地指向右下方、兽人原地拍手；后段突然变为一只手伸向强光中正在爬行/摔倒的剪影，动作状态与前段招呼互动的稳定状态发生突变，缺少过渡。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为沙地棕榈树下的中景双人互动，后段切至无环境参照的放射线强光背景加前景手部特写；空间由具体环境变为抽象特效空间，直接拼接产生空间跳变。"
+   }
+  ],
+  "review_needed": true
+ }
+}

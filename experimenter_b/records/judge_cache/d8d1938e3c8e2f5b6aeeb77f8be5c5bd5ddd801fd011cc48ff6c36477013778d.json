@@ -1,0 +1,52 @@
+{
+ "key": "d8d1938e3c8e2f5b6aeeb77f8be5c5bd5ddd801fd011cc48ff6c36477013778d",
+ "tag": "R063ctl/SPEC/s1c2__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 633,
+  "completion_tokens": 171,
+  "total_tokens": 804,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 505
+ },
+ "elapsed_s": 1.79,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__local_glitch"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 1: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"戴圆框眼镜\", \"t0\": 0.0, \"t1\": 2.54}, {\"spec\": \"clip 2: one wooden sword\", \"status\": \"CONTRADICT\", \"quote\": \"金属刀刃，深色刀柄\", \"t0\": 2.79, \"t1\": 4.0}, {\"spec\": \"clip 2: one dark scabbard bag\", \"status\": \"CONSISTENT\", \"quote\": \"深色长袋：右侧，1个，黑色，带长背带，悬空\", \"t0\": 2.79, \"t1\": 4.0}]}",
+ "time_utc": "2026-12-12T16:28:33Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 1: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "戴圆框眼镜",
+    "t0": 0.0,
+    "t1": 2.54
+   },
+   {
+    "spec": "clip 2: one wooden sword",
+    "status": "CONTRADICT",
+    "quote": "金属刀刃，深色刀柄",
+    "t0": 2.79,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 2: one dark scabbard bag",
+    "status": "CONSISTENT",
+    "quote": "深色长袋：右侧，1个，黑色，带长背带，悬空",
+    "t0": 2.79,
+    "t1": 4.0
+   }
+  ]
+ }
+}

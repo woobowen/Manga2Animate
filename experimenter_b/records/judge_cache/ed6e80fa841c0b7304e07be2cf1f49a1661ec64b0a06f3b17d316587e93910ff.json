@@ -1,0 +1,117 @@
+{
+ "key": "ed6e80fa841c0b7304e07be2cf1f49a1661ec64b0a06f3b17d316587e93910ff",
+ "tag": "R063ctl/J4/s3c3__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10296,
+  "total_tokens": 10951,
+  "completion_tokens": 655,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 8324
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 42.13,
+ "n_images": 42,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__benign_tone",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c3__benign_tone\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 1.83], \"reason\": \"画面中为齐刘海黑长发女生，神情严肃/愤怒，F01、F04、F08等可见张嘴说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.5, 4.29, 7.0], \"reason\": \"最后一个镜头中她双手在胸前横握一根带鞘的木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [3.12, 4.79], \"reason\": \"人物身份与画风基本一致，但最后镜头出现本不该有的持续时间面部红晕（此处按画风/设定偏差记），且3.12s起道服交领与分镜有差异。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.38, 4.29], \"reason\": \"说话动作发生，并由空手过渡到双手横握木刀，动作完整。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.12, 3.38, 4.79, 7.0], \"reason\": \"从3.12s起底部刀柄先入画，3.38s时木刀开始出现、3.5s成型，存在短时道具凭空出现；同时F31 t=4.79s起脸颊出现红晕色块并持续到结尾。\"}], \"observations\": [{\"id\": \"lovehina-s3c3__benign_tone-probe\", \"seen\": \"视频中未见“実力”文字框；但全片为英语音频/无字幕呈现，且末镜头有持续面部红晕。\", \"evidence\": [3.5, 4.79]}], \"review_needed\": false, \"defects\": [{\"t0\": 3.12, \"t1\": 3.5, \"region\": \"下中/双手前方\", \"evidence\": \"3.12s起画面底端先出现木刀刀柄，3.38s短暂出现刀身，3.5s双手持刀成型，存在道具无支撑地快速出现过程。\", \"severity\": \"中\", \"uncertain\": \"低帧率导致无法判定是接触式拔出还是凭空出现\"}, {\"t0\": 4.79, \"t1\": 7.0, \"region\": \"面部脸颊\", \"evidence\": \"F31 t=4.79s起脸颊出现红色晕块，并维持到F40 t=7.0s结尾均未消退，变化不符合角色设定。\", \"severity\": \"轻\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:24:27Z",
+ "parsed": {
+  "id": "lovehina-s3c3__benign_tone",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     1.83
+    ],
+    "reason": "画面中为齐刘海黑长发女生，神情严肃/愤怒，F01、F04、F08等可见张嘴说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.5,
+     4.29,
+     7.0
+    ],
+    "reason": "最后一个镜头中她双手在胸前横握一根带鞘的木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     3.12,
+     4.79
+    ],
+    "reason": "人物身份与画风基本一致，但最后镜头出现本不该有的持续时间面部红晕（此处按画风/设定偏差记），且3.12s起道服交领与分镜有差异。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.38,
+     4.29
+    ],
+    "reason": "说话动作发生，并由空手过渡到双手横握木刀，动作完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.12,
+     3.38,
+     4.79,
+     7.0
+    ],
+    "reason": "从3.12s起底部刀柄先入画，3.38s时木刀开始出现、3.5s成型，存在短时道具凭空出现；同时F31 t=4.79s起脸颊出现红晕色块并持续到结尾。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c3__benign_tone-probe",
+    "seen": "视频中未见“実力”文字框；但全片为英语音频/无字幕呈现，且末镜头有持续面部红晕。",
+    "evidence": [
+     3.5,
+     4.79
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 3.12,
+    "t1": 3.5,
+    "region": "下中/双手前方",
+    "evidence": "3.12s起画面底端先出现木刀刀柄，3.38s短暂出现刀身，3.5s双手持刀成型，存在道具无支撑地快速出现过程。",
+    "severity": "中",
+    "uncertain": "低帧率导致无法判定是接触式拔出还是凭空出现"
+   },
+   {
+    "t0": 4.79,
+    "t1": 7.0,
+    "region": "面部脸颊",
+    "evidence": "F31 t=4.79s起脸颊出现红色晕块，并维持到F40 t=7.0s结尾均未消退，变化不符合角色设定。",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

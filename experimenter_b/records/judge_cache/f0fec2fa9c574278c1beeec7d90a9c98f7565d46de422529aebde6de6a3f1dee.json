@@ -1,0 +1,101 @@
+{
+ "key": "f0fec2fa9c574278c1beeec7d90a9c98f7565d46de422529aebde6de6a3f1dee",
+ "tag": "R04/base/seam/s2c2->s3c1/J1-seam/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 427,
+  "total_tokens": 4617,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 222
+ },
+ "elapsed_s": 7.7,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s4",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2->s3c1\", \"before\": {\"people\": \"黑发齐刘海女生，穿白色上衣、深灰百褶裙，双臂交叉，手持木刀；前景男生黑发戴眼镜，穿白色衬衫，仅见背影/侧脸。\", \"objects\": \"女生右肩扛木刀，双臂交叉；男生扶木栏。\", \"scene\": \"室外木结构走廊，蓝天白云。\"}, \"after\": {\"people\": \"黑发齐刘海女生，穿白色上衣，仅见头部/肩部特写，张嘴说话。\", \"objects\": \"未见木刀，仅见衣领。\", \"scene\": \"蓝天白云背景，淡去环境。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后段女生均为黑发齐刘海，穿白色上衣，发型、面容、衣领样式一致，允许换角度和男生不入镜。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双臂交叉、右肩扛木刀，后段特写仅见说话表情；切为近景特写可合理隐去木刀与手部，但状态延续只能部分可见。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为对峙转特写，从全景/中景切至女生面部特写，背景合理淡去，未出现空间跳变。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:46:17Z",
+ "parsed": {
+  "id": "lovehina-s2c2->s3c1",
+  "before": {
+   "people": "黑发齐刘海女生，穿白色上衣、深灰百褶裙，双臂交叉，手持木刀；前景男生黑发戴眼镜，穿白色衬衫，仅见背影/侧脸。",
+   "objects": "女生右肩扛木刀，双臂交叉；男生扶木栏。",
+   "scene": "室外木结构走廊，蓝天白云。"
+  },
+  "after": {
+   "people": "黑发齐刘海女生，穿白色上衣，仅见头部/肩部特写，张嘴说话。",
+   "objects": "未见木刀，仅见衣领。",
+   "scene": "蓝天白云背景，淡去环境。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段女生均为黑发齐刘海，穿白色上衣，发型、面容、衣领样式一致，允许换角度和男生不入镜。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双臂交叉、右肩扛木刀，后段特写仅见说话表情；切为近景特写可合理隐去木刀与手部，但状态延续只能部分可见。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为对峙转特写，从全景/中景切至女生面部特写，背景合理淡去，未出现空间跳变。"
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "key": "fc6e8ad6d059381ade4203b5058f52ed2617221c716385189a0958796badddac",
+ "tag": "R063ctl/SPEC/s2c3__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1261,
+  "completion_tokens": 550,
+  "total_tokens": 1811,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 1133
+ },
+ "elapsed_s": 2.84,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__missing_action"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 3: one wooden pillar\", \"status\": \"CONSISTENT\", \"quote\": \"木棍：向左上插入木柱，1根，木质，浅棕色\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 3: one horizontal wooden ledge\", \"status\": \"CONSISTENT\", \"quote\": \"双手扒在木栏上\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 3: the tip of one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：少女身后斜背，1把，木质，浅棕色\", \"t0\": 0.92, \"t1\": 0.92}, {\"spec\": \"clip 3: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"黑发戴圆框眼镜的少年\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 3: terrified expression with wide, dot-like eyes and sweat drops\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：少女身后斜背，1把，木质，浅棕色\", \"t0\": 0.92, \"t1\": 0.92}, {\"spec\": \"clip 4: one small stick\", \"status\": \"CONSISTENT\", \"quote\": \"木棍：向左上插入木柱，1根，木质，浅棕色\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 4: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"黑发戴圆框眼镜的少年\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 4: spiky hair standing on end\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: one small stick hits the back of his head\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:29:09Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: one wooden pillar",
+    "status": "CONSISTENT",
+    "quote": "木棍：向左上插入木柱，1根，木质，浅棕色",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: one horizontal wooden ledge",
+    "status": "CONSISTENT",
+    "quote": "双手扒在木栏上",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: the tip of one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "木刀：少女身后斜背，1把，木质，浅棕色",
+    "t0": 0.92,
+    "t1": 0.92
+   },
+   {
+    "spec": "clip 3: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "黑发戴圆框眼镜的少年",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: terrified expression with wide, dot-like eyes and sweat drops",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "木刀：少女身后斜背，1把，木质，浅棕色",
+    "t0": 0.92,
+    "t1": 0.92
+   },
+   {
+    "spec": "clip 4: one small stick",
+    "status": "CONSISTENT",
+    "quote": "木棍：向左上插入木柱，1根，木质，浅棕色",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 4: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "黑发戴圆框眼镜的少年",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 4: spiky hair standing on end",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: one small stick hits the back of his head",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

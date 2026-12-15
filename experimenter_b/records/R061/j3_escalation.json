@@ -1,0 +1,311 @@
+{
+ "facts_version": "3",
+ "prompt": "J3",
+ "plan": "P3_4fps_dense12",
+ "pending_before": {
+  "s2c1": [
+   "A"
+  ],
+  "s2c3": [
+   "A"
+  ]
+ },
+ "rows": [
+  {
+   "unit": "s2c1",
+   "kind": "segment",
+   "plan": "P3_4fps_dense12",
+   "sample": "e1",
+   "key": "e3a0ef574aa2bebea9f456e772da380328c15186d8a87b7be807d3a0e94685e6",
+   "tag": "R061/escalate/seg/s2c1/P3_4fps_dense12/J3/e1",
+   "cached": false,
+   "elapsed_s": 36.09,
+   "usage": {
+    "prompt_tokens": 10781,
+    "total_tokens": 11304,
+    "completion_tokens": 523,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 9319
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.08,
+       0.12,
+       0.17
+      ],
+      "evidence_on_frames": true,
+      "reason": "F02-F04 中眼镜男生贴近栏杆，睁大眼睛、张大嘴，表情惊恐并有汗滴，呈现受惊退缩反应。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.83,
+       1.0,
+       2.12
+      ],
+      "evidence_on_frames": true,
+      "reason": "F13、F17、F24 的宽景中，女生与眼镜男生同处画面，女生站立抱臂面向他。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.17,
+       0.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F03、F04、F05 中，男生惊恐的脸旁可见木刀刀尖插在木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c1",
+   "kind": "segment",
+   "plan": "P3_4fps_dense12",
+   "sample": "e2",
+   "key": "75fea6ca7af1b51271739669d455812c0e2b78b4b1fabe3a231361aee70fb375",
+   "tag": "R061/escalate/seg/s2c1/P3_4fps_dense12/J3/e2",
+   "cached": false,
+   "elapsed_s": 7.61,
+   "usage": {
+    "prompt_tokens": 10781,
+    "completion_tokens": 408,
+    "total_tokens": 11189,
+    "prompt_tokens_details": {
+     "cached_tokens": 1408
+    },
+    "prompt_cache_hit_tokens": 1408,
+    "prompt_cache_miss_tokens": 9373
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.67
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼镜男生在木柱旁张大嘴、满头大汗，呈现受惊退缩反应。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.75,
+       2.12
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽景中女生抱臂站在男生前方，两人同处一个画面。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.08,
+       0.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "男生惊恐特写中，可见木刀刀尖插在木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   }
+  },
+  {
+   "unit": "s2c3",
+   "kind": "segment",
+   "plan": "P3_4fps_dense12",
+   "sample": "e1",
+   "key": "5c7b19ca397cbc8a2b5bd382fd8f7918fc644892157d64c2280a2f0cf0bde5ce",
+   "tag": "R061/escalate/seg/s2c3/P3_4fps_dense12/J3/e1",
+   "cached": false,
+   "elapsed_s": 28.38,
+   "usage": {
+    "prompt_tokens": 11187,
+    "total_tokens": 11610,
+    "completion_tokens": 423,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "image_tokens": 9703
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.08,
+       0.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼镜男生在木柱和栏杆旁瞪大双眼、张嘴冒汗，表现出受惊退缩的反应。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.92,
+       1.12
+      ],
+      "evidence_on_frames": true,
+      "reason": "较宽的镜头中女生与眼镜男生同处一个画面，女生抱臂站立面对他。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.08,
+       0.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼镜男生惊恐的特写画面里，可以看到木刀的刀尖插在左侧木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   }
+  },
+  {
+   "unit": "s2c3",
+   "kind": "segment",
+   "plan": "P3_4fps_dense12",
+   "sample": "e2",
+   "key": "847dbfefc2be29bce870734718f26c1e70a275e973cf5e2208f0861195e01906",
+   "tag": "R061/escalate/seg/s2c3/P3_4fps_dense12/J3/e2",
+   "cached": false,
+   "elapsed_s": 9.14,
+   "usage": {
+    "prompt_tokens": 11187,
+    "completion_tokens": 523,
+    "total_tokens": 11710,
+    "prompt_tokens_details": {
+     "cached_tokens": 1408
+    },
+    "prompt_cache_hit_tokens": 1408,
+    "prompt_cache_miss_tokens": 9779
+   },
+   "returned_model": "deepseek-flash",
+   "parse_error": null,
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.08,
+       0.12,
+       0.17
+      ],
+      "evidence_on_frames": true,
+      "reason": "F02–F04 中眼镜男生在木柱或栏杆旁，双眼圆睁、张口、冒汗，呈现受惊退缩反应。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.92,
+       1.33,
+       2.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F16 起宽景中女生与眼镜男生同处一个画面，女生正面站立、抱臂面向他。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       8.0,
+       9.2,
+       10.0
+      ],
+      "evidence_on_frames": false,
+      "reason": "F01–F15 惊恐特写中可见木刀刀尖插在木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 0.667,
+    "review_needed": false
+   }
+  }
+ ]
+}

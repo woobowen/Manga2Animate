@@ -1,0 +1,70 @@
+{
+ "key": "91d57f342701133a5dfa4399616fc6dae6db5bcbc2acd4b18b48ab915bc89ea6",
+ "tag": "R07/kick/J4-observe/s2c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7275,
+  "total_tokens": 7523,
+  "completion_tokens": 248,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6528
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 10.51,
+ "n_images": 34,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.75, \"people\": [\"黑色双马尾、黑色刘海、深色皮肤、浅褐色高领拉链外套、睁大眼睛张嘴、抬头震惊表情\"], \"props\": [], \"scene\": \"灰白放射状集中线背景，周围有黑色与灰色矩形碎片浮动\", \"text\": \"无\"}, {\"t0\": 2.75, \"t1\": 5.0, \"people\": [\"黑色短发、深色皮肤、睁大的右眼、面颊有汗滴、侧脸近景\"], \"props\": [], \"scene\": \"灰白放射状模糊背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.88, \"t1\": 2.88, \"region\": \"右中\", \"what\": \"眼睛闭合又睁开，单帧闭眼\", \"confidence\": \"高\"}, {\"t0\": 2.75, \"t1\": 5.0, \"region\": \"右下\", \"what\": \"面颊汗滴反复出现又消失\", \"confidence\": \"中\"}]}",
+ "time_utc": "2026-12-13T05:34:30Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.75,
+    "people": [
+     "黑色双马尾、黑色刘海、深色皮肤、浅褐色高领拉链外套、睁大眼睛张嘴、抬头震惊表情"
+    ],
+    "props": [],
+    "scene": "灰白放射状集中线背景，周围有黑色与灰色矩形碎片浮动",
+    "text": "无"
+   },
+   {
+    "t0": 2.75,
+    "t1": 5.0,
+    "people": [
+     "黑色短发、深色皮肤、睁大的右眼、面颊有汗滴、侧脸近景"
+    ],
+    "props": [],
+    "scene": "灰白放射状模糊背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 2.88,
+    "t1": 2.88,
+    "region": "右中",
+    "what": "眼睛闭合又睁开，单帧闭眼",
+    "confidence": "高"
+   },
+   {
+    "t0": 2.75,
+    "t1": 5.0,
+    "region": "右下",
+    "what": "面颊汗滴反复出现又消失",
+    "confidence": "中"
+   }
+  ]
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "key": "755b6641920753b45e2d642b538a60f54f3191d497a4974bd96d666f1ba8f44d",
+ "tag": "R063ctl/SPEC/s2c2__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 621,
+  "completion_tokens": 458,
+  "total_tokens": 1079,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 493
+ },
+ "elapsed_s": 2.64,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__reverse"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 3: one wooden pillar\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: one horizontal wooden ledge\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: the tip of one wooden sword\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: one pair of glasses (on a character with a terrified expression, wide dot-like eyes, and sweat drops)\", \"status\": \"CONSISTENT\", \"quote\": \"男性：黑色短发、戴眼镜...表情惊恐、张嘴，面部有汗滴\", \"t0\": 3.12, \"t1\": 4.0}, {\"spec\": \"clip 4: one wooden sword\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: one small stick\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"男性：黑色短发、戴眼镜\", \"t0\": 0.0, \"t1\": 2.88}, {\"spec\": \"clip 4: his spiky hair standing on end\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: one small stick hits the back of his head\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:28:56Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: one wooden pillar",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: one horizontal wooden ledge",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: the tip of one wooden sword",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: one pair of glasses (on a character with a terrified expression, wide dot-like eyes, and sweat drops)",
+    "status": "CONSISTENT",
+    "quote": "男性：黑色短发、戴眼镜...表情惊恐、张嘴，面部有汗滴",
+    "t0": 3.12,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: one wooden sword",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: one small stick",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "男性：黑色短发、戴眼镜",
+    "t0": 0.0,
+    "t1": 2.88
+   },
+   {
+    "spec": "clip 4: his spiky hair standing on end",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: one small stick hits the back of his head",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

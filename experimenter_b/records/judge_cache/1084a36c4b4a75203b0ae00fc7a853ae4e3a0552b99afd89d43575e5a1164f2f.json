@@ -1,0 +1,132 @@
+{
+ "key": "1084a36c4b4a75203b0ae00fc7a853ae4e3a0552b99afd89d43575e5a1164f2f",
+ "tag": "R02d/v3/J2/b/c2/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6192,
+  "completion_tokens": 442,
+  "total_tokens": 6634,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 5936
+ },
+ "elapsed_s": 5.63,
+ "n_images": 25,
+ "meta": {
+  "video": "c2",
+  "segment": 2,
+  "rep": "b",
+  "frame_times": [
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.5833,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5833,
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.5833,
+   7.9167
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c2-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [3.96, 4.08, 4.21], \"reason\": \"眼镜男生在木柱旁瞪大眼睛、张嘴惊恐，身体紧贴木柱退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.71, 4.96, 6.58], \"reason\": \"宽镜头中女生与眼镜男生同处一画面，女生面向他站立并抱臂。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [4.08, 4.71], \"reason\": \"男生惊恐特写中插在木柱上的是一根细长白色木棍/刀身，并非木刀刀尖。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.96, 4.71, 7.92], \"reason\": \"人物身份、发型、服饰与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.96, 4.08, 6.83], \"reason\": \"男生受惊退缩、女生抱臂俯视的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [4.71, 4.96, 7.92], \"reason\": \"画面整体完整，但柱上木刀/木棍闪现式出现，且后段有木棍悬浮未落地的衔接问题。\"}], \"observations\": [{\"id\": \"lovehina-c2-seg2-probe\", \"seen\": \"有一根小木棍从画面外飞入并打到男生后脑附近。\", \"evidence\": [4.71, 4.96]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:53:33Z",
+ "parsed": {
+  "id": "lovehina-c2-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     3.96,
+     4.08,
+     4.21
+    ],
+    "reason": "眼镜男生在木柱旁瞪大眼睛、张嘴惊恐，身体紧贴木柱退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.71,
+     4.96,
+     6.58
+    ],
+    "reason": "宽镜头中女生与眼镜男生同处一画面，女生面向他站立并抱臂。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     4.08,
+     4.71
+    ],
+    "reason": "男生惊恐特写中插在木柱上的是一根细长白色木棍/刀身，并非木刀刀尖。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.96,
+     4.71,
+     7.92
+    ],
+    "reason": "人物身份、发型、服饰与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.96,
+     4.08,
+     6.83
+    ],
+    "reason": "男生受惊退缩、女生抱臂俯视的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.71,
+     4.96,
+     7.92
+    ],
+    "reason": "画面整体完整，但柱上木刀/木棍闪现式出现，且后段有木棍悬浮未落地的衔接问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg2-probe",
+    "seen": "有一根小木棍从画面外飞入并打到男生后脑附近。",
+    "evidence": [
+     4.71,
+     4.96
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "b",
+ "facts_version": "3",
+ "backfilled": true
+}

@@ -1,0 +1,101 @@
+{
+ "key": "a4c373291901ad373cb1a923db7620cf7fabf0730a316d8be60c963730a70977",
+ "tag": "R04/dispute/seam/s2c3->s3c3/J1-seam/s8",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 456,
+  "total_tokens": 4646,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 222
+ },
+ "elapsed_s": 6.85,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s8",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s8",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3->s3c3\", \"before\": {\"people\": \"左侧女性：黑色长直发、齐刘海，白色交领上衣、深蓝百褶裙，双臂交叉，竹剑斜置于肩后；右侧男性：黑色短发、戴眼镜、白色衬衫，背对镜头，手扶木栏。\", \"objects\": \"竹剑（归女性所有，插在背后）；木制建筑与栏杆（场景）。\", \"scene\": \"户外、晴朗蓝天，日式木制走廊或阳台。\"}, \"after\": {\"people\": \"女性：黑色长直发、齐刘海，白色交领上衣（可见），表情严肃，嘴巴开合正在说话。\", \"objects\": \"无可见关键物品。\", \"scene\": \"户外，淡蓝色天空与白云，背景简化。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧女性均为黑色长直发、齐刘海，且均穿着白色交领上衣，面部特征与发型完全一致。男性按规则允许不入镜。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女性双臂交叉、竹剑置于肩后；后段转为近景说话，手持物品及手臂状态因构图不可见，缺乏直接视觉证据确认动作连续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为对峙转特写，前段为对立全景，后段切至女性面部特写，背景由木制建筑淡化为天空，符合允许的变化，空间逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:50:51Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c3",
+  "before": {
+   "people": "左侧女性：黑色长直发、齐刘海，白色交领上衣、深蓝百褶裙，双臂交叉，竹剑斜置于肩后；右侧男性：黑色短发、戴眼镜、白色衬衫，背对镜头，手扶木栏。",
+   "objects": "竹剑（归女性所有，插在背后）；木制建筑与栏杆（场景）。",
+   "scene": "户外、晴朗蓝天，日式木制走廊或阳台。"
+  },
+  "after": {
+   "people": "女性：黑色长直发、齐刘海，白色交领上衣（可见），表情严肃，嘴巴开合正在说话。",
+   "objects": "无可见关键物品。",
+   "scene": "户外，淡蓝色天空与白云，背景简化。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧女性均为黑色长直发、齐刘海，且均穿着白色交领上衣，面部特征与发型完全一致。男性按规则允许不入镜。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女性双臂交叉、竹剑置于肩后；后段转为近景说话，手持物品及手臂状态因构图不可见，缺乏直接视觉证据确认动作连续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为对峙转特写，前段为对立全景，后段切至女性面部特写，背景由木制建筑淡化为天空，符合允许的变化，空间逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

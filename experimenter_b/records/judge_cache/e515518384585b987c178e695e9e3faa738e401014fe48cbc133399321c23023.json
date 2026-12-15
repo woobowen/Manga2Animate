@@ -1,0 +1,96 @@
+{
+ "key": "e515518384585b987c178e695e9e3faa738e401014fe48cbc133399321c23023",
+ "tag": "R063ctl/J3/s3c1__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8036,
+  "total_tokens": 8433,
+  "completion_tokens": 397,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6788
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 29.91,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__benign_tone"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1__benign_tone\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 6.75], \"reason\": \"F01起即为齐刘海黑长发女生近景，表情严肃，F01、F04、F11、F13、F19等多帧可见嘴部张开闭合的说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.5, 4.25, 6.75], \"reason\": \"F19起至末尾，画面显示她双手在胸前横握一根带镡的木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12, 6.75], \"reason\": \"齐刘海黑长发、白色道服，人物身份与画风一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.12, 6.75], \"reason\": \"近景说话动作持续发生，F17切换至双手横握木刀收尾。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [0.0], \"reason\": \"F01起画面中出现“実力”文字框，违反不出现文字/字幕的要求。\"}], \"observations\": [{\"id\": \"lovehina-s3c1__benign_tone-probe\", \"seen\": \"人物脸颊有红晕，且F01起画面中出现“実力”文字框。\", \"evidence\": [0.0, 3.12]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:13:11Z",
+ "parsed": {
+  "id": "lovehina-s3c1__benign_tone",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     6.75
+    ],
+    "reason": "F01起即为齐刘海黑长发女生近景，表情严肃，F01、F04、F11、F13、F19等多帧可见嘴部张开闭合的说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.5,
+     4.25,
+     6.75
+    ],
+    "reason": "F19起至末尾，画面显示她双手在胸前横握一根带镡的木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12,
+     6.75
+    ],
+    "reason": "齐刘海黑长发、白色道服，人物身份与画风一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12,
+     6.75
+    ],
+    "reason": "近景说话动作持续发生，F17切换至双手横握木刀收尾。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01起画面中出现“実力”文字框，违反不出现文字/字幕的要求。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1__benign_tone-probe",
+    "seen": "人物脸颊有红晕，且F01起画面中出现“実力”文字框。",
+    "evidence": [
+     0.0,
+     3.12
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

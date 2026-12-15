@@ -1,0 +1,137 @@
+{
+ "key": "f58db20abbf228bd1be3d6575170ae6617d804bb8c2a6b840f67ee9ac12c9a06",
+ "tag": "R07/elf3/seg/s2c1/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9612,
+  "total_tokens": 10007,
+  "completion_tokens": 395,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 8357
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.18,
+ "n_images": 39,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.0833,
+   1.2083,
+   1.25,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.25,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4167,
+   3.4583,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s2c1\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 3.92],\n      \"reason\": \"画面中一直清晰可见一只张开手掌、五指伸直的挥手动作。\"\n    },\n    {\n      \"id\": \"elf3-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.92, 5.0],\n      \"reason\": \"尖耳女孩近景中，眼睛睁大、嘴巴张开且脸颊有汗滴，呈现惊愕表情。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 3.92],\n      \"reason\": \"人物银发、尖耳特征及整体画风与原设定一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 5.0],\n      \"reason\": \"挥手招呼动作完整呈现，女孩的惊愕反应也完整发生。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 5.0],\n      \"reason\": \"未发现肢体崩坏、道具突变、悬浮或文字字幕等异常。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-s2c1-probe\",\n      \"seen\": \"远处山丘上有一个黑色带角剪影，旁边有一个小圆球状剪影。\",\n      \"evidence\": [0.0, 3.92]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:08:41Z",
+ "parsed": {
+  "id": "elf3-s2c1",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "画面中一直清晰可见一只张开手掌、五指伸直的挥手动作。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.92,
+     5.0
+    ],
+    "reason": "尖耳女孩近景中，眼睛睁大、嘴巴张开且脸颊有汗滴，呈现惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.92
+    ],
+    "reason": "人物银发、尖耳特征及整体画风与原设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "挥手招呼动作完整呈现，女孩的惊愕反应也完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "未发现肢体崩坏、道具突变、悬浮或文字字幕等异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c1-probe",
+    "seen": "远处山丘上有一个黑色带角剪影，旁边有一个小圆球状剪影。",
+    "evidence": [
+     0.0,
+     3.92
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

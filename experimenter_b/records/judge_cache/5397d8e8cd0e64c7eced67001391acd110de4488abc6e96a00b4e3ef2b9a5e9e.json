@@ -1,0 +1,58 @@
+{
+ "key": "5397d8e8cd0e64c7eced67001391acd110de4488abc6e96a00b4e3ef2b9a5e9e",
+ "tag": "R063ctl/L1/s2c3__benign_zoom/1.50/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3099,
+  "completion_tokens": 291,
+  "total_tokens": 3390,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3099
+ },
+ "elapsed_s": 4.74,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__benign_zoom",
+  "t": 1.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.25, \"content\": \"镜头切到反打镜头：左侧站着长发少女，抱臂持木刀；右侧为男主后脑勺，画面右上角有一根从木柱上飞出的木棒。\"}, {\"t\": 1.38, \"content\": \"木棒已飞出画外，右上角仅剩飞行速度线，少女开口说话，男主保持后脑勺视角。\"}, {\"t\": 1.5, \"content\": \"画面同样保持双人构图，少女说话，男主后脑勺，右上角有速度线残迹。\"}, {\"t\": 1.62, \"content\": \"构图无变化，少女说话。\"}, {\"t\": 1.75, \"content\": \"构图无变化，少女继续说话。\"}], \"verdict\": \"LEGAL\", \"t0\": 1.25, \"t1\": 1.75, \"region\": \"画面中心及右上角\", \"evidence\": \"分镜格 Panel 3 到 Panel 4 明确显示木棒从木柱上拔出并飞向男主头部；视频中 F02 到 F03 木棒飞出画外，属于合法的动作表现。\", \"reason\": \"该变化符合原作漫画分镜设计，是一段连续的反打镜头及道具飞出动作，不存在生成错误。\"}",
+ "time_utc": "2026-12-12T16:27:05Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.25,
+    "content": "镜头切到反打镜头：左侧站着长发少女，抱臂持木刀；右侧为男主后脑勺，画面右上角有一根从木柱上飞出的木棒。"
+   },
+   {
+    "t": 1.38,
+    "content": "木棒已飞出画外，右上角仅剩飞行速度线，少女开口说话，男主保持后脑勺视角。"
+   },
+   {
+    "t": 1.5,
+    "content": "画面同样保持双人构图，少女说话，男主后脑勺，右上角有速度线残迹。"
+   },
+   {
+    "t": 1.62,
+    "content": "构图无变化，少女说话。"
+   },
+   {
+    "t": 1.75,
+    "content": "构图无变化，少女继续说话。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 1.25,
+  "t1": 1.75,
+  "region": "画面中心及右上角",
+  "evidence": "分镜格 Panel 3 到 Panel 4 明确显示木棒从木柱上拔出并飞向男主头部；视频中 F02 到 F03 木棒飞出画外，属于合法的动作表现。",
+  "reason": "该变化符合原作漫画分镜设计，是一段连续的反打镜头及道具飞出动作，不存在生成错误。"
+ }
+}

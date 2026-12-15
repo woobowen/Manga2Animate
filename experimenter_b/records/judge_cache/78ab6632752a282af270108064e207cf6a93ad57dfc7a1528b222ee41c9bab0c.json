@@ -1,0 +1,101 @@
+{
+ "key": "78ab6632752a282af270108064e207cf6a93ad57dfc7a1528b222ee41c9bab0c",
+ "tag": "R05b/seam/s2c2->s3c3/S2/t3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "completion_tokens": 423,
+  "total_tokens": 4715,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096
+  },
+  "prompt_cache_hit_tokens": 4096,
+  "prompt_cache_miss_tokens": 196
+ },
+ "elapsed_s": 5.58,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t3",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2->s3c3\", \"before\": {\"people\": \"前景男生：黑色短发、戴眼镜、白衬衫；女生：黑色长直发齐刘海、白色短袖上衣、深色百褶裙，双臂抱胸，手持木刀\", \"objects\": \"女生手持木刀（背在身后）\", \"scene\": \"户外，蓝天白云，左侧木质门框\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海、白色上衣（可见衣领），正说话，面部特写\", \"objects\": \"无可见道具（特写仅到肩部）\", \"scene\": \"户外，蓝天白云背景，淡去背景细节\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾与后段开头的女生均为黑色长直发齐刘海、白色上衣，身份与服饰一致，符合特写切换。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生抱胸且木刀背在身后，后段特写仅到肩部，无法确认木刀与抱胸动作是否延续，属于可察觉但特写裁切可解释的缺失。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"对峙场景切至女生面部特写，背景同为户外蓝天，符合对峙转特写的切镜逻辑，男生不入镜为允许变化。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:08:18Z",
+ "parsed": {
+  "id": "lovehina-s2c2->s3c3",
+  "before": {
+   "people": "前景男生：黑色短发、戴眼镜、白衬衫；女生：黑色长直发齐刘海、白色短袖上衣、深色百褶裙，双臂抱胸，手持木刀",
+   "objects": "女生手持木刀（背在身后）",
+   "scene": "户外，蓝天白云，左侧木质门框"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海、白色上衣（可见衣领），正说话，面部特写",
+   "objects": "无可见道具（特写仅到肩部）",
+   "scene": "户外，蓝天白云背景，淡去背景细节"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾与后段开头的女生均为黑色长直发齐刘海、白色上衣，身份与服饰一致，符合特写切换。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生抱胸且木刀背在身后，后段特写仅到肩部，无法确认木刀与抱胸动作是否延续，属于可察觉但特写裁切可解释的缺失。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "对峙场景切至女生面部特写，背景同为户外蓝天，符合对峙转特写的切镜逻辑，男生不入镜为允许变化。"
+   }
+  ],
+  "review_needed": false
+ }
+}

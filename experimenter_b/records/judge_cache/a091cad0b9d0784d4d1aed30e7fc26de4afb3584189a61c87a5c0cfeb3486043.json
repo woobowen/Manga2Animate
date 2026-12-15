@@ -1,0 +1,102 @@
+{
+ "key": "a091cad0b9d0784d4d1aed30e7fc26de4afb3584189a61c87a5c0cfeb3486043",
+ "tag": "R07/elf3/seam/s2c1->s3c3/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 466,
+  "total_tokens": 5233,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4767
+ },
+ "elapsed_s": 14.38,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1->s3c3\", \"before\": {\"people\": \"精灵女性（银白长发、紫瞳、尖耳、紫色衣领），表情惊讶、睁大眼、张嘴、额头有阴影和汗滴\", \"objects\": \"无可见手持物品\", \"scene\": \"极近景面部特写，背景暗蓝模糊\"}, \"after\": {\"people\": \"黑发少年（蓝黑发、蓝色外套、白内衬、深色裤、佩剑），奔跑中手持长剑，身后有多个类似恐龙的生物（绿/棕色）从烟尘中追出\", \"objects\": \"长剑（少年手持）、烟尘云团（背景大面积）\", \"scene\": \"户外沙土地面，蓝天，大片烟尘，中远景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为银白长发紫瞳精灵女性面部特写，后段为黑发蓝衣少年全身奔跑，人物和服饰完全不同，无延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段人物静止震惊表情，无手持物品；后段人物奔跑挥剑，身后有追兵，动作和物品状态完全跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为反应转揭示，前段为惊讶反应，后段揭示追逐场面，符合叙事逻辑；但前段为暗背景面部特写，后段直接切到远景户外奔跑，景别和空间变化剧烈，虽允许扩大景别，但缺乏过渡，有可察觉的跳跃感。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:17:09Z",
+ "parsed": {
+  "id": "elf3-s2c1->s3c3",
+  "before": {
+   "people": "精灵女性（银白长发、紫瞳、尖耳、紫色衣领），表情惊讶、睁大眼、张嘴、额头有阴影和汗滴",
+   "objects": "无可见手持物品",
+   "scene": "极近景面部特写，背景暗蓝模糊"
+  },
+  "after": {
+   "people": "黑发少年（蓝黑发、蓝色外套、白内衬、深色裤、佩剑），奔跑中手持长剑，身后有多个类似恐龙的生物（绿/棕色）从烟尘中追出",
+   "objects": "长剑（少年手持）、烟尘云团（背景大面积）",
+   "scene": "户外沙土地面，蓝天，大片烟尘，中远景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为银白长发紫瞳精灵女性面部特写，后段为黑发蓝衣少年全身奔跑，人物和服饰完全不同，无延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段人物静止震惊表情，无手持物品；后段人物奔跑挥剑，身后有追兵，动作和物品状态完全跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为反应转揭示，前段为惊讶反应，后段揭示追逐场面，符合叙事逻辑；但前段为暗背景面部特写，后段直接切到远景户外奔跑，景别和空间变化剧烈，虽允许扩大景别，但缺乏过渡，有可察觉的跳跃感。"
+   }
+  ],
+  "review_needed": false
+ }
+}

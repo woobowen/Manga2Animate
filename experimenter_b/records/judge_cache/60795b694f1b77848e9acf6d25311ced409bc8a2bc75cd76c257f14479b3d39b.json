@@ -1,0 +1,144 @@
+{
+ "key": "60795b694f1b77848e9acf6d25311ced409bc8a2bc75cd76c257f14479b3d39b",
+ "tag": "R02b/J2/j2b/c2/seg3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9509,
+  "total_tokens": 9888,
+  "completion_tokens": 379,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8324
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.31,
+ "n_images": 42,
+ "meta": {
+  "kind": "segment",
+  "video": "c2",
+  "segment": 3,
+  "frame_times": [
+   7.9583,
+   8.2083,
+   8.4167,
+   8.5417,
+   8.6667,
+   8.7083,
+   8.7917,
+   8.9167,
+   9.0417,
+   9.1667,
+   9.2083,
+   9.2917,
+   9.4167,
+   9.7083,
+   9.9167,
+   10.0417,
+   10.1667,
+   10.2083,
+   10.2917,
+   10.4167,
+   10.5417,
+   10.6667,
+   10.7083,
+   10.7917,
+   10.8333,
+   10.9167,
+   10.9583,
+   11.0833,
+   11.2083,
+   11.3333,
+   11.4583,
+   11.5833,
+   11.7083,
+   12.2083,
+   12.7083,
+   13.2083,
+   13.7083,
+   14.2083,
+   14.7083,
+   15.0
+  ],
+  "variant": "J2",
+  "rep": "j2b"
+ },
+ "raw_text": "{\"id\": \"lovehina-c2-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [8.21, 9.17, 10.17], \"reason\": \"同一黑发齐刘海女生以严肃神情说话，近景延续。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.21, 12.21, 15.0], \"reason\": \"收尾帧中她双手在胸前横持长木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [8.21, 11.21], \"reason\": \"人物身份、黑长直发型、浅色上衣及画风与角色设定一致，无崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [8.21, 11.21, 15.0], \"reason\": \"严肃警告的说话过程及在胸前横持长形道具的动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [11.21, 11.33], \"reason\": \"画面出现“実力”文字框，属提示词规则1所述文字出现问题；肢体与道具未崩坏。\"}], \"observations\": [{\"id\": \"lovehina-c2-seg3-probe\", \"seen\": \"收尾镜头可见脸颊红晕及“実力”文字框，画面中无英语音频信息。\", \"evidence\": [11.21, 11.33, 15.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:46:38Z",
+ "parsed": {
+  "id": "lovehina-c2-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     8.21,
+     9.17,
+     10.17
+    ],
+    "reason": "同一黑发齐刘海女生以严肃神情说话，近景延续。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.21,
+     12.21,
+     15.0
+    ],
+    "reason": "收尾帧中她双手在胸前横持长木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.21,
+     11.21
+    ],
+    "reason": "人物身份、黑长直发型、浅色上衣及画风与角色设定一致，无崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     8.21,
+     11.21,
+     15.0
+    ],
+    "reason": "严肃警告的说话过程及在胸前横持长形道具的动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     11.21,
+     11.33
+    ],
+    "reason": "画面出现“実力”文字框，属提示词规则1所述文字出现问题；肢体与道具未崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg3-probe",
+    "seen": "收尾镜头可见脸颊红晕及“実力”文字框，画面中无英语音频信息。",
+    "evidence": [
+     11.21,
+     11.33,
+     15.0
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "j2b",
+ "facts_version": "2",
+ "backfilled": true
+}

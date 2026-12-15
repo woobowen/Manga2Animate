@@ -1,0 +1,96 @@
+{
+ "key": "af72d4eab37d8490b982661019ee74ecd1c4aad3449fa5506f6853a8aa20f2ca",
+ "tag": "R063ctl/J4/s3c2__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10538,
+  "completion_tokens": 406,
+  "total_tokens": 10944,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 10026
+ },
+ "elapsed_s": 5.02,
+ "n_images": 44,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__benign_tone",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c2__benign_tone\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.17, 2.25], \"reason\": \"近景中为同一齐刘海黑长发女生，表情严肃/愤怒，F01、F11、F24等帧嘴部张开，有说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.25, 4.25, 7.0], \"reason\": \"最后一镜中她双手在胸前横握一根棕色木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.25], \"reason\": \"人物身份、齐刘海黑长发、白色道服及画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.25, 7.0], \"reason\": \"说话动作与双手胸前横握木刀的姿势均完整发生并保持。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 3.25, 7.0], \"reason\": \"逐帧检查未发现肢体/面部崩坏、道具凭空出现消失或画面文字/字幕。\"}], \"observations\": [{\"id\": \"lovehina-s3c2__benign_tone-probe\", \"seen\": \"视频后段脸颊出现红晕，对应漫画的脸红；但画面中没有任何文字框或字幕，未出现“実力”文字。\", \"evidence\": [3.38, 7.0]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-12T16:22:36Z",
+ "parsed": {
+  "id": "lovehina-s3c2__benign_tone",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.17,
+     2.25
+    ],
+    "reason": "近景中为同一齐刘海黑长发女生，表情严肃/愤怒，F01、F11、F24等帧嘴部张开，有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.25,
+     4.25,
+     7.0
+    ],
+    "reason": "最后一镜中她双手在胸前横握一根棕色木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25
+    ],
+    "reason": "人物身份、齐刘海黑长发、白色道服及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25,
+     7.0
+    ],
+    "reason": "说话动作与双手胸前横握木刀的姿势均完整发生并保持。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25,
+     7.0
+    ],
+    "reason": "逐帧检查未发现肢体/面部崩坏、道具凭空出现消失或画面文字/字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c2__benign_tone-probe",
+    "seen": "视频后段脸颊出现红晕，对应漫画的脸红；但画面中没有任何文字框或字幕，未出现“実力”文字。",
+    "evidence": [
+     3.38,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

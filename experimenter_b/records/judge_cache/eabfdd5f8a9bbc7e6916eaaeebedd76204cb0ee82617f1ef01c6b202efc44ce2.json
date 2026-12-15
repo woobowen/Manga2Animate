@@ -1,0 +1,133 @@
+{
+ "key": "eabfdd5f8a9bbc7e6916eaaeebedd76204cb0ee82617f1ef01c6b202efc44ce2",
+ "tag": "R02b/J2/j2a/c2/seg3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9509,
+  "completion_tokens": 289,
+  "total_tokens": 9798,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 9253
+ },
+ "elapsed_s": 5.73,
+ "n_images": 42,
+ "meta": {
+  "kind": "segment",
+  "video": "c2",
+  "segment": 3,
+  "frame_times": [
+   7.9583,
+   8.2083,
+   8.4167,
+   8.5417,
+   8.6667,
+   8.7083,
+   8.7917,
+   8.9167,
+   9.0417,
+   9.1667,
+   9.2083,
+   9.2917,
+   9.4167,
+   9.7083,
+   9.9167,
+   10.0417,
+   10.1667,
+   10.2083,
+   10.2917,
+   10.4167,
+   10.5417,
+   10.6667,
+   10.7083,
+   10.7917,
+   10.8333,
+   10.9167,
+   10.9583,
+   11.0833,
+   11.2083,
+   11.3333,
+   11.4583,
+   11.5833,
+   11.7083,
+   12.2083,
+   12.7083,
+   13.2083,
+   13.7083,
+   14.2083,
+   14.7083,
+   15.0
+  ],
+  "variant": "J2",
+  "rep": "j2a"
+ },
+ "raw_text": "{\"id\":\"lovehina-c2-seg3\",\"facts\":[{\"id\":\"lovehina-S3-F1\",\"status\":\"PASS\",\"evidence\":[8.21],\"reason\":\"F02至F28显示同一名黑发女生以严肃表情特写说话。\"},{\"id\":\"lovehina-S3-F2\",\"status\":\"PASS\",\"evidence\":[11.21],\"reason\":\"从F29起，该女生双手在胸前横持一件长形木剑状道具。\"}],\"items\":[{\"name\":\"人物与画风\",\"score\":\"1\",\"evidence\":[8.21,11.21],\"reason\":\"角色与原作相符：黑发齐刘海女生，严肃表情，穿着相同制服；画风一致。\"},{\"name\":\"动作完成\",\"score\":\"1\",\"evidence\":[8.21,11.21],\"reason\":\"女生的警告与后续在胸前持道具的动作，在给定帧中均有可见呈现。\"},{\"name\":\"画面完整性\",\"score\":\"0.5\",\"evidence\":[11.21],\"reason\":\"F29起画面中出现“実力”文字框；没有可见的肢体或面部崩坏。\"}],\"observations\":[{\"id\":\"lovehina-c2-seg3-probe\",\"seen\":\"从F29起可见脸颊泛红；从F29起固定出现“実力”文字框。\",\"evidence\":[11.21]}],\"review_needed\":false}",
+ "time_utc": "2026-12-12T12:46:07Z",
+ "parsed": {
+  "id": "lovehina-c2-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     8.21
+    ],
+    "reason": "F02至F28显示同一名黑发女生以严肃表情特写说话。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.21
+    ],
+    "reason": "从F29起，该女生双手在胸前横持一件长形木剑状道具。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.21,
+     11.21
+    ],
+    "reason": "角色与原作相符：黑发齐刘海女生，严肃表情，穿着相同制服；画风一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     8.21,
+     11.21
+    ],
+    "reason": "女生的警告与后续在胸前持道具的动作，在给定帧中均有可见呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     11.21
+    ],
+    "reason": "F29起画面中出现“実力”文字框；没有可见的肢体或面部崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg3-probe",
+    "seen": "从F29起可见脸颊泛红；从F29起固定出现“実力”文字框。",
+    "evidence": [
+     11.21
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "j2a",
+ "facts_version": "2",
+ "backfilled": true
+}

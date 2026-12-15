@@ -1,0 +1,45 @@
+{
+ "key": "3438b8af593002fd7a991d58b204f5f09606c9c867033d2030598087fc9987ce",
+ "tag": "R063ctl/SPEC/s3c1__orig/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 425,
+  "completion_tokens": 90,
+  "total_tokens": 515,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 425
+ },
+ "elapsed_s": 1.92,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__orig"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"木质刀，数量为一把\", \"status\": \"CONSISTENT\", \"quote\": \"少女、1、木质、棕色木刀\", \"t0\": 3.12, \"t1\": 7.0}, {\"spec\": \"一个小文本框\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": null, \"t1\": null}]}",
+ "time_utc": "2026-12-12T16:29:11Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "木质刀，数量为一把",
+    "status": "CONSISTENT",
+    "quote": "少女、1、木质、棕色木刀",
+    "t0": 3.12,
+    "t1": 7.0
+   },
+   {
+    "spec": "一个小文本框",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": null,
+    "t1": null
+   }
+  ]
+ }
+}

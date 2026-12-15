@@ -1,0 +1,45 @@
+{
+ "key": "68b254836a3fb7d5d3c46506960fc4636c0666685a6aa5559599b33da4677c8f",
+ "tag": "R07/kick/SPEC/s2c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 490,
+  "completion_tokens": 180,
+  "total_tokens": 670,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 362
+ },
+ "elapsed_s": 2.34,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"画面中央恰好有一名角色可见（背景人物可模糊或缺失）\", \"status\": \"CONSISTENT\", \"quote\": \"黑发双马尾少女，身穿浅卡其色高领拉链外套，睁大眼睛、张嘴，表情惊恐，脸部有汗滴，身体基本静止\", \"t0\": 0.0, \"t1\": 2.75}, {\"spec\": \"角色1（少女）：黑色长发扎成双马尾（极近特写可隐藏马尾）\", \"status\": \"CONSISTENT\", \"quote\": \"黑发双马尾少女，身穿浅卡其色高领拉链外套，睁大眼睛、张嘴，表情惊恐，脸部有汗滴，身体基本静止\", \"t0\": 0.0, \"t1\": 2.75}]}",
+ "time_utc": "2026-12-13T05:39:40Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "画面中央恰好有一名角色可见（背景人物可模糊或缺失）",
+    "status": "CONSISTENT",
+    "quote": "黑发双马尾少女，身穿浅卡其色高领拉链外套，睁大眼睛、张嘴，表情惊恐，脸部有汗滴，身体基本静止",
+    "t0": 0.0,
+    "t1": 2.75
+   },
+   {
+    "spec": "角色1（少女）：黑色长发扎成双马尾（极近特写可隐藏马尾）",
+    "status": "CONSISTENT",
+    "quote": "黑发双马尾少女，身穿浅卡其色高领拉链外套，睁大眼睛、张嘴，表情惊恐，脸部有汗滴，身体基本静止",
+    "t0": 0.0,
+    "t1": 2.75
+   }
+  ]
+ }
+}

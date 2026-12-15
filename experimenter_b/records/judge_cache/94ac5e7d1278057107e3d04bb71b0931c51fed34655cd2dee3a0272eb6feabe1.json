@@ -1,0 +1,128 @@
+{
+ "key": "94ac5e7d1278057107e3d04bb71b0931c51fed34655cd2dee3a0272eb6feabe1",
+ "tag": "R07/elf3/seg/WHc1w2/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8195,
+  "total_tokens": 8605,
+  "completion_tokens": 410,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7013
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 28.69,
+ "n_images": 32,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   5.25,
+   5.375,
+   5.5,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.5,
+   7.0,
+   7.25,
+   7.375,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.5,
+   8.5833,
+   8.7083,
+   8.8333,
+   8.9583,
+   9.0,
+   9.0833,
+   9.2083,
+   9.3333,
+   9.4583,
+   9.5,
+   9.9583
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc1w2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [5.25], \"reason\": \"F01 起即清楚显示画面前景一只张开五指的手掌，掌心朝向镜头，保持到约 7.62s。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [7.88], \"reason\": \"F14–F30 尖耳银发女孩近景，双眼圆睁、张嘴、冒汗，眉间阴影线，符合惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [5.25, 14.0], \"reason\": \"前景手掌与银发尖耳女孩的身份、发型、服饰、画风均与角色设定一致，未见明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [5.25, 7.62, 7.88], \"reason\": \"挥手招呼（张开手掌）完整呈现，随后切至女孩惊愕反应近景，节拍完整。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [5.38], \"reason\": \"F02–F05 画面右侧出现一个蓝衣人物快速入画又消失的残影，属于无交代的物体出现/消失。\"}], \"observations\": [{\"id\": \"elf3-WHc1w2-probe\", \"seen\": \"远处山丘顶上有黑色剪影，带小角状/耳状突出，与分镜第 3 格一致；喊话者未在画面中正面出现。\", \"evidence\": [5.25, 7.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:27:03Z",
+ "parsed": {
+  "id": "elf3-WHc1w2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     5.25
+    ],
+    "reason": "F01 起即清楚显示画面前景一只张开五指的手掌，掌心朝向镜头，保持到约 7.62s。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     7.88
+    ],
+    "reason": "F14–F30 尖耳银发女孩近景，双眼圆睁、张嘴、冒汗，眉间阴影线，符合惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     5.25,
+     14.0
+    ],
+    "reason": "前景手掌与银发尖耳女孩的身份、发型、服饰、画风均与角色设定一致，未见明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     5.25,
+     7.62,
+     7.88
+    ],
+    "reason": "挥手招呼（张开手掌）完整呈现，随后切至女孩惊愕反应近景，节拍完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     5.38
+    ],
+    "reason": "F02–F05 画面右侧出现一个蓝衣人物快速入画又消失的残影，属于无交代的物体出现/消失。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc1w2-probe",
+    "seen": "远处山丘顶上有黑色剪影，带小角状/耳状突出，与分镜第 3 格一致；喊话者未在画面中正面出现。",
+    "evidence": [
+     5.25,
+     7.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

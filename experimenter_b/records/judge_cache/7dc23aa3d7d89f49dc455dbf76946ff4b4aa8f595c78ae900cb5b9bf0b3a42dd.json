@@ -1,0 +1,137 @@
+{
+ "key": "7dc23aa3d7d89f49dc455dbf76946ff4b4aa8f595c78ae900cb5b9bf0b3a42dd",
+ "tag": "R02/control/repeat/seg3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8994,
+  "total_tokens": 9413,
+  "completion_tokens": 419,
+  "prompt_tokens_details": {
+   "cached_tokens": 8960,
+   "image_tokens": 7940
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 19.39,
+ "n_images": 40,
+ "meta": {
+  "step": "controls",
+  "control": "repeat",
+  "segment": 3,
+  "frame_times": [
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.75,
+   9.25,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.75,
+   9.8333,
+   9.9583,
+   10.0833,
+   10.2083,
+   10.25,
+   10.2917,
+   10.3333,
+   10.4167,
+   10.5417,
+   10.6667,
+   10.75,
+   10.7917,
+   10.9167,
+   11.0417,
+   11.1667,
+   11.25,
+   11.2917,
+   11.75,
+   12.25,
+   12.75,
+   13.25,
+   13.75,
+   14.25,
+   14.75,
+   15.0
+  ],
+  "n_frames": 38
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [7.62, 9.58], \"reason\": \"F02 至 F36 中同一名黑发女生均处于近景，表情严肃且嘴部有说话动作，延续了警告的语气。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [10.92, 14.25], \"reason\": \"F26 起可见她的双手在胸前横持一根木制长形道具，一直持续到结尾。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [7.5, 11.04], \"reason\": \"黑发齐刘海、白色衣领、严肃表情都与角色设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [10.79, 11.04], \"reason\": \"有横持木棍的完成姿态，但 F25 到 F26 之间从无道具切到有道具，缺少抬手过程，动作起始不完整。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [10.79, 11.17], \"reason\": \"F25 画面中突然凭空出现长木棍，且 F26 至 F38 出现“実力”文字框，违反不画文字的输出约定。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg3-probe\", \"seen\": \"F25 开始出现脸红效果；F26 至 F38 画面中始终带有“実力”文字框，出现文字属于输出格式问题。\", \"evidence\": [10.79, 10.92]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:38:46Z",
+ "parsed": {
+  "id": "lovehina-c1-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     7.62,
+     9.58
+    ],
+    "reason": "F02 至 F36 中同一名黑发女生均处于近景，表情严肃且嘴部有说话动作，延续了警告的语气。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     10.92,
+     14.25
+    ],
+    "reason": "F26 起可见她的双手在胸前横持一根木制长形道具，一直持续到结尾。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     7.5,
+     11.04
+    ],
+    "reason": "黑发齐刘海、白色衣领、严肃表情都与角色设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     10.79,
+     11.04
+    ],
+    "reason": "有横持木棍的完成姿态，但 F25 到 F26 之间从无道具切到有道具，缺少抬手过程，动作起始不完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     10.79,
+     11.17
+    ],
+    "reason": "F25 画面中突然凭空出现长木棍，且 F26 至 F38 出现“実力”文字框，违反不画文字的输出约定。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg3-probe",
+    "seen": "F25 开始出现脸红效果；F26 至 F38 画面中始终带有“実力”文字框，出现文字属于输出格式问题。",
+    "evidence": [
+     10.79,
+     10.92
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "repeat1",
+ "facts_version": "2",
+ "backfilled": true
+}

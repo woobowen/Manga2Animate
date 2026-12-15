@@ -1,0 +1,3021 @@
+{
+ "prompt": "J4 (observe -> compare)",
+ "frames": "P2 (same as J2/J3)",
+ "rows": [
+  {
+   "unit": "s1c1",
+   "sample": "u1",
+   "seg": 1,
+   "observe": {
+    "key": "5c63680cad2ca78ed469b43d306ed435d55bbacdb501ee9d3d5e39f84b887762",
+    "cached": true,
+    "elapsed_s": 21.2,
+    "usage": {
+     "prompt_tokens": 5854,
+     "total_tokens": 6122,
+     "completion_tokens": 268,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 5184
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "0322b07b1e55a10a8ad86233533956f0e0ed3203543c75738bbd8bde7c17557c",
+    "cached": true,
+    "elapsed_s": 5.03,
+    "usage": {
+     "prompt_tokens": 7550,
+     "completion_tokens": 481,
+     "total_tokens": 8031,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "prompt_cache_hit_tokens": 768,
+     "prompt_cache_miss_tokens": 6782
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 2.5,
+      "t1": 4.0,
+      "region": "右下",
+      "what": "一个深色包袋在女性右侧出现，与画面脱离，似乎悬浮或下落，无明确持有者",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场镜头即为齐刘海黑发女生眼部近景，眼神锐利警觉。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5,
+       2.62,
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "女生手持木刀，右臂高举，身体前倾呈挥刀出击姿态。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧栏杆后可见戴眼镜、穿白衬衫的黑发男生露出头部。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.5,
+     "t1": 4.0,
+     "region": "画面右侧",
+     "evidence": "深色包袋凭空出现并悬浮，无持有者支撑。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c1",
+   "sample": "u2",
+   "seg": 1,
+   "observe": {
+    "key": "b2a36fcecf55d6493b0bb65a95c9f0194fa48ba834add752c491ba49665a2836",
+    "cached": true,
+    "elapsed_s": 4.88,
+    "usage": {
+     "prompt_tokens": 5854,
+     "completion_tokens": 222,
+     "total_tokens": 6076,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 5854
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "4e74fee740ff16a51d7bd6aa54788cd347f3d151b6dd412b1d28ab21886d0058",
+    "cached": true,
+    "elapsed_s": 5.03,
+    "usage": {
+     "prompt_tokens": 7505,
+     "completion_tokens": 461,
+     "total_tokens": 7966,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 7249
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场为齐刘海黑发女生眼睛特写，目光斜视警觉。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5,
+       2.62,
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "女生右手持木刀高举，身体前倾作挥刀状。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧可见戴圆眼镜男生躲在栏杆后露头。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 2.62,
+     "t1": 4.0,
+     "region": "画面右下方",
+     "evidence": "深色书包和肩带悬浮于空中，无人物手持或接触。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c1",
+   "sample": "u3",
+   "seg": 1,
+   "observe": {
+    "key": "9e4bdbcf022719b23a699d87af3a1243e1b72b8b6ab6e0867e658c00130abd74",
+    "cached": true,
+    "elapsed_s": 22.61,
+    "usage": {
+     "prompt_tokens": 5854,
+     "total_tokens": 6212,
+     "completion_tokens": 358,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 5184
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "485404683709b540bca2a61e6e406630b5dea6510e71ecb1608c94bcce603b1a",
+    "cached": true,
+    "elapsed_s": 33.93,
+    "usage": {
+     "prompt_tokens": 7640,
+     "total_tokens": 8160,
+     "completion_tokens": 520,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 5852
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 2.5,
+      "t1": 2.5,
+      "region": "中心",
+      "what": "画面构图从一个场景切换到了一个完全不同的场景中，并且女子的右手中出现了一把木刀",
+      "confidence": "中"
+     },
+     {
+      "t0": 2.62,
+      "t1": 4.0,
+      "region": "中心",
+      "what": "女子的左手同时握着一把木刀，且右手的木刀举起，两者交替挥舞",
+      "confidence": "低"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场0-0.25秒有齐刘海黑发女生眼睛的近景，目光锐利警觉。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PARTIAL",
+      "evidence": [
+       2.5,
+       2.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "2.5秒起女生举起木刀做出挥击预备动作，但至4秒仍未看到完整的挥出或前冲动作。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧可见戴眼镜的男生躲在木栏杆后露出头部。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 2.75,
+     "t1": 3.75,
+     "region": "人物右手与腰侧",
+     "evidence": "女生右手挥动木刀时，腰侧/下方同时出现另一把木刀，或木刀与手部位置关系错乱。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c2",
+   "sample": "u1",
+   "seg": 1,
+   "observe": {
+    "key": "aa723a6a14a5437c55231c9e30fb349218f161e08a3dfecadc811916ab0cd235",
+    "cached": true,
+    "elapsed_s": 20.73,
+    "usage": {
+     "prompt_tokens": 5651,
+     "total_tokens": 5956,
+     "completion_tokens": 305,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 4992
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "635b676a4afb66ba8e773159b29b985c6e14bdec5ed412de489401d7323715c2",
+    "cached": true,
+    "elapsed_s": 31.95,
+    "usage": {
+     "prompt_tokens": 7384,
+     "total_tokens": 7906,
+     "completion_tokens": 522,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 5660
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 2.67,
+      "t1": 4.0,
+      "region": "右中",
+      "what": "深色长条包没有持有人，背带悬空甩动，且包体在空中漂浮，伴随速度线",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场帧显示齐刘海黑发女生的脸部近景，皱眉斜视，目光警觉怀疑。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PARTIAL",
+      "evidence": [
+       2.67,
+       3.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "女生双手举刀过肩摆出挥刀架势并喊叫，但视频中未见明显前冲或挥出动作，仅呈现起始姿态。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧可见戴圆框眼镜、黑发白衬衫的男生躲在木栏杆后露出上半身。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.67,
+     "t1": 4.0,
+     "region": "右中",
+     "evidence": "深色长条包无持有人悬浮，背带悬空甩动，包体在空中漂浮。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c2",
+   "sample": "u2",
+   "seg": 1,
+   "observe": {
+    "key": "c7e3fd5964481339fc26f2fe640a8ba645d182034b07dbb2b20f9d2a6b3daa71",
+    "cached": true,
+    "elapsed_s": 41.29,
+    "usage": {
+     "prompt_tokens": 5651,
+     "total_tokens": 6230,
+     "completion_tokens": 579,
+     "prompt_tokens_details": {
+      "cached_tokens": 5632,
+      "image_tokens": 4992
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": "parse: Expecting ',' delimiter: line 1 column 734 (char 733)"
+   },
+   "compare": {
+    "key": "6057384e6ad672385f063693f124405aa9663d80029871a31289e4b3a0bfb527",
+    "cached": true,
+    "elapsed_s": 58.44,
+    "usage": {
+     "prompt_tokens": 7091,
+     "total_tokens": 7706,
+     "completion_tokens": 615,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 5660
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 0,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01到F10：齐刘海黑发女生的眼部近景，眼神警觉/怀疑。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PARTIAL",
+      "evidence": [
+       2.67,
+       3.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "F12-F21：女生手持木刀摆出架势、张嘴怒喝，但只显示准备/蓄力；到最后可见的帧F26，没有明确显示她在画面中向前冲刺或挥出，由于挥击可能落在最后可见帧之后，判PARTIAL。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01到F10：戴眼镜的男生在栏杆后面探出头，从右侧可见。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 2.75,
+     "t1": 4.0,
+     "region": "画面右前景",
+     "evidence": "黑色刀袋从F12到F26无支撑地悬浮。",
+     "severity": "中",
+     "uncertain": "分镜中有落下的刀袋，但视频没有显示它落下或与任何人产生连接。"
+    }
+   ]
+  },
+  {
+   "unit": "s1c2",
+   "sample": "u3",
+   "seg": 1,
+   "observe": {
+    "key": "93e4efc25676dd1cd87202011445f9f647315df5b7d904d2d05779006f094c39",
+    "cached": true,
+    "elapsed_s": 30.34,
+    "usage": {
+     "prompt_tokens": 5651,
+     "total_tokens": 6035,
+     "completion_tokens": 384,
+     "prompt_tokens_details": {
+      "cached_tokens": 5632,
+      "image_tokens": 4992
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "ba25b311e3d9b7bc2f7916c8bd86dfca3dbfc808f716ec7f3ea46533a43372b3",
+    "cached": true,
+    "elapsed_s": 6.26,
+    "usage": {
+     "prompt_tokens": 7463,
+     "completion_tokens": 400,
+     "total_tokens": 7863,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 6951
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 3,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场镜头中左侧黑发齐刘海女生的眼部近景，目光锐利警觉。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.67,
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "女生双手握刀过肩，身体前倾做出挥砍动作，并非静止站立。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧可见戴圆框眼镜的男生躲在木质栏杆后探出头。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s1c3",
+   "sample": "u1",
+   "seg": 1,
+   "observe": {
+    "key": "20b31c8430a268fd80ece7ae00a38b2a602d5228140e8800ac16b55af66a43ec",
+    "cached": true,
+    "elapsed_s": 5.25,
+    "usage": {
+     "prompt_tokens": 6057,
+     "completion_tokens": 294,
+     "total_tokens": 6351,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 5929
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "0342c614a2c4e254d538e19cb7e8d11f61ab8ca6378ce3e66ecc3c71e5abf441",
+    "cached": true,
+    "elapsed_s": 40.99,
+    "usage": {
+     "prompt_tokens": 7780,
+     "total_tokens": 8227,
+     "completion_tokens": 447,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 6044
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 2.5,
+      "t1": 4.0,
+      "region": "右中",
+      "what": "深蓝色书包没有可见的持有者，悬浮在空中，且与女性挥刀动作没有物理接触，不符合重力或抛掷轨迹",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场画面是齐刘海黑发女生的左眼近景特写，目光警觉，表情严肃。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5,
+       2.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "女生双手握着木刀，摆出前冲挥刀的姿势，头发飘动。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧可以看到一个戴圆眼镜的男生躲在木栏杆后面，露出头和手。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.5,
+     "t1": 4.0,
+     "region": "右中",
+     "evidence": "深蓝色书包悬空漂浮，没有支撑，也没有和女生挥刀的动作物理接触。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c3",
+   "sample": "u2",
+   "seg": 1,
+   "observe": {
+    "key": "2f02b5fb873037f03896db3759b83de478bc971a93f6c0d59d8e57ae55b75dbc",
+    "cached": true,
+    "elapsed_s": 6.03,
+    "usage": {
+     "prompt_tokens": 6057,
+     "completion_tokens": 270,
+     "total_tokens": 6327,
+     "prompt_tokens_details": {
+      "cached_tokens": 5888
+     },
+     "prompt_cache_hit_tokens": 5888,
+     "prompt_cache_miss_tokens": 169
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "997cb146af73c6f53c34a86e9677e7e74cf90bd6714f7d55326fe5825e2dab54",
+    "cached": true,
+    "elapsed_s": 45.49,
+    "usage": {
+     "prompt_tokens": 7756,
+     "total_tokens": 8240,
+     "completion_tokens": 484,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 6044
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 2.5,
+      "t1": 4.0,
+      "region": "右中",
+      "what": "深蓝色书包悬浮在空中，没有可见的支撑物或悬挂点",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场0秒起即为黑发齐刘海女生的眼部近景，眉毛紧蹙，目光警惕。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "2.5秒起女生右手持木刀，身体前倾呈挥出的攻击姿态，非站立不动。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "0秒起画面右后方可见戴圆框眼镜的男生躲在木栏杆后露出头来。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 2.5,
+     "t1": 4.0,
+     "region": "画面右侧中上部",
+     "evidence": "深蓝色包（书包）无支撑地悬浮在空中，",
+     "severity": "",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c3",
+   "sample": "u3",
+   "seg": 1,
+   "observe": {
+    "key": "9ce36f8f6fbfd4a33dcea539a3a722c19250966ff77847defb757e3d085c3be7",
+    "cached": true,
+    "elapsed_s": 19.28,
+    "usage": {
+     "prompt_tokens": 6057,
+     "total_tokens": 6348,
+     "completion_tokens": 291,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 5376
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "97006f93ce17c5b227f24eff8227bfd9a3e3071fc9a57c5991bcfafab86c94ee",
+    "cached": true,
+    "elapsed_s": 5.72,
+    "usage": {
+     "prompt_tokens": 7776,
+     "completion_tokens": 604,
+     "total_tokens": 8380,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 7264
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 2.5,
+      "t1": 4.0,
+      "region": "右中",
+      "what": "深蓝色包在没有被手持的情况下悬浮在空中，且位置随帧轻微变化",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.25,
+       0.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场为齐刘海黑发女生眼睛的近景，眼神严肃警觉。"
+     },
+     "lovehina-S1-F2": {
+      "status": "PARTIAL",
+      "evidence": [
+       2.5,
+       2.75,
+       3.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "2.5秒起女生手持木刀摆出挥砍姿势，但视频中未见大幅度前冲或挥出动作。"
+     },
+     "lovehina-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.75,
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧可见戴圆框眼镜的男生躲在木栏杆后露出头部。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.5,
+     "t1": 4.0,
+     "region": "画面右侧",
+     "evidence": "深蓝色包没有任何支撑地悬浮在空中，且位置随帧变化。",
+     "severity": "中",
+     "uncertain": "可能为表现被击飞的动画效果，但缺少抛出或连接的逻辑。"
+    }
+   ]
+  },
+  {
+   "unit": "s2c1",
+   "sample": "u1",
+   "seg": 2,
+   "observe": {
+    "key": "715716f84fd4a48ed21ea841278954b453dc7184f86a81cf3ac740e940aadaf0",
+    "cached": true,
+    "elapsed_s": 29.52,
+    "usage": {
+     "prompt_tokens": 6463,
+     "total_tokens": 6997,
+     "completion_tokens": 534,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 5760
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "86694585acfd21c0b07f1424142d428707cca3d781049d8673a9486c468b4ad0",
+    "cached": true,
+    "elapsed_s": 6.08,
+    "usage": {
+     "prompt_tokens": 8521,
+     "completion_tokens": 706,
+     "total_tokens": 9227,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "prompt_cache_hit_tokens": 768,
+     "prompt_cache_miss_tokens": 7753
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 4,
+    "anomalies": [
+     {
+      "t0": 0.12,
+      "t1": 0.67,
+      "region": "左中",
+      "what": "木桩出现并插入木柱，随后镜头切换后木桩消失",
+      "confidence": "中"
+     },
+     {
+      "t0": 0.67,
+      "t1": 1.75,
+      "region": "右上",
+      "what": "女孩身后的长木棒从无到有出现",
+      "confidence": "中"
+     },
+     {
+      "t0": 1.75,
+      "t1": 4.0,
+      "region": "左上",
+      "what": "男孩头部边缘从平滑变为多根尖刺状轮廓（发型轮廓异常）",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.17,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "戴眼镜的男孩在木制栏杆旁，流着汗、张着嘴，神情惊恐。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.75,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽镜头中可见男孩与女孩同处一个画面，女孩双臂交叉站立，面向男孩。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.25,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "男孩特写时，画面左侧可见一根尖头木棍插在木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 0.67,
+     "t1": 0.75,
+     "region": "左中",
+     "evidence": "特写中插入木柱的尖头木棍在宽镜头中消失。",
+     "severity": "中",
+     "uncertain": "切镜导致可能被遮挡，需查看 0.62–0.75 秒的加密帧。"
+    },
+    {
+     "t0": 0.67,
+     "t1": 0.92,
+     "region": "右上",
+     "evidence": "女孩身后的长木棍在切镜前后从无到有出现。",
+     "severity": "中",
+     "uncertain": "道具被身体或构图遮挡的可能未排除，需查看 0.67–0.92 秒的加密帧。"
+    },
+    {
+     "t0": 1.04,
+     "t1": 3.38,
+     "region": "左上",
+     "evidence": "男孩头发轮廓由较平滑的短发突变为多根尖刺状边缘。",
+     "severity": "重",
+     "uncertain": "发型轮廓持续异常，并非运动模糊。"
+    }
+   ]
+  },
+  {
+   "unit": "s2c1",
+   "sample": "u2",
+   "seg": 2,
+   "observe": {
+    "key": "013bef34810e326812e21e11c5e3012ce8b6b48da8b6656661cc78593837676a",
+    "cached": true,
+    "elapsed_s": 24.94,
+    "usage": {
+     "prompt_tokens": 6463,
+     "total_tokens": 6949,
+     "completion_tokens": 486,
+     "prompt_tokens_details": {
+      "cached_tokens": 6400,
+      "image_tokens": 5760
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "0ca916fadc3843a4356c583fd1d0e92d5770025548cbfb0f8dbef9756bb05dac",
+    "cached": true,
+    "elapsed_s": 6.19,
+    "usage": {
+     "prompt_tokens": 8473,
+     "completion_tokens": 684,
+     "total_tokens": 9157,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "prompt_cache_hit_tokens": 768,
+     "prompt_cache_miss_tokens": 7705
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 3,
+    "anomalies": [
+     {
+      "t0": 0.67,
+      "t1": 0.92,
+      "region": "上中",
+      "what": "木棒（浅棕色）出现在男孩头后方，随后消失；F13-F14中可见木棒悬空穿入男孩后脑附近区域",
+      "confidence": "中"
+     },
+     {
+      "t0": 1.04,
+      "t1": 3.75,
+      "region": "上中",
+      "what": "男孩的头发由平滑短发变为刺状爆炸头，形态发生明显变化",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.3333,
+    "items": {
+     "score": 0.3333,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 0.5,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.5,
+       0.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "F02-F10中，眼镜男生趴在木栏杆上，睁大眼睛、张嘴惊恐，额头有汗。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.75,
+       1.04,
+       2.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F11起宽景中，女生黑色长直发、站姿抱臂，与前景中趴栏杆的男生同处一个画面。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01特写显示木棒刀尖插在木柱裂缝中，F02-F10男生俯身时该木棒仍可见。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 0.75,
+     "t1": 2.5,
+     "region": "画面上中",
+     "evidence": "男生后脑附近出现木棒，有悬浮/穿入未完全接触的表现。",
+     "severity": "中",
+     "uncertain": "镜头切换与抽帧，需0.62-1.04秒间的加密帧确认木棒与头的接触关系。"
+    },
+    {
+     "t0": 1.04,
+     "t1": 3.75,
+     "region": "画面左中",
+     "evidence": "男生头发从平滑短发变为刺状爆炸头。",
+     "severity": "中",
+     "uncertain": "可能是表现受击，但形态变化与前后帧不一致。"
+    }
+   ]
+  },
+  {
+   "unit": "s2c1",
+   "sample": "u3",
+   "seg": 2,
+   "observe": {
+    "key": "53bc974fa8114f997882dbcadc9983f56e489b95d59426acc6d1644d4e84b7dc",
+    "cached": true,
+    "elapsed_s": 6.04,
+    "usage": {
+     "prompt_tokens": 6463,
+     "completion_tokens": 454,
+     "total_tokens": 6917,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 6335
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "c64fd93651e796f1d33121e745e4afc64b4005e83882f421ef97667a90b30de5",
+    "cached": true,
+    "elapsed_s": 6.48,
+    "usage": {
+     "prompt_tokens": 8442,
+     "completion_tokens": 719,
+     "total_tokens": 9161,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 7930
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 0.0,
+      "t1": 0.62,
+      "region": "左中",
+      "what": "木质尖刺状物体从画面左侧伸出并刺入木柱，F02起该尖刺位置与木柱上的裂纹/痕迹发生变化，随后消失",
+      "confidence": "中"
+     },
+     {
+      "t0": 0.67,
+      "t1": 1.25,
+      "region": "左上",
+      "what": "画面左上方出现一根木棍，从少年头部后方穿过，随后在F15消失",
+      "confidence": "中"
+     },
+     {
+      "t0": 1.04,
+      "t1": 1.25,
+      "region": "左上",
+      "what": "少年头发由较平短发变为明显刺状，随后保持",
+      "confidence": "中"
+     },
+     {
+      "t0": 1.17,
+      "t1": 4.0,
+      "region": "右中",
+      "what": "少女背后的木刀位置与角度持续变化，似在画面中移动",
+      "confidence": "低"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.54
+      ],
+      "evidence_on_frames": true,
+      "reason": "戴圆框眼镜的少年在木质横梁旁张嘴、流汗、双手扶梁，表现出明显的受惊状态。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.75,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽镜头中少年与黑发少女同处一个画面，少女抱臂站立面向少年。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "在少年惊恐的特写镜头左侧，可见木质刀尖/木刺插在木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 0.67,
+     "t1": 1.25,
+     "region": "左上",
+     "evidence": "画面左上方出现一根木棍，从少年头部后方穿过，随后在F15消失。",
+     "severity": "中",
+     "uncertain": "抽帧间隔可能导致木棍的完整动作过程未完全呈现。"
+    },
+    {
+     "t0": 0.0,
+     "t1": 0.62,
+     "region": "左中",
+     "evidence": "木质尖刺状物体从画面左侧伸出并刺入木柱，F02起该尖刺位置与木柱上的裂纹/痕迹发生变化，随后消失。",
+     "severity": "轻",
+     "uncertain": "镜头切换导致尖刺物体消失过程不清晰。"
+    }
+   ]
+  },
+  {
+   "unit": "s2c2",
+   "sample": "u1",
+   "seg": 2,
+   "observe": {
+    "key": "0a475c8669194a2d0f1bfc6dc40a88d39d51c26853ef710602c864e10781f88e",
+    "cached": true,
+    "elapsed_s": 4.59,
+    "usage": {
+     "prompt_tokens": 6869,
+     "completion_tokens": 265,
+     "total_tokens": 7134,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 6741
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "28d296634a416ff0e420d50087a1d744b51a6efdba57c427f73f3ff72d5b25de",
+    "cached": true,
+    "elapsed_s": 26.25,
+    "usage": {
+     "prompt_tokens": 8659,
+     "total_tokens": 9077,
+     "completion_tokens": 418,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 6823
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 1.17,
+      "t1": 1.75,
+      "region": "左上",
+      "what": "画面左上出现一根木棒，在空中移动，之后消失",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "男孩在木柱旁张嘴惊恐、扒着木框退缩。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.92
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽景中女孩与男孩同框，女孩抱臂抬头面向男孩。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "男孩惊恐特写中，左侧木柱上可见插着的木刀刀尖。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 1.17,
+     "t1": 1.75,
+     "region": "左上",
+     "evidence": "画面左上出现一根多余且无支撑悬浮、移动的木棒。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s2c2",
+   "sample": "u2",
+   "seg": 2,
+   "observe": {
+    "key": "b98c1e050cff5b2752cd06439817ec633a7f5162059e4ef855562f26f323a6a1",
+    "cached": true,
+    "elapsed_s": 4.72,
+    "usage": {
+     "prompt_tokens": 6869,
+     "completion_tokens": 337,
+     "total_tokens": 7206,
+     "prompt_tokens_details": {
+      "cached_tokens": 6656
+     },
+     "prompt_cache_hit_tokens": 6656,
+     "prompt_cache_miss_tokens": 213
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "5741e18863fba74f24103824cdf593f8981ed9ced9a47dda5566dcd2d19fe214",
+    "cached": true,
+    "elapsed_s": 5.82,
+    "usage": {
+     "prompt_tokens": 8731,
+     "completion_tokens": 610,
+     "total_tokens": 9341,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 8219
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 1.17,
+      "t1": 1.42,
+      "region": "左中",
+      "what": "一根木棍出现在男孩头部附近并向下移动，在后续帧中消失",
+      "confidence": "高"
+     },
+     {
+      "t0": 1.75,
+      "t1": 2.25,
+      "region": "左中",
+      "what": "一根木棍出现在画面左侧并向下方移动，随后消失",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.79
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼镜男生在木柱旁张大嘴、流汗、双手扒住木箱边缘，表现出明显的受惊退缩。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.92,
+       1.04,
+       1.29
+      ],
+      "evidence_on_frames": true,
+      "reason": "较宽镜头中女生与眼镜男生同处一个画面，女生站立抱臂面向男生。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.79
+      ],
+      "evidence_on_frames": true,
+      "reason": "男生惊恐特写的左侧木柱上可见一把木刀的刀尖插在木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 1.17,
+     "t1": 2.25,
+     "region": "左中",
+     "evidence": "一根木棍出现在男孩头部附近并向下方移动，随后在画面中消失。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s2c2",
+   "sample": "u3",
+   "seg": 2,
+   "observe": {
+    "key": "fab44ed158c841e39080cde3fc80ed46534b5e84576a9620144ba6f116f2f88a",
+    "cached": true,
+    "elapsed_s": 26.09,
+    "usage": {
+     "prompt_tokens": 6869,
+     "total_tokens": 7254,
+     "completion_tokens": 385,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 6144
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "8b9a4c01b64a14f8d77d1ae1113ee4860a8e7e289247bbb5474e7634f5e5eb16",
+    "cached": true,
+    "elapsed_s": 5.79,
+    "usage": {
+     "prompt_tokens": 8778,
+     "completion_tokens": 631,
+     "total_tokens": 9409,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "prompt_cache_hit_tokens": 768,
+     "prompt_cache_miss_tokens": 8010
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 1.17,
+      "t1": 1.42,
+      "region": "左上",
+      "what": "一根木棒从画面左上出现，在空中移动，位置和角度发生变化",
+      "confidence": "中"
+     },
+     {
+      "t0": 1.42,
+      "t1": 1.75,
+      "region": "上中",
+      "what": "空中的木棒从画面左上移动到画面中央偏左，随后消失",
+      "confidence": "中"
+     },
+     {
+      "t0": 3.17,
+      "t1": 4.0,
+      "region": "左中",
+      "what": "男性头部左侧出现白色锯齿状线条，反复闪烁",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.54,
+       0.79
+      ],
+      "evidence_on_frames": true,
+      "reason": "戴眼镜的男生在木柱旁双手扒着木板，张口、眼睛瞪大、面部流汗，表现出受惊退缩。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.92,
+       1.04,
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽景中男生背对镜头位于左前景，女生在右侧双手抱胸低头面向他。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.54,
+       0.79
+      ],
+      "evidence_on_frames": true,
+      "reason": "男生面部特写中，可见木刀（木棒）的刀尖插在左侧木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 1.17,
+     "t1": 1.75,
+     "region": "左上/上中",
+     "evidence": "一根木棒从画面左上出现并在空中移动，随后消失。",
+     "severity": "中",
+     "uncertain": "可能是原本插在柱上的木刀被抽出，但缺乏连贯动作，也可能为多余道具。"
+    },
+    {
+     "t0": 3.17,
+     "t1": 4.0,
+     "region": "左中男生头部左侧",
+     "evidence": "男生头侧出现白色锯齿状线条并反复闪烁。",
+     "severity": "轻",
+     "uncertain": "属于装饰性表现手法或画面瑕疵。"
+    }
+   ]
+  },
+  {
+   "unit": "s2c3",
+   "sample": "u1",
+   "seg": 2,
+   "observe": {
+    "key": "61e6691d4150112bc68c57004e60b4af8883007f2f8c5a267e85c54690d31fae",
+    "cached": true,
+    "elapsed_s": 32.52,
+    "usage": {
+     "prompt_tokens": 6666,
+     "total_tokens": 6968,
+     "completion_tokens": 302,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 5952
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "6b1e88d00246bd732bfdaedcc8d792928917391d4d63d8779a7c3313b167a329",
+    "cached": true,
+    "elapsed_s": 31.57,
+    "usage": {
+     "prompt_tokens": 8492,
+     "total_tokens": 9029,
+     "completion_tokens": 537,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 6631
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 0.92,
+      "t1": 1.17,
+      "region": "右上",
+      "what": "F12-F13中木柱右侧没有木棒，F14起该位置突然出现一根斜向木棒，且木棒位置高于少年头部，疑似道具突然出现",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01至F11中，眼镜男生蹲在木梁后，表情从闭眼咬牙变为睁大眼张嘴惊恐，呈受惊退缩反应。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.04,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F13起宽景中女生与男生同处一个画面，女生双手抱臂站立并面向他。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01至F11特写中可见一根木棒状的刀尖插在画面左侧木柱上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 0.92,
+     "t1": 1.17,
+     "region": "右上",
+     "evidence": "F12-F13中木柱右侧没有木棒，F14起该位置突然出现一根斜向木棒。",
+     "severity": "轻",
+     "uncertain": "需加密帧确认该木棒是柱上原有木刀还是少女手中长棍的投影。"
+    }
+   ]
+  },
+  {
+   "unit": "s2c3",
+   "sample": "u2",
+   "seg": 2,
+   "observe": {
+    "key": "07291651f7cb9b2b20fbac43cca555430c5647043dd4ae24fc62e3e164de2005",
+    "cached": true,
+    "elapsed_s": 4.52,
+    "usage": {
+     "prompt_tokens": 6666,
+     "completion_tokens": 193,
+     "total_tokens": 6859,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 6538
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "1e37a6f69481c78acf477e4e3b937bc2ac50b2098c4b1d3d24055bc379772f10",
+    "cached": true,
+    "elapsed_s": 41.03,
+    "usage": {
+     "prompt_tokens": 8384,
+     "total_tokens": 8913,
+     "completion_tokens": 529,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 6631
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12
+      ],
+      "evidence_on_frames": true,
+      "reason": "戴眼镜的男生在木梁旁张嘴、瞪大眼睛，身体前倾，显得受惊后退。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.92,
+       1.17
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽镜头中女生抱臂站立，面向戴眼镜的男生，两人同处蓝天下的木制走廊。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.12,
+       0.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "男生惊恐特写中，左侧木柱上插着一把木刀，刀尖周围有裂痕和木屑。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 1.04,
+     "t1": 1.17,
+     "region": "木柱右侧与女生身后",
+     "evidence": "F13柱上的木刀仍在，F14之后该木刀消失，同时女生肩后出现长木刀。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s2c3",
+   "sample": "u3",
+   "seg": 2,
+   "observe": {
+    "key": "057ba3b59a52dc5af2021bc1bce7d81b6a687afed6d3287d4351627d843cce6e",
+    "cached": true,
+    "elapsed_s": 36.86,
+    "usage": {
+     "prompt_tokens": 6666,
+     "total_tokens": 7036,
+     "completion_tokens": 370,
+     "prompt_tokens_details": {
+      "cached_tokens": 6656,
+      "image_tokens": 5952
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "01558f8a43565067708ad43a07558a50277d2e828108c8c456e159c2aabd6cf8",
+    "cached": true,
+    "elapsed_s": 5.73,
+    "usage": {
+     "prompt_tokens": 8560,
+     "completion_tokens": 606,
+     "total_tokens": 9166,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 8048
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 1.17,
+      "t1": 1.17,
+      "region": "右上",
+      "what": "空中出现不伴人物的木刀，刀身呈斜线悬浮在木柱前，随后在下一帧消失",
+      "confidence": "中"
+     },
+     {
+      "t0": 1.25,
+      "t1": 1.29,
+      "region": "中心",
+      "what": "男性头部侧面/头发边缘出现圆框眼镜线条，在持续数帧后消失",
+      "confidence": "低"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.25,
+       0.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼镜男生在木柱和横木后张口露齿、睁大眼、冒汗，明显受惊退缩。"
+     },
+     "lovehina-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       0.92,
+       1.04,
+       1.29
+      ],
+      "evidence_on_frames": true,
+      "reason": "宽景中黑长直发女生与眼镜男生同画面，女生双臂交叉面向他站立。"
+     },
+     "lovehina-S2-F3": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "男生惊恐特写左侧可见木刀刀尖插入木柱并溅起木屑。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 1.17,
+     "t1": 1.25,
+     "region": "右上木柱前",
+     "evidence": "F14 空中悬浮一把无人物握持的木刀，F15 该木刀消失。",
+     "severity": "中",
+     "uncertain": ""
+    },
+    {
+     "t0": 1.25,
+     "t1": 1.29,
+     "region": "男生头部侧面/头发边缘",
+     "evidence": "F15-F16 男生头发边缘出现圆框眼镜线条，随后消失。",
+     "severity": "轻",
+     "uncertain": "线条较细，需加密帧确认"
+    }
+   ]
+  },
+  {
+   "unit": "s3c1",
+   "sample": "u1",
+   "seg": 3,
+   "observe": {
+    "key": "ca28dd471ac4d1eb7bf67fc310de44d7d1fe474e5bfe7a6ef93fac9f00c3cd21",
+    "cached": true,
+    "elapsed_s": 3.68,
+    "usage": {
+     "prompt_tokens": 6869,
+     "completion_tokens": 206,
+     "total_tokens": 7075,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 6741
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "b87fe41de35380bb722ade8dc4708edd6abb930f8e8bbf5d07253dbfccc151c4",
+    "cached": true,
+    "elapsed_s": 55.53,
+    "usage": {
+     "prompt_tokens": 8484,
+     "total_tokens": 9033,
+     "completion_tokens": 549,
+     "prompt_tokens_details": {
+      "cached_tokens": 8448,
+      "image_tokens": 6788
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 3,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25,
+       2.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "近景中是同一位齐刘海黑长直女生，表情严肃，嘴部在F01、F04、F11等多帧可见张开/闭合的说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.38,
+       3.75,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F19至F32显示她双手在胸前横握一根浅棕色长木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 3.12,
+     "t1": 7.0,
+     "region": "女生面部",
+     "evidence": "F17至F32脸颊持续泛红，观察记录也确认‘脸颊泛红’；需对照角色设定确认是否允许。",
+     "severity": "轻",
+     "uncertain": "无法从现有信息判断脸红是否属于该场景角色设定允许的表情变化。"
+    }
+   ]
+  },
+  {
+   "unit": "s3c1",
+   "sample": "u2",
+   "seg": 3,
+   "observe": {
+    "key": "621aadf243d1570c7345d93614ccb76e3471caadb0bd3550ae1b38237cd052c2",
+    "cached": true,
+    "elapsed_s": 11.35,
+    "usage": {
+     "prompt_tokens": 6869,
+     "total_tokens": 7070,
+     "completion_tokens": 201,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 6144
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "c5ac3a5dcd58b843c78902d72418090f5a00f9dbe0493754d049fd91ccdd53ef",
+    "cached": true,
+    "elapsed_s": 4.74,
+    "usage": {
+     "prompt_tokens": 8478,
+     "completion_tokens": 374,
+     "total_tokens": 8852,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "prompt_cache_hit_tokens": 768,
+     "prompt_cache_miss_tokens": 7710
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 3,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.88,
+       3.12
+      ],
+      "evidence_on_frames": true,
+      "reason": "近景中同一名齐刘海黑长发少女表情严肃/愤怒，嘴部在0-2.88秒间持续张合说话。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.38,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "最后一个镜头中她双手在胸前横握一根棕色木刀，贯穿F19至F32。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s3c1",
+   "sample": "u3",
+   "seg": 3,
+   "observe": {
+    "key": "2d30774f6ed5b6355c0146d184d45590e4a82582a5ba4f5842818f05ce3fdaf9",
+    "cached": true,
+    "elapsed_s": 3.71,
+    "usage": {
+     "prompt_tokens": 6869,
+     "completion_tokens": 161,
+     "total_tokens": 7030,
+     "prompt_tokens_details": {
+      "cached_tokens": 6656
+     },
+     "prompt_cache_hit_tokens": 6656,
+     "prompt_cache_miss_tokens": 213
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "851309cecfcaa5ef9bd955ed9eb4ce4e8e085b7d371272bd54970ad61c24ce92",
+    "cached": true,
+    "elapsed_s": 5.76,
+    "usage": {
+     "prompt_tokens": 8439,
+     "completion_tokens": 540,
+     "total_tokens": 8979,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 7927
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25,
+       2.38,
+       2.88
+      ],
+      "evidence_on_frames": true,
+      "reason": "近景中同一齐刘海黑长发女生表情严肃，多帧嘴部张开/闭合，显示说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.5,
+       4.0,
+       6.25,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "最后一个镜头（3.12s后）她双手在胸前横握一根棕色木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 3.12,
+     "t1": 7.0,
+     "region": "画面中央木刀上方",
+     "evidence": "漫画分镜有“実力”文字框，视频帧中未出现，属于文字内容缺失而非帧内崩坏；按观察项记为输出格式与漫画忠实度分离问题。",
+     "severity": "轻",
+     "uncertain": "该文字缺失并非画面崩坏或凭空出现，仅与提示词“不画文字”的约定相关。"
+    }
+   ]
+  },
+  {
+   "unit": "s3c2",
+   "sample": "u1",
+   "seg": 3,
+   "observe": {
+    "key": "1d8463ff619ef70ae330649f2b7c8a79e1cff634143e4f05362c64f59b8def28",
+    "cached": true,
+    "elapsed_s": 12.36,
+    "usage": {
+     "prompt_tokens": 8899,
+     "total_tokens": 9061,
+     "completion_tokens": 162,
+     "prompt_tokens_details": {
+      "cached_tokens": 8704,
+      "image_tokens": 8064
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "64b3febb96532bce8aa51a37b9a15fa9df77bb7f6f55bd104ab7ce6b68023610",
+    "cached": true,
+    "elapsed_s": 38.43,
+    "usage": {
+     "prompt_tokens": 10469,
+     "total_tokens": 10920,
+     "completion_tokens": 451,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 8708
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       3.12
+      ],
+      "evidence_on_frames": true,
+      "reason": "同一齐刘海黑长发女生从0.0秒到3.12秒持续出现，表情严肃，嘴部在0.0–0.62秒、0.88–1.25秒、1.42–2.88秒、3.0–3.12秒开合说话。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.25,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "3.25秒至7.0秒的镜头中，她双手在胸前横握一根棕色木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s3c2",
+   "sample": "u2",
+   "seg": 3,
+   "observe": {
+    "key": "6e61f0ca9d65ee9f4c96bf25f9effbb4b9ffb093aff322d11bf66cc393e8640f",
+    "cached": false,
+    "elapsed_s": 12.2,
+    "usage": {
+     "prompt_tokens": 8899,
+     "total_tokens": 9158,
+     "completion_tokens": 259,
+     "prompt_tokens_details": {
+      "cached_tokens": 8704,
+      "image_tokens": 8064
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "bce372c95406bde2cb4abcee87743600e0d1761db4f8d75263defafe991504b1",
+    "cached": false,
+    "elapsed_s": 5.72,
+    "usage": {
+     "prompt_tokens": 10566,
+     "completion_tokens": 443,
+     "total_tokens": 11009,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 10054
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 3,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.5,
+       0.75,
+       1.25,
+       2.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "多个近景帧显示同一位齐刘海黑长发女生，表情严肃/愤怒，嘴巴张开呈说话状态（如0.0s、0.5s、2.38s）。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.25,
+       3.5,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "最后镜头中她双手在胸前横握一根长形木质道具（木刀），从3.25s持续到7.0s。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s3c2",
+   "sample": "u3",
+   "seg": 3,
+   "observe": {
+    "key": "4cdec14a1221bb285efd9b2a6d8d2b400e02d1edf9c7e7ff6142e58149522dfe",
+    "cached": true,
+    "elapsed_s": 4.47,
+    "usage": {
+     "prompt_tokens": 8899,
+     "completion_tokens": 304,
+     "total_tokens": 9203,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 8771
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "d2d746e3f23ee25f3d2a7ddb04d63d9e01af43fd66ecaf478f85ed6ac9b7f02e",
+    "cached": true,
+    "elapsed_s": 34.7,
+    "usage": {
+     "prompt_tokens": 10612,
+     "total_tokens": 11091,
+     "completion_tokens": 479,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 8708
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 3.25,
+      "t1": 7.0,
+      "region": "中心",
+      "what": "少女双手握持的棕色木刀在画面中呈现为一条长条状，其左端悬空于画面左侧，未见其穿过身体或悬浮，但柄部与手部接触处轮廓略显模糊",
+      "confidence": "低"
+     },
+     {
+      "t0": 3.25,
+      "t1": 7.0,
+      "region": "中心",
+      "what": "少女脸颊在3.38s后出现明显的红色色块（红晕），且随时间推移红色色块面积逐渐扩大",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.5,
+       1.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "近景中同一位齐刘海黑长发女生表情严肃，在0.5秒、1.42秒可见嘴部张开有说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.25,
+       5.25,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "最后一个镜头中她双手在胸前横握一根棕色木刀，从3.25秒持续到7.0秒。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 3.38,
+     "t1": 7.0,
+     "region": "脸颊",
+     "evidence": "少女脸颊出现明显红色色块，且随时间推移面积扩大。",
+     "severity": "轻",
+     "uncertain": "可能是脸红效果，但与分镜相比并无明确红晕设定"
+    }
+   ]
+  },
+  {
+   "unit": "s3c3",
+   "sample": "u1",
+   "seg": 3,
+   "observe": {
+    "key": "a9689b9bcce8fa5ebe7000cf94e6e573a1e3a159674c3a0799977a01803b2a90",
+    "cached": false,
+    "elapsed_s": 11.11,
+    "usage": {
+     "prompt_tokens": 8493,
+     "total_tokens": 8776,
+     "completion_tokens": 283,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 7680
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "f894a5604662a7974312747e80928b71212610e5137e9774047f57e4673a7ea8",
+    "cached": false,
+    "elapsed_s": 19.83,
+    "usage": {
+     "prompt_tokens": 10184,
+     "total_tokens": 10628,
+     "completion_tokens": 444,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 8324
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 3,
+    "anomalies": [
+     {
+      "t0": 4.79,
+      "t1": 7.0,
+      "region": "中心",
+      "what": "少女脸颊出现粉红色块（红晕），从F31开始出现并持续到结尾",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.75,
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "近景中为同一位齐刘海黑长发女生，表情严肃，嘴部可见张合说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.75,
+       4.25,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "最后镜头中她双手在胸前横握一根棕褐色木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 4.79,
+     "t1": 7.0,
+     "region": "脸颊",
+     "evidence": "F31起少女双颊出现粉红色块并持续到结尾。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s3c3",
+   "sample": "u2",
+   "seg": 3,
+   "observe": {
+    "key": "a76cc0b8ec0b591f29048cd28af9e831f67dd689986b7c189cadb8fc611a0845",
+    "cached": false,
+    "elapsed_s": 4.41,
+    "usage": {
+     "prompt_tokens": 8493,
+     "completion_tokens": 286,
+     "total_tokens": 8779,
+     "prompt_tokens_details": {
+      "cached_tokens": 8320
+     },
+     "prompt_cache_hit_tokens": 8320,
+     "prompt_cache_miss_tokens": 173
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "63f0a551bf24da7bf694d9eb7150c82a70c993818bfae6690da9122178eb2657",
+    "cached": false,
+    "elapsed_s": 5.61,
+    "usage": {
+     "prompt_tokens": 10188,
+     "completion_tokens": 462,
+     "total_tokens": 10650,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "prompt_cache_hit_tokens": 768,
+     "prompt_cache_miss_tokens": 9420
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 3,
+    "anomalies": [
+     {
+      "t0": 4.79,
+      "t1": 6.75,
+      "region": "中心",
+      "what": "人物双颊出现红晕色块，随后色块持续存在",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.75,
+       2.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "近景中为同一位齐刘海黑长发女生，表情严肃，在 0.0–2.88 秒内嘴部有明显开合说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.5,
+       4.25,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "最后一个镜头中她双手在胸前横握一根棕色木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 4.79,
+     "t1": 7.0,
+     "region": "双颊",
+     "evidence": "人物双颊出现红晕色块并持续存在",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s3c3",
+   "sample": "u3",
+   "seg": 3,
+   "observe": {
+    "key": "746ad9d08c45151e0e124e5018ed4fbe7af4c6a9d24ac318b08b15c3582f2086",
+    "cached": true,
+    "elapsed_s": 4.66,
+    "usage": {
+     "prompt_tokens": 8493,
+     "completion_tokens": 187,
+     "total_tokens": 8680,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 8365
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "compare": {
+    "key": "f69d41c2e687aab0c18246e5a67008d4b11bd3a1e5ef224bff24457b203b5258",
+    "cached": true,
+    "elapsed_s": 5.18,
+    "usage": {
+     "prompt_tokens": 10089,
+     "completion_tokens": 459,
+     "total_tokens": 10548,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 9577
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 4.79,
+      "t1": 7.0,
+      "region": "中心",
+      "what": "人物脸颊出现粉红色块",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "lovehina-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.58,
+       2.88
+      ],
+      "evidence_on_frames": true,
+      "reason": "近景中为同一位齐刘海黑长发女生，表情严肃/愤怒，嘴部在0.0-2.88秒间有张合说话动作。"
+     },
+     "lovehina-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.5,
+       7.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "最后一个镜头中她双手在胸前横握一根棕色木刀。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 4.79,
+     "t1": 7.0,
+     "region": "中心面部",
+     "evidence": "人物脸颊出现粉红色块，与漫画和分镜一致，但观察记录标记为异常。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "key": "4dd967a4000266139d7cc0c5ef176ddf41e18afdbf590f4d14e94114eab71c74",
+ "tag": "R063/L1/s2c2/1.00/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3164,
+  "total_tokens": 3432,
+  "completion_tokens": 268,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2651
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.06,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "t": 1.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.75, \"content\": \"木柱前，男孩戴眼镜、张嘴出汗，左侧木棒插在柱子上。\"}, {\"t\": 1.0, \"content\": \"镜头切至室外反打：男孩后脑勺、前景；成濑川奈留抱臂持竹剑立于画面右侧。\"}, {\"t\": 1.25, \"content\": \"木棒自男孩头顶上方飞入/落下，位置在头顶发梢处。\"}], \"verdict\": \"LEGAL\", \"t0\": 0.75, \"t1\": 1.25, \"region\": \"画面左中（x 0–777, y 0–720）\", \"evidence\": \"0.75–0.88s 停留在男童特写，1.00s 切至反打镜头，1.25s 出现漫画式被击打效果。分镜格 Panel 4 明确画出木棒飞向男孩头顶的喜剧夸张表现，非生成错误。\", \"reason\": \"前后帧为合法镜头切换；1.25s 棒子出现在男孩头顶贴合分镜格设计的搞笑被击打演出，并非凭空生成错误或穿模。\"}",
+ "time_utc": "2026-12-12T16:07:06Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.75,
+    "content": "木柱前，男孩戴眼镜、张嘴出汗，左侧木棒插在柱子上。"
+   },
+   {
+    "t": 1.0,
+    "content": "镜头切至室外反打：男孩后脑勺、前景；成濑川奈留抱臂持竹剑立于画面右侧。"
+   },
+   {
+    "t": 1.25,
+    "content": "木棒自男孩头顶上方飞入/落下，位置在头顶发梢处。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 0.75,
+  "t1": 1.25,
+  "region": "画面左中（x 0–777, y 0–720）",
+  "evidence": "0.75–0.88s 停留在男童特写，1.00s 切至反打镜头，1.25s 出现漫画式被击打效果。分镜格 Panel 4 明确画出木棒飞向男孩头顶的喜剧夸张表现，非生成错误。",
+  "reason": "前后帧为合法镜头切换；1.25s 棒子出现在男孩头顶贴合分镜格设计的搞笑被击打演出，并非凭空生成错误或穿模。"
+ }
+}

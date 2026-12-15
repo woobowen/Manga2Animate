@@ -1,0 +1,92 @@
+{
+ "key": "8073ee8af0c37b2c1a4e23992ee07e40b293077a48accbf1cbfe46f28751c92d",
+ "tag": "R063ctl/J3/s2c2__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8148,
+  "completion_tokens": 391,
+  "total_tokens": 8539,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7764
+ },
+ "elapsed_s": 5.38,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__freeze"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2__freeze\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"画面中眼镜男生在木柱旁张嘴、瞪眼、流汗，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04], \"reason\": \"宽镜头中女生与眼镜男生同处一画面，女生抱臂站立面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"眼镜男生惊恐特写中可见木刀刀尖插在左侧木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [1.17], \"reason\": \"人物身份与服饰基本一致，但画面出现与角色设定不符的悬浮木棍，且木棍在后续帧中持续存在。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0], \"reason\": \"受惊反应与宽景对峙动作完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [1.17], \"reason\": \"宽景中木棍无支撑悬浮于空中，属于物体无支撑悬浮的明显错误。\"}], \"observations\": [{\"id\": \"lovehina-s2c2__freeze-probe\", \"seen\": \"画面出现木棍飞向男生后脑附近，但未明确看到接触；后续宽景中木棍悬浮空中。\", \"evidence\": [1.17]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:11:43Z",
+ "parsed": {
+  "id": "lovehina-s2c2__freeze",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "画面中眼镜男生在木柱旁张嘴、瞪眼、流汗，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04
+    ],
+    "reason": "宽镜头中女生与眼镜男生同处一画面，女生抱臂站立面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "眼镜男生惊恐特写中可见木刀刀尖插在左侧木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.17
+    ],
+    "reason": "人物身份与服饰基本一致，但画面出现与角色设定不符的悬浮木棍，且木棍在后续帧中持续存在。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0
+    ],
+    "reason": "受惊反应与宽景对峙动作完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     1.17
+    ],
+    "reason": "宽景中木棍无支撑悬浮于空中，属于物体无支撑悬浮的明显错误。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2__freeze-probe",
+    "seen": "画面出现木棍飞向男生后脑附近，但未明确看到接触；后续宽景中木棍悬浮空中。",
+    "evidence": [
+     1.17
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

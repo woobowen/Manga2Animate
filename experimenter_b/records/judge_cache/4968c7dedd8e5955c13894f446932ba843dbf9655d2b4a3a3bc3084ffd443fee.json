@@ -1,0 +1,101 @@
+{
+ "key": "4968c7dedd8e5955c13894f446932ba843dbf9655d2b4a3a3bc3084ffd443fee",
+ "tag": "R05b/seam/s2c1->s3c1/S2/t4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "completion_tokens": 478,
+  "total_tokens": 4770,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096
+  },
+  "prompt_cache_hit_tokens": 4096,
+  "prompt_cache_miss_tokens": 196
+ },
+ "elapsed_s": 6.03,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t4",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1->s3c1\", \"before\": {\"people\": \"前景男生：黑色短发、戴圆框眼镜、穿浅灰白衬衫；对峙女生：黑色长直发齐刘海、穿白色短袖上衣、深灰长百褶裙。\", \"objects\": \"男生手扶木质栏杆；女生双臂抱胸，右臂夹一根长木刀（木质，斜跨身体）。\", \"scene\": \"户外木质廊台/缘侧，背景为蓝天白云、木制屋檐。\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海、白色短袖上衣（领口可见），做说话表情。男生未入镜。\", \"objects\": \"无可见道具（木刀未出现）。\", \"scene\": \"背景为蓝天白云，仅可见女生头肩，无具体建筑结构。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生黑长直发齐刘海、白色短袖上衣；后段特写同样黑长直发齐刘海、白色上衣领口，发型和服饰一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双臂抱胸、腋下夹着长木刀；切到近景特写后木刀在画面中不可见。虽特写取景可能裁掉木刀，但作为道具状态有可察觉的不一致，不能给1。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"对峙转特写，允许换角度和淡去背景；后段为女生近景说话，背景为同色系蓝天白云，转场逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:13:14Z",
+ "parsed": {
+  "id": "lovehina-s2c1->s3c1",
+  "before": {
+   "people": "前景男生：黑色短发、戴圆框眼镜、穿浅灰白衬衫；对峙女生：黑色长直发齐刘海、穿白色短袖上衣、深灰长百褶裙。",
+   "objects": "男生手扶木质栏杆；女生双臂抱胸，右臂夹一根长木刀（木质，斜跨身体）。",
+   "scene": "户外木质廊台/缘侧，背景为蓝天白云、木制屋檐。"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海、白色短袖上衣（领口可见），做说话表情。男生未入镜。",
+   "objects": "无可见道具（木刀未出现）。",
+   "scene": "背景为蓝天白云，仅可见女生头肩，无具体建筑结构。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生黑长直发齐刘海、白色短袖上衣；后段特写同样黑长直发齐刘海、白色上衣领口，发型和服饰一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双臂抱胸、腋下夹着长木刀；切到近景特写后木刀在画面中不可见。虽特写取景可能裁掉木刀，但作为道具状态有可察觉的不一致，不能给1。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "对峙转特写，允许换角度和淡去背景；后段为女生近景说话，背景为同色系蓝天白云，转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

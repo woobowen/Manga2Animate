@@ -1,0 +1,62 @@
+{
+ "key": "7401afde7ea01be3b96a315fa9232aa83b240d944ba2c7dc042658f2bd068f26",
+ "tag": "R07/kick/L1/s3c2/1.75/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3081,
+  "total_tokens": 3369,
+  "completion_tokens": 288,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2556
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 12.23,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "t": 1.75
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.5, \"content\": \"一只穿着棕色登山靴的脚踩在反光地面上，有白色磨痕/效果\"}, {\"t\": 1.62, \"content\": \"脚部特写继续，仍然可见白色磨痕效果\"}, {\"t\": 1.75, \"content\": \"镜头切换至一个身穿西装的男人，处于踢踹前的下蹲或准备动作中\"}, {\"t\": 1.88, \"content\": \"男人抬腿，靴子向左侧的金属物体靠近\"}, {\"t\": 2.0, \"content\": \"男人的靴子踢中金属物体，物体上有裂痕\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 1.5, \"t1\": 2.0, \"region\": \"center full frame\", \"evidence\": \"1.50s–1.62s 的特写展示了一个合法的踩踏动作并伴有磨痕效果。1.75s 的镜头切换是合法的反打/切镜，展示了踢踹动作前的角色。动作与分镜中的 Panel 5 和 Panel 6 相符。\", \"reason\": \"在整个窗口内，变化是画面内容的合法演变；特写与更广的镜头之间的切换是标准的影视手法，并非生成错误。\"}",
+ "time_utc": "2026-12-13T05:37:57Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.5,
+    "content": "一只穿着棕色登山靴的脚踩在反光地面上，有白色磨痕/效果"
+   },
+   {
+    "t": 1.62,
+    "content": "脚部特写继续，仍然可见白色磨痕效果"
+   },
+   {
+    "t": 1.75,
+    "content": "镜头切换至一个身穿西装的男人，处于踢踹前的下蹲或准备动作中"
+   },
+   {
+    "t": 1.88,
+    "content": "男人抬腿，靴子向左侧的金属物体靠近"
+   },
+   {
+    "t": 2.0,
+    "content": "男人的靴子踢中金属物体，物体上有裂痕"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 1.5,
+  "t1": 2.0,
+  "region": "center full frame",
+  "evidence": "1.50s–1.62s 的特写展示了一个合法的踩踏动作并伴有磨痕效果。1.75s 的镜头切换是合法的反打/切镜，展示了踢踹动作前的角色。动作与分镜中的 Panel 5 和 Panel 6 相符。",
+  "reason": "在整个窗口内，变化是画面内容的合法演变；特写与更广的镜头之间的切换是标准的影视手法，并非生成错误。"
+ }
+}

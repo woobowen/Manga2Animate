@@ -1,0 +1,130 @@
+{
+ "key": "1b6ab3200c8477f37be9341eb66ca99e1aa857b01d245fd567a3dc1f4348e691",
+ "tag": "R07/kick/seg/s1c1/P2/J3/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8443,
+  "completion_tokens": 393,
+  "total_tokens": 8836,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 8187
+ },
+ "elapsed_s": 7.51,
+ "n_images": 36,
+ "prompt_variant": "J3",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PARTIAL\", \"evidence\": [4.12], \"reason\": \"在特写中女孩的眼球向上转，但她的头是否实际抬起无法看到；角度可能是在暗示向上看。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.0], \"reason\": \"一个大型裂缝圆柱体出现在右上方，朝向女孩倾斜，并在多个帧中持续存在。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.0, 4.12], \"reason\": \"双马尾、米色外套和西装角色保持一致；画风与角色设计相符。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.0, 2.0, 4.75], \"reason\": \"罐体旋转和场景建立均存在，但向上看的起始/过程/结果不完整：后半段仅显示眼睛特写，没有明确展示头部倾斜。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 3.0], \"reason\": \"未发现肢体/面部崩坏、物体凭空出现或消失、文字/字幕或道具数量变化。\"}], \"observations\": [{\"id\": \"kick-s1c1-probe\", \"seen\": \"一个小灰罐在白色背景中旋转，带有运动弧线和碎屑；随后切换到显示该罐位于大型裂缝圆柱体上方/附近的帧，但仅从罐子的单独镜头无法确定相对距离。\", \"evidence\": [0.0, 1.5, 2.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:48:35Z",
+ "parsed": {
+  "id": "kick-s1c1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PARTIAL",
+    "evidence": [
+     4.12
+    ],
+    "reason": "在特写中女孩的眼球向上转，但她的头是否实际抬起无法看到；角度可能是在暗示向上看。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0
+    ],
+    "reason": "一个大型裂缝圆柱体出现在右上方，朝向女孩倾斜，并在多个帧中持续存在。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.0,
+     4.12
+    ],
+    "reason": "双马尾、米色外套和西装角色保持一致；画风与角色设计相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     2.0,
+     4.75
+    ],
+    "reason": "罐体旋转和场景建立均存在，但向上看的起始/过程/结果不完整：后半段仅显示眼睛特写，没有明确展示头部倾斜。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.0
+    ],
+    "reason": "未发现肢体/面部崩坏、物体凭空出现或消失、文字/字幕或道具数量变化。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c1-probe",
+    "seen": "一个小灰罐在白色背景中旋转，带有运动弧线和碎屑；随后切换到显示该罐位于大型裂缝圆柱体上方/附近的帧，但仅从罐子的单独镜头无法确定相对距离。",
+    "evidence": [
+     0.0,
+     1.5,
+     2.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

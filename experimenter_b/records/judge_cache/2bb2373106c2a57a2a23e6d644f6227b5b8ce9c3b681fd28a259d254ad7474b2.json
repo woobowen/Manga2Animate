@@ -1,0 +1,96 @@
+{
+ "key": "2bb2373106c2a57a2a23e6d644f6227b5b8ce9c3b681fd28a259d254ad7474b2",
+ "tag": "R07/elf3/seam/s2c3->s3c1/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 403,
+  "total_tokens": 5170,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 7.81,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3->s3c1\", \"before\": {\"people\": \"精灵少女（银白长发、尖耳、紫瞳，画面仅见头颈肩部）\", \"objects\": \"无\", \"scene\": \"近景/特写，人物面部，背景为白色\"}, \"after\": {\"people\": \"黑发少年（蓝黑相间上衣、白色腰带、黑裤黑靴，持剑）；多只绿色及褐色蜥蜴状魔物\", \"objects\": \"少年右手持长剑，剑身斜指画面右侧；魔物多为张嘴奔跑状\", \"scene\": \"远景，沙土地面，背景为大量扬起的尘土与天空\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"切镜类型为反应转揭示，前后段为不同人物，不涉及同一人物的服饰延续检查。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段为精灵少女惊讶反应，无持有物品；后段为少年持剑奔跑，无跨镜头的同一物品状态需要延续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段为精灵少女惊讶特写，后段转为少年被魔物追逐的远景，符合“反应转揭示”的切镜类型；但前段表情更接近震惊/恐惧而非单纯惊讶，且后段揭示的追逐场面并未建立与前段反应视线的直接联系，空间关系略突兀。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:18:52Z",
+ "parsed": {
+  "id": "elf3-s2c3->s3c1",
+  "before": {
+   "people": "精灵少女（银白长发、尖耳、紫瞳，画面仅见头颈肩部）",
+   "objects": "无",
+   "scene": "近景/特写，人物面部，背景为白色"
+  },
+  "after": {
+   "people": "黑发少年（蓝黑相间上衣、白色腰带、黑裤黑靴，持剑）；多只绿色及褐色蜥蜴状魔物",
+   "objects": "少年右手持长剑，剑身斜指画面右侧；魔物多为张嘴奔跑状",
+   "scene": "远景，沙土地面，背景为大量扬起的尘土与天空"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "切镜类型为反应转揭示，前后段为不同人物，不涉及同一人物的服饰延续检查。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为精灵少女惊讶反应，无持有物品；后段为少年持剑奔跑，无跨镜头的同一物品状态需要延续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为精灵少女惊讶特写，后段转为少年被魔物追逐的远景，符合“反应转揭示”的切镜类型；但前段表情更接近震惊/恐惧而非单纯惊讶，且后段揭示的追逐场面并未建立与前段反应视线的直接联系，空间关系略突兀。"
+   }
+  ],
+  "review_needed": false
+ }
+}

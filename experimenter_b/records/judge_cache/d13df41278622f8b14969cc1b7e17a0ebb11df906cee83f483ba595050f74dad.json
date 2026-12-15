@@ -1,0 +1,89 @@
+{
+ "key": "d13df41278622f8b14969cc1b7e17a0ebb11df906cee83f483ba595050f74dad",
+ "tag": "R07/kick/SPEC/s1c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 758,
+  "total_tokens": 1427,
+  "completion_tokens": 669,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 12.67,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"[falling object (first shot)] Exactly one main object (the spinning cylinder) is visible in the center, surrounded by curved motion lines and small debris.\", \"status\": \"CONSISTENT\", \"quote\": \"深灰色金属圆柱体：中心，1个，表面带有裂纹的金属，深灰色/黑色\", \"t0\": 0.0, \"t1\": 1.42}, {\"spec\": \"[falling object (first shot)] Exactly one main object (the spinning cylinder) is visible in the center, surrounded by curved motion lines and small debris.\", \"status\": \"CONSISTENT\", \"quote\": \"白色背景上，圆柱体旋转，伴有弧线轨迹、碎屑和小石子\", \"t0\": 0.0, \"t1\": 1.42}, {\"spec\": \"[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right.\", \"status\": \"CONSISTENT\", \"quote\": \"左侧男子：浅棕色短发，深灰色西装、白衬衫、深色领带，表情恐慌，向右跑动\", \"t0\": 1.42, \"t1\": 3.92}, {\"spec\": \"[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right.\", \"status\": \"CONSISTENT\", \"quote\": \"中央女孩：黑色双马尾，米白色连帽外套、深色短裙、黑色长袜、棕色鞋，表情震惊，站立不动\", \"t0\": 1.42, \"t1\": 3.92}, {\"spec\": \"[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right.\", \"status\": \"CONSISTENT\", \"quote\": \"右下男子：棕色短发，深灰色西装、白衬衫、深色领带，双手抱头，蹲伏或跪地\", \"t0\": 1.42, \"t1\": 3.92}, {\"spec\": \"[falling object] A massive, cracked cylindrical object is falling from the upper right, surrounded by falling debris.\", \"status\": \"CONSISTENT\", \"quote\": \"深灰色金属圆柱体：右侧，1个，表面带有裂纹的金属，深灰色/黑色\", \"t0\": 1.42, \"t1\": 3.92}, {\"spec\": \"[falling object] A massive, cracked cylindrical object is falling from the upper right, surrounded by falling debris.\", \"status\": \"NOT_OBSERVED\", \"quote\": \"地面有散落的碎屑和阴影\", \"t0\": 1.42, \"t1\": 3.92}, {\"spec\": \"[Character 1 (girl)] Black hair styled in long twin tails.\", \"status\": \"CONSISTENT\", \"quote\": \"中央女孩：黑色双马尾\", \"t0\": 1.42, \"t1\": 3.92}]}",
+ "time_utc": "2026-12-13T05:39:30Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "[falling object (first shot)] Exactly one main object (the spinning cylinder) is visible in the center, surrounded by curved motion lines and small debris.",
+    "status": "CONSISTENT",
+    "quote": "深灰色金属圆柱体：中心，1个，表面带有裂纹的金属，深灰色/黑色",
+    "t0": 0.0,
+    "t1": 1.42
+   },
+   {
+    "spec": "[falling object (first shot)] Exactly one main object (the spinning cylinder) is visible in the center, surrounded by curved motion lines and small debris.",
+    "status": "CONSISTENT",
+    "quote": "白色背景上，圆柱体旋转，伴有弧线轨迹、碎屑和小石子",
+    "t0": 0.0,
+    "t1": 1.42
+   },
+   {
+    "spec": "[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right.",
+    "status": "CONSISTENT",
+    "quote": "左侧男子：浅棕色短发，深灰色西装、白衬衫、深色领带，表情恐慌，向右跑动",
+    "t0": 1.42,
+    "t1": 3.92
+   },
+   {
+    "spec": "[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right.",
+    "status": "CONSISTENT",
+    "quote": "中央女孩：黑色双马尾，米白色连帽外套、深色短裙、黑色长袜、棕色鞋，表情震惊，站立不动",
+    "t0": 1.42,
+    "t1": 3.92
+   },
+   {
+    "spec": "[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right.",
+    "status": "CONSISTENT",
+    "quote": "右下男子：棕色短发，深灰色西装、白衬衫、深色领带，双手抱头，蹲伏或跪地",
+    "t0": 1.42,
+    "t1": 3.92
+   },
+   {
+    "spec": "[falling object] A massive, cracked cylindrical object is falling from the upper right, surrounded by falling debris.",
+    "status": "CONSISTENT",
+    "quote": "深灰色金属圆柱体：右侧，1个，表面带有裂纹的金属，深灰色/黑色",
+    "t0": 1.42,
+    "t1": 3.92
+   },
+   {
+    "spec": "[falling object] A massive, cracked cylindrical object is falling from the upper right, surrounded by falling debris.",
+    "status": "NOT_OBSERVED",
+    "quote": "地面有散落的碎屑和阴影",
+    "t0": 1.42,
+    "t1": 3.92
+   },
+   {
+    "spec": "[Character 1 (girl)] Black hair styled in long twin tails.",
+    "status": "CONSISTENT",
+    "quote": "中央女孩：黑色双马尾",
+    "t0": 1.42,
+    "t1": 3.92
+   }
+  ]
+ }
+}

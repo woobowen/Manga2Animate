@@ -1,0 +1,115 @@
+{
+ "key": "c09915a8e76edccee341e62139bbe2d2e91adf9a5366ee9b8043ee3a5fd5b999",
+ "tag": "R07/kick/J4/s3c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 11534,
+  "total_tokens": 12143,
+  "completion_tokens": 609,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 9364
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 34.16,
+ "n_images": 47,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3"
+ },
+ "raw_text": "{\"id\": \"kick-s3c3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [2.42, 2.54, 3.04], \"reason\": \"金棕色刺猬头、穿深灰西装、浅蓝衬衫并系深蓝领带的男性在多帧中右腿向左侧高踢。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.42, 2.54, 3.04], \"reason\": \"2.42-2.54秒处，其棕色靴子鞋尖与左侧的银灰色大金属桶接触，桶身带有裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.75, 2.42], \"reason\": \"男性的人物身份、西装、领带与刺猬头发型维持一致，画风与角色设定相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.08, 2.42, 3.04], \"reason\": \"从冲刺、抬腿到高踢接触金属桶，动作起始、过程与接触点均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.42, 5.0], \"reason\": \"金属桶被踢后长时间悬空且裂纹不再扩大、倾斜角度几乎不变，存在画面异常；另0-0.75秒靴子阴影与光源方向不一致（置信度低）。\"}], \"observations\": [{\"id\": \"kick-s3c3-probe\", \"seen\": \"接近约2.29-2.42秒，接触约2.42-2.54秒；视频未呈现物体偏转和女孩脱险，仅有金属桶悬空倾斜。\", \"evidence\": [2.29, 2.42, 2.54]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.42, \"t1\": 5.0, \"region\": \"左中\", \"evidence\": \"金属桶被踢后持续悬空倾斜，裂纹不再扩大，倾斜角度多帧几乎不变。\", \"severity\": \"中\", \"uncertain\": \"镜头持续固定，无法判断是否为有意慢动作或定格。\"}, {\"t0\": 0.0, \"t1\": 0.75, \"region\": \"中心\", \"evidence\": \"靴子在地面投下清晰深色阴影，但地面有放射状速度线，靴子悬空时阴影位置与光源方向不一致。\", \"severity\": \"轻\", \"uncertain\": \"阴影方向与速度线的透视关系不易准确判断。\"}]}",
+ "time_utc": "2026-12-13T05:36:27Z",
+ "parsed": {
+  "id": "kick-s3c3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     2.42,
+     2.54,
+     3.04
+    ],
+    "reason": "金棕色刺猬头、穿深灰西装、浅蓝衬衫并系深蓝领带的男性在多帧中右腿向左侧高踢。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.42,
+     2.54,
+     3.04
+    ],
+    "reason": "2.42-2.54秒处，其棕色靴子鞋尖与左侧的银灰色大金属桶接触，桶身带有裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.75,
+     2.42
+    ],
+    "reason": "男性的人物身份、西装、领带与刺猬头发型维持一致，画风与角色设定相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.08,
+     2.42,
+     3.04
+    ],
+    "reason": "从冲刺、抬腿到高踢接触金属桶，动作起始、过程与接触点均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.42,
+     5.0
+    ],
+    "reason": "金属桶被踢后长时间悬空且裂纹不再扩大、倾斜角度几乎不变，存在画面异常；另0-0.75秒靴子阴影与光源方向不一致（置信度低）。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c3-probe",
+    "seen": "接近约2.29-2.42秒，接触约2.42-2.54秒；视频未呈现物体偏转和女孩脱险，仅有金属桶悬空倾斜。",
+    "evidence": [
+     2.29,
+     2.42,
+     2.54
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.42,
+    "t1": 5.0,
+    "region": "左中",
+    "evidence": "金属桶被踢后持续悬空倾斜，裂纹不再扩大，倾斜角度多帧几乎不变。",
+    "severity": "中",
+    "uncertain": "镜头持续固定，无法判断是否为有意慢动作或定格。"
+   },
+   {
+    "t0": 0.0,
+    "t1": 0.75,
+    "region": "中心",
+    "evidence": "靴子在地面投下清晰深色阴影，但地面有放射状速度线，靴子悬空时阴影位置与光源方向不一致。",
+    "severity": "轻",
+    "uncertain": "阴影方向与速度线的透视关系不易准确判断。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "key": "eaec966b923191efafbcf37f197ae78bd3bb516a30337d9875da8396a790f259",
+ "tag": "R02/segment/c2/seg2/P2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6043,
+  "completion_tokens": 442,
+  "total_tokens": 6485,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152
+  },
+  "prompt_cache_hit_tokens": 1152,
+  "prompt_cache_miss_tokens": 4891
+ },
+ "elapsed_s": 6.42,
+ "n_images": 25,
+ "meta": {
+  "step": "segments",
+  "video": "c2",
+  "segment": 2,
+  "plan": "P2",
+  "n_frames": 23,
+  "frame_times": [
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.5833,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5833,
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.5833,
+   7.9167
+  ],
+  "key_times": [
+   4.0417,
+   4.7083,
+   6.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c2-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [3.96, 4.08, 4.21], \"reason\": \"戴眼镜男生在木柱旁瞪大双眼、张嘴惊叫，表现为受惊退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.71, 5.08, 7.08], \"reason\": \"切换到较宽视角后，女生抱臂皱眉质问，男生背对画面冒汗、举手慌张。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.08, 5.08], \"reason\": \"木刀擦过男生脸旁刺入他前方的木柱，没有击中他。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.96, 4.71, 7.92], \"reason\": \"人物身份、发型和服饰与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.08, 4.71, 7.08], \"reason\": \"受惊退缩、木刀刺柱和对峙动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [4.21, 5.58, 6.83], \"reason\": \"没有肢体或面部崩坏，也没有物体凭空出现消失或字幕。\"}], \"observations\": [{\"id\": \"lovehina-c2-seg2-probe\", \"seen\": \"木刀刺入木柱后柱上木刺飞溅，但视频未见小木棍打到男生后脑，也未见木刀接触男生。\", \"evidence\": [4.08, 4.71, 5.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:37:29Z",
+ "parsed": {
+  "id": "lovehina-c2-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     3.96,
+     4.08,
+     4.21
+    ],
+    "reason": "戴眼镜男生在木柱旁瞪大双眼、张嘴惊叫，表现为受惊退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.71,
+     5.08,
+     7.08
+    ],
+    "reason": "切换到较宽视角后，女生抱臂皱眉质问，男生背对画面冒汗、举手慌张。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.08,
+     5.08
+    ],
+    "reason": "木刀擦过男生脸旁刺入他前方的木柱，没有击中他。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.96,
+     4.71,
+     7.92
+    ],
+    "reason": "人物身份、发型和服饰与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.08,
+     4.71,
+     7.08
+    ],
+    "reason": "受惊退缩、木刀刺柱和对峙动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     4.21,
+     5.58,
+     6.83
+    ],
+    "reason": "没有肢体或面部崩坏，也没有物体凭空出现消失或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg2-probe",
+    "seen": "木刀刺入木柱后柱上木刺飞溅，但视频未见小木棍打到男生后脑，也未见木刀接触男生。",
+    "evidence": [
+     4.08,
+     4.71,
+     5.08
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

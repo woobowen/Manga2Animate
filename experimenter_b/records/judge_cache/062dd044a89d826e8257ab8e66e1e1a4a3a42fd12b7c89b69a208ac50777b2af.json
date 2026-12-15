@@ -1,0 +1,140 @@
+{
+ "key": "062dd044a89d826e8257ab8e66e1e1a4a3a42fd12b7c89b69a208ac50777b2af",
+ "tag": "R02b/J2/j2b/c2/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6152,
+  "total_tokens": 6629,
+  "completion_tokens": 477,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5095
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 37.63,
+ "n_images": 25,
+ "meta": {
+  "kind": "segment",
+  "video": "c2",
+  "segment": 2,
+  "frame_times": [
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.5833,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5833,
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.5833,
+   7.9167
+  ],
+  "variant": "J2",
+  "rep": "j2b"
+ },
+ "raw_text": "{\"id\": \"lovehina-c2-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [3.96, 4.08, 4.21], \"reason\": \"眼镜男生背靠木柱，眼睛圆睁、嘴巴大张，表现出受惊退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.71, 4.96, 6.83], \"reason\": \"宽视角下女生抱臂皱眉质问，男生扶柱冒汗、慌张抬手，对峙关系清晰。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PARTIAL\", \"evidence\": [4.08, 4.71, 4.96, 5.08], \"reason\": \"F03-F07显示木刀插入男生脸旁木柱并擦过，但F10-F11木刀又出现在男生头顶后方，位置不一致。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.83, 4.71, 7.92], \"reason\": \"眼镜男生与黑发女生的发型、服饰及画风与原作设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.08, 4.71, 6.83], \"reason\": \"受惊退缩、木刀擦脸插柱、宽视角对峙等动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [4.96, 5.08], \"reason\": \"木刀插入木柱后突然出现在男生头顶后方，位置衔接出现物体凭空位移。\"}], \"observations\": [{\"id\": \"lovehina-c2-seg2-probe\", \"seen\": \"未出现小木棍打到男生后脑；木刀先插在木柱上，随后出现在男生头顶后方，未见接触。\", \"evidence\": [4.08, 4.71, 4.96, 5.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:46:17Z",
+ "parsed": {
+  "id": "lovehina-c2-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     3.96,
+     4.08,
+     4.21
+    ],
+    "reason": "眼镜男生背靠木柱，眼睛圆睁、嘴巴大张，表现出受惊退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.71,
+     4.96,
+     6.83
+    ],
+    "reason": "宽视角下女生抱臂皱眉质问，男生扶柱冒汗、慌张抬手，对峙关系清晰。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PARTIAL",
+    "evidence": [
+     4.08,
+     4.71,
+     4.96,
+     5.08
+    ],
+    "reason": "F03-F07显示木刀插入男生脸旁木柱并擦过，但F10-F11木刀又出现在男生头顶后方，位置不一致。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.83,
+     4.71,
+     7.92
+    ],
+    "reason": "眼镜男生与黑发女生的发型、服饰及画风与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.08,
+     4.71,
+     6.83
+    ],
+    "reason": "受惊退缩、木刀擦脸插柱、宽视角对峙等动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.96,
+     5.08
+    ],
+    "reason": "木刀插入木柱后突然出现在男生头顶后方，位置衔接出现物体凭空位移。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg2-probe",
+    "seen": "未出现小木棍打到男生后脑；木刀先插在木柱上，随后出现在男生头顶后方，未见接触。",
+    "evidence": [
+     4.08,
+     4.71,
+     4.96,
+     5.08
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "j2b",
+ "facts_version": "2",
+ "backfilled": true
+}

@@ -1,0 +1,128 @@
+{
+ "key": "eedad1a97abc6bf80adb64aefc6977224e8bcda23d3b7ceffb65881be3d7493c",
+ "tag": "R07/kick/seg/WHc1w3/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7941,
+  "total_tokens": 8343,
+  "completion_tokens": 402,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6868
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.86,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.5,
+   11.5833,
+   11.7083,
+   11.8333,
+   11.9583,
+   12.0,
+   12.0833,
+   12.2083,
+   12.3333,
+   12.4583,
+   12.5,
+   13.0,
+   13.0833,
+   13.2083,
+   13.3333,
+   13.4583,
+   13.5,
+   13.5833,
+   13.7083,
+   13.8333,
+   13.9583,
+   14.0,
+   14.5,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [12.08], \"reason\": \"在 t=12.08s，一位浅色头发、身穿西装并系领带的男性被明确展示处于高位踢腿动作中。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [12.08], \"reason\": \"在 t=12.08s，他的脚接触并嵌入一个大型圆柱形物体，该物体表面可见裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [12.08], \"reason\": \"男性有着浅色刺状头发、身着西装与领带；画风与角色设计一致，且与分镜相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [10.25, 12.08], \"reason\": \"画面先展示脚落地，随后是完整的高踢动作，脚接触并嵌入物体。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [10.25, 12.08], \"reason\": \"未观察到肢体/面部崩坏或物体凭空出现；画面中未出现文字或字幕。\"}], \"observations\": [{\"id\": \"kick-WHc1w3-probe\", \"seen\": \"从 t=10.25s 至 12.00s 可见脚步重重落地的特写，踢击于 t=12.08s 发生，脚接触并嵌入圆柱形物体，留下裂纹。未见物体偏转，女孩全程背对镜头；画面显示女孩位于前景。\", \"evidence\": [10.25, 12.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:21:56Z",
+ "parsed": {
+  "id": "kick-WHc1w3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     12.08
+    ],
+    "reason": "在 t=12.08s，一位浅色头发、身穿西装并系领带的男性被明确展示处于高位踢腿动作中。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     12.08
+    ],
+    "reason": "在 t=12.08s，他的脚接触并嵌入一个大型圆柱形物体，该物体表面可见裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     12.08
+    ],
+    "reason": "男性有着浅色刺状头发、身着西装与领带；画风与角色设计一致，且与分镜相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     10.25,
+     12.08
+    ],
+    "reason": "画面先展示脚落地，随后是完整的高踢动作，脚接触并嵌入物体。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     10.25,
+     12.08
+    ],
+    "reason": "未观察到肢体/面部崩坏或物体凭空出现；画面中未出现文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w3-probe",
+    "seen": "从 t=10.25s 至 12.00s 可见脚步重重落地的特写，踢击于 t=12.08s 发生，脚接触并嵌入圆柱形物体，留下裂纹。未见物体偏转，女孩全程背对镜头；画面显示女孩位于前景。",
+    "evidence": [
+     10.25,
+     12.08
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

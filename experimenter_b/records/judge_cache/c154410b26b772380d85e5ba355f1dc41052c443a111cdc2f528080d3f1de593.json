@@ -1,0 +1,109 @@
+{
+ "key": "c154410b26b772380d85e5ba355f1dc41052c443a111cdc2f528080d3f1de593",
+ "tag": "R04/whole/seam/D01c1w1->D01c1w2/J1-seam/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4223,
+  "total_tokens": 4713,
+  "completion_tokens": 490,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 36.96,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w1->D01c1w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "frame_times": [
+   1.9583,
+   2.0833,
+   2.2083,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w1->D01c1w2\", \"before\": {\"people\": \"黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙；黑发戴眼镜男生，穿白色短袖上衣\", \"objects\": \"女生右手握木刀，左臂挂黑色长包；男生在走廊栏杆处\", \"scene\": \"日间木制走廊，外侧可见绿树与天空\"}, \"after\": {\"people\": \"黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙；黑发戴眼镜男生，穿白色短袖上衣\", \"objects\": \"木刀擦过木柱，木柱被击中；女生左臂挂着黑色长包\", \"scene\": \"日间木制走廊，外侧可见蓝天与绿树\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [1.96, 2.08, 2.71], \"evidence_after\": [2.75, 3.0, 3.5], \"reason\": \"前段女生黑发齐刘海、白衣深裙，后段同发型同服饰；男生黑发眼镜白衣，后段保持同样装束，无跳变。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [2.08, 2.33, 2.58, 2.71], \"evidence_after\": [2.75, 2.88, 3.0], \"reason\": \"前段女生挥木刀动作连贯，后段木刀击中木柱弹出，男生的受惊反应与前段女生的突然行动形成动作接反应，木刀和黑色包的状态延续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [1.96, 2.08], \"evidence_after\": [2.75, 2.88], \"reason\": \"前段从女生近景转到挥刀，后段切到男生受惊及木柱特写；动作接反应允许切成反应镜头，背景从绿色变为蓝天属于允许的背景变化，空间逻辑成立。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:53:21Z",
+ "parsed": {
+  "id": "lovehina-D01c1w1->D01c1w2",
+  "before": {
+   "people": "黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙；黑发戴眼镜男生，穿白色短袖上衣",
+   "objects": "女生右手握木刀，左臂挂黑色长包；男生在走廊栏杆处",
+   "scene": "日间木制走廊，外侧可见绿树与天空"
+  },
+  "after": {
+   "people": "黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙；黑发戴眼镜男生，穿白色短袖上衣",
+   "objects": "木刀擦过木柱，木柱被击中；女生左臂挂着黑色长包",
+   "scene": "日间木制走廊，外侧可见蓝天与绿树"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.08,
+     2.71
+    ],
+    "evidence_after": [
+     2.75,
+     3.0,
+     3.5
+    ],
+    "reason": "前段女生黑发齐刘海、白衣深裙，后段同发型同服饰；男生黑发眼镜白衣，后段保持同样装束，无跳变。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     2.08,
+     2.33,
+     2.58,
+     2.71
+    ],
+    "evidence_after": [
+     2.75,
+     2.88,
+     3.0
+    ],
+    "reason": "前段女生挥木刀动作连贯，后段木刀击中木柱弹出，男生的受惊反应与前段女生的突然行动形成动作接反应，木刀和黑色包的状态延续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.08
+    ],
+    "evidence_after": [
+     2.75,
+     2.88
+    ],
+    "reason": "前段从女生近景转到挥刀，后段切到男生受惊及木柱特写；动作接反应允许切成反应镜头，背景从绿色变为蓝天属于允许的背景变化，空间逻辑成立。"
+   }
+  ],
+  "review_needed": false
+ }
+}

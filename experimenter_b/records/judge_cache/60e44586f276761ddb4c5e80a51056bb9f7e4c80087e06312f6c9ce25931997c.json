@@ -1,0 +1,147 @@
+{
+ "key": "60e44586f276761ddb4c5e80a51056bb9f7e4c80087e06312f6c9ce25931997c",
+ "tag": "R07/kick/seg/s3c3/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10576,
+  "total_tokens": 10933,
+  "completion_tokens": 357,
+  "prompt_tokens_details": {
+   "cached_tokens": 10496,
+   "image_tokens": 9364
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 17.47,
+ "n_images": 47,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0417,
+   2.0833,
+   2.1667,
+   2.2083,
+   2.25,
+   2.2917,
+   2.3333,
+   2.4167,
+   2.4583,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.25,
+   3.75,
+   4.0833,
+   4.2083,
+   4.25,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   4.9583,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [2.17, 2.33, 2.42], \"reason\": \"画面中可见一个穿西装、打领带的浅色头发男生做出高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.54, 2.75, 4.58], \"reason\": \"该男生的脚接触到大圆柱形物体，物体接触处出现裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.42, 4.58], \"reason\": \"人物身份、发型服饰和画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.25, 2.54], \"reason\": \"高踢动作完整发生，脚部接触物体并造成破裂。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [2.42, 4.58], \"reason\": \"无肢体或面部崩坏，物体未凭空出现消失，画面无文字或字幕。\"}], \"observations\": [{\"id\": \"kick-s3c3-probe\", \"seen\": \"脚步重重落地特写后，男生接近并踢中大圆柱形物体，脚接触处出现裂纹；未看到物体偏转和女孩脱险。\", \"evidence\": [0.12, 2.25, 2.54]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:56:40Z",
+ "parsed": {
+  "id": "kick-s3c3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     2.17,
+     2.33,
+     2.42
+    ],
+    "reason": "画面中可见一个穿西装、打领带的浅色头发男生做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.54,
+     2.75,
+     4.58
+    ],
+    "reason": "该男生的脚接触到大圆柱形物体，物体接触处出现裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.42,
+     4.58
+    ],
+    "reason": "人物身份、发型服饰和画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.25,
+     2.54
+    ],
+    "reason": "高踢动作完整发生，脚部接触物体并造成破裂。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     2.42,
+     4.58
+    ],
+    "reason": "无肢体或面部崩坏，物体未凭空出现消失，画面无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c3-probe",
+    "seen": "脚步重重落地特写后，男生接近并踢中大圆柱形物体，脚接触处出现裂纹；未看到物体偏转和女孩脱险。",
+    "evidence": [
+     0.12,
+     2.25,
+     2.54
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

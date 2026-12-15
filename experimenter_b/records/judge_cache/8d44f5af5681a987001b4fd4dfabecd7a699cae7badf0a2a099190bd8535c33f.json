@@ -1,0 +1,104 @@
+{
+ "key": "8d44f5af5681a987001b4fd4dfabecd7a699cae7badf0a2a099190bd8535c33f",
+ "tag": "R04/base/seam/s2c3->s3c1/J1-seam/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "total_tokens": 4643,
+  "completion_tokens": 453,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 34.59,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3->s3c1\", \"before\": {\"people\": \"左侧女生：黑色长直发齐刘海，白色上衣、深色百褶裙，双臂交叉站立；右侧男生：黑色短发、戴眼镜，穿白色衬衫，背对镜头，仅见背影\", \"objects\": \"女生背后背着一根木刀（竹剑），女生手臂交叉；男生双手扶在木质护栏上\", \"scene\": \"室外木质走廊/阳台，背景为蓝天白云，有木柱和栏杆\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣（仅见领口），面部近景，表情严肃、嘴微张\", \"objects\": \"无可见物品（木刀、护栏不在特写画面内）\", \"scene\": \"蓝天白云背景，无建筑结构\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧均为黑色长直发齐刘海的女生，白色上衣领口一致，发型与服饰特征延续，符合对峙转特写的身份一致性。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为对峙转特写，特写镜头仅呈现面部，原持握的木刀和交叉手臂不在画面内，属于镜头选择而非状态矛盾，因此不适用评分。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生位于走廊，后段特写背景为蓝天白云，符合允许的背景淡去与换角度处理；男生按允许可不入镜，空间逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:47:54Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c1",
+  "before": {
+   "people": "左侧女生：黑色长直发齐刘海，白色上衣、深色百褶裙，双臂交叉站立；右侧男生：黑色短发、戴眼镜，穿白色衬衫，背对镜头，仅见背影",
+   "objects": "女生背后背着一根木刀（竹剑），女生手臂交叉；男生双手扶在木质护栏上",
+   "scene": "室外木质走廊/阳台，背景为蓝天白云，有木柱和栏杆"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，白色上衣（仅见领口），面部近景，表情严肃、嘴微张",
+   "objects": "无可见物品（木刀、护栏不在特写画面内）",
+   "scene": "蓝天白云背景，无建筑结构"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧均为黑色长直发齐刘海的女生，白色上衣领口一致，发型与服饰特征延续，符合对峙转特写的身份一致性。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为对峙转特写，特写镜头仅呈现面部，原持握的木刀和交叉手臂不在画面内，属于镜头选择而非状态矛盾，因此不适用评分。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生位于走廊，后段特写背景为蓝天白云，符合允许的背景淡去与换角度处理；男生按允许可不入镜，空间逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

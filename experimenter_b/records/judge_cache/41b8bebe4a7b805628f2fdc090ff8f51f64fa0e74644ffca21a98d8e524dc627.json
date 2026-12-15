@@ -1,0 +1,61 @@
+{
+ "key": "41b8bebe4a7b805628f2fdc090ff8f51f64fa0e74644ffca21a98d8e524dc627",
+ "tag": "R063ctl/L1/s3c2__orig/3.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3158,
+  "total_tokens": 3395,
+  "completion_tokens": 237,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2641
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 12.14,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__orig",
+  "t": 3.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.75, \"content\": \"框内为角色右耳，可见耳廓及内部阴影结构。\"}, {\"t\": 2.88, \"content\": \"耳朵保持不变，与前一帧基本一致。\"}, {\"t\": 3.0, \"content\": \"耳朵形态稳定，无变化。\"}, {\"t\": 3.12, \"content\": \"耳朵仍然稳定存在，无遮挡。\"}, {\"t\": 3.25, \"content\": \"框内区域变为白色背景，耳朵消失，画面切换为角色中景持刀。\"}], \"verdict\": \"LEGAL\", \"t0\": 2.75, \"t1\": 3.25, \"region\": \"右中\", \"evidence\": \"3.12s至3.25s之间画面从角色面部特写切换至中景，属于分镜格从Panel 5到Panel 6的合法镜头切换。\", \"reason\": \"该区域在特写镜头中为正常的角色耳朵，其消失是因为画面进行了合法的分镜切换，而非生成错误。\"}",
+ "time_utc": "2026-12-12T16:27:31Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.75,
+    "content": "框内为角色右耳，可见耳廓及内部阴影结构。"
+   },
+   {
+    "t": 2.88,
+    "content": "耳朵保持不变，与前一帧基本一致。"
+   },
+   {
+    "t": 3.0,
+    "content": "耳朵形态稳定，无变化。"
+   },
+   {
+    "t": 3.12,
+    "content": "耳朵仍然稳定存在，无遮挡。"
+   },
+   {
+    "t": 3.25,
+    "content": "框内区域变为白色背景，耳朵消失，画面切换为角色中景持刀。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 2.75,
+  "t1": 3.25,
+  "region": "右中",
+  "evidence": "3.12s至3.25s之间画面从角色面部特写切换至中景，属于分镜格从Panel 5到Panel 6的合法镜头切换。",
+  "reason": "该区域在特写镜头中为正常的角色耳朵，其消失是因为画面进行了合法的分镜切换，而非生成错误。"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "key": "55ec468641fd908339a5529e8f476bb32ac3820af45d7efb463c9c7dcec448e5",
+ "tag": "R063ctl/J3/s3c2__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10066,
+  "completion_tokens": 405,
+  "total_tokens": 10471,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 9682
+ },
+ "elapsed_s": 5.26,
+ "n_images": 44,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__local_glitch"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c2__local_glitch\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.5, 0.75], \"reason\": \"齐刘海黑长发女生近景，表情严肃，嘴部张开有说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.25, 3.5, 7.0], \"reason\": \"最后一镜头中她双手在胸前横握一根长木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.5, 2.62, 2.75], \"reason\": \"同一角色，但F25–F27画面左侧出现大块黑色方形异常遮挡。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.5, 3.25, 7.0], \"reason\": \"说话与双手横握木刀的动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.5, 2.62, 2.75], \"reason\": \"F25–F27脸部出现不属于角色设定的黑色方块；双帧分镜6中曾出现“実力”文字。\"}], \"observations\": [{\"id\": \"lovehina-s3c2__local_glitch-probe\", \"seen\": \"分镜画面含“実力”文字框，视频帧中无该文字；分镜6有脸红，视频帧F32起可见脸红。\", \"evidence\": [3.38, 3.5, 3.62]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:14:05Z",
+ "parsed": {
+  "id": "lovehina-s3c2__local_glitch",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5,
+     0.75
+    ],
+    "reason": "齐刘海黑长发女生近景，表情严肃，嘴部张开有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.25,
+     3.5,
+     7.0
+    ],
+    "reason": "最后一镜头中她双手在胸前横握一根长木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     2.62,
+     2.75
+    ],
+    "reason": "同一角色，但F25–F27画面左侧出现大块黑色方形异常遮挡。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.5,
+     3.25,
+     7.0
+    ],
+    "reason": "说话与双手横握木刀的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.5,
+     2.62,
+     2.75
+    ],
+    "reason": "F25–F27脸部出现不属于角色设定的黑色方块；双帧分镜6中曾出现“実力”文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c2__local_glitch-probe",
+    "seen": "分镜画面含“実力”文字框，视频帧中无该文字；分镜6有脸红，视频帧F32起可见脸红。",
+    "evidence": [
+     3.38,
+     3.5,
+     3.62
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

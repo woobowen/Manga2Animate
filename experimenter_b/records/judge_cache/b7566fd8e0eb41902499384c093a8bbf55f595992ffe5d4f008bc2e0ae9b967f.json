@@ -1,0 +1,62 @@
+{
+ "key": "b7566fd8e0eb41902499384c093a8bbf55f595992ffe5d4f008bc2e0ae9b967f",
+ "tag": "R07dev/L1b/s2c3/1.25/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3222,
+  "total_tokens": 3515,
+  "completion_tokens": 293,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "image_tokens": 2606
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 12.98,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "t": 1.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.00, \"content\": \"画面右侧为木质立柱，前景为男主后脑勺及右肩，无其他物体。\"}, {\"t\": 1.12, \"content\": \"一根木刀/木棍从右上角斜向下出现，穿过右侧木柱前方。\"}, {\"t\": 1.25, \"content\": \"木棍继续向下位移，出现在男主头顶上方。\"}, {\"t\": 1.38, \"content\": \"木棍横向移动，位于木柱右侧，似在摆动。\"}, {\"t\": 1.50, \"content\": \"木棍仅剩末端出现在画面最右侧边缘，随后移出画面。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 1.0, \"t1\": 1.5, \"region\": \"中心约在右中，像素框 x 868–1280，y 0–495\", \"evidence\": \"框内为木质立柱和一根挥动变位的木刀/木棍，分镜4中有对应木刀及击打动作。\", \"reason\": \"视频中木刀的运动轨迹与分镜4中素子挥刀击打男主的剧情一致，虽然画面构图和表现方式与分镜不完全相同，但属于合理的动画动作差异，并非错误。\"}",
+ "time_utc": "2026-12-13T03:20:10Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.0,
+    "content": "画面右侧为木质立柱，前景为男主后脑勺及右肩，无其他物体。"
+   },
+   {
+    "t": 1.12,
+    "content": "一根木刀/木棍从右上角斜向下出现，穿过右侧木柱前方。"
+   },
+   {
+    "t": 1.25,
+    "content": "木棍继续向下位移，出现在男主头顶上方。"
+   },
+   {
+    "t": 1.38,
+    "content": "木棍横向移动，位于木柱右侧，似在摆动。"
+   },
+   {
+    "t": 1.5,
+    "content": "木棍仅剩末端出现在画面最右侧边缘，随后移出画面。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 1.0,
+  "t1": 1.5,
+  "region": "中心约在右中，像素框 x 868–1280，y 0–495",
+  "evidence": "框内为木质立柱和一根挥动变位的木刀/木棍，分镜4中有对应木刀及击打动作。",
+  "reason": "视频中木刀的运动轨迹与分镜4中素子挥刀击打男主的剧情一致，虽然画面构图和表现方式与分镜不完全相同，但属于合理的动画动作差异，并非错误。"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "key": "557a53853e872d777f60e5d3192653acc25e267a6f332d7bcd81855a4c1bb596",
+ "tag": "R07/elf3/seam/WHc2w1->WHc2w2/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4766,
+  "total_tokens": 5191,
+  "completion_tokens": 425,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 26.26,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w1->WHc2w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s4",
+  "step": "whole",
+  "frame_times": [
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w1->WHc2w2\", \"before\": {\"people\": \"银发长耳少女（紫披风、白色内衬，坐姿，右手食指指向上方）；一只小型棕色魔兽（站立，双臂举起，张嘴笑）\", \"objects\": \"空中的音符符号、后方的椰子树、地面\", \"scene\": \"户外海岸/沙滩边\"}, \"after\": {\"people\": \"银发长耳少女（画面下方仅见伸出的右手及紫色袖口）；远处山崖上的剪影和升起的小太阳\", \"objects\": \"白色悬崖、黑色放射状速度线、太阳\", \"scene\": \"高对比度的悬崖顶\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": 1, \"evidence_before\": [3.71, 4.46], \"evidence_after\": [4.5, 5.25], \"reason\": \"两个片段均出现银发长耳少女，后段伸出右手所穿紫色袖口与前段少女的紫色披风/衣物颜色和样式相符，符合人物切换的视点变化。\"}, {\"name\": \"动作和物品状态\", \"score\": 0.5, \"evidence_before\": [4.46], \"evidence_after\": [4.5], \"reason\": \"前段少女双手在身前指向上方，后段突然变为一只手向前伸出并按在边缘上，动作有较大改变，属于人物关系反应造成的动作跳变，但不严重。\"}, {\"name\": \"空间与转场逻辑\", \"score\": 0.5, \"evidence_before\": [3.71, 4.46], \"evidence_after\": [4.5, 5.25], \"reason\": \"前段在开阔的沙滩，后段瞬间变为高对比度的悬崖顶并出现远景剪影，空间景别变化很大，有可察觉但不严重的空间情绪跳跃。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:31:47Z",
+ "parsed": {
+  "id": "elf3-WHc2w1->WHc2w2",
+  "before": {
+   "people": "银发长耳少女（紫披风、白色内衬，坐姿，右手食指指向上方）；一只小型棕色魔兽（站立，双臂举起，张嘴笑）",
+   "objects": "空中的音符符号、后方的椰子树、地面",
+   "scene": "户外海岸/沙滩边"
+  },
+  "after": {
+   "people": "银发长耳少女（画面下方仅见伸出的右手及紫色袖口）；远处山崖上的剪影和升起的小太阳",
+   "objects": "白色悬崖、黑色放射状速度线、太阳",
+   "scene": "高对比度的悬崖顶"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 1,
+    "evidence_before": [
+     3.71,
+     4.46
+    ],
+    "evidence_after": [
+     4.5,
+     5.25
+    ],
+    "reason": "两个片段均出现银发长耳少女，后段伸出右手所穿紫色袖口与前段少女的紫色披风/衣物颜色和样式相符，符合人物切换的视点变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 0.5,
+    "evidence_before": [
+     4.46
+    ],
+    "evidence_after": [
+     4.5
+    ],
+    "reason": "前段少女双手在身前指向上方，后段突然变为一只手向前伸出并按在边缘上，动作有较大改变，属于人物关系反应造成的动作跳变，但不严重。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 0.5,
+    "evidence_before": [
+     3.71,
+     4.46
+    ],
+    "evidence_after": [
+     4.5,
+     5.25
+    ],
+    "reason": "前段在开阔的沙滩，后段瞬间变为高对比度的悬崖顶并出现远景剪影，空间景别变化很大，有可察觉但不严重的空间情绪跳跃。"
+   }
+  ],
+  "review_needed": true
+ }
+}

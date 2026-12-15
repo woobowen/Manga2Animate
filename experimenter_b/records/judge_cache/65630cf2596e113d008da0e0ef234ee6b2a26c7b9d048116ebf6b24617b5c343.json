@@ -1,0 +1,54 @@
+{
+ "key": "65630cf2596e113d008da0e0ef234ee6b2a26c7b9d048116ebf6b24617b5c343",
+ "tag": "R07/kick/L1/s3c1/0.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1866,
+  "total_tokens": 2120,
+  "completion_tokens": 254,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 1404
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 11.51,
+ "n_images": 7,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "t": 0.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.0, \"content\": \"画面中央是一只抬起的棕色工装靴，鞋底朝下，下方地面有影子，背景有速度线。\"}, {\"t\": 0.12, \"content\": \"靴子落下踩在地面上，镜头变为侧视特写，鞋带、鞋面、鞋底细节清晰，地面出现冲击线。\"}, {\"t\": 0.25, \"content\": \"靴子保持踩地姿态，画面中出现了更多冲击线和飞溅的小碎石/尘土，与前一帧相比只有少许多余的噪点或碎屑改变。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.0, \"t1\": 0.25, \"region\": \"中心区域\", \"evidence\": \"从抬脚到落地的连贯动作符合分镜格 Panel 5 的画面，框内区域中靴子的形状、颜色、材质没有突变，也没有出现凭空消失或出现的物体。\", \"reason\": \"这是正常的脚部落地特写动画，分镜格显示的内容与视频一致，属于合法镜头变化，不是生成错误。\"}",
+ "time_utc": "2026-12-13T05:37:54Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.0,
+    "content": "画面中央是一只抬起的棕色工装靴，鞋底朝下，下方地面有影子，背景有速度线。"
+   },
+   {
+    "t": 0.12,
+    "content": "靴子落下踩在地面上，镜头变为侧视特写，鞋带、鞋面、鞋底细节清晰，地面出现冲击线。"
+   },
+   {
+    "t": 0.25,
+    "content": "靴子保持踩地姿态，画面中出现了更多冲击线和飞溅的小碎石/尘土，与前一帧相比只有少许多余的噪点或碎屑改变。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.0,
+  "t1": 0.25,
+  "region": "中心区域",
+  "evidence": "从抬脚到落地的连贯动作符合分镜格 Panel 5 的画面，框内区域中靴子的形状、颜色、材质没有突变，也没有出现凭空消失或出现的物体。",
+  "reason": "这是正常的脚部落地特写动画，分镜格显示的内容与视频一致，属于合法镜头变化，不是生成错误。"
+ }
+}

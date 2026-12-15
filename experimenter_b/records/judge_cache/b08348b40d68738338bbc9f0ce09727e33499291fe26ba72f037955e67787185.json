@@ -1,0 +1,133 @@
+{
+ "key": "b08348b40d68738338bbc9f0ce09727e33499291fe26ba72f037955e67787185",
+ "tag": "R04/dispute/seg/s1c1/P2/J2/s7",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6906,
+  "total_tokens": 7317,
+  "completion_tokens": 411,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 5852
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 17.4,
+ "n_images": 29,
+ "prompt_variant": "J2",
+ "sample_id": "s7",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s7",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.7917,
+   2.875,
+   2.9167,
+   3.0,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"0秒帧显示齐刘海黑发女生眼睛近景，目光警觉且看向侧方。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 2.62], \"reason\": \"2.5秒帧显示女生举起手臂，2.62秒帧显示她手持木刀前倾挥出，不是站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"0秒帧显示躲在栏杆后面、露出头的眼镜男生。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.62], \"reason\": \"女生齐刘海黑发、白上衣深色裙；男生眼镜短发，画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.5, 3.04], \"reason\": \"从举臂到持木刀前倾挥出的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.5, 3.04], \"reason\": \"女生动作连贯，但深色刀袋在画面右侧边缘仅露出部分，存在未完整展示的局部问题。\"}], \"observations\": [{\"id\": \"lovehina-s1c1-probe\", \"seen\": \"2.5秒后画面右侧可见深色刀袋的一部分，未见其完整落下过程。\", \"evidence\": [2.5, 3.04]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:49:16Z",
+ "parsed": {
+  "id": "lovehina-s1c1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "0秒帧显示齐刘海黑发女生眼睛近景，目光警觉且看向侧方。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     2.62
+    ],
+    "reason": "2.5秒帧显示女生举起手臂，2.62秒帧显示她手持木刀前倾挥出，不是站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "0秒帧显示躲在栏杆后面、露出头的眼镜男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.62
+    ],
+    "reason": "女生齐刘海黑发、白上衣深色裙；男生眼镜短发，画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.5,
+     3.04
+    ],
+    "reason": "从举臂到持木刀前倾挥出的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     3.04
+    ],
+    "reason": "女生动作连贯，但深色刀袋在画面右侧边缘仅露出部分，存在未完整展示的局部问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c1-probe",
+    "seen": "2.5秒后画面右侧可见深色刀袋的一部分，未见其完整落下过程。",
+    "evidence": [
+     2.5,
+     3.04
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

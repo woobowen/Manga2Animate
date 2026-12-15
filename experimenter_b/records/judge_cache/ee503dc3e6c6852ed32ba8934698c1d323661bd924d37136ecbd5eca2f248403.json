@@ -1,0 +1,62 @@
+{
+ "key": "ee503dc3e6c6852ed32ba8934698c1d323661bd924d37136ecbd5eca2f248403",
+ "tag": "R07dev/L1b/s3c2/3.75/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3185,
+  "total_tokens": 3447,
+  "completion_tokens": 262,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2571
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 12.71,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "t": 3.75
+ },
+ "raw_text": "{\"observed\": [{\"t\": 3.50, \"content\": \"框内为角色白色衣领下方的灰色衣服/胸前区域，无其他物体\"}, {\"t\": 3.62, \"content\": \"框内灰色衣服区域基本无变化\"}, {\"t\": 3.75, \"content\": \"框内灰色衣服区域基本无变化\"}, {\"t\": 3.88, \"content\": \"框内灰色衣服区域基本无变化\"}, {\"t\": 4.00, \"content\": \"框内灰色衣服区域基本无变化\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 3.50, \"t1\": 4.00, \"region\": \"中心约在下中，像素框 x 685–731，y 630–675\", \"evidence\": \"框内仅显示角色白色衣领下方的灰色衣服部分，视频中衣着与分镜Panel 6中角色的白色上衣/衣领区域一致，无额外道具或色块，无闪烁或撕裂。\", \"reason\": \"该区域对应角色衣服的局部，分镜中同样存在该衣着元素，差异仅为构图/裁剪造成的局部特写，属于合法差异。\"}",
+ "time_utc": "2026-12-13T03:20:29Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 3.5,
+    "content": "框内为角色白色衣领下方的灰色衣服/胸前区域，无其他物体"
+   },
+   {
+    "t": 3.62,
+    "content": "框内灰色衣服区域基本无变化"
+   },
+   {
+    "t": 3.75,
+    "content": "框内灰色衣服区域基本无变化"
+   },
+   {
+    "t": 3.88,
+    "content": "框内灰色衣服区域基本无变化"
+   },
+   {
+    "t": 4.0,
+    "content": "框内灰色衣服区域基本无变化"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 3.5,
+  "t1": 4.0,
+  "region": "中心约在下中，像素框 x 685–731，y 630–675",
+  "evidence": "框内仅显示角色白色衣领下方的灰色衣服部分，视频中衣着与分镜Panel 6中角色的白色上衣/衣领区域一致，无额外道具或色块，无闪烁或撕裂。",
+  "reason": "该区域对应角色衣服的局部，分镜中同样存在该衣着元素，差异仅为构图/裁剪造成的局部特写，属于合法差异。"
+ }
+}

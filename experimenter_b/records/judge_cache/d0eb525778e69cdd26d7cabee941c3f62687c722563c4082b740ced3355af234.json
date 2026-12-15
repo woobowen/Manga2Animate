@@ -1,0 +1,105 @@
+{
+ "key": "d0eb525778e69cdd26d7cabee941c3f62687c722563c4082b740ced3355af234",
+ "tag": "R07/kick/seam/s2c3->s3c1/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4458,
+  "total_tokens": 4885,
+  "completion_tokens": 427,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 36.86,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c3->s3c1\", \"before\": {\"people\": \"双马尾女孩，黑色双马尾，浅米色立领运动外套，神情震惊，额头有汗滴\", \"objects\": \"无归属不明的物品，背景为速度线特效\", \"scene\": \"抽象速度线背景，无具体空间参照\"}, \"after\": {\"people\": \"仅可见男性腿部，穿着深灰色长裤与棕黄色系带登山靴\", \"objects\": \"地砖地面，靴子属于该男性\", \"scene\": \"铺有方形地砖的室内地面，背景为速度线特效\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"UNKNOWN\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段仅展示女孩眼部特写，后段仅展示男性靴子与裤腿，两者无可见的服饰或人物重叠区域可供比对，无法判断是否为同一人。\"}, {\"name\": \"动作和物品状态\", \"score\": \"UNKNOWN\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为女孩静态的震惊表情，后段为靴子踩踏地面的动作，动作主体不明，无法确认前段察觉险情的眼睛与后段踢击的男生是否为同一人。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段背景为抽象速度线，无场景参照；后段为铺有地砖的室内地面，但女孩与圆柱体的相对位置在前后段中均未出现，无法验证其前后一致性，空间关系断裂。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:06:24Z",
+ "parsed": {
+  "id": "kick-s2c3->s3c1",
+  "before": {
+   "people": "双马尾女孩，黑色双马尾，浅米色立领运动外套，神情震惊，额头有汗滴",
+   "objects": "无归属不明的物品，背景为速度线特效",
+   "scene": "抽象速度线背景，无具体空间参照"
+  },
+  "after": {
+   "people": "仅可见男性腿部，穿着深灰色长裤与棕黄色系带登山靴",
+   "objects": "地砖地面，靴子属于该男性",
+   "scene": "铺有方形地砖的室内地面，背景为速度线特效"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段仅展示女孩眼部特写，后段仅展示男性靴子与裤腿，两者无可见的服饰或人物重叠区域可供比对，无法判断是否为同一人。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为女孩静态的震惊表情，后段为靴子踩踏地面的动作，动作主体不明，无法确认前段察觉险情的眼睛与后段踢击的男生是否为同一人。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段背景为抽象速度线，无场景参照；后段为铺有地砖的室内地面，但女孩与圆柱体的相对位置在前后段中均未出现，无法验证其前后一致性，空间关系断裂。"
+   }
+  ],
+  "review_needed": true
+ }
+}

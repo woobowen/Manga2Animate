@@ -1,0 +1,99 @@
+{
+ "key": "1ec3c5c6402f8e148a877271f5db8d4857f83d2ecb36c3b595a13229aecd01c5",
+ "tag": "R04/dispute/seam/s1c2->s2c1/J1-seam/s6",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "completion_tokens": 462,
+  "total_tokens": 4681,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 251
+ },
+ "elapsed_s": 13.52,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s6",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s6",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2->s2c1\", \"before\": {\"people\": \"黑发齐刘海长发的女生，穿白色短袖上衣、深色百褶裙，双手各持一把木刀（双刀流）高举过肩\", \"objects\": \"双把木刀、画面右侧可见的深色方型包/木刀袋\", \"scene\": \"背景为放射状速度线，暗示快速动作\"}, \"after\": {\"people\": \"戴圆框眼镜的短发男生，穿白色衬衫，双手抓着木栏杆，表情惊恐满头大汗；黑发齐刘海女生，穿白色短袖上衣、深色百褶裙，双臂交叉站立，身边靠着一把木刀\", \"objects\": \"木刀、木柱、木栏杆\", \"scene\": \"木制走廊/阳台，柱子与栏杆，蓝天白云\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.5, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧女生均为黑发齐刘海、白上衣深色裙，服饰无变化；后段新增的男生也保持其既定造型，无冲突。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.12], \"reason\": \"前段女生高举双木刀蓄力，后段直接切入木刀已击中木柱的特写，中间缺失发力动作；但受惊反应与‘动作接反应’的切镜类型吻合。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [3.62], \"evidence_after\": [0.75], \"reason\": \"前段背景为速度线特写，后段转木柱及走廊全景，允许换景；但女生从高举双刀变为抱臂站立、木刀插地，动作衔接有跳跃感。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T13:51:06Z",
+ "parsed": {
+  "id": "lovehina-s1c2->s2c1",
+  "before": {
+   "people": "黑发齐刘海长发的女生，穿白色短袖上衣、深色百褶裙，双手各持一把木刀（双刀流）高举过肩",
+   "objects": "双把木刀、画面右侧可见的深色方型包/木刀袋",
+   "scene": "背景为放射状速度线，暗示快速动作"
+  },
+  "after": {
+   "people": "戴圆框眼镜的短发男生，穿白色衬衫，双手抓着木栏杆，表情惊恐满头大汗；黑发齐刘海女生，穿白色短袖上衣、深色百褶裙，双臂交叉站立，身边靠着一把木刀",
+   "objects": "木刀、木柱、木栏杆",
+   "scene": "木制走廊/阳台，柱子与栏杆，蓝天白云"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.5,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧女生均为黑发齐刘海、白上衣深色裙，服饰无变化；后段新增的男生也保持其既定造型，无冲突。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.12
+    ],
+    "reason": "前段女生高举双木刀蓄力，后段直接切入木刀已击中木柱的特写，中间缺失发力动作；但受惊反应与‘动作接反应’的切镜类型吻合。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     3.62
+    ],
+    "evidence_after": [
+     0.75
+    ],
+    "reason": "前段背景为速度线特写，后段转木柱及走廊全景，允许换景；但女生从高举双刀变为抱臂站立、木刀插地，动作衔接有跳跃感。"
+   }
+  ],
+  "review_needed": true
+ }
+}

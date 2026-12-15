@@ -1,0 +1,58 @@
+{
+ "key": "ef3dd3a92546cb183682cd72454a6cfec910c5e6893efdc96231abacb95e888a",
+ "tag": "R063ctl/J4-observe/s3c3__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9305,
+  "completion_tokens": 197,
+  "total_tokens": 9502,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 9177
+ },
+ "elapsed_s": 4.19,
+ "n_images": 44,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__missing_action",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，白色上衣，表情愤怒，张嘴说话，头部微微转动\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 3.12, \"t1\": 3.25, \"region\": \"中心\", \"what\": \"F18中镜头切为正面半身像，背景变为纯白，与其他帧的蓝天背景不同，且人物衣着显示出白色交领\", \"confidence\": \"中\"}, {\"t0\": 6.38, \"t1\": 6.5, \"region\": \"中心\", \"what\": \"F39中再次出现与F18相同的正面半身像，背景为纯白，衣着为白色交领\", \"confidence\": \"中\"}]}",
+ "time_utc": "2026-12-12T16:24:30Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海少女，白色上衣，表情愤怒，张嘴说话，头部微微转动"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 3.12,
+    "t1": 3.25,
+    "region": "中心",
+    "what": "F18中镜头切为正面半身像，背景变为纯白，与其他帧的蓝天背景不同，且人物衣着显示出白色交领",
+    "confidence": "中"
+   },
+   {
+    "t0": 6.38,
+    "t1": 6.5,
+    "region": "中心",
+    "what": "F39中再次出现与F18相同的正面半身像，背景为纯白，衣着为白色交领",
+    "confidence": "中"
+   }
+  ]
+ }
+}

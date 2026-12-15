@@ -1,0 +1,140 @@
+{
+ "key": "4fcccdc05576030f7511ec9648d81b80127c7d240d50a7f54e770fb5dc19f098",
+ "tag": "R07/kick/seg/s1c3/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9458,
+  "total_tokens": 9831,
+  "completion_tokens": 373,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 8212
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 29.01,
+ "n_images": 41,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.0,
+   1.125,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.25,
+   2.75,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.7083,
+   3.75,
+   3.8333,
+   3.875,
+   3.9583,
+   4.0,
+   4.0833,
+   4.125,
+   4.2083,
+   4.25,
+   4.3333,
+   4.375,
+   4.4583,
+   4.5,
+   4.5833,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c3\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [3.12, 3.62, 4.21], \"reason\": \"女孩面部朝上，双眼向上方凝视，视线明确向上。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.75, 3.5, 4.75], \"reason\": \"画面右上角有一个带裂纹的大型圆柱形舱体自上方朝女孩位置落下，画面中无支撑物。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.62, 4.21], \"reason\": \"双马尾女孩发型、米色外套与漫画设定一致，画风协调。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.12, 4.21], \"reason\": \"抬头看和圆柱体下落的动作均有完整展现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [4.21, 4.75], \"reason\": \"大型圆柱体周边出现不少细小悬浮碎屑，部分碎屑缺乏支撑，略显不合理。\"}], \"observations\": [{\"id\": \"kick-s1c3-probe\", \"seen\": \"前段（0.00-1.50s）小罐状物在白色背景中翻滚，随后切到全景，罐体不再出现；女孩视线在后续帧中指向右上方的大型圆柱体。\", \"evidence\": [0.75, 3.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:21:19Z",
+ "parsed": {
+  "id": "kick-s1c3",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.62,
+     4.21
+    ],
+    "reason": "女孩面部朝上，双眼向上方凝视，视线明确向上。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.5,
+     4.75
+    ],
+    "reason": "画面右上角有一个带裂纹的大型圆柱形舱体自上方朝女孩位置落下，画面中无支撑物。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.62,
+     4.21
+    ],
+    "reason": "双马尾女孩发型、米色外套与漫画设定一致，画风协调。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.12,
+     4.21
+    ],
+    "reason": "抬头看和圆柱体下落的动作均有完整展现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.21,
+     4.75
+    ],
+    "reason": "大型圆柱体周边出现不少细小悬浮碎屑，部分碎屑缺乏支撑，略显不合理。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c3-probe",
+    "seen": "前段（0.00-1.50s）小罐状物在白色背景中翻滚，随后切到全景，罐体不再出现；女孩视线在后续帧中指向右上方的大型圆柱体。",
+    "evidence": [
+     0.75,
+     3.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

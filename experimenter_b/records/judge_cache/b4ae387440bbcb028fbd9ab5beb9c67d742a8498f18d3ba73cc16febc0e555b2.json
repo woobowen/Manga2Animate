@@ -1,0 +1,101 @@
+{
+ "key": "b4ae387440bbcb028fbd9ab5beb9c67d742a8498f18d3ba73cc16febc0e555b2",
+ "tag": "R05b/seam/s2c1->s3c1/S2/t3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "completion_tokens": 422,
+  "total_tokens": 4714,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096
+  },
+  "prompt_cache_hit_tokens": 4096,
+  "prompt_cache_miss_tokens": 196
+ },
+ "elapsed_s": 5.88,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t3",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1->s3c1\", \"before\": {\"people\": \"男生：黑色短发、戴圆框眼镜、白色衬衫；女生：黑色长直发齐刘海、白色上衣、深蓝色百褶裙、双手交叉抱胸\", \"objects\": \"木刀：女生持有，斜靠在其右肩；木制栏杆：男生扶靠\", \"scene\": \"室外木制走廊，蓝天白云，木制屋檐\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海、白色上衣（近景可见领口）\", \"objects\": \"无可见道具（近景仅显示面部和领口）\", \"scene\": \"室外蓝天白云背景（淡去）\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生黑色长直发齐刘海、白色上衣，后段近景女生发型、服饰及面部特征一致，身份可确认。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"后段为近景特写，木刀等道具未入镜，男生也不入镜，允许的变化中明确男生可以不入镜，道具状态在此切镜类型下无需比对。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"对峙转特写，从双人全景切至女生近景，背景同为蓝天白云，空间逻辑自然，允许换角度和淡去背景。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:07:04Z",
+ "parsed": {
+  "id": "lovehina-s2c1->s3c1",
+  "before": {
+   "people": "男生：黑色短发、戴圆框眼镜、白色衬衫；女生：黑色长直发齐刘海、白色上衣、深蓝色百褶裙、双手交叉抱胸",
+   "objects": "木刀：女生持有，斜靠在其右肩；木制栏杆：男生扶靠",
+   "scene": "室外木制走廊，蓝天白云，木制屋檐"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海、白色上衣（近景可见领口）",
+   "objects": "无可见道具（近景仅显示面部和领口）",
+   "scene": "室外蓝天白云背景（淡去）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生黑色长直发齐刘海、白色上衣，后段近景女生发型、服饰及面部特征一致，身份可确认。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "后段为近景特写，木刀等道具未入镜，男生也不入镜，允许的变化中明确男生可以不入镜，道具状态在此切镜类型下无需比对。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "对峙转特写，从双人全景切至女生近景，背景同为蓝天白云，空间逻辑自然，允许换角度和淡去背景。"
+   }
+  ],
+  "review_needed": false
+ }
+}

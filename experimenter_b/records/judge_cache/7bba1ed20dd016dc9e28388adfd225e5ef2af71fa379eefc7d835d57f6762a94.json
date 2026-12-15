@@ -1,0 +1,59 @@
+{
+ "key": "7bba1ed20dd016dc9e28388adfd225e5ef2af71fa379eefc7d835d57f6762a94",
+ "tag": "R07/elf3/SPEC/s1c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 587,
+  "completion_tokens": 357,
+  "total_tokens": 944,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 587
+ },
+ "elapsed_s": 2.35,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Opening close-up: exactly one character is visible (allowed: none)\", \"status\": \"CONSISTENT\", \"quote\": \"男性角色：深蓝色短发带浅色挑染，穿带白色镶边的蓝色上衣、灰色铠甲，表情从微笑变为张嘴笑，头部微动\", \"t0\": 0.0, \"t1\": 2.58}, {\"spec\": \"On the right, one small, chubby, reptilian monster wearing a patterned bandana collar is surrounded by floating musical notes (allowed: musical notes may be absent)\", \"status\": \"CONSISTENT\", \"quote\": \"小型棕色兽：全身棕色毛发、尖耳、胸前浅色，张开双臂跳着舞\", \"t0\": 2.58, \"t1\": 5.0}, {\"spec\": \"Character 3 (elf): long straight silver-white hair with neat bangs and longer sidelocks\", \"status\": \"CONSISTENT\", \"quote\": \"女性角色：银色长直发、精灵耳，穿紫色长袍，坐在地上，表情从张嘴笑变为抿嘴担忧，手指向右侧\", \"t0\": 2.58, \"t1\": 5.0}, {\"spec\": \"Character 3 (elf): fair skin with purple eyes, prominent pointed elf ears (allowed: eye colour not checked)\", \"status\": \"CONSISTENT\", \"quote\": \"女性角色：银色长直发、精灵耳，穿紫色长袍，坐在地上，表情从张嘴笑变为抿嘴担忧，手指向右侧\", \"t0\": 2.58, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:35Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Opening close-up: exactly one character is visible (allowed: none)",
+    "status": "CONSISTENT",
+    "quote": "男性角色：深蓝色短发带浅色挑染，穿带白色镶边的蓝色上衣、灰色铠甲，表情从微笑变为张嘴笑，头部微动",
+    "t0": 0.0,
+    "t1": 2.58
+   },
+   {
+    "spec": "On the right, one small, chubby, reptilian monster wearing a patterned bandana collar is surrounded by floating musical notes (allowed: musical notes may be absent)",
+    "status": "CONSISTENT",
+    "quote": "小型棕色兽：全身棕色毛发、尖耳、胸前浅色，张开双臂跳着舞",
+    "t0": 2.58,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 3 (elf): long straight silver-white hair with neat bangs and longer sidelocks",
+    "status": "CONSISTENT",
+    "quote": "女性角色：银色长直发、精灵耳，穿紫色长袍，坐在地上，表情从张嘴笑变为抿嘴担忧，手指向右侧",
+    "t0": 2.58,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 3 (elf): fair skin with purple eyes, prominent pointed elf ears (allowed: eye colour not checked)",
+    "status": "CONSISTENT",
+    "quote": "女性角色：银色长直发、精灵耳，穿紫色长袍，坐在地上，表情从张嘴笑变为抿嘴担忧，手指向右侧",
+    "t0": 2.58,
+    "t1": 5.0
+   }
+  ]
+ }
+}

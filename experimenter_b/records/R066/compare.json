@@ -1,0 +1,215 @@
+{
+ "paths": {
+  "111": {
+   "why": "first（不评审）",
+   "clips": [
+    "s1c1",
+    "s2c1",
+    "s3c1"
+   ],
+   "file": "media/W02/compare/path_111__s1c1_s2c1_s3c1.mp4",
+   "sha256": "e73f84095b04314cf177f3112ddab5d395e504ce65fa046868476680532a5d2c",
+   "frames": 363,
+   "seam_frames": [
+    97,
+    194
+   ],
+   "verify": {
+    "ok": true,
+    "output_frames": 363,
+    "expected_frames": 363,
+    "seams": [
+     {
+      "seam_frame": 97,
+      "before_diff": 0.0006,
+      "after_diff": 0.0005,
+      "ok": true
+     },
+     {
+      "seam_frame": 194,
+      "before_diff": 0.0003,
+      "after_diff": 0.0001,
+      "ok": true
+     }
+    ]
+   },
+   "audio_active_ratio": 0.755,
+   "longest_quiet_s": 0.5,
+   "seams": [
+    {
+     "t": 4.0417,
+     "audio_db_before": -25.36,
+     "audio_db_after": -20.22,
+     "audio_jump_db": 5.14
+    },
+    {
+     "t": 8.0833,
+     "audio_db_before": -18.06,
+     "audio_db_after": -22.86,
+     "audio_jump_db": -4.8
+    }
+   ]
+  },
+  "211": {
+   "why": "第二阶段报告主路径（J2+J1 DP，划分 A）",
+   "clips": [
+    "s1c2",
+    "s2c1",
+    "s3c1"
+   ],
+   "file": "media/W02/compare/path_211__s1c2_s2c1_s3c1.mp4",
+   "sha256": "34ffe100d9255a78c449614d859a21441890fffe2d3d4277abd7aafde2046081",
+   "frames": 363,
+   "seam_frames": [
+    97,
+    194
+   ],
+   "verify": {
+    "ok": true,
+    "output_frames": 363,
+    "expected_frames": 363,
+    "seams": [
+     {
+      "seam_frame": 97,
+      "before_diff": 0.0007,
+      "after_diff": 0.0005,
+      "ok": true
+     },
+     {
+      "seam_frame": 194,
+      "before_diff": 0.0003,
+      "after_diff": 0.0001,
+      "ok": true
+     }
+    ]
+   },
+   "audio_active_ratio": 0.7417,
+   "longest_quiet_s": 0.5,
+   "seams": [
+    {
+     "t": 4.0417,
+     "audio_db_before": -22.95,
+     "audio_db_after": -19.68,
+     "audio_jump_db": 3.27
+    },
+    {
+     "t": 8.0833,
+     "audio_db_before": -18.06,
+     "audio_db_after": -22.86,
+     "audio_jump_db": -4.8
+    }
+   ]
+  },
+  "321": {
+   "why": "DINOv2 有序局部匹配逐段挑选（J3+J1 DP 划分 B 同此）",
+   "clips": [
+    "s1c3",
+    "s2c2",
+    "s3c1"
+   ],
+   "file": "media/W02/compare/path_321__s1c3_s2c2_s3c1.mp4",
+   "sha256": "e2099747863017a52b08352f131cad31989712dad9c18469e993d1f3c300ca69",
+   "frames": 363,
+   "seam_frames": [
+    97,
+    194
+   ],
+   "verify": {
+    "ok": true,
+    "output_frames": 363,
+    "expected_frames": 363,
+    "seams": [
+     {
+      "seam_frame": 97,
+      "before_diff": 0.0006,
+      "after_diff": 0.0002,
+      "ok": true
+     },
+     {
+      "seam_frame": 194,
+      "before_diff": 0.0003,
+      "after_diff": 0.0001,
+      "ok": true
+     }
+    ]
+   },
+   "audio_active_ratio": 0.7815,
+   "longest_quiet_s": 0.5,
+   "seams": [
+    {
+     "t": 4.0417,
+     "audio_db_before": -24.57,
+     "audio_db_after": -21.22,
+     "audio_jump_db": 3.35
+    },
+    {
+     "t": 8.0833,
+     "audio_db_before": -18.81,
+     "audio_db_after": -22.52,
+     "audio_jump_db": -3.71
+    }
+   ]
+  },
+  "331": {
+   "why": "J3+J1 DP（划分 A，J3 加密复评后）",
+   "clips": [
+    "s1c3",
+    "s2c3",
+    "s3c1"
+   ],
+   "file": "media/W02/compare/path_331__s1c3_s2c3_s3c1.mp4",
+   "sha256": "b97ad6e265f6471d4e86f0832c12c4e9296416a75dba13ed7242a1d58cbd5c4d",
+   "frames": 363,
+   "seam_frames": [
+    97,
+    194
+   ],
+   "verify": {
+    "ok": true,
+    "output_frames": 363,
+    "expected_frames": 363,
+    "seams": [
+     {
+      "seam_frame": 97,
+      "before_diff": 0.0006,
+      "after_diff": 0.0005,
+      "ok": true
+     },
+     {
+      "seam_frame": 194,
+      "before_diff": 0.0004,
+      "after_diff": 0.0001,
+      "ok": true
+     }
+    ]
+   },
+   "audio_active_ratio": 0.7815,
+   "longest_quiet_s": 0.5,
+   "seams": [
+    {
+     "t": 4.0417,
+     "audio_db_before": -24.57,
+     "audio_db_after": -18.95,
+     "audio_jump_db": 5.62
+    },
+    {
+     "t": 8.0833,
+     "audio_db_before": -17.28,
+     "audio_db_after": -22.97,
+     "audio_jump_db": -5.69
+    }
+   ]
+  }
+ },
+ "questionnaire": {
+  "videos": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4"
+  ],
+  "key_file_sha256": "041f7d117b8ce925e95cfef04a08282559e944a240532b7845721e56d8e319ca",
+  "key_file": "private_data/questionnaire/W02/KEY_do_not_share.json",
+  "note": "key kept out of the repository; reveal after the ratings are collected"
+ }
+}

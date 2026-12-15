@@ -1,0 +1,119 @@
+{
+ "key": "7c0209c30cc7f6b19b16ebf80ba8e945490df47f5b4be44ccdb87d2033367aff",
+ "tag": "R02/seam/23/c2->c2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4188,
+  "completion_tokens": 476,
+  "total_tokens": 4664,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4188
+ },
+ "elapsed_s": 6.69,
+ "n_images": 17,
+ "meta": {
+  "step": "seams",
+  "from_seg": 2,
+  "a": "c2",
+  "b": "c2",
+  "same_video": true,
+  "frame_times": [
+   7.1667,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.7917,
+   7.9167,
+   7.9583,
+   8.0833,
+   8.2083,
+   8.3333,
+   8.4583,
+   8.5833,
+   8.7083
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.167_n0172.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.292_n0175.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.417_n0178.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.542_n0181.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.667_n0184.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.792_n0187.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.917_n0190.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t007.958_n0191.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.083_n0194.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.208_n0197.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.333_n0200.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.458_n0203.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.583_n0206.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg3/S_head_0.75s_8fps/t008.708_n0209.jpg"
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-seam23-c2-c2\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，白色短袖衬衫，深色长百褶裙，双臂交叉，肩后横扛木刀；男生：黑色短发，戴眼镜，白色短袖衬衫（背对镜头）\", \"objects\": \"木刀（女生持有，横于肩后），木制横梁/立柱结构（男生所在位置）\", \"scene\": \"室外，浅灰白色天空，木制建筑结构旁\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色短袖衬衫衣领可见，特写；男生不入镜\", \"objects\": \"木刀（女生持有，可见刀柄与部分刀身）\", \"scene\": \"浅灰白色天空背景，仅剩女生面部特写\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [7.17, 7.92], \"evidence_after\": [7.96, 8.71], \"reason\": \"前后两段中的女生均为黑色长直发齐刘海，身穿白色衬衫，身份与服饰完全一致，男生按允许变化不入镜。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [7.17, 7.92], \"evidence_after\": [7.96, 8.71], \"reason\": \"前段结尾女生双臂交叉、木刀横扛肩后；后段特写中女生嘴部张开正在说话，且木刀出现在画面左侧/肩前位置，动作姿态从静立交叉变为开口说话，存在可察觉的轻微跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [7.92], \"evidence_after\": [7.96], \"reason\": \"切镜类型为对峙转特写，前段结尾已推至女生面部特写，后段开头延续同一特写角度，背景由室外建筑淡化为浅色天空，符合允许的换角度和淡去背景，转场自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:40:08Z",
+ "parsed": {
+  "id": "lovehina-seam23-c2-c2",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，白色短袖衬衫，深色长百褶裙，双臂交叉，肩后横扛木刀；男生：黑色短发，戴眼镜，白色短袖衬衫（背对镜头）",
+   "objects": "木刀（女生持有，横于肩后），木制横梁/立柱结构（男生所在位置）",
+   "scene": "室外，浅灰白色天空，木制建筑结构旁"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，白色短袖衬衫衣领可见，特写；男生不入镜",
+   "objects": "木刀（女生持有，可见刀柄与部分刀身）",
+   "scene": "浅灰白色天空背景，仅剩女生面部特写"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "前后两段中的女生均为黑色长直发齐刘海，身穿白色衬衫，身份与服饰完全一致，男生按允许变化不入镜。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "前段结尾女生双臂交叉、木刀横扛肩后；后段特写中女生嘴部张开正在说话，且木刀出现在画面左侧/肩前位置，动作姿态从静立交叉变为开口说话，存在可察觉的轻微跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     7.92
+    ],
+    "evidence_after": [
+     7.96
+    ],
+    "reason": "切镜类型为对峙转特写，前段结尾已推至女生面部特写，后段开头延续同一特写角度，背景由室外建筑淡化为浅色天空，符合允许的换角度和淡去背景，转场自然。"
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1-seam",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

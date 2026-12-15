@@ -1,0 +1,45 @@
+{
+ "key": "d01dc8f40b5bd562198888044e156e99d343e3db826e4a1e0f6ec18e2d25f541",
+ "tag": "R063ctl/SPEC/s3c1__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 373,
+  "completion_tokens": 88,
+  "total_tokens": 461,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 373
+ },
+ "elapsed_s": 1.56,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__missing_action"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"数量：一把木剑\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"数量：一个小文本框\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:29:12Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "数量：一把木剑",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "数量：一个小文本框",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

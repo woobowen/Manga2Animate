@@ -1,0 +1,105 @@
+{
+ "key": "44ab77cff0a33f0109c3f5bedc877e569a956d986e5179b76dd9b32a874b5aa2",
+ "tag": "R07/kick/seam/s1c2->s2c2/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4855,
+  "completion_tokens": 417,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 28.52,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c2->s2c2\", \"before\": {\"people\": \"黑发双马尾女孩，米白高领运动外套（局部：眼、鼻、颊、鬓发）\", \"objects\": \"无（前段画面仅人物面部）\", \"scene\": \"灰色背景，无环境信息\"}, \"after\": {\"people\": \"同一黑发双马尾女孩，米白高领拉链运动外套，露惊恐表情\", \"objects\": \"速度线背景中的浮动白色矩形空框（漫画式白块）\", \"scene\": \"白底配放射速度线，无具体环境\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 4.88], \"evidence_after\": [0.0, 0.62], \"reason\": \"前段可见黑发、鬓发与肤色，后段为同发色同双马尾、同米白高领外套，一致可接。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为瞳孔特写（惊惧表情延续），但后段未表现圆柱体落下险情，只给出惊恐表情；因切镜允许切至面部、物体暂时出画，表情延续可接，但险情视觉信息缺失可察觉。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段眼特写切至后段女孩中景面部，属同一场景内景别变化，空间主体一致，转场自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:00:04Z",
+ "parsed": {
+  "id": "kick-s1c2->s2c2",
+  "before": {
+   "people": "黑发双马尾女孩，米白高领运动外套（局部：眼、鼻、颊、鬓发）",
+   "objects": "无（前段画面仅人物面部）",
+   "scene": "灰色背景，无环境信息"
+  },
+  "after": {
+   "people": "同一黑发双马尾女孩，米白高领拉链运动外套，露惊恐表情",
+   "objects": "速度线背景中的浮动白色矩形空框（漫画式白块）",
+   "scene": "白底配放射速度线，无具体环境"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     4.88
+    ],
+    "evidence_after": [
+     0.0,
+     0.62
+    ],
+    "reason": "前段可见黑发、鬓发与肤色，后段为同发色同双马尾、同米白高领外套，一致可接。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为瞳孔特写（惊惧表情延续），但后段未表现圆柱体落下险情，只给出惊恐表情；因切镜允许切至面部、物体暂时出画，表情延续可接，但险情视觉信息缺失可察觉。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段眼特写切至后段女孩中景面部，属同一场景内景别变化，空间主体一致，转场自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

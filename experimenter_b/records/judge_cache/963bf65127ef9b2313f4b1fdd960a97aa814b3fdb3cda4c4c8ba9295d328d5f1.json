@@ -1,0 +1,120 @@
+{
+ "key": "963bf65127ef9b2313f4b1fdd960a97aa814b3fdb3cda4c4c8ba9295d328d5f1",
+ "tag": "R07/kick/seg/s2c2/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7026,
+  "completion_tokens": 382,
+  "total_tokens": 7408,
+  "prompt_tokens_details": {
+   "cached_tokens": 6784
+  },
+  "prompt_cache_hit_tokens": 6784,
+  "prompt_cache_miss_tokens": 242
+ },
+ "elapsed_s": 5.9,
+ "n_images": 29,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"从开头到 t≈3.00s 的帧显示女孩双眼睁大、嘴巴张开，表情惊恐。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.12], \"reason\": \"从 t=3.12s 起出现一只眼睛的极近特写，瞳孔睁大，表现察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"女孩的双马尾、浅色上衣和面部画风与角色设定一致，未发现身份或画风不符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"惊恐表情的近景完整出现，并顺利过渡到眼睛特写，动作与情绪完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 3.12], \"reason\": \"眼睛特写中泪滴和汗滴的位置在各帧间略有跳动，人物手部等未入画，未发现肢体崩坏或文字；属于局部细节不连续。\"}], \"observations\": [{\"id\": \"kick-s2c2-probe\", \"seen\": \"视频帧中未出现赶来的人，也未出现文字或字幕；画外喊声“危ない！！”无法从图像判断，按 NA 记录。\", \"evidence\": [0.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:21:25Z",
+ "parsed": {
+  "id": "kick-s2c2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "从开头到 t≈3.00s 的帧显示女孩双眼睁大、嘴巴张开，表情惊恐。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12
+    ],
+    "reason": "从 t=3.12s 起出现一只眼睛的极近特写，瞳孔睁大，表现察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "女孩的双马尾、浅色上衣和面部画风与角色设定一致，未发现身份或画风不符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "惊恐表情的近景完整出现，并顺利过渡到眼睛特写，动作与情绪完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "眼睛特写中泪滴和汗滴的位置在各帧间略有跳动，人物手部等未入画，未发现肢体崩坏或文字；属于局部细节不连续。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c2-probe",
+    "seen": "视频帧中未出现赶来的人，也未出现文字或字幕；画外喊声“危ない！！”无法从图像判断，按 NA 记录。",
+    "evidence": [
+     0.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

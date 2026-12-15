@@ -1,0 +1,105 @@
+{
+ "key": "e31379720ad59e825f9c1fac0d907abb7a81f91aacaadc2cad2129837ee4a7a2",
+ "tag": "R07/elf3/seam/s2c3->s3c3/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5204,
+  "completion_tokens": 437,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.87,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s1",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3->s3c3\", \"before\": {\"people\": \"银发紫瞳精灵女性，长发，可见左耳，穿深紫色衣领，表情极度惊讶，睁大双眼、张嘴、额头有汗滴\", \"objects\": \"无\", \"scene\": \"人物面部特写，背景为浅色速度线\"}, \"after\": {\"people\": \"深蓝短发男性，穿蓝白相间上衣配黑色护臂与长靴，双手持剑奔跑；后方有多个绿色与棕色小型恐龙状生物\", \"objects\": \"男性手持的长剑（带在右手侧），后方生物群\", \"scene\": \"户外沙土地，背景为大量烟尘云与蓝天\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为精灵女性特写，后段为男性持剑奔跑，人物及服饰完全不同；切镜类型为反应转揭示，人物切换属预期变化，不作衔接评判。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为静态惊讶反应，无动作与物品；后段为奔跑与持剑动作，状态不连续但符合反应转揭示的切换逻辑，不作衔接评判。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女性惊讶反应，后段立即切至男性被生物追逐的场面，完整实现“惊讶之后揭示追逐场面”的转场，允许突然扩大景别，空间切换自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:43:46Z",
+ "parsed": {
+  "id": "elf3-s2c3->s3c3",
+  "before": {
+   "people": "银发紫瞳精灵女性，长发，可见左耳，穿深紫色衣领，表情极度惊讶，睁大双眼、张嘴、额头有汗滴",
+   "objects": "无",
+   "scene": "人物面部特写，背景为浅色速度线"
+  },
+  "after": {
+   "people": "深蓝短发男性，穿蓝白相间上衣配黑色护臂与长靴，双手持剑奔跑；后方有多个绿色与棕色小型恐龙状生物",
+   "objects": "男性手持的长剑（带在右手侧），后方生物群",
+   "scene": "户外沙土地，背景为大量烟尘云与蓝天"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为精灵女性特写，后段为男性持剑奔跑，人物及服饰完全不同；切镜类型为反应转揭示，人物切换属预期变化，不作衔接评判。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为静态惊讶反应，无动作与物品；后段为奔跑与持剑动作，状态不连续但符合反应转揭示的切换逻辑，不作衔接评判。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女性惊讶反应，后段立即切至男性被生物追逐的场面，完整实现“惊讶之后揭示追逐场面”的转场，允许突然扩大景别，空间切换自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

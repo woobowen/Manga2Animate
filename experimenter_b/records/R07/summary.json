@@ -1,0 +1,223 @@
+{
+ "generation": {
+  "kick": {
+   "jobs": 11,
+   "succeeded": 11,
+   "cost": 37.4877,
+   "gen_s_median": 114
+  },
+  "elf3": {
+   "jobs": 12,
+   "succeeded": 11,
+   "cost": 37.4877,
+   "gen_s_median": 138
+  }
+ },
+ "lazy_live": {
+  "kick": {
+   "status": "QUALIFIED",
+   "path": [
+    "s1c3",
+    "s2c2",
+    "s3c1"
+   ],
+   "order": [
+    "s1c3",
+    "s2c2",
+    "s3c1",
+    "s1c3->s2c2",
+    "s2c2->s3c1"
+   ],
+   "calls": 15,
+   "tokens": 103526,
+   "wall_s": 174.7
+  },
+  "elf3": {
+   "status": "QUALIFIED",
+   "path": [
+    "s1c2",
+    "s2c2",
+    "s3c3"
+   ],
+   "order": [
+    "s1c2",
+    "s2c3",
+    "s3c3",
+    "s1c2->s2c3",
+    "s2c3->s3c3",
+    "s1c3",
+    "s1c3->s2c3",
+    "s1c1",
+    "s1c1->s2c3",
+    "s2c2",
+    "s1c2->s2c2",
+    "s2c2->s3c3"
+   ],
+   "calls": 36,
+   "tokens": 260082,
+   "wall_s": 393.0
+  }
+ },
+ "averages": {
+  "A": {
+   "first": {
+    "J3_mean": 77.5,
+    "J2_mean": 84.16,
+    "calls_mean": 0,
+    "qualified": "2/3"
+   },
+   "independent (J3)": {
+    "J3_mean": 78.89,
+    "J2_mean": 82.78,
+    "calls_mean": 28.3,
+    "qualified": "2/3"
+   },
+   "greedy (J3+J1)": {
+    "J3_mean": 76.95,
+    "J2_mean": 80.83,
+    "calls_mean": 46.3,
+    "qualified": "3/3"
+   },
+   "J2+J1 DP": {
+    "J3_mean": 72.5,
+    "J2_mean": 75.83,
+    "calls_mean": 81,
+    "qualified": "3/3"
+   },
+   "J3+J1 DP": {
+    "J3_mean": 76.95,
+    "J2_mean": 80.83,
+    "calls_mean": 82.3,
+    "qualified": "3/3"
+   },
+   "DINO only": {
+    "J3_mean": 81.11,
+    "J2_mean": 85.56,
+    "calls_mean": 0,
+    "qualified": "2/3"
+   },
+   "J3+DINO equal": {
+    "J3_mean": 80.55,
+    "J2_mean": 83.89,
+    "calls_mean": 82.3,
+    "qualified": "3/3"
+   },
+   "J3+DINO seam DP": {
+    "J3_mean": 75.55,
+    "J2_mean": 78.33,
+    "calls_mean": 82.3,
+    "qualified": "3/3"
+   },
+   "lazy DP (J3)": {
+    "J3_mean": 76.95,
+    "J2_mean": 80.83,
+    "calls_mean": 79,
+    "qualified": "3/3"
+   },
+   "UA-DP (J3)": {
+    "J3_mean": 80.28,
+    "J2_mean": 87.5,
+    "calls_mean": 31.7,
+    "qualified": "3/3"
+   },
+   "VRLV (main)": {
+    "J3_mean": 78.33,
+    "J2_mean": 82.22,
+    "calls_mean": 22,
+    "qualified": "3/3"
+   },
+   "VRLV-full (same objective)": {
+    "J3_mean": 78.33,
+    "J2_mean": 82.22,
+    "calls_mean": 82.3,
+    "qualified": "3/3"
+   },
+   "random (qualified)": {
+    "J3_mean": 75.14,
+    "J2_mean": 81.53,
+    "calls_mean": null,
+    "qualified": "3/3"
+   }
+  },
+  "B": {
+   "first": {
+    "J3_mean": 76.67,
+    "J2_mean": 85.56,
+    "calls_mean": 0,
+    "qualified": "1/3"
+   },
+   "independent (J3)": {
+    "J3_mean": 77.78,
+    "J2_mean": 84.44,
+    "calls_mean": 27.7,
+    "qualified": "2/3"
+   },
+   "greedy (J3+J1)": {
+    "J3_mean": 75.0,
+    "J2_mean": 79.45,
+    "calls_mean": 45.7,
+    "qualified": "3/3"
+   },
+   "J2+J1 DP": {
+    "J3_mean": 73.89,
+    "J2_mean": 79.44,
+    "calls_mean": 81,
+    "qualified": "3/3"
+   },
+   "J3+J1 DP": {
+    "J3_mean": 75.0,
+    "J2_mean": 79.45,
+    "calls_mean": 81.7,
+    "qualified": "3/3"
+   },
+   "DINO only": {
+    "J3_mean": 75.0,
+    "J2_mean": 82.22,
+    "calls_mean": 0,
+    "qualified": "3/3"
+   },
+   "J3+DINO equal": {
+    "J3_mean": 73.89,
+    "J2_mean": 82.22,
+    "calls_mean": 81.7,
+    "qualified": "3/3"
+   },
+   "J3+DINO seam DP": {
+    "J3_mean": 74.45,
+    "J2_mean": 79.44,
+    "calls_mean": 81.7,
+    "qualified": "3/3"
+   },
+   "lazy DP (J3)": {
+    "J3_mean": 75.0,
+    "J2_mean": 79.45,
+    "calls_mean": 65,
+    "qualified": "3/3"
+   },
+   "UA-DP (J3)": {
+    "J3_mean": 74.45,
+    "J2_mean": 81.11,
+    "calls_mean": 37,
+    "qualified": "2/3"
+   },
+   "VRLV (main)": {
+    "J3_mean": 75.0,
+    "J2_mean": 82.22,
+    "calls_mean": 15,
+    "qualified": "3/3"
+   },
+   "VRLV-full (same objective)": {
+    "J3_mean": 75.0,
+    "J2_mean": 82.22,
+    "calls_mean": 81.7,
+    "qualified": "3/3"
+   },
+   "random (qualified)": {
+    "J3_mean": 73.22,
+    "J2_mean": 81.47,
+    "calls_mean": null,
+    "qualified": "3/3"
+   }
+  }
+ }
+}

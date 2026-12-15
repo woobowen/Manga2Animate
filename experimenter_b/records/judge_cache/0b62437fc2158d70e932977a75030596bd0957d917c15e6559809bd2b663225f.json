@@ -1,0 +1,101 @@
+{
+ "key": "0b62437fc2158d70e932977a75030596bd0957d917c15e6559809bd2b663225f",
+ "tag": "R04/dispute/seam/s2c3->s3c3/J1-seam/s7",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 462,
+  "total_tokens": 4652,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 222
+ },
+ "elapsed_s": 8.83,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s7",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s7",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3->s3c3\", \"before\": {\"people\": \"黑发齐刘海长发女生，穿白色上衣、深灰百褶裙，双臂交叉，肩后斜挎木刀；黑发戴眼镜男生，穿浅灰上衣，背对镜头，仅露后脑与侧脸\", \"objects\": \"木刀（归女生，斜挎肩后）；木栏杆/廊柱（场景陈设）\", \"scene\": \"室外走廊，蓝天白云，木柱与栏杆\"}, \"after\": {\"people\": \"同一黑发齐刘海长发女生，穿白色上衣，仅露肩部以上，近景特写\", \"objects\": \"无可见归属物品（木刀未入镜）\", \"scene\": \"室外，蓝天白云背景，淡化无具体陈设\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧均为同一黑发齐刘海长发女生，白色上衣一致，前段可见深灰裙，后段虽仅特写肩部以上但上衣领口一致，身份服饰连贯。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双臂交叉、表情从容微笑；后段女生表情转为愤怒说话，双臂交叉状态因特写不可见，存在可察觉的情绪与姿态跳变，但特写切镜本身允许局部不可见。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"对峙转特写，由中景反打切至女生近景特写，角度变化与背景淡化均在允许范围内，空间逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:50:45Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c3",
+  "before": {
+   "people": "黑发齐刘海长发女生，穿白色上衣、深灰百褶裙，双臂交叉，肩后斜挎木刀；黑发戴眼镜男生，穿浅灰上衣，背对镜头，仅露后脑与侧脸",
+   "objects": "木刀（归女生，斜挎肩后）；木栏杆/廊柱（场景陈设）",
+   "scene": "室外走廊，蓝天白云，木柱与栏杆"
+  },
+  "after": {
+   "people": "同一黑发齐刘海长发女生，穿白色上衣，仅露肩部以上，近景特写",
+   "objects": "无可见归属物品（木刀未入镜）",
+   "scene": "室外，蓝天白云背景，淡化无具体陈设"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧均为同一黑发齐刘海长发女生，白色上衣一致，前段可见深灰裙，后段虽仅特写肩部以上但上衣领口一致，身份服饰连贯。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双臂交叉、表情从容微笑；后段女生表情转为愤怒说话，双臂交叉状态因特写不可见，存在可察觉的情绪与姿态跳变，但特写切镜本身允许局部不可见。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "对峙转特写，由中景反打切至女生近景特写，角度变化与背景淡化均在允许范围内，空间逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

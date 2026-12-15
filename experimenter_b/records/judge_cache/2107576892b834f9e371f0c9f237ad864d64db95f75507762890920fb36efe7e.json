@@ -1,0 +1,91 @@
+{
+ "key": "2107576892b834f9e371f0c9f237ad864d64db95f75507762890920fb36efe7e",
+ "tag": "R063ctl/J3/s3c2__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10265,
+  "total_tokens": 10643,
+  "completion_tokens": 378,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 8900
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 14.45,
+ "n_images": 45,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__freeze"
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-s3c2__freeze\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 2.5],\n      \"reason\": \"近景为齐刘海黑长发女生，表情严肃，嘴部有开合说话动作。\"\n    },\n    {\n      \"id\": \"lovehina-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [4.0, 7.0],\n      \"reason\": \"最后一个镜头中她双手在胸前横握一根木刀。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 4.0],\n      \"reason\": \"人物身份、发型服饰与画风同角色设定一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 4.0],\n      \"reason\": \"说话与握刀动作完整发生。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0\",\n      \"evidence\": [4.0],\n      \"reason\": \"画面中出现“実力”文字框，属于字幕/文字错误。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-s3c2__freeze-probe\",\n      \"seen\": \"画面有脸红表现，且出现“実力”文字框；音频仅用英语。\",\n      \"evidence\": [4.0]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T16:14:18Z",
+ "parsed": {
+  "id": "lovehina-s3c2__freeze",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.5
+    ],
+    "reason": "近景为齐刘海黑长发女生，表情严肃，嘴部有开合说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     4.0,
+     7.0
+    ],
+    "reason": "最后一个镜头中她双手在胸前横握一根木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.0
+    ],
+    "reason": "人物身份、发型服饰与画风同角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.0
+    ],
+    "reason": "说话与握刀动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     4.0
+    ],
+    "reason": "画面中出现“実力”文字框，属于字幕/文字错误。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c2__freeze-probe",
+    "seen": "画面有脸红表现，且出现“実力”文字框；音频仅用英语。",
+    "evidence": [
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

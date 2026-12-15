@@ -1,0 +1,54 @@
+{
+ "key": "effe1929858d0654003d45e1819c62cf83b46b56b8f9fdda43df09ec34e655d9",
+ "tag": "R063ctl/L1/s1c2__benign_crf32/3.50/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2673,
+  "completion_tokens": 251,
+  "total_tokens": 2924,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2673
+ },
+ "elapsed_s": 5.53,
+ "n_images": 11,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__benign_crf32",
+  "t": 3.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 3.25, \"content\": \"右侧出现黑色包/袋，有背带弯曲扬起，位于角色右后方。\"}, {\"t\": 3.38, \"content\": \"黑色包继续右移，背带弧线保持连接，角色保持挥剑姿态。\"}, {\"t\": 3.50, \"content\": \"包与背带位置随动作继续平滑移动，无消失或突变。\"}, {\"t\": 3.62, \"content\": \"包仍在画面右下，背带形状延续，无穿模或凭空变化。\"}], \"verdict\": \"LEGAL\", \"t0\": 3.25, \"t1\": 3.75, \"region\": \"右中区域（x 457–1280，y 0–585）\", \"evidence\": \"3.25s–3.75s 间黑色包与背带仅随角色动作平滑移动，分镜格 Panel 2 也明确包含该包，属于合法动画运动。\", \"reason\": \"前后帧变化连续，未出现凭空出现/消失、材质突变、肢体异常或画面撕裂等生成错误。\"}",
+ "time_utc": "2026-12-12T16:25:54Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 3.25,
+    "content": "右侧出现黑色包/袋，有背带弯曲扬起，位于角色右后方。"
+   },
+   {
+    "t": 3.38,
+    "content": "黑色包继续右移，背带弧线保持连接，角色保持挥剑姿态。"
+   },
+   {
+    "t": 3.5,
+    "content": "包与背带位置随动作继续平滑移动，无消失或突变。"
+   },
+   {
+    "t": 3.62,
+    "content": "包仍在画面右下，背带形状延续，无穿模或凭空变化。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 3.25,
+  "t1": 3.75,
+  "region": "右中区域（x 457–1280，y 0–585）",
+  "evidence": "3.25s–3.75s 间黑色包与背带仅随角色动作平滑移动，分镜格 Panel 2 也明确包含该包，属于合法动画运动。",
+  "reason": "前后帧变化连续，未出现凭空出现/消失、材质突变、肢体异常或画面撕裂等生成错误。"
+ }
+}

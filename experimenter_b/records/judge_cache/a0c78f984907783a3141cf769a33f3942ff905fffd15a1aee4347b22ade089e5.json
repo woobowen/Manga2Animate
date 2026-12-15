@@ -1,0 +1,104 @@
+{
+ "key": "a0c78f984907783a3141cf769a33f3942ff905fffd15a1aee4347b22ade089e5",
+ "tag": "R05b/seam/s1c1->s2c2/S2/t1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4321,
+  "total_tokens": 4767,
+  "completion_tokens": 446,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 36.14,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "t1",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1->s2c2\", \"before\": {\"people\": \"黑发齐刘海长发女生，身穿白色短袖上衣与深蓝/灰色长裙，双手持木刀，处于挥动姿态\", \"objects\": \"木刀（女生持有，挥动中）、深色带背带的包（位于画面右侧，悬空/下落中）、速度线背景\", \"scene\": \"无具体背景的抽象速度线场景\"}, \"after\": {\"people\": \"黑发戴圆框眼镜男生，身穿浅灰/白色衬衫，双手扶木柱，表情惊恐，有汗滴\", \"objects\": \"木柱（男生扶靠）、木刀（插在木柱左侧）、速度线背景\", \"scene\": \"带有木柱与速度线的抽象/廊道场景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为动作接反应，前段为女生，后段为男生，人物不同属正常反应镜头，不适用延续性比对。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生挥动木刀后，后段木刀脱手插在木柱上，男生的惊恐反应与女生突然行动造成的威胁感连贯，动作逻辑合理。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"由女生的动作特写切换至男生受惊反应，且木刀已插在男生面前的木柱上，空间上建立了动作与反应的联系，转场自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:04:12Z",
+ "parsed": {
+  "id": "lovehina-s1c1->s2c2",
+  "before": {
+   "people": "黑发齐刘海长发女生，身穿白色短袖上衣与深蓝/灰色长裙，双手持木刀，处于挥动姿态",
+   "objects": "木刀（女生持有，挥动中）、深色带背带的包（位于画面右侧，悬空/下落中）、速度线背景",
+   "scene": "无具体背景的抽象速度线场景"
+  },
+  "after": {
+   "people": "黑发戴圆框眼镜男生，身穿浅灰/白色衬衫，双手扶木柱，表情惊恐，有汗滴",
+   "objects": "木柱（男生扶靠）、木刀（插在木柱左侧）、速度线背景",
+   "scene": "带有木柱与速度线的抽象/廊道场景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作接反应，前段为女生，后段为男生，人物不同属正常反应镜头，不适用延续性比对。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生挥动木刀后，后段木刀脱手插在木柱上，男生的惊恐反应与女生突然行动造成的威胁感连贯，动作逻辑合理。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "由女生的动作特写切换至男生受惊反应，且木刀已插在男生面前的木柱上，空间上建立了动作与反应的联系，转场自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

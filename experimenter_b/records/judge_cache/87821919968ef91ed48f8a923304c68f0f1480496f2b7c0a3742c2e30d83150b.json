@@ -1,0 +1,143 @@
+{
+ "key": "87821919968ef91ed48f8a923304c68f0f1480496f2b7c0a3742c2e30d83150b",
+ "tag": "R02b/J2/j2b/paper/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7167,
+  "completion_tokens": 540,
+  "total_tokens": 7707,
+  "prompt_tokens_details": {
+   "cached_tokens": 6912
+  },
+  "prompt_cache_hit_tokens": 6912,
+  "prompt_cache_miss_tokens": 255
+ },
+ "elapsed_s": 6.14,
+ "n_images": 30,
+ "meta": {
+  "kind": "segment",
+  "video": "paper",
+  "segment": 2,
+  "frame_times": [
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75,
+   7.125,
+   7.625,
+   8.125,
+   8.625,
+   8.7083
+  ],
+  "variant": "J2",
+  "rep": "j2b"
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.0, 4.12, 4.25], \"reason\": \"戴眼镜的男生抓着木栏杆，满头大汗、瞪大双眼、张着嘴，显露出受惊的退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [5.0, 5.12, 6.0], \"reason\": \"较宽视角下女生双臂交叉，开口质问；背对镜头的男生头上冒出汗滴，呈现慌张的对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [4.0, 4.12, 6.25, 6.38, 6.5], \"reason\": \"木刀插在木柱上擦过男生脸旁的画面出现在近景中（4.0–4.12 秒），但在宽视角中碎木片明显落在男生头顶上方，并未出现在他脸旁。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [4.0, 5.0, 6.5], \"reason\": \"人物身份和画风总体一致，但男生从近景中正面朝向栏杆，切换到宽视角时变成背对镜头的姿势，方向不连续。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.0, 6.38, 6.5], \"reason\": \"男生受惊退缩后退，以及木刀插进木柱、木片弹起的动作，都完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [6.25, 6.38, 6.5], \"reason\": \"碎木片凭空出现在男生头顶上方并悬浮着，与前面木刀插在柱上的画面不连贯。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg2-probe\", \"seen\": \"有打击片段，但击中男生的是一根木棍，并非第 3 格中插在柱上的那把木刀；木片和碎屑从头顶弹起。\", \"evidence\": [6.25, 6.38, 6.5]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T12:46:50Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.0,
+     4.12,
+     4.25
+    ],
+    "reason": "戴眼镜的男生抓着木栏杆，满头大汗、瞪大双眼、张着嘴，显露出受惊的退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     5.0,
+     5.12,
+     6.0
+    ],
+    "reason": "较宽视角下女生双臂交叉，开口质问；背对镜头的男生头上冒出汗滴，呈现慌张的对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     4.0,
+     4.12,
+     6.25,
+     6.38,
+     6.5
+    ],
+    "reason": "木刀插在木柱上擦过男生脸旁的画面出现在近景中（4.0–4.12 秒），但在宽视角中碎木片明显落在男生头顶上方，并未出现在他脸旁。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     4.0,
+     5.0,
+     6.5
+    ],
+    "reason": "人物身份和画风总体一致，但男生从近景中正面朝向栏杆，切换到宽视角时变成背对镜头的姿势，方向不连续。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.0,
+     6.38,
+     6.5
+    ],
+    "reason": "男生受惊退缩后退，以及木刀插进木柱、木片弹起的动作，都完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     6.25,
+     6.38,
+     6.5
+    ],
+    "reason": "碎木片凭空出现在男生头顶上方并悬浮着，与前面木刀插在柱上的画面不连贯。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "有打击片段，但击中男生的是一根木棍，并非第 3 格中插在柱上的那把木刀；木片和碎屑从头顶弹起。",
+    "evidence": [
+     6.25,
+     6.38,
+     6.5
+    ]
+   }
+  ],
+  "review_needed": true
+ },
+ "prompt_variant": "J2",
+ "sample_id": "j2b",
+ "facts_version": "2",
+ "backfilled": true
+}

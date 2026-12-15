@@ -1,0 +1,131 @@
+{
+ "key": "8ff81a4dc8177bfc726dab9e39a9686e8f5b132f530a5ca6d1f7398c0091878e",
+ "tag": "R07/kick/seg/s2c2/P2/J3/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7026,
+  "total_tokens": 7421,
+  "completion_tokens": 395,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5908
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.23,
+ "n_images": 29,
+ "prompt_variant": "J3",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25, 0.75, 1.25], \"reason\": \"第 01 帧起即为女孩近景：眼睛睁大、嘴张开，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.12, 3.25, 3.5], \"reason\": \"第 11 帧起切至一只睁大眼睛的特写，黑发与汗珠清晰可见。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12, 4.75], \"reason\": \"双马尾黑发、米色拉链外套与漫画角色设定一致，画风以动画化赛璐璐风格还原分镜。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"惊恐面部表演与睁眼特写两个节拍均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 3.12, 5.0], \"reason\": \"惊恐画面中背景漂浮的矩形色块在后续帧中位置、数量略有抖动且缺乏支撑，视觉上像物体悬浮。\"}], \"observations\": [{\"id\": \"kick-s2c2-probe\", \"seen\": \"画面只有女孩的惊恐与眼部特写，未见赶来的人；画外喊声无法从图像判断。\", \"evidence\": [0.0, 3.12]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:50:37Z",
+ "parsed": {
+  "id": "kick-s2c2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     0.75,
+     1.25
+    ],
+    "reason": "第 01 帧起即为女孩近景：眼睛睁大、嘴张开，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.25,
+     3.5
+    ],
+    "reason": "第 11 帧起切至一只睁大眼睛的特写，黑发与汗珠清晰可见。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12,
+     4.75
+    ],
+    "reason": "双马尾黑发、米色拉链外套与漫画角色设定一致，画风以动画化赛璐璐风格还原分镜。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "惊恐面部表演与睁眼特写两个节拍均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     3.12,
+     5.0
+    ],
+    "reason": "惊恐画面中背景漂浮的矩形色块在后续帧中位置、数量略有抖动且缺乏支撑，视觉上像物体悬浮。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c2-probe",
+    "seen": "画面只有女孩的惊恐与眼部特写，未见赶来的人；画外喊声无法从图像判断。",
+    "evidence": [
+     0.0,
+     3.12
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

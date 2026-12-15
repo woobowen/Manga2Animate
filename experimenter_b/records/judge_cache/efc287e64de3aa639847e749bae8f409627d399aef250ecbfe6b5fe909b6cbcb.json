@@ -1,0 +1,107 @@
+{
+ "key": "efc287e64de3aa639847e749bae8f409627d399aef250ecbfe6b5fe909b6cbcb",
+ "tag": "R02/segment/c2/seg3/P1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2701,
+  "total_tokens": 3010,
+  "completion_tokens": 309,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 1988
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 14.24,
+ "n_images": 9,
+ "meta": {
+  "step": "segments",
+  "video": "c2",
+  "segment": 3,
+  "plan": "P1",
+  "n_frames": 7,
+  "frame_times": [
+   8.4583,
+   9.4583,
+   10.4583,
+   11.4583,
+   12.4583,
+   13.4583,
+   14.4583
+  ],
+  "key_times": [
+   8.9167,
+   10.4167,
+   11.2083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c2-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"UNKNOWN\", \"evidence\": [8.46], \"reason\": \"近景帧中女生表情严肃，但未播放音频，无法确认是否在延续同一女生的严肃警告。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.46], \"reason\": \"女生在胸前横持长形木刀道具。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [8.46, 11.46], \"reason\": \"人物身份、黑长直发型服饰、画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [11.46], \"reason\": \"从近景警告到横持木刀的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [11.46], \"reason\": \"画面出现“实力”文字框，违反了不画文字的提示词规则，但与漫画忠实度无关。\"}], \"observations\": [{\"id\": \"lovehina-c2-seg3-probe\", \"seen\": \"脸红和“实力”文字框\", \"evidence\": [11.46]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:37:43Z",
+ "parsed": {
+  "id": "lovehina-c2-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "UNKNOWN",
+    "evidence": [
+     8.46
+    ],
+    "reason": "近景帧中女生表情严肃，但未播放音频，无法确认是否在延续同一女生的严肃警告。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.46
+    ],
+    "reason": "女生在胸前横持长形木刀道具。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.46,
+     11.46
+    ],
+    "reason": "人物身份、黑长直发型服饰、画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     11.46
+    ],
+    "reason": "从近景警告到横持木刀的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     11.46
+    ],
+    "reason": "画面出现“实力”文字框，违反了不画文字的提示词规则，但与漫画忠实度无关。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg3-probe",
+    "seen": "脸红和“实力”文字框",
+    "evidence": [
+     11.46
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

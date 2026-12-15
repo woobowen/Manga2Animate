@@ -1,0 +1,59 @@
+{
+ "key": "c40daf903f07879ccf947df7547912f9ed44efc9060ede1ceb764bdafaef6157",
+ "tag": "R07devctl/L1b/s3c1__orig/3.75/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3172,
+  "completion_tokens": 251,
+  "total_tokens": 3423,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 3044
+ },
+ "elapsed_s": 5.57,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__orig",
+  "t": 3.75
+ },
+ "raw_text": "{\"observed\": [{\"t\": 3.5, \"content\": \"标记区域位于画面左上方的空白背景处，内容为纯白/极浅灰色，无任何物体、角色或道具。\"}, {\"t\": 3.62, \"content\": \"框内仍为空白背景，无变化。\"}, {\"t\": 3.75, \"content\": \"空白背景，无物体出现。\"}, {\"t\": 3.88, \"content\": \"空白背景，无变化。\"}, {\"t\": 4.0, \"content\": \"空白背景，无变化。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 3.5, \"t1\": 4.0, \"region\": \"中心约在左上，像素框 x 182–228，y 0–45\", \"evidence\": \"标记框内始终为纯白/极浅色空白背景，与分镜格 Panel 6 的空白背景一致，没有任何物体、道具或角色部位。\", \"reason\": \"框内区域只是背景空白部分，与分镜画面中的对应位置没有内容差异，属于合法差异。\"}",
+ "time_utc": "2026-12-13T03:22:53Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 3.5,
+    "content": "标记区域位于画面左上方的空白背景处，内容为纯白/极浅灰色，无任何物体、角色或道具。"
+   },
+   {
+    "t": 3.62,
+    "content": "框内仍为空白背景，无变化。"
+   },
+   {
+    "t": 3.75,
+    "content": "空白背景，无物体出现。"
+   },
+   {
+    "t": 3.88,
+    "content": "空白背景，无变化。"
+   },
+   {
+    "t": 4.0,
+    "content": "空白背景，无变化。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 3.5,
+  "t1": 4.0,
+  "region": "中心约在左上，像素框 x 182–228，y 0–45",
+  "evidence": "标记框内始终为纯白/极浅色空白背景，与分镜格 Panel 6 的空白背景一致，没有任何物体、道具或角色部位。",
+  "reason": "框内区域只是背景空白部分，与分镜画面中的对应位置没有内容差异，属于合法差异。"
+ }
+}

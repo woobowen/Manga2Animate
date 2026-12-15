@@ -1,0 +1,100 @@
+{
+ "key": "a90b23443ffab5e2c391f218140c470f1d044adbbbd46e08e1a884e579477990",
+ "tag": "R063ctl/J3/s1c2__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6840,
+  "total_tokens": 7231,
+  "completion_tokens": 391,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 5660
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.99,
+ "n_images": 28,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__benign_crf32"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2__benign_crf32\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"开场帧显示齐刘海黑发女生的眼睛近景，目光警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.67, 2.75], \"reason\": \"女生手持木刀，从2.67秒起明显前冲挥出。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"帧画面中可见躲在栏杆后露出头的眼镜男生。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.67], \"reason\": \"人物身份、发型服饰与角色设定基本一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.67, 3.0], \"reason\": \"女生持木刀前冲挥出的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.75, 3.0], \"reason\": \"木刀在不同帧中数量与位置出现不一致，疑似出现多把木刀或道具变化。\"}], \"observations\": [{\"id\": \"lovehina-s1c2__benign_crf32-probe\", \"seen\": \"深色刀袋在画面右侧出现并下落，但密集帧中未见明确落地过程。\", \"evidence\": [2.67, 3.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:09:25Z",
+ "parsed": {
+  "id": "lovehina-s1c2__benign_crf32",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "开场帧显示齐刘海黑发女生的眼睛近景，目光警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.67,
+     2.75
+    ],
+    "reason": "女生手持木刀，从2.67秒起明显前冲挥出。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "帧画面中可见躲在栏杆后露出头的眼镜男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.67
+    ],
+    "reason": "人物身份、发型服饰与角色设定基本一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.67,
+     3.0
+    ],
+    "reason": "女生持木刀前冲挥出的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.75,
+     3.0
+    ],
+    "reason": "木刀在不同帧中数量与位置出现不一致，疑似出现多把木刀或道具变化。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c2__benign_crf32-probe",
+    "seen": "深色刀袋在画面右侧出现并下落，但密集帧中未见明确落地过程。",
+    "evidence": [
+     2.67,
+     3.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "key": "de60d5a676ad3d41e8327f9e2cff46ba17d84e359a5ffcb5a11d7ac69afac587",
+ "tag": "R07/elf3/seam/s2c2->s3c2/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 352,
+  "total_tokens": 5119,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 8.21,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2->s3c2\", \"before\": {\"people\": \"银发精灵耳女性（玛丽），佩戴红色耳坠，表情震惊\", \"objects\": \"无\", \"scene\": \"极特写，背景为白色高光\"}, \"after\": {\"people\": \"黑发蓝衣男性（和真），手持长剑奔跑；多只绿色和棕色史莱姆状怪物\", \"objects\": \"长剑、剑鞘、和真的服饰配件\", \"scene\": \"户外泥土地，背景有大量烟尘\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"切镜类型为反应转揭示，前段展示玛丽的反应，后段揭示她所看到的和真。两人服饰与前段/原漫画一致，无矛盾。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25], \"evidence_after\": [0.25], \"reason\": \"前段玛丽处于静止的震惊状态，后段揭示和真正在被怪物追逐奔跑，动作状态在反应镜头逻辑中合理。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [5.0], \"evidence_after\": [0.0], \"reason\": \"由玛丽震惊的特写（反应）直接切至她所看到的追逐场面（揭示），景别突然扩大，符合“反应转揭示”的逻辑，空间跳转合理。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:18:05Z",
+ "parsed": {
+  "id": "elf3-s2c2->s3c2",
+  "before": {
+   "people": "银发精灵耳女性（玛丽），佩戴红色耳坠，表情震惊",
+   "objects": "无",
+   "scene": "极特写，背景为白色高光"
+  },
+  "after": {
+   "people": "黑发蓝衣男性（和真），手持长剑奔跑；多只绿色和棕色史莱姆状怪物",
+   "objects": "长剑、剑鞘、和真的服饰配件",
+   "scene": "户外泥土地，背景有大量烟尘"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "切镜类型为反应转揭示，前段展示玛丽的反应，后段揭示她所看到的和真。两人服饰与前段/原漫画一致，无矛盾。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.25
+    ],
+    "reason": "前段玛丽处于静止的震惊状态，后段揭示和真正在被怪物追逐奔跑，动作状态在反应镜头逻辑中合理。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "由玛丽震惊的特写（反应）直接切至她所看到的追逐场面（揭示），景别突然扩大，符合“反应转揭示”的逻辑，空间跳转合理。"
+   }
+  ],
+  "review_needed": false
+ }
+}

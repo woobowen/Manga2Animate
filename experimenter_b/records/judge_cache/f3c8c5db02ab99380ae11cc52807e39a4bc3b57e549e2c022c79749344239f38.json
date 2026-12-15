@@ -1,0 +1,101 @@
+{
+ "key": "f3c8c5db02ab99380ae11cc52807e39a4bc3b57e549e2c022c79749344239f38",
+ "tag": "R04/base/seam/s1c1->s2c2/J1-seam/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "completion_tokens": 427,
+  "total_tokens": 4646,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 251
+ },
+ "elapsed_s": 6.45,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s4",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1->s2c2\", \"before\": {\"people\": \"黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙，双手握木刀高举过顶，呈挥砍姿态\", \"objects\": \"木刀（女生手持），深色单肩包（悬在空中，带子朝上）\", \"scene\": \"背景为垂直速度线\"}, \"after\": {\"people\": \"黑发戴圆框眼镜男生，穿浅色上衣，双手扒在木栏杆上，面露惊恐状\", \"objects\": \"木桩（男生面前），斜插在木桩上的木刀（左侧）\", \"scene\": \"木走廊/栏杆处，背景为垂直速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"动作接反应切镜，两侧为不同人物，无需人物及服饰的视觉延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生高举木刀准备挥砍，后段切到木刀插在木桩上的静止状态，从挥砍到木刀插入木桩缺少中间运动过程，有可察觉的跳跃。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为女生挥刀特写（速度线背景），后段切到男生受惊反应（木桩特写），属于动作接反应的正常转场，空间逻辑成立。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:41:15Z",
+ "parsed": {
+  "id": "lovehina-s1c1->s2c2",
+  "before": {
+   "people": "黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙，双手握木刀高举过顶，呈挥砍姿态",
+   "objects": "木刀（女生手持），深色单肩包（悬在空中，带子朝上）",
+   "scene": "背景为垂直速度线"
+  },
+  "after": {
+   "people": "黑发戴圆框眼镜男生，穿浅色上衣，双手扒在木栏杆上，面露惊恐状",
+   "objects": "木桩（男生面前），斜插在木桩上的木刀（左侧）",
+   "scene": "木走廊/栏杆处，背景为垂直速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "动作接反应切镜，两侧为不同人物，无需人物及服饰的视觉延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生高举木刀准备挥砍，后段切到木刀插在木桩上的静止状态，从挥砍到木刀插入木桩缺少中间运动过程，有可察觉的跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为女生挥刀特写（速度线背景），后段切到男生受惊反应（木桩特写），属于动作接反应的正常转场，空间逻辑成立。"
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "key": "eb0dedb0f4d000d97c84e650f3c1375974ae7acc76228b37feec3c5c3355361e",
+ "tag": "R07/kick/seg/s3c2/P2/J3/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8062,
+  "total_tokens": 8496,
+  "completion_tokens": 434,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936,
+   "image_tokens": 6868
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 28.16,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.2083,
+   1.25,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0833,
+   2.25,
+   2.75,
+   3.25,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c2\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.71], \"reason\": \"第13帧（1.71秒）起，一名浅色头发、穿西装打领带的男性出现，随后抬腿做出高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [1.96], \"reason\": \"第16帧（1.96秒）中，他的脚明确接触并踢中了大圆柱形物体，物体表面出现裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.71, 2.08], \"reason\": \"人物身份、服装和浅色头发与设定一致，画风统一，未见明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.0, 0.38, 1.25], \"reason\": \"从踩地特写直接跳到人物出现，缺少完整的助跑或准备过程；但起脚踢中动作完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.08, 4.88], \"reason\": \"第16帧至第31帧中，踢击瞬间及之后背景出现无文字的多条黑色速度线，疑似漫画式效果线被误识别为文字；其余未见肢体崩坏或道具异常。\"}], \"observations\": [{\"id\": \"kick-s3c2-probe\", \"seen\": \"先看到鞋子接近并重重落地掀起灰尘的特写，随后切换为西装男子高踢，脚接触物体时物体表面出现裂纹，未见物体明显偏转；女孩背部入画，未见脱险。\", \"evidence\": [0.0, 0.38, 1.25, 1.96]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:51:41Z",
+ "parsed": {
+  "id": "kick-s3c2",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.71
+    ],
+    "reason": "第13帧（1.71秒）起，一名浅色头发、穿西装打领带的男性出现，随后抬腿做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     1.96
+    ],
+    "reason": "第16帧（1.96秒）中，他的脚明确接触并踢中了大圆柱形物体，物体表面出现裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.71,
+     2.08
+    ],
+    "reason": "人物身份、服装和浅色头发与设定一致，画风统一，未见明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     0.38,
+     1.25
+    ],
+    "reason": "从踩地特写直接跳到人物出现，缺少完整的助跑或准备过程；但起脚踢中动作完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.08,
+     4.88
+    ],
+    "reason": "第16帧至第31帧中，踢击瞬间及之后背景出现无文字的多条黑色速度线，疑似漫画式效果线被误识别为文字；其余未见肢体崩坏或道具异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c2-probe",
+    "seen": "先看到鞋子接近并重重落地掀起灰尘的特写，随后切换为西装男子高踢，脚接触物体时物体表面出现裂纹，未见物体明显偏转；女孩背部入画，未见脱险。",
+    "evidence": [
+     0.0,
+     0.38,
+     1.25,
+     1.96
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "key": "8fe61591f31c9404bd6ac430e9b848476fff3f05f89c788730fa0523352d4cbe",
+ "tag": "R063ctl/J3/s2c1__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7748,
+  "completion_tokens": 463,
+  "total_tokens": 8211,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7364
+ },
+ "elapsed_s": 5.06,
+ "n_images": 32,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__benign_crf32"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1__benign_crf32\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.62], \"reason\": \"戴眼镜的男孩在木柱/栏杆旁，眼睛睁大、嘴巴张开、流着汗，表现出惊吓和退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.25, 2.5], \"reason\": \"在更宽的镜头中，女孩和戴眼镜的男孩在同一画面里，她双臂交叉站着，面对着他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.42], \"reason\": \"在男孩惊恐的特写中，可以看到一把木刀/木棍的尖端插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 1.25], \"reason\": \"角色身份（戴眼镜的男孩、黑发女孩）和服饰与设定一致；画风匹配漫画。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.12, 1.25, 3.25], \"reason\": \"男孩在柱子旁惊吓反应、木刀插在柱上，以及更宽镜头中对峙的画面都出现了。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 3.75], \"reason\": \"没有可见的肢体/面部崩坏，没有道具凭空出现或消失，也没有文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-s2c1__benign_crf32-probe\", \"seen\": \"一把木刀/木棍尖端插在柱上，未见小木棍打中男孩后脑。\", \"evidence\": [0.0, 0.12]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:10:10Z",
+ "parsed": {
+  "id": "lovehina-s2c1__benign_crf32",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.62
+    ],
+    "reason": "戴眼镜的男孩在木柱/栏杆旁，眼睛睁大、嘴巴张开、流着汗，表现出惊吓和退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.25,
+     2.5
+    ],
+    "reason": "在更宽的镜头中，女孩和戴眼镜的男孩在同一画面里，她双臂交叉站着，面对着他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.42
+    ],
+    "reason": "在男孩惊恐的特写中，可以看到一把木刀/木棍的尖端插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     1.25
+    ],
+    "reason": "角色身份（戴眼镜的男孩、黑发女孩）和服饰与设定一致；画风匹配漫画。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.12,
+     1.25,
+     3.25
+    ],
+    "reason": "男孩在柱子旁惊吓反应、木刀插在柱上，以及更宽镜头中对峙的画面都出现了。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.75
+    ],
+    "reason": "没有可见的肢体/面部崩坏，没有道具凭空出现或消失，也没有文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1__benign_crf32-probe",
+    "seen": "一把木刀/木棍尖端插在柱上，未见小木棍打中男孩后脑。",
+    "evidence": [
+     0.0,
+     0.12
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

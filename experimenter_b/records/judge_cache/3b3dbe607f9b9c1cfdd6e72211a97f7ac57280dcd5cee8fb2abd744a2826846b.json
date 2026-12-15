@@ -1,0 +1,125 @@
+{
+ "key": "3b3dbe607f9b9c1cfdd6e72211a97f7ac57280dcd5cee8fb2abd744a2826846b",
+ "tag": "R07/kick/seg/s3c1/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6844,
+  "total_tokens": 7202,
+  "completion_tokens": 358,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656,
+   "image_tokens": 5716
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 24.53,
+ "n_images": 28,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c1\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.75, 2.5], \"reason\": \"画面中可见一名浅色头发、穿西装打领带的男生抬腿做出高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.0, 2.5], \"reason\": \"男生的脚明显接触到大圆柱形物体并使其表面破裂，并未踢空。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.75, 2.5], \"reason\": \"人物身份、发型、西装领带及整体画风与角色设定一致，未见明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.75, 2.5], \"reason\": \"从抬腿到踢中圆柱体的动作完整发生，过程连贯。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [1.88, 2.12], \"reason\": \"画面上方出现日文字幕或拟声词（如“ドン”“バッ”等），属于画面中出现文字的问题。\"}], \"observations\": [{\"id\": \"kick-s3c1-probe\", \"seen\": \"先看到踩地特写，接触约在2.00s，未画出物体偏转和女孩脱险。\", \"evidence\": [0.0, 2.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:21:50Z",
+ "parsed": {
+  "id": "kick-s3c1",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     2.5
+    ],
+    "reason": "画面中可见一名浅色头发、穿西装打领带的男生抬腿做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0,
+     2.5
+    ],
+    "reason": "男生的脚明显接触到大圆柱形物体并使其表面破裂，并未踢空。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.5
+    ],
+    "reason": "人物身份、发型、西装领带及整体画风与角色设定一致，未见明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.5
+    ],
+    "reason": "从抬腿到踢中圆柱体的动作完整发生，过程连贯。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     1.88,
+     2.12
+    ],
+    "reason": "画面上方出现日文字幕或拟声词（如“ドン”“バッ”等），属于画面中出现文字的问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c1-probe",
+    "seen": "先看到踩地特写，接触约在2.00s，未画出物体偏转和女孩脱险。",
+    "evidence": [
+     0.0,
+     2.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

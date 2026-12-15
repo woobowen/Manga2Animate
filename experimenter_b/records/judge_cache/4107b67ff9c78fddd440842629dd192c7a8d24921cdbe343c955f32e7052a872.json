@@ -1,0 +1,62 @@
+{
+ "key": "4107b67ff9c78fddd440842629dd192c7a8d24921cdbe343c955f32e7052a872",
+ "tag": "R07dev/L1b/s3c3/5.50/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3120,
+  "total_tokens": 3356,
+  "completion_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "image_tokens": 2506
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 10.62,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "t": 5.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 5.25, \"content\": \"框内为纯白/极浅灰背景，无可见物体或人物部位\"}, {\"t\": 5.38, \"content\": \"同上，无变化\"}, {\"t\": 5.50, \"content\": \"同上，无变化\"}, {\"t\": 5.62, \"content\": \"同上，无变化\"}, {\"t\": 5.75, \"content\": \"同上，无变化\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 5.25, \"t1\": 5.75, \"region\": \"左上角约 x320–365, y90–135\", \"evidence\": \"框内自始至终为纯白/浅灰背景，无任何道具、肢体或色块；视频中人物与木刀的位置和分镜 Panel 6 一致，仅台词气泡、景别与背景处理不同\", \"reason\": \"框内是干净的浅色背景，没有任何持续矛盾或短时异常；差异属于背景与构图层面的合法差异\"}",
+ "time_utc": "2026-12-13T03:20:47Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 5.25,
+    "content": "框内为纯白/极浅灰背景，无可见物体或人物部位"
+   },
+   {
+    "t": 5.38,
+    "content": "同上，无变化"
+   },
+   {
+    "t": 5.5,
+    "content": "同上，无变化"
+   },
+   {
+    "t": 5.62,
+    "content": "同上，无变化"
+   },
+   {
+    "t": 5.75,
+    "content": "同上，无变化"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 5.25,
+  "t1": 5.75,
+  "region": "左上角约 x320–365, y90–135",
+  "evidence": "框内自始至终为纯白/浅灰背景，无任何道具、肢体或色块；视频中人物与木刀的位置和分镜 Panel 6 一致，仅台词气泡、景别与背景处理不同",
+  "reason": "框内是干净的浅色背景，没有任何持续矛盾或短时异常；差异属于背景与构图层面的合法差异"
+ }
+}

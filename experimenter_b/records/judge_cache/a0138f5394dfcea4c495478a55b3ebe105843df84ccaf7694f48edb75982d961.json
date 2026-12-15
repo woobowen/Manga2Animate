@@ -1,0 +1,128 @@
+{
+ "key": "a0138f5394dfcea4c495478a55b3ebe105843df84ccaf7694f48edb75982d961",
+ "tag": "R07/kick/seg/s3c2/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8062,
+  "completion_tokens": 372,
+  "total_tokens": 8434,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 7806
+ },
+ "elapsed_s": 5.23,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.2083,
+   1.25,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0833,
+   2.25,
+   2.75,
+   3.25,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c2\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.71, 1.96], \"reason\": \"视频中出现了穿西装打领带的浅色短发男生，并在1.96秒处做出高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [1.96, 4.38], \"reason\": \"男生的脚在1.96秒及后段帧中明显接触到大圆柱形物体，并造成其破裂。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.71, 1.96], \"reason\": \"男生穿西装打领带且发型符合设定，画风与漫画角色一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.71, 1.96, 4.38], \"reason\": \"高踢动作完整，从起步到脚部接触圆柱体并导致破裂的过程连贯。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.96, 2.75], \"reason\": \"后段画面出现明显黑色速度线贴图，且16帧后圆柱体破裂特效长时间静止，属于局部绘制问题。\"}], \"observations\": [{\"id\": \"kick-s3c2-probe\", \"seen\": \"脚步特写和踢中圆柱体导致破裂的过程清晰可见；接近发生在约1.71秒，接触发生在约1.96秒。\", \"evidence\": [1.71, 1.96]}]}",
+ "time_utc": "2026-12-13T04:51:07Z",
+ "parsed": {
+  "id": "kick-s3c2",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.71,
+     1.96
+    ],
+    "reason": "视频中出现了穿西装打领带的浅色短发男生，并在1.96秒处做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     1.96,
+     4.38
+    ],
+    "reason": "男生的脚在1.96秒及后段帧中明显接触到大圆柱形物体，并造成其破裂。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.71,
+     1.96
+    ],
+    "reason": "男生穿西装打领带且发型符合设定，画风与漫画角色一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.71,
+     1.96,
+     4.38
+    ],
+    "reason": "高踢动作完整，从起步到脚部接触圆柱体并导致破裂的过程连贯。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.96,
+     2.75
+    ],
+    "reason": "后段画面出现明显黑色速度线贴图，且16帧后圆柱体破裂特效长时间静止，属于局部绘制问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c2-probe",
+    "seen": "脚步特写和踢中圆柱体导致破裂的过程清晰可见；接近发生在约1.71秒，接触发生在约1.96秒。",
+    "evidence": [
+     1.71,
+     1.96
+    ]
+   }
+  ]
+ }
+}

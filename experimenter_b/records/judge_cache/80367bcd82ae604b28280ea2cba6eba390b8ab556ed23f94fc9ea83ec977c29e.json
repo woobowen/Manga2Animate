@@ -1,0 +1,140 @@
+{
+ "key": "80367bcd82ae604b28280ea2cba6eba390b8ab556ed23f94fc9ea83ec977c29e",
+ "tag": "R07/lovehina/seg/D01c2w2/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6319,
+  "completion_tokens": 559,
+  "total_tokens": 6878,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 5935
+ },
+ "elapsed_s": 5.11,
+ "n_images": 25,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.5833,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5833,
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.5833,
+   7.9167
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-D01c2w2\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.96, 4.08, 4.21],\n      \"reason\": \"眼镜男生躲在木柱旁，睁大眼、张嘴、流汗，呈受惊退缩反应。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [4.71, 4.83, 5.58, 6.96],\n      \"reason\": \"宽景中女生与眼镜男生同处一个画面，女生站立抱臂并面向他。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [4.08, 4.21, 4.33],\n      \"reason\": \"男生惊恐特写中可见木刀刀尖插在木柱上，柱面有碎屑。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [3.83, 4.08, 4.71, 7.92],\n      \"reason\": \"人物身份、发型服饰和画风与角色设定一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [3.96, 4.08, 4.71, 6.96],\n      \"reason\": \"受惊退缩、柱上插刀、宽景同框抱臂均完整呈现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [4.71, 4.83, 4.96, 5.08],\n      \"reason\": \"木柱上方的木刀在被拔出过程中出现明显的凭空位移和数量；抽刀瞬间画面里多出一根木刀，同时柱上木刀消失。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-D01c2w2-probe\",\n      \"seen\": \"画面未出现小木棍打到男生后脑；男生在柱旁受惊，同时柱上木刀被拔出并产生碎屑。\",\n      \"evidence\": [4.08, 4.71, 4.96]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T03:27:10Z",
+ "parsed": {
+  "id": "lovehina-D01c2w2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     3.96,
+     4.08,
+     4.21
+    ],
+    "reason": "眼镜男生躲在木柱旁，睁大眼、张嘴、流汗，呈受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.71,
+     4.83,
+     5.58,
+     6.96
+    ],
+    "reason": "宽景中女生与眼镜男生同处一个画面，女生站立抱臂并面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.08,
+     4.21,
+     4.33
+    ],
+    "reason": "男生惊恐特写中可见木刀刀尖插在木柱上，柱面有碎屑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.83,
+     4.08,
+     4.71,
+     7.92
+    ],
+    "reason": "人物身份、发型服饰和画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.96,
+     4.08,
+     4.71,
+     6.96
+    ],
+    "reason": "受惊退缩、柱上插刀、宽景同框抱臂均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.71,
+     4.83,
+     4.96,
+     5.08
+    ],
+    "reason": "木柱上方的木刀在被拔出过程中出现明显的凭空位移和数量；抽刀瞬间画面里多出一根木刀，同时柱上木刀消失。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c2w2-probe",
+    "seen": "画面未出现小木棍打到男生后脑；男生在柱旁受惊，同时柱上木刀被拔出并产生碎屑。",
+    "evidence": [
+     4.08,
+     4.71,
+     4.96
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "key": "22dac59d892e5e2766895997041ec7e4540a9251012d8df8c3dc89ad2eb69784",
+ "tag": "R063ctl/J4-observe/s3c2__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8899,
+  "completion_tokens": 163,
+  "total_tokens": 9062,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 8771
+ },
+ "elapsed_s": 3.93,
+ "n_images": 42,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__benign_crf32",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.25, \"people\": [\"黑长直齐刘海女性，穿白色翻领上衣，表情从皱眉张嘴变为严肃，随后镜头推近至面部\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 3.25, \"t1\": 7.0, \"people\": [\"黑长直齐刘海女性，穿白色交领上衣，双手握木刀横于胸前，表情由严肃变为张嘴喊叫，面部泛红\"], \"props\": [\"女性手中：木刀1把，棕色木质\"], \"scene\": \"纯白背景\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:22:22Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.25,
+    "people": [
+     "黑长直齐刘海女性，穿白色翻领上衣，表情从皱眉张嘴变为严肃，随后镜头推近至面部"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.25,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海女性，穿白色交领上衣，双手握木刀横于胸前，表情由严肃变为张嘴喊叫，面部泛红"
+    ],
+    "props": [
+     "女性手中：木刀1把，棕色木质"
+    ],
+    "scene": "纯白背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "key": "31f74fcfd874c363eca1b0de50fa0122d970be2ea9c4fc58fb0507fc461a87a5",
+ "tag": "R07devctl/L1b/s3c2__benign_zoom/2.50/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3177,
+  "total_tokens": 3455,
+  "completion_tokens": 278,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2556
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 16.72,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__benign_zoom",
+  "t": 2.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.25, \"content\": \"框内区域为全黑头发，无可见物体。\"}, {\"t\": 2.38, \"content\": \"框内出现人物右耳上部和部分头部轮廓，黑色头发在上方，颜色为肤色。\"}, {\"t\": 2.5, \"content\": \"右耳上部轮廓与肤色保持不变，无新增或消失物体。\"}, {\"t\": 2.62, \"content\": \"右耳上部轮廓保持稳定，无变形或变色。\"}, {\"t\": 2.75, \"content\": \"右耳上部轮廓继续稳定存在，区域内容无异常变化。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 2.25, \"t1\": 2.75, \"region\": \"右上，x 1142–1280，y 180–270\", \"evidence\": \"框内仅为人物右耳上部与部分黑色头发，随镜头推近从纯黑头发过渡为清晰耳部轮廓，各帧间无凭空出现、消失或持续矛盾的道具与标记。\", \"reason\": \"该区域内容为角色本身的正常身体部位，变化由机位/景别推进及构图差异造成，属于合法差异。\"}",
+ "time_utc": "2026-12-13T03:23:22Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.25,
+    "content": "框内区域为全黑头发，无可见物体。"
+   },
+   {
+    "t": 2.38,
+    "content": "框内出现人物右耳上部和部分头部轮廓，黑色头发在上方，颜色为肤色。"
+   },
+   {
+    "t": 2.5,
+    "content": "右耳上部轮廓与肤色保持不变，无新增或消失物体。"
+   },
+   {
+    "t": 2.62,
+    "content": "右耳上部轮廓保持稳定，无变形或变色。"
+   },
+   {
+    "t": 2.75,
+    "content": "右耳上部轮廓继续稳定存在，区域内容无异常变化。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 2.25,
+  "t1": 2.75,
+  "region": "右上，x 1142–1280，y 180–270",
+  "evidence": "框内仅为人物右耳上部与部分黑色头发，随镜头推近从纯黑头发过渡为清晰耳部轮廓，各帧间无凭空出现、消失或持续矛盾的道具与标记。",
+  "reason": "该区域内容为角色本身的正常身体部位，变化由机位/景别推进及构图差异造成，属于合法差异。"
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "key": "7e8f7166a016d08bd7c3f23ab1f10eb26f459a9e72daf2906d18fa89c565a8fd",
+ "tag": "R02d/v3/J2/c/paper/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6705,
+  "total_tokens": 7230,
+  "completion_tokens": 525,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656,
+   "image_tokens": 5660
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.88,
+ "n_images": 28,
+ "meta": {
+  "video": "paper",
+  "segment": 1,
+  "rep": "c",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.75,
+   3.8333
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.25, 0.38, 0.5, 0.62, 0.75, 1.25, 1.75, 2.25, 2.5, 2.62, 2.75, 2.88], \"reason\": \"开场近景显示黑发齐刘海女生，眼神从警觉转为怒视。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [3.0, 3.12, 3.21, 3.25, 3.33, 3.38, 3.46, 3.5, 3.58, 3.71, 3.75, 3.83], \"reason\": \"女生手持木刀前冲挥出，动作线明显，不再是静立。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.5, 1.25, 2.25], \"reason\": \"栏杆后可见露出头的眼镜男生。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.0], \"reason\": \"黑发齐刘海女生与眼镜男生身份、服饰、画风均与分镜一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.0, 3.83], \"reason\": \"从举刀到前冲挥出的动作过程完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [3.0, 3.83], \"reason\": \"未发现肢体崩坏、物体凭空出现或文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg1-probe\", \"seen\": \"深色刀袋从画面右侧向右后方甩出并逐渐被裁切，未见落地画面。\", \"evidence\": [3.0, 3.12, 3.25, 3.46, 3.58, 3.83]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:54:25Z",
+ "parsed": {
+  "id": "lovehina-paper-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25,
+     0.38,
+     0.5,
+     0.62,
+     0.75,
+     1.25,
+     1.75,
+     2.25,
+     2.5,
+     2.62,
+     2.75,
+     2.88
+    ],
+    "reason": "开场近景显示黑发齐刘海女生，眼神从警觉转为怒视。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     3.0,
+     3.12,
+     3.21,
+     3.25,
+     3.33,
+     3.38,
+     3.46,
+     3.5,
+     3.58,
+     3.71,
+     3.75,
+     3.83
+    ],
+    "reason": "女生手持木刀前冲挥出，动作线明显，不再是静立。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5,
+     1.25,
+     2.25
+    ],
+    "reason": "栏杆后可见露出头的眼镜男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.0
+    ],
+    "reason": "黑发齐刘海女生与眼镜男生身份、服饰、画风均与分镜一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.0,
+     3.83
+    ],
+    "reason": "从举刀到前冲挥出的动作过程完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     3.0,
+     3.83
+    ],
+    "reason": "未发现肢体崩坏、物体凭空出现或文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg1-probe",
+    "seen": "深色刀袋从画面右侧向右后方甩出并逐渐被裁切，未见落地画面。",
+    "evidence": [
+     3.0,
+     3.12,
+     3.25,
+     3.46,
+     3.58,
+     3.83
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "c",
+ "facts_version": "3",
+ "backfilled": true
+}

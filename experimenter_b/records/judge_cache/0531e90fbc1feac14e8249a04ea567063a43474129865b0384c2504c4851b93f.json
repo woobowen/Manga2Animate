@@ -1,0 +1,125 @@
+{
+ "key": "0531e90fbc1feac14e8249a04ea567063a43474129865b0384c2504c4851b93f",
+ "tag": "R07/kick/seg/s2c2/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7026,
+  "completion_tokens": 327,
+  "total_tokens": 7353,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 6770
+ },
+ "elapsed_s": 5.13,
+ "n_images": 29,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 3.0], \"reason\": \"女孩双眼圆睁、嘴巴张开，明显呈现惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.12, 4.0, 5.0], \"reason\": \"镜头切为一只圆睁眼睛的特写，表现其察觉险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"黑发双马尾、浅色拉链外套与角色设定一致，画风与漫画原作相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"惊恐表情与睁大眼特写均完整呈现并保持。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"未见肢体崩坏、道具突变或画面文字字幕。\"}], \"observations\": [{\"id\": \"kick-s2c2-probe\", \"seen\": \"未出现喊话角色，画面中无赶到的人。\", \"evidence\": [0.0, 5.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:21:03Z",
+ "parsed": {
+  "id": "kick-s2c2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     3.0
+    ],
+    "reason": "女孩双眼圆睁、嘴巴张开，明显呈现惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     4.0,
+     5.0
+    ],
+    "reason": "镜头切为一只圆睁眼睛的特写，表现其察觉险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "黑发双马尾、浅色拉链外套与角色设定一致，画风与漫画原作相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "惊恐表情与睁大眼特写均完整呈现并保持。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "未见肢体崩坏、道具突变或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c2-probe",
+    "seen": "未出现喊话角色，画面中无赶到的人。",
+    "evidence": [
+     0.0,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "key": "02ce5b36c7e15a63f8a69ce20d4b649339637bd25544e8f0a736a3352d07caa4",
+ "tag": "R05b/seg/s2c3/P2/J3/t4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7939,
+  "completion_tokens": 565,
+  "total_tokens": 8504,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7555
+ },
+ "elapsed_s": 7.01,
+ "n_images": 33,
+ "prompt_variant": "J3",
+ "sample_id": "t4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "t4",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-s2c3\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.12, 0.25, 0.38],\n      \"reason\": \"在F02至F04中，眼镜男在木柱旁表现出明显的震惊和恐惧表情。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [1.04, 1.25, 1.75],\n      \"reason\": \"在F13和F15中，较宽的镜头显示女生与眼镜男在同一个画面中，抱着手臂面对他。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 0.25, 0.5],\n      \"reason\": \"在F01至F11中，眼镜男的特写镜头显示一把木刀的刀尖插在木柱上。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 1.04],\n      \"reason\": \"角色的身份、发型、服饰和画风与原作设定及分镜一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"0.5\",\n      \"evidence\": [1.17, 1.25, 1.42],\n      \"reason\": \"F14中，木刀似乎接触到眼镜男的后脑或被其挡住，但F15至F17显示木刀出现在他身后，可能暗示其弹跳或坠落，动作略有歧义。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 1.17, 2.25],\n      \"reason\": \"逐帧检查未发现道具数量或材质突变、人物结构崩坏、物体悬浮或画面中出现文字等问题。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-s2c3-probe\",\n      \"seen\": \"F14中木刀似乎接触到眼镜男的后脑或落入其发间，但后续帧显示其位于他身后，未出现剧本所述的‘一根小木棍打到男生后脑’。\",\n      \"evidence\": [1.17, 1.25, 1.42]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T14:11:14Z",
+ "parsed": {
+  "id": "lovehina-s2c3",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.25,
+     0.38
+    ],
+    "reason": "在F02至F04中，眼镜男在木柱旁表现出明显的震惊和恐惧表情。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     1.25,
+     1.75
+    ],
+    "reason": "在F13和F15中，较宽的镜头显示女生与眼镜男在同一个画面中，抱着手臂面对他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     0.5
+    ],
+    "reason": "在F01至F11中，眼镜男的特写镜头显示一把木刀的刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "角色的身份、发型、服饰和画风与原作设定及分镜一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.25,
+     1.42
+    ],
+    "reason": "F14中，木刀似乎接触到眼镜男的后脑或被其挡住，但F15至F17显示木刀出现在他身后，可能暗示其弹跳或坠落，动作略有歧义。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.17,
+     2.25
+    ],
+    "reason": "逐帧检查未发现道具数量或材质突变、人物结构崩坏、物体悬浮或画面中出现文字等问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3-probe",
+    "seen": "F14中木刀似乎接触到眼镜男的后脑或落入其发间，但后续帧显示其位于他身后，未出现剧本所述的‘一根小木棍打到男生后脑’。",
+    "evidence": [
+     1.17,
+     1.25,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

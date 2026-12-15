@@ -1,0 +1,107 @@
+{
+  "kind": "generation_map_plan_not_result",
+  "based_on_template": "templates/generation_map.json",
+  "schema_version": "2.0",
+  "generation_map_id": "W01-plan",
+  "workflow_run_id": null,
+  "baseline_origin": {
+    "D01": "B0 (upstream ref route; provider channel changed to Volcengine)",
+    "D05": "B1 (our split extension)"
+  },
+  "generation_setting": {
+    "D01": "SINGLE_OUTPUT",
+    "D05": "MULTI_OUTPUT"
+  },
+  "evaluation_node": {
+    "D01": "EVAL-S",
+    "D05": "EVAL-M"
+  },
+  "comparison_id": "W01-D05-single-vs-split",
+  "logical_video_tasks": [
+    {
+      "logical_job_id": "W01/D01/ref/c1",
+      "seconds": 15,
+      "mode": "reference",
+      "images": [
+        "private_data/m2a_eval/lovehina/ours_gemini/storyboard.png"
+      ],
+      "conditioned_on": [],
+      "input_hash": "61c753addbc19864b2191ebae3d0c88b44ce47bdb070aec21e083ee3e6a7e75e",
+      "prompt_file": "W01_D01_ref_c1_prompt.txt"
+    },
+    {
+      "logical_job_id": "W01/D01/ref/c2",
+      "seconds": 15,
+      "mode": "reference",
+      "images": [
+        "private_data/m2a_eval/lovehina/ours_gemini/storyboard.png"
+      ],
+      "conditioned_on": [],
+      "input_hash": "61c753addbc19864b2191ebae3d0c88b44ce47bdb070aec21e083ee3e6a7e75e",
+      "prompt_file": "W01_D01_ref_c2_prompt.txt"
+    },
+    {
+      "logical_job_id": "W01/D05/u1/c1",
+      "seconds": 8,
+      "mode": "reference",
+      "images": [
+        "private_data/m2a_eval/lovehina/w01_inputs/storyboard_row1_panels1-3_pad.png"
+      ],
+      "conditioned_on": [],
+      "input_hash": "07fb38b9327ad663f48b04dc9c8d94cea7398bc0a8a60b4233c9e0d5a3e29cd1",
+      "prompt_file": "W01_D05_u1_c1_prompt.txt"
+    },
+    {
+      "logical_job_id": "W01/D05/u1/c2",
+      "seconds": 8,
+      "mode": "reference",
+      "images": [
+        "private_data/m2a_eval/lovehina/w01_inputs/storyboard_row1_panels1-3_pad.png"
+      ],
+      "conditioned_on": [],
+      "input_hash": "07fb38b9327ad663f48b04dc9c8d94cea7398bc0a8a60b4233c9e0d5a3e29cd1",
+      "prompt_file": "W01_D05_u1_c2_prompt.txt"
+    },
+    {
+      "logical_job_id": "W01/D05/u2/c1",
+      "seconds": 7,
+      "mode": "reference",
+      "images": [
+        "private_data/m2a_eval/lovehina/w01_inputs/storyboard_row2_panels4-6_pad.png"
+      ],
+      "conditioned_on": [],
+      "input_hash": "35d24cafcd7fcad6c0c435390030ae3fb2733f971c03a648c676f9d32953c306",
+      "prompt_file": "W01_D05_u2_c1_prompt.txt"
+    },
+    {
+      "logical_job_id": "W01/D05/u2/c2",
+      "seconds": 7,
+      "mode": "reference",
+      "images": [
+        "private_data/m2a_eval/lovehina/w01_inputs/storyboard_row2_panels4-6_pad.png"
+      ],
+      "conditioned_on": [],
+      "input_hash": "35d24cafcd7fcad6c0c435390030ae3fb2733f971c03a648c676f9d32953c306",
+      "prompt_file": "W01_D05_u2_c2_prompt.txt"
+    }
+  ],
+  "provider_requests": [],
+  "candidates": [],
+  "output_files": [],
+  "shots": [],
+  "within_output_cuts": [],
+  "cross_output_boundaries": [
+    {
+      "between": [
+        "u1",
+        "u2"
+      ],
+      "planned_story_cut": "clip 3 | clip 4 (storyboard row boundary)"
+    }
+  ],
+  "selected_trajectory": [],
+  "conditioned_on_edges": [],
+  "conditioned_on_note": "W01 拆分两单元用固定公共条件生成，没有链式依赖，4 种组合都合法；链式（尾帧作首帧）放到之后的卡",
+  "actual_billing_records": [],
+  "note": "计划记录。provider_requests 和之后的字段在真实运行时由账本和下载记录填写"
+}

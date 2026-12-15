@@ -1,0 +1,119 @@
+{
+ "key": "db511b48df29f498a228fbb32acdc310f4f33695f2979608da54503873c1b3cd",
+ "tag": "R063ctl/J4/s2c3__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8497,
+  "completion_tokens": 624,
+  "total_tokens": 9121,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7985
+ },
+ "elapsed_s": 6.17,
+ "n_images": 33,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__benign_crf32",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3__benign_crf32\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.38, 0.62], \"reason\": \"特写帧清晰显示眼镜男生在木柱旁紧抓栏杆、睁大眼张嘴，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 1.04, 1.42], \"reason\": \"较宽镜头中少女与背对镜头的眼镜男生同处一画面，少女抱臂站立并面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.38], \"reason\": \"眼镜男生惊恐特写中，左侧木柱上可见插着浅棕色木棍的尖端。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"少年眼镜、白衬衫及少女齐刘海、白衣深色裙均与原设定一致，画风保持漫画改编动画风格。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.12, 0.92, 1.29], \"reason\": \"受惊与对峙动作均完整发生，非关键的单帧插柱不扣分。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [1.04, 1.17, 1.29], \"reason\": \"F13起少年背后出现无支撑悬浮的长木棍并穿模，F14后悬空木棍消失，出现异常。\"}], \"observations\": [{\"id\": \"lovehina-s2c3__benign_crf32-probe\", \"seen\": \"未出现木棍打到男生后脑的动作；F01-F11可见木棍插在木柱上且震动碎屑飞溅，F13-F14少年背后另出现一根无支撑的木棍，F14后消失。\", \"evidence\": [0.0, 0.12, 1.04, 1.17, 1.29]}], \"review_needed\": false, \"defects\": [{\"t0\": 1.04, \"t1\": 1.29, \"region\": \"少年背后上方\", \"evidence\": \"F13起少年右侧后头部/背后出现一根无支撑的浅棕色长木棍，F14后该木棍消失\", \"severity\": \"中\", \"uncertain\": \"木棍与身体重叠，因镜头较远且存在运动模糊，无法完全排除快速运动造成的错觉\"}]}",
+ "time_utc": "2026-12-12T16:20:42Z",
+ "parsed": {
+  "id": "lovehina-s2c3__benign_crf32",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.38,
+     0.62
+    ],
+    "reason": "特写帧清晰显示眼镜男生在木柱旁紧抓栏杆、睁大眼张嘴，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     1.04,
+     1.42
+    ],
+    "reason": "较宽镜头中少女与背对镜头的眼镜男生同处一画面，少女抱臂站立并面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.38
+    ],
+    "reason": "眼镜男生惊恐特写中，左侧木柱上可见插着浅棕色木棍的尖端。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "少年眼镜、白衬衫及少女齐刘海、白衣深色裙均与原设定一致，画风保持漫画改编动画风格。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.12,
+     0.92,
+     1.29
+    ],
+    "reason": "受惊与对峙动作均完整发生，非关键的单帧插柱不扣分。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     1.04,
+     1.17,
+     1.29
+    ],
+    "reason": "F13起少年背后出现无支撑悬浮的长木棍并穿模，F14后悬空木棍消失，出现异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3__benign_crf32-probe",
+    "seen": "未出现木棍打到男生后脑的动作；F01-F11可见木棍插在木柱上且震动碎屑飞溅，F13-F14少年背后另出现一根无支撑的木棍，F14后消失。",
+    "evidence": [
+     0.0,
+     0.12,
+     1.04,
+     1.17,
+     1.29
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 1.04,
+    "t1": 1.29,
+    "region": "少年背后上方",
+    "evidence": "F13起少年右侧后头部/背后出现一根无支撑的浅棕色长木棍，F14后该木棍消失",
+    "severity": "中",
+    "uncertain": "木棍与身体重叠，因镜头较远且存在运动模糊，无法完全排除快速运动造成的错觉"
+   }
+  ]
+ }
+}

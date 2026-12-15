@@ -1,0 +1,105 @@
+{
+ "key": "24aa5ad7d97629b327f1cd224de06ab2750a05fc1054aa624c7500b4e180556e",
+ "tag": "R07/elf3/seam/s1c2->s2c3/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5205,
+  "completion_tokens": 442,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 28.62,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c2->s2c3\", \"before\": {\"people\": \"银发紫瞳精灵（紫色披风、紫袖、浅紫裤）坐姿；棕色小熊玩偶（围巾状胸饰）在旁边跳舞\", \"objects\": \"精灵的指示手势；小熊周围的音符特效\", \"scene\": \"棕榈树下的沙地\"}, \"after\": {\"people\": \"画面右侧为紫袖手臂（推断为前段精灵）；画面左侧远景为黑色剪影人形（戴帽、披斗篷）及一团黑色物体\", \"objects\": \"张开五指的手掌；黑色剪影小人；黑色团状物\", \"scene\": \"放射状集中线背景，地面与天空为单色\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾精灵穿着紫色披风和紫袖，后段开头右侧手臂的紫色袖子与其服饰颜色和质感一致，人物切换下仍保留主体服饰特征。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾精灵呈放松坐姿，手指指向小熊；后段开头同一衣袖的手部突然变为激动张开五指且带有集中线特效，动作状态发生明显跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段在沙地树下，后段立刻切换至集中线背景并出现不明剪影人物，虽然允许切换景别，但空间氛围与前后逻辑缺乏中间过渡，直接拼接产生明显断裂。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T04:43:22Z",
+ "parsed": {
+  "id": "elf3-s1c2->s2c3",
+  "before": {
+   "people": "银发紫瞳精灵（紫色披风、紫袖、浅紫裤）坐姿；棕色小熊玩偶（围巾状胸饰）在旁边跳舞",
+   "objects": "精灵的指示手势；小熊周围的音符特效",
+   "scene": "棕榈树下的沙地"
+  },
+  "after": {
+   "people": "画面右侧为紫袖手臂（推断为前段精灵）；画面左侧远景为黑色剪影人形（戴帽、披斗篷）及一团黑色物体",
+   "objects": "张开五指的手掌；黑色剪影小人；黑色团状物",
+   "scene": "放射状集中线背景，地面与天空为单色"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾精灵穿着紫色披风和紫袖，后段开头右侧手臂的紫色袖子与其服饰颜色和质感一致，人物切换下仍保留主体服饰特征。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾精灵呈放松坐姿，手指指向小熊；后段开头同一衣袖的手部突然变为激动张开五指且带有集中线特效，动作状态发生明显跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段在沙地树下，后段立刻切换至集中线背景并出现不明剪影人物，虽然允许切换景别，但空间氛围与前后逻辑缺乏中间过渡，直接拼接产生明显断裂。"
+   }
+  ],
+  "review_needed": true
+ }
+}

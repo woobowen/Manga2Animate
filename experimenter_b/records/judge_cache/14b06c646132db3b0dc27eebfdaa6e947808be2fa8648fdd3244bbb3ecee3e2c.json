@@ -1,0 +1,112 @@
+{
+ "key": "14b06c646132db3b0dc27eebfdaa6e947808be2fa8648fdd3244bbb3ecee3e2c",
+ "tag": "R07/elf3/seam/s2c2->s3c2/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 436,
+  "total_tokens": 5203,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 10.25,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2->s3c2\", \"before\": {\"people\": \"精灵女性（银色长发、紫色眼睛、红色耳坠、深色衣领），处于极度惊讶状态\", \"objects\": \"无\", \"scene\": \"无背景的极近距离面部特写\"}, \"after\": {\"people\": \"黑发男性（蓝色服饰、白色腰带、持剑），一群怪物，奔跑状态\", \"objects\": \"剑、剑鞘、腰带\", \"scene\": \"尘土飞扬的户外地面，蓝天\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 4.38, 4.5, 4.62, 4.75, 4.88, 5.0], \"evidence_after\": [0.0, 0.12, 0.25, 0.38, 0.5, 0.62, 0.75], \"reason\": \"切镜类型为反应转揭示，前后展示的是不同主体（精灵女性与黑发男性），不存在人物延续性。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段展示了精灵极度惊讶的表情（作为反应），后段揭示了黑发男性被怪物追逐的奔跑场面，符合“惊讶之后揭示追逐场面”的逻辑，动作和状态衔接自然。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"从极近景面部特写直接硬切到宽阔远景的追逐场面，虽然符合反应转揭示类型，但背景和空间发生较大跳跃，存在可察觉的转场刻意感。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:18:11Z",
+ "parsed": {
+  "id": "elf3-s2c2->s3c2",
+  "before": {
+   "people": "精灵女性（银色长发、紫色眼睛、红色耳坠、深色衣领），处于极度惊讶状态",
+   "objects": "无",
+   "scene": "无背景的极近距离面部特写"
+  },
+  "after": {
+   "people": "黑发男性（蓝色服饰、白色腰带、持剑），一群怪物，奔跑状态",
+   "objects": "剑、剑鞘、腰带",
+   "scene": "尘土飞扬的户外地面，蓝天"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     4.38,
+     4.5,
+     4.62,
+     4.75,
+     4.88,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.12,
+     0.25,
+     0.38,
+     0.5,
+     0.62,
+     0.75
+    ],
+    "reason": "切镜类型为反应转揭示，前后展示的是不同主体（精灵女性与黑发男性），不存在人物延续性。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段展示了精灵极度惊讶的表情（作为反应），后段揭示了黑发男性被怪物追逐的奔跑场面，符合“惊讶之后揭示追逐场面”的逻辑，动作和状态衔接自然。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "从极近景面部特写直接硬切到宽阔远景的追逐场面，虽然符合反应转揭示类型，但背景和空间发生较大跳跃，存在可察觉的转场刻意感。"
+   }
+  ],
+  "review_needed": false
+ }
+}

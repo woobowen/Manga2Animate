@@ -1,0 +1,132 @@
+{
+ "key": "63d656fad1846d4a4a6b7eb2da7d47067bf1c5dac51e44addbf3957239979e12",
+ "tag": "R04/base/seg/s3c1/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7901,
+  "completion_tokens": 474,
+  "total_tokens": 8375,
+  "prompt_tokens_details": {
+   "cached_tokens": 7680
+  },
+  "prompt_cache_hit_tokens": 7680,
+  "prompt_cache_miss_tokens": 221
+ },
+ "elapsed_s": 5.82,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.75,
+   5.25,
+   5.75,
+   6.25,
+   6.75,
+   7.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-s3c1\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 2.12, 2.38],\n      \"reason\": \"帧1-16显示齐刘海黑长发女生近景，表情严肃，嘴部有开合说话动作（如帧1张嘴、帧9闭嘴、帧11张嘴）。\"\n    },\n    {\n      \"id\": \"lovehina-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.38, 4.25, 7.0],\n      \"reason\": \"最后一个镜头中（帧19起至结尾），她双手在胸前横握一根长形木刀。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 3.38],\n      \"reason\": \"人物身份、齐刘海黑长发、白色服饰及画风与角色设定一致，无崩坏。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 3.38, 7.0],\n      \"reason\": \"近景说话动作完整发生，后续双手横握木刀的动作也完整出现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [3.38, 7.0],\n      \"reason\": \"画面中未出现文字或字幕，但部分帧（如帧19-21）手部手指结构略显不自然，属于局部轻微崩坏。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-s3c1-probe\",\n      \"seen\": \"视频帧中未见脸红效果，也未出现“実力”文字框，无字幕；未听到音频，无法确认是否为英语。\",\n      \"evidence\": [0.0, 3.38, 7.0]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T13:38:58Z",
+ "parsed": {
+  "id": "lovehina-s3c1",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.12,
+     2.38
+    ],
+    "reason": "帧1-16显示齐刘海黑长发女生近景，表情严肃，嘴部有开合说话动作（如帧1张嘴、帧9闭嘴、帧11张嘴）。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.38,
+     4.25,
+     7.0
+    ],
+    "reason": "最后一个镜头中（帧19起至结尾），她双手在胸前横握一根长形木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.38
+    ],
+    "reason": "人物身份、齐刘海黑长发、白色服饰及画风与角色设定一致，无崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.38,
+     7.0
+    ],
+    "reason": "近景说话动作完整发生，后续双手横握木刀的动作也完整出现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.38,
+     7.0
+    ],
+    "reason": "画面中未出现文字或字幕，但部分帧（如帧19-21）手部手指结构略显不自然，属于局部轻微崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1-probe",
+    "seen": "视频帧中未见脸红效果，也未出现“実力”文字框，无字幕；未听到音频，无法确认是否为英语。",
+    "evidence": [
+     0.0,
+     3.38,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

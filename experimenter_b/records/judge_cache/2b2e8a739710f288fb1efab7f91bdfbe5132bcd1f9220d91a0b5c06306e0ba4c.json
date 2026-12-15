@@ -1,0 +1,132 @@
+{
+ "key": "2b2e8a739710f288fb1efab7f91bdfbe5132bcd1f9220d91a0b5c06306e0ba4c",
+ "tag": "R02c/v2.2/J2/b/c2/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6182,
+  "total_tokens": 6659,
+  "completion_tokens": 477,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5095
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 30.53,
+ "n_images": 25,
+ "meta": {
+  "video": "c2",
+  "rep": "b",
+  "frame_times": [
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.5833,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5833,
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.5833,
+   7.9167
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c2-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.08, 4.83], \"reason\": \"眼镜男生在木柱旁睁大眼、张嘴、身体后缩，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.96, 5.08, 6.83], \"reason\": \"宽视角中女生抱臂持刀、表情严肃，男生背对镜头冒汗并抬手，构成质问与慌张的对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.08, 4.21, 4.33], \"reason\": \"眼镜男生惊恐特写中可见木柱上插着的木刀刀尖，柱面有碎屑和冲击痕。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.33, 4.96], \"reason\": \"眼镜男生与黑发女生身份、发型服饰均与原作设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [4.08, 4.96, 5.08], \"reason\": \"受惊和宽景对峙完整发生；但分镜中的小木棍打到男生后脑的接触过程在帧间未清晰呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [4.96, 5.08], \"reason\": \"宽景中有一根小木棍在空中飞向或接近男生后脑，但在F09与F10之间出现位置不连续，有物体凭空出现迹象。\"}], \"observations\": [{\"id\": \"lovehina-c2-seg2-probe\", \"seen\": \"宽景中有小木棍朝男生后脑方向飞去，但接触瞬间未被清晰捕捉。\", \"evidence\": [5.08, 5.58]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T12:51:11Z",
+ "parsed": {
+  "id": "lovehina-c2-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.08,
+     4.83
+    ],
+    "reason": "眼镜男生在木柱旁睁大眼、张嘴、身体后缩，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.96,
+     5.08,
+     6.83
+    ],
+    "reason": "宽视角中女生抱臂持刀、表情严肃，男生背对镜头冒汗并抬手，构成质问与慌张的对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.08,
+     4.21,
+     4.33
+    ],
+    "reason": "眼镜男生惊恐特写中可见木柱上插着的木刀刀尖，柱面有碎屑和冲击痕。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.33,
+     4.96
+    ],
+    "reason": "眼镜男生与黑发女生身份、发型服饰均与原作设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     4.08,
+     4.96,
+     5.08
+    ],
+    "reason": "受惊和宽景对峙完整发生；但分镜中的小木棍打到男生后脑的接触过程在帧间未清晰呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.96,
+     5.08
+    ],
+    "reason": "宽景中有一根小木棍在空中飞向或接近男生后脑，但在F09与F10之间出现位置不连续，有物体凭空出现迹象。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg2-probe",
+    "seen": "宽景中有小木棍朝男生后脑方向飞去，但接触瞬间未被清晰捕捉。",
+    "evidence": [
+     5.08,
+     5.58
+    ]
+   }
+  ],
+  "review_needed": true
+ },
+ "prompt_variant": "J2",
+ "sample_id": "b",
+ "facts_version": "2.2",
+ "backfilled": true
+}

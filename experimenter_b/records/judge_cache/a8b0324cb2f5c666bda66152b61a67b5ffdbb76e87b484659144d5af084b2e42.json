@@ -1,0 +1,126 @@
+{
+ "key": "a8b0324cb2f5c666bda66152b61a67b5ffdbb76e87b484659144d5af084b2e42",
+ "tag": "R07/kick/seg/s2c1/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6901,
+  "total_tokens": 7213,
+  "completion_tokens": 312,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656,
+   "image_tokens": 5908
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 43.44,
+ "n_images": 29,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.25,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\":\"kick-s2c1\",\"facts\":[{\"id\":\"kick-S2-F1\",\"status\":\"PASS\",\"evidence\":[1.25],\"reason\":\"F04中女孩睁圆双眼、嘴微张，为近景惊恐表情特写。\"},{\"id\":\"kick-S2-F2\",\"status\":\"PARTIAL\",\"evidence\":[3.75],\"reason\":\"F16至F26里有一只睁大眼睛的特写，但未能确认是另一角色在察觉险情；可能是同一女孩的延续特写。\"}],\"items\":[{\"name\":\"人物与画风\",\"score\":\"1\",\"evidence\":[0.75,2.38],\"reason\":\"女孩的双马尾、制服外套与画风保持统一，脸部未出现肢体或五官崩坏。\"},{\"name\":\"动作完成\",\"score\":\"0.5\",\"evidence\":[1.25,2.5,4.75],\"reason\":\"惊恐表情完整，但第二格“有人察觉险情”的眼睛特写是否属于别人未能明确，动作主体缺确认。\"},{\"name\":\"画面完整性\",\"score\":\"1\",\"evidence\":[0.0,2.25,4.5],\"reason\":\"全段画面干净，无字幕或文字，无物体凭空出现或消失，面部和肢体结构正常。\"}],\"observations\":[{\"id\":\"kick-s2c1-probe\",\"seen\":\"视频帧仅显示画面，无法听音轨；未出现赶来的人。\",\"evidence\":[0.0,5.0]}],\"review_needed\":true}",
+ "time_utc": "2026-12-13T04:54:12Z",
+ "parsed": {
+  "id": "kick-s2c1",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     1.25
+    ],
+    "reason": "F04中女孩睁圆双眼、嘴微张，为近景惊恐表情特写。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     3.75
+    ],
+    "reason": "F16至F26里有一只睁大眼睛的特写，但未能确认是另一角色在察觉险情；可能是同一女孩的延续特写。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.75,
+     2.38
+    ],
+    "reason": "女孩的双马尾、制服外套与画风保持统一，脸部未出现肢体或五官崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.25,
+     2.5,
+     4.75
+    ],
+    "reason": "惊恐表情完整，但第二格“有人察觉险情”的眼睛特写是否属于别人未能明确，动作主体缺确认。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.25,
+     4.5
+    ],
+    "reason": "全段画面干净，无字幕或文字，无物体凭空出现或消失，面部和肢体结构正常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c1-probe",
+    "seen": "视频帧仅显示画面，无法听音轨；未出现赶来的人。",
+    "evidence": [
+     0.0,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

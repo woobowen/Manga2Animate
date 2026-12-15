@@ -1,0 +1,99 @@
+{
+ "key": "29cd9c2bca569af1dc161a464a28b7bad94d07bdfede3a4ea31702ea3dad9e6b",
+ "tag": "R07/elf3/seam/s1c2->s2c2/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5100,
+  "completion_tokens": 337,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 29.75,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c2->s2c2\", \"before\": {\"people\": \"精灵少女：银长直发、尖耳、紫色长袍；小动物：棕色绒毛、白色腹肚、戴围巾\", \"objects\": \"无\", \"scene\": \"沙滩，左侧有棕榈树叶\"}, \"after\": {\"people\": \"手部（穿着紫色带条纹袖口）；远处黑影人物及小动物\", \"objects\": \"无\", \"scene\": \"高对比度放射状背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段可见精灵少女，后段仅见与其服饰同色系的袖口和远处黑影，虽能推断为同一人，但画面主体已切换为手部特写。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段少女处于招呼状态，后段伸手反应，动作连贯，符合漫画中招呼及反应的逻辑。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"切镜类型为人物切换且允许切换视点和景别，从少女中景切换到伸手特写，转场自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:46:58Z",
+ "parsed": {
+  "id": "elf3-s1c2->s2c2",
+  "before": {
+   "people": "精灵少女：银长直发、尖耳、紫色长袍；小动物：棕色绒毛、白色腹肚、戴围巾",
+   "objects": "无",
+   "scene": "沙滩，左侧有棕榈树叶"
+  },
+  "after": {
+   "people": "手部（穿着紫色带条纹袖口）；远处黑影人物及小动物",
+   "objects": "无",
+   "scene": "高对比度放射状背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段可见精灵少女，后段仅见与其服饰同色系的袖口和远处黑影，虽能推断为同一人，但画面主体已切换为手部特写。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段少女处于招呼状态，后段伸手反应，动作连贯，符合漫画中招呼及反应的逻辑。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "切镜类型为人物切换且允许切换视点和景别，从少女中景切换到伸手特写，转场自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

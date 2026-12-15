@@ -1,0 +1,54 @@
+{
+ "key": "6ad5e11eef012ef9cb40fc7fb6a072b0e0e11130da3a846d8640ab33159e9a60",
+ "tag": "R063/L1/s2c1/3.75/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2689,
+  "completion_tokens": 228,
+  "total_tokens": 2917,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2689
+ },
+ "elapsed_s": 4.6,
+ "n_images": 11,
+ "prompt_variant": "L1",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "t": 3.75
+ },
+ "raw_text": "{\"observed\": [{\"t\": 3.50, \"content\": \"画面为背影少年和持木刀少女，构图稳定，无物体消失或突变。\"}, {\"t\": 3.62, \"content\": \"人物姿势保持不变，只有少女表情略微变化（嘴型/眼神），无异常色块或肢体错误。\"}, {\"t\": 3.75, \"content\": \"构图与内容继续保持不变，无闪烁或撕裂。\"}, {\"t\": 3.88, \"content\": \"画面依旧稳定，没有新增或消失的道具，无倒放或悬浮现象。\"}], \"verdict\": \"LEGAL\", \"t0\": 3.5, \"t1\": 4.0, \"region\": \"中心区域，x 0–1280, y 0–720\", \"evidence\": \"多帧对比中人物、道具和背景均连续一致，无任何突然出现、消失、材质突变或肢体/色块异常。\", \"reason\": \"画面只是正常的分镜动作过渡，框内没有生成错误。\"}",
+ "time_utc": "2026-12-12T16:06:38Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 3.5,
+    "content": "画面为背影少年和持木刀少女，构图稳定，无物体消失或突变。"
+   },
+   {
+    "t": 3.62,
+    "content": "人物姿势保持不变，只有少女表情略微变化（嘴型/眼神），无异常色块或肢体错误。"
+   },
+   {
+    "t": 3.75,
+    "content": "构图与内容继续保持不变，无闪烁或撕裂。"
+   },
+   {
+    "t": 3.88,
+    "content": "画面依旧稳定，没有新增或消失的道具，无倒放或悬浮现象。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 3.5,
+  "t1": 4.0,
+  "region": "中心区域，x 0–1280, y 0–720",
+  "evidence": "多帧对比中人物、道具和背景均连续一致，无任何突然出现、消失、材质突变或肢体/色块异常。",
+  "reason": "画面只是正常的分镜动作过渡，框内没有生成错误。"
+ }
+}

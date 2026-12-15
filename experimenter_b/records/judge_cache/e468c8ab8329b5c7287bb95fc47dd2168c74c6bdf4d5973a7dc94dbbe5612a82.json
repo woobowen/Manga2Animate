@@ -1,0 +1,96 @@
+{
+ "key": "e468c8ab8329b5c7287bb95fc47dd2168c74c6bdf4d5973a7dc94dbbe5612a82",
+ "tag": "R07/elf3/seam/s2c1->s3c1/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 348,
+  "total_tokens": 5115,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 5.45,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1->s3c1\", \"before\": {\"people\": \"银发紫瞳精灵少女（紫衣），惊恐表情，汗水\", \"objects\": \"无特定物品，可见手掌\", \"scene\": \"模糊背景，近景特写\"}, \"after\": {\"people\": \"黑发少年（蓝白服饰），持剑奔跑；多只大型绿色/棕色爬行类生物（带X疤痕）追击\", \"objects\": \"长剑（少年所持）\", \"scene\": \"尘土飞扬的开阔地面，背景可见蓝天和巨大烟雾\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"切镜类型为反应转揭示，前后段为不同人物（精灵少女和黑发少年），人物不延续，该项不适用。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前后段为不同主体的不同动作（惊讶与奔跑），该项不适用。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段以精灵少女的惊讶反应结尾，后段立即通过切镜揭示了她所看到的追逐场面（黑发少年被怪物追赶），符合“反应转揭示”的切镜逻辑，转场自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:16:26Z",
+ "parsed": {
+  "id": "elf3-s2c1->s3c1",
+  "before": {
+   "people": "银发紫瞳精灵少女（紫衣），惊恐表情，汗水",
+   "objects": "无特定物品，可见手掌",
+   "scene": "模糊背景，近景特写"
+  },
+  "after": {
+   "people": "黑发少年（蓝白服饰），持剑奔跑；多只大型绿色/棕色爬行类生物（带X疤痕）追击",
+   "objects": "长剑（少年所持）",
+   "scene": "尘土飞扬的开阔地面，背景可见蓝天和巨大烟雾"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "切镜类型为反应转揭示，前后段为不同人物（精灵少女和黑发少年），人物不延续，该项不适用。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前后段为不同主体的不同动作（惊讶与奔跑），该项不适用。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段以精灵少女的惊讶反应结尾，后段立即通过切镜揭示了她所看到的追逐场面（黑发少年被怪物追赶），符合“反应转揭示”的切镜逻辑，转场自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

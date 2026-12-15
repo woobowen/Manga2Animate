@@ -1,0 +1,62 @@
+{
+ "key": "eb787ef5ec5e602e5b670ca28d41d0629cde1bc94d3e1ab722d822feedcb3dc3",
+ "tag": "R07devctl/L1b/s2c1__benign_crf32/1.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3186,
+  "total_tokens": 3480,
+  "completion_tokens": 294,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2566
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 40.88,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__benign_crf32",
+  "t": 1.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.75, \"content\": \"男主后脑勺、黑发、白衬衫领口、木制结构边缘与天空。\"}, {\"t\": 0.88, \"content\": \"一根浅棕色木棍从画面左侧侵入，斜指向男主的头部。\"}, {\"t\": 1.0, \"content\": \"木棍位置下移，从男主的头发上滑过，男主头发开始竖起。\"}, {\"t\": 1.12, \"content\": \"木棍消失，男主头发完全呈刺状竖起。\"}, {\"t\": 1.25, \"content\": \"男主刺状头发持续，画面无其他异常。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.75, \"t1\": 1.25, \"region\": \"中心约在左上，像素框 x 0–685，y 0–450\", \"evidence\": \"视频中木棍击中男主头部导致头发竖起的动画与分镜 Panel 4 的表现一致；可疑窗口内木棍的运动轨迹和头发的变形属于正常的动态演出，非道具数量材质错误或短时错误。\", \"reason\": \"木棍打击导致的头发竖起动作符合剧情和分镜描述，属于正常动画动态变化（表情/动作变化），因此是合法差异。\"}",
+ "time_utc": "2026-12-13T03:22:08Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.75,
+    "content": "男主后脑勺、黑发、白衬衫领口、木制结构边缘与天空。"
+   },
+   {
+    "t": 0.88,
+    "content": "一根浅棕色木棍从画面左侧侵入，斜指向男主的头部。"
+   },
+   {
+    "t": 1.0,
+    "content": "木棍位置下移，从男主的头发上滑过，男主头发开始竖起。"
+   },
+   {
+    "t": 1.12,
+    "content": "木棍消失，男主头发完全呈刺状竖起。"
+   },
+   {
+    "t": 1.25,
+    "content": "男主刺状头发持续，画面无其他异常。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.75,
+  "t1": 1.25,
+  "region": "中心约在左上，像素框 x 0–685，y 0–450",
+  "evidence": "视频中木棍击中男主头部导致头发竖起的动画与分镜 Panel 4 的表现一致；可疑窗口内木棍的运动轨迹和头发的变形属于正常的动态演出，非道具数量材质错误或短时错误。",
+  "reason": "木棍打击导致的头发竖起动作符合剧情和分镜描述，属于正常动画动态变化（表情/动作变化），因此是合法差异。"
+ }
+}

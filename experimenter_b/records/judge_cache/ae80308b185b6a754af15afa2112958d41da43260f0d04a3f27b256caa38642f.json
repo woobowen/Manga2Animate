@@ -1,0 +1,101 @@
+{
+ "key": "ae80308b185b6a754af15afa2112958d41da43260f0d04a3f27b256caa38642f",
+ "tag": "R07/kick/seam/s1c3->s2c3/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "completion_tokens": 413,
+  "total_tokens": 4851,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4438
+ },
+ "elapsed_s": 6.0,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c3->s2c3\", \"before\": {\"people\": \"双马尾黑发少女，米白立领运动外套，深色短裙，深色靴子，神情惊恐，出汗\", \"objects\": \"右侧倾倒的粗大圆柱形物体表面有裂纹\", \"scene\": \"铺瓷砖的室内走廊或通道，地面与墙面有裂纹\"}, \"after\": {\"people\": \"双马尾黑发少女，米白立领运动外套，神情进一步惊恐，嘴张开，出汗\", \"objects\": \"无（圆柱体暂时出画）\", \"scene\": \"抽象放射线背景，漫画式冲击效果\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5], \"evidence_after\": [0, 0.75], \"reason\": \"两侧均为同一双马尾黑发少女、同款米白立领外套，双马尾、服饰与面部特征一致，惊恐表情持续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [5], \"evidence_after\": [0, 0.75], \"reason\": \"前段结尾定格于少女站立惊恐、圆柱体尚未落地；后段切入少女面部特写，符合“允许切至面部、物体暂时出画”，险情未改变，情绪延续自然。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5], \"evidence_after\": [0, 0.75], \"reason\": \"前段为写实室内空间，后段为漫画放射线抽象背景；虽允许切至面部、物体出画，但背景从写实骤变为抽象冲击效果，空间感有明显跳变，未出现明显时间或逻辑矛盾。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:02:33Z",
+ "parsed": {
+  "id": "kick-s1c3->s2c3",
+  "before": {
+   "people": "双马尾黑发少女，米白立领运动外套，深色短裙，深色靴子，神情惊恐，出汗",
+   "objects": "右侧倾倒的粗大圆柱形物体表面有裂纹",
+   "scene": "铺瓷砖的室内走廊或通道，地面与墙面有裂纹"
+  },
+  "after": {
+   "people": "双马尾黑发少女，米白立领运动外套，神情进一步惊恐，嘴张开，出汗",
+   "objects": "无（圆柱体暂时出画）",
+   "scene": "抽象放射线背景，漫画式冲击效果"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5
+    ],
+    "evidence_after": [
+     0,
+     0.75
+    ],
+    "reason": "两侧均为同一双马尾黑发少女、同款米白立领外套，双马尾、服饰与面部特征一致，惊恐表情持续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     5
+    ],
+    "evidence_after": [
+     0,
+     0.75
+    ],
+    "reason": "前段结尾定格于少女站立惊恐、圆柱体尚未落地；后段切入少女面部特写，符合“允许切至面部、物体暂时出画”，险情未改变，情绪延续自然。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5
+    ],
+    "evidence_after": [
+     0,
+     0.75
+    ],
+    "reason": "前段为写实室内空间，后段为漫画放射线抽象背景；虽允许切至面部、物体出画，但背景从写实骤变为抽象冲击效果，空间感有明显跳变，未出现明显时间或逻辑矛盾。"
+   }
+  ],
+  "review_needed": false
+ }
+}

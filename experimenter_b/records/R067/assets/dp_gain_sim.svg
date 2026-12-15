@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" font-family="sans-serif" font-size="12">
+<rect width="760" height="460" fill="white"/>
+<text x="70" y="24" font-size="15" font-weight="bold">模拟：整体 DP 比逐段挑选多得的真值分（3 段×3 条，每单元 3 次评审）</text>
+<line x1="70.0" y1="44" x2="70.0" y2="404" stroke="#e5e7eb"/>
+<text x="70.0" y="420" text-anchor="middle">0</text>
+<line x1="216.7" y1="44" x2="216.7" y2="404" stroke="#e5e7eb"/>
+<text x="216.7" y="420" text-anchor="middle">0.1</text>
+<line x1="363.3" y1="44" x2="363.3" y2="404" stroke="#e5e7eb"/>
+<text x="363.3" y="420" text-anchor="middle">0.2</text>
+<line x1="510.0" y1="44" x2="510.0" y2="404" stroke="#e5e7eb"/>
+<text x="510.0" y="420" text-anchor="middle">0.3</text>
+<line x1="70" y1="404.0" x2="510" y2="404.0" stroke="#e5e7eb"/>
+<text x="64" y="408.0" text-anchor="end">0</text>
+<line x1="70" y1="284.0" x2="510" y2="284.0" stroke="#e5e7eb"/>
+<text x="64" y="288.0" text-anchor="end">5</text>
+<line x1="70" y1="164.0" x2="510" y2="164.0" stroke="#e5e7eb"/>
+<text x="64" y="168.0" text-anchor="end">10</text>
+<line x1="70" y1="44.0" x2="510" y2="44.0" stroke="#e5e7eb"/>
+<text x="64" y="48.0" text-anchor="end">15</text>
+<rect x="70" y="44" width="440" height="360" fill="none" stroke="#9ca3af"/>
+<text x="290.0" y="446" text-anchor="middle">接缝组合效应的真实标准差</text>
+<text transform="translate(18,224.0) rotate(-90)" text-anchor="middle">期望增益（S 分）</text>
+<polyline points="70.0,389.8 99.3,385.0 133.1,368.7 187.3,329.6 290.0,240.3 510.0,45.2" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<polyline points="70.0,399.7 99.3,395.6 133.1,382.4 187.3,347.4 290.0,265.0 510.0,75.4" fill="none" stroke="#d97706" stroke-width="1.5"/>
+<polyline points="70.0,394.2 99.3,391.0 133.1,379.8 187.3,347.6 290.0,264.6 510.0,65.6" fill="none" stroke="#059669" stroke-width="1.5"/>
+<polyline points="70.0,401.6 99.3,399.0 133.1,387.9 187.3,358.6 290.0,280.6 510.0,87.2" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="70.0" cy="389.8" r="5" fill="#2563eb"/>
+<circle cx="70.0" cy="399.7" r="5" fill="#d97706"/>
+<circle cx="99.3" cy="385.0" r="5" fill="#2563eb"/>
+<circle cx="99.3" cy="395.6" r="5" fill="#d97706"/>
+<circle cx="133.1" cy="368.7" r="5" fill="#2563eb"/>
+<circle cx="133.1" cy="382.4" r="5" fill="#d97706"/>
+<circle cx="187.3" cy="329.6" r="5" fill="#2563eb"/>
+<circle cx="187.3" cy="347.4" r="5" fill="#d97706"/>
+<circle cx="290.0" cy="240.3" r="5" fill="#2563eb"/>
+<circle cx="290.0" cy="265.0" r="5" fill="#d97706"/>
+<circle cx="510.0" cy="45.2" r="5" fill="#2563eb"/>
+<circle cx="510.0" cy="75.4" r="5" fill="#d97706"/>
+<circle cx="70.0" cy="394.2" r="5" fill="#059669"/>
+<circle cx="70.0" cy="401.6" r="5" fill="#dc2626"/>
+<circle cx="99.3" cy="391.0" r="5" fill="#059669"/>
+<circle cx="99.3" cy="399.0" r="5" fill="#dc2626"/>
+<circle cx="133.1" cy="379.8" r="5" fill="#059669"/>
+<circle cx="133.1" cy="387.9" r="5" fill="#dc2626"/>
+<circle cx="187.3" cy="347.6" r="5" fill="#059669"/>
+<circle cx="187.3" cy="358.6" r="5" fill="#dc2626"/>
+<circle cx="290.0" cy="264.6" r="5" fill="#059669"/>
+<circle cx="290.0" cy="280.6" r="5" fill="#dc2626"/>
+<circle cx="510.0" cy="65.6" r="5" fill="#059669"/>
+<circle cx="510.0" cy="87.2" r="5" fill="#dc2626"/>
+<circle cx="526" cy="54" r="5" fill="#2563eb"/>
+<text x="536" y="58">噪声0.111 段内差0.0</text>
+<circle cx="526" cy="72" r="5" fill="#d97706"/>
+<text x="536" y="76">噪声0.111 段内差0.049</text>
+<circle cx="526" cy="90" r="5" fill="#059669"/>
+<text x="536" y="94">噪声0.173 段内差0.0</text>
+<circle cx="526" cy="108" r="5" fill="#dc2626"/>
+<text x="536" y="112">噪声0.173 段内差0.049</text>
+</svg>

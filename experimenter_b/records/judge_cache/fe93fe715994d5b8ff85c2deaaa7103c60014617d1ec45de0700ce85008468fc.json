@@ -1,0 +1,51 @@
+{
+ "key": "fe93fe715994d5b8ff85c2deaaa7103c60014617d1ec45de0700ce85008468fc",
+ "tag": "R07/elf3/L1/s2c3/0.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1877,
+  "completion_tokens": 252,
+  "total_tokens": 2129,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1877
+ },
+ "elapsed_s": 4.8,
+ "n_images": 7,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "t": 0.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.0, \"content\": \"框内为远处黑色剪影的脚部/下摆，位于放射状背景上，轮廓清晰。\"}, {\"t\": 0.12, \"content\": \"框内保持同一位置，剪影脚部边缘因线条或轻微运动有细小像素位移。\"}, {\"t\": 0.25, \"content\": \"框内脚部轮廓仍连续，没有突变、悬浮或穿模。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.0, \"t1\": 0.25, \"region\": \"左中，像素框 x 228–274，y 360–405\", \"evidence\": \"0.00s–0.25s 框内始终是同一远处剪影的下部，仅出现正常线条/边缘像素位移，无消失、数量或材质突变；分镜格 Panel 3 中对应远景剪影构图与此一致。\", \"reason\": \"标记区域只是远景角色剪影的脚部，前后帧连续且符合分镜中的正常构图变化，未出现生成错误迹象。\"}",
+ "time_utc": "2026-12-13T05:44:05Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.0,
+    "content": "框内为远处黑色剪影的脚部/下摆，位于放射状背景上，轮廓清晰。"
+   },
+   {
+    "t": 0.12,
+    "content": "框内保持同一位置，剪影脚部边缘因线条或轻微运动有细小像素位移。"
+   },
+   {
+    "t": 0.25,
+    "content": "框内脚部轮廓仍连续，没有突变、悬浮或穿模。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.0,
+  "t1": 0.25,
+  "region": "左中，像素框 x 228–274，y 360–405",
+  "evidence": "0.00s–0.25s 框内始终是同一远处剪影的下部，仅出现正常线条/边缘像素位移，无消失、数量或材质突变；分镜格 Panel 3 中对应远景剪影构图与此一致。",
+  "reason": "标记区域只是远景角色剪影的脚部，前后帧连续且符合分镜中的正常构图变化，未出现生成错误迹象。"
+ }
+}

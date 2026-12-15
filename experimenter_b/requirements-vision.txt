@@ -1,0 +1,15 @@
+# Optional extras for the zero-API visual evaluation (m2a_b/vision.py, motion.py, anime.py; probes r062-r064).
+# The rest of experimenter_b runs on the Python standard library only.
+# Tested on Linux x86_64, Python 3.12, CPU only (no GPU).
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+onnxruntime==1.32.0
+# Model files are NOT committed.  Put them under $M2A_MODEL_DIR (default: ../../models relative to this
+# folder) and the code checks each SHA-256 before use:
+#   dinov2-small/model_quantized.onnx  7cfc69bd...4f62  https://huggingface.co/onnx-community/dinov2-small-ONNX
+#   dinov2-small/model.onnx            6266c3cd...4a18  (same repository, fp32; ablation only)
+#   anime_face/model.onnx              fd860b65...04a9  https://huggingface.co/deepghs/anime_face_detection (face_detect_v1.4_n, MIT)
+#   anime_person/model.onnx            6da88929...0f90  https://huggingface.co/deepghs/anime_person_detection (person_detect_v1.3_s, MIT)
+#   ccip/model_feat.onnx               484ad463...2628  https://huggingface.co/deepghs/ccip_onnx (ccip-v2-caformer_s36-10, openrail)
+#   ccip/model_metrics.onnx            272eef9f...44a5  (same folder; plus metrics.json, threshold 0.2078)
+# Each detector folder also needs labels.json and threshold.json from the same repository folder.

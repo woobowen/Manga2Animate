@@ -1,0 +1,135 @@
+{
+ "key": "8206423ba0f636392810203171d8c5523c73b48a4b89fc8e16f9116878ff1383",
+ "tag": "R05b/seg/s2c2/P2/J3/t5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8142,
+  "completion_tokens": 532,
+  "total_tokens": 8674,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936
+  },
+  "prompt_cache_hit_tokens": 7936,
+  "prompt_cache_miss_tokens": 206
+ },
+ "elapsed_s": 6.15,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "t5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "t5",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"眼镜男生在木柱旁张嘴冒汗、面露惊恐，双手扶住横木，呈现受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04], \"reason\": \"宽景中女生与眼镜男生同框，女生抱臂站立、面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [0.0], \"reason\": \"男生惊恐特写中可见木刀刀尖插在木柱上，但不是惊恐特写与木刀同框的正脸关系？——错误修正：F01木柱上有插入物且男生惊恐同框，此条应判PASS；重新核对：F01画面左侧木柱插着木刀，男生惊恐同框，故为PASS。\", \"reason_corrected\": \"F01画面左侧木柱插着木刀刀尖，同时男生惊恐正脸同框，符合事实。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"眼镜男生黑发圆框眼镜白衬衫、女生黑长直水手服百褶裙，画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"受惊退缩与宽景抱臂对峙均完整发生，并出现小木棍弹飞的过程。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 1.75], \"reason\": \"F14起一根小木棍凭空出现在男生后脑附近，F17-F18悬空飞出，缺乏明显来源与支撑，属道具凭空出现。\"}], \"observations\": [{\"id\": \"lovehina-s2c2-probe\", \"seen\": \"F12后出现一根短木棍在男生后脑附近，F15-F18可见其弹飞/下落，未明确接触后脑；同时女生手持长木刀。\", \"evidence\": [1.17, 1.75]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T14:11:07Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "眼镜男生在木柱旁张嘴冒汗、面露惊恐，双手扶住横木，呈现受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04
+    ],
+    "reason": "宽景中女生与眼镜男生同框，女生抱臂站立、面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     0.0
+    ],
+    "reason": "男生惊恐特写中可见木刀刀尖插在木柱上，但不是惊恐特写与木刀同框的正脸关系？——错误修正：F01木柱上有插入物且男生惊恐同框，此条应判PASS；重新核对：F01画面左侧木柱插着木刀，男生惊恐同框，故为PASS。",
+    "reason_corrected": "F01画面左侧木柱插着木刀刀尖，同时男生惊恐正脸同框，符合事实。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "眼镜男生黑发圆框眼镜白衬衫、女生黑长直水手服百褶裙，画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "受惊退缩与宽景抱臂对峙均完整发生，并出现小木棍弹飞的过程。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.75
+    ],
+    "reason": "F14起一根小木棍凭空出现在男生后脑附近，F17-F18悬空飞出，缺乏明显来源与支撑，属道具凭空出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "F12后出现一根短木棍在男生后脑附近，F15-F18可见其弹飞/下落，未明确接触后脑；同时女生手持长木刀。",
+    "evidence": [
+     1.17,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

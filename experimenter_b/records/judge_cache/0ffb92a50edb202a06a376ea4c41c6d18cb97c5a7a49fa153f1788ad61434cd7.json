@@ -1,0 +1,94 @@
+{
+ "key": "0ffb92a50edb202a06a376ea4c41c6d18cb97c5a7a49fa153f1788ad61434cd7",
+ "tag": "R063ctl/SPEC/s2c2__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 695,
+  "completion_tokens": 462,
+  "total_tokens": 1157,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 567
+ },
+ "elapsed_s": 2.54,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__local_glitch"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 3: 恰好一根木柱\", \"status\": \"CONSISTENT\", \"quote\": \"左侧有木柱\", \"t0\": 1.04, \"t1\": 2.42}, {\"spec\": \"clip 3: 恰好一根水平木梁\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 恰好一把木剑的剑尖\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"戴圆框眼镜\", \"t0\": 0.0, \"t1\": 0.92}, {\"spec\": \"clip 3: 惊恐表情、圆点状睁大的眼睛和汗滴\", \"status\": \"CONSISTENT\", \"quote\": \"表情惊恐、张口尖叫\", \"t0\": 0.0, \"t1\": 0.92}, {\"spec\": \"clip 4: 恰好一把木剑\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 恰好一根小棍\", \"status\": \"CONSISTENT\", \"quote\": \"一根木棍，木质，从画面左侧伸入\", \"t0\": 0.0, \"t1\": 0.92}, {\"spec\": \"clip 4: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"戴圆框眼镜\", \"t0\": 0.0, \"t1\": 0.92}, {\"spec\": \"clip 4: 刺状头发因小棍击中后脑而竖起\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:29:01Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: 恰好一根木柱",
+    "status": "CONSISTENT",
+    "quote": "左侧有木柱",
+    "t0": 1.04,
+    "t1": 2.42
+   },
+   {
+    "spec": "clip 3: 恰好一根水平木梁",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 恰好一把木剑的剑尖",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "戴圆框眼镜",
+    "t0": 0.0,
+    "t1": 0.92
+   },
+   {
+    "spec": "clip 3: 惊恐表情、圆点状睁大的眼睛和汗滴",
+    "status": "CONSISTENT",
+    "quote": "表情惊恐、张口尖叫",
+    "t0": 0.0,
+    "t1": 0.92
+   },
+   {
+    "spec": "clip 4: 恰好一把木剑",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 恰好一根小棍",
+    "status": "CONSISTENT",
+    "quote": "一根木棍，木质，从画面左侧伸入",
+    "t0": 0.0,
+    "t1": 0.92
+   },
+   {
+    "spec": "clip 4: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "戴圆框眼镜",
+    "t0": 0.0,
+    "t1": 0.92
+   },
+   {
+    "spec": "clip 4: 刺状头发因小棍击中后脑而竖起",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

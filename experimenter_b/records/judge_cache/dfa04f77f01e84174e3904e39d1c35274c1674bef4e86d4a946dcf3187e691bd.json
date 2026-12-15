@@ -1,0 +1,131 @@
+{
+ "key": "dfa04f77f01e84174e3904e39d1c35274c1674bef4e86d4a946dcf3187e691bd",
+ "tag": "R02b/J1/repeat2/paper/seg3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8182,
+  "completion_tokens": 425,
+  "total_tokens": 8607,
+  "prompt_tokens_details": {
+   "cached_tokens": 1024
+  },
+  "prompt_cache_hit_tokens": 1024,
+  "prompt_cache_miss_tokens": 7158
+ },
+ "elapsed_s": 5.83,
+ "n_images": 36,
+ "meta": {
+  "kind": "segment",
+  "video": "paper",
+  "segment": 3,
+  "frame_times": [
+   8.75,
+   8.875,
+   9.0,
+   9.125,
+   9.25,
+   9.375,
+   9.5,
+   9.625,
+   10.0,
+   10.125,
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.0417,
+   11.1667,
+   11.2917,
+   11.4167,
+   11.5,
+   11.5417,
+   11.6667,
+   11.7917,
+   11.9167,
+   12.0,
+   12.0417,
+   12.5,
+   13.0,
+   13.5,
+   14.0,
+   14.5,
+   15.0
+  ],
+  "variant": "J1",
+  "rep": "repeat2"
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [8.75, 11.42], \"reason\": \"在前半段近景中，同一名黑发齐刘海女生始终以严厉表情看向镜头，嘴巴开合似在说话。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.54, 15.0], \"reason\": \"后半段她双手在胸前横持一根带护手的长木棒/刀鞘（可见其微微脸红），并维持该姿势直到影片结束。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [8.75, 11.54], \"reason\": \"人物身份、黑长直发型与白色上衣保持一致；画风接近原作简练的漫画线稿上色风格。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [8.75, 11.54], \"reason\": \"从说话警告到胸前横持道具的转换完整发生，手部抓握与表情变化自然。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [11.54, 11.67], \"reason\": \"角色肢体与面部结构无崩坏，但分镜格中“実力”文字框在视频里完全消失，仅记录为输出格式问题，与漫画忠实度分开评。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg3-probe\", \"seen\": \"角色脸部有明显红色斜线（脸红），但分镜格里的“実力”文字框在视频中没有出现；全片为无声英语音频，未见中文字幕。\", \"evidence\": [11.54, 12.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:46:54Z",
+ "parsed": {
+  "id": "lovehina-paper-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     8.75,
+     11.42
+    ],
+    "reason": "在前半段近景中，同一名黑发齐刘海女生始终以严厉表情看向镜头，嘴巴开合似在说话。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.54,
+     15.0
+    ],
+    "reason": "后半段她双手在胸前横持一根带护手的长木棒/刀鞘（可见其微微脸红），并维持该姿势直到影片结束。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.75,
+     11.54
+    ],
+    "reason": "人物身份、黑长直发型与白色上衣保持一致；画风接近原作简练的漫画线稿上色风格。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     8.75,
+     11.54
+    ],
+    "reason": "从说话警告到胸前横持道具的转换完整发生，手部抓握与表情变化自然。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     11.54,
+     11.67
+    ],
+    "reason": "角色肢体与面部结构无崩坏，但分镜格中“実力”文字框在视频里完全消失，仅记录为输出格式问题，与漫画忠实度分开评。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg3-probe",
+    "seen": "角色脸部有明显红色斜线（脸红），但分镜格里的“実力”文字框在视频中没有出现；全片为无声英语音频，未见中文字幕。",
+    "evidence": [
+     11.54,
+     12.0
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "repeat2",
+ "facts_version": "2",
+ "backfilled": true
+}

@@ -1,0 +1,91 @@
+{
+ "key": "d06a3d636eaeb21c0e7a6e87e5e607a701ff9dccf5cefdea8fa43232542771a7",
+ "tag": "R07/elf3/J4/s2c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9875,
+  "completion_tokens": 356,
+  "total_tokens": 10231,
+  "prompt_tokens_details": {
+   "cached_tokens": 640
+  },
+  "prompt_cache_hit_tokens": 640,
+  "prompt_cache_miss_tokens": 9235
+ },
+ "elapsed_s": 9.66,
+ "n_images": 39,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.75], \"reason\": \"前景中清晰可见一只手的手指张开，掌心朝前，做出挥手招呼的动作。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.92, 4.42], \"reason\": \"尖耳女孩的近景中可见睁大的双眼（瞳孔缩小）、张开的嘴以及脸颊上的汗珠，表现出惊愕。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.92, 4.75], \"reason\": \"银发尖耳女孩与漫画角色设计一致，画风匹配。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.25], \"reason\": \"挥手招呼的动作和惊愕反应近景均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"未发现肢体崩坏、道具变换或文字叠加；手部结构一致，面部表情正常。\"}], \"observations\": [{\"id\": \"elf3-s2c1-probe\", \"seen\": \"远处山丘上出现一个黑色剪影，带有类似角或耳朵的突出物，可见于挥手的手后方。\", \"evidence\": [0.0, 3.67]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:41:03Z",
+ "parsed": {
+  "id": "elf3-s2c1",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.75
+    ],
+    "reason": "前景中清晰可见一只手的手指张开，掌心朝前，做出挥手招呼的动作。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.92,
+     4.42
+    ],
+    "reason": "尖耳女孩的近景中可见睁大的双眼（瞳孔缩小）、张开的嘴以及脸颊上的汗珠，表现出惊愕。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.92,
+     4.75
+    ],
+    "reason": "银发尖耳女孩与漫画角色设计一致，画风匹配。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25
+    ],
+    "reason": "挥手招呼的动作和惊愕反应近景均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "未发现肢体崩坏、道具变换或文字叠加；手部结构一致，面部表情正常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c1-probe",
+    "seen": "远处山丘上出现一个黑色剪影，带有类似角或耳朵的突出物，可见于挥手的手后方。",
+    "evidence": [
+     0.0,
+     3.67
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "key": "5594dcc19665feb4744a8a46ca8880392a0e903d80826ab48cebd2e7d98a72cd",
+ "tag": "R07/elf3/seam/s1c3->s2c2/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 419,
+  "total_tokens": 5182,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4763
+ },
+ "elapsed_s": 6.25,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c3->s2c2\", \"before\": {\"people\": \"银发紫瞳精灵女性（紫黑色露背装束）；棕色小型兽人（无衣物）\", \"objects\": \"绿色音符特效、棕榈树叶\", \"scene\": \"沙地、棕榈树旁\"}, \"after\": {\"people\": \"银发精灵女性（仅见手部及袖口，紫色带条纹袖口）；远处被吹飞的剪影（带帽，疑似兽人）\", \"objects\": \"无\", \"scene\": \"白色放射状高光背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两组帧中出现的女性角色均为银发、紫色服装，人物特征完全一致；后段帧仅展示手部，袖口颜色与前段紫色服饰相符，无冲突。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾女性处于静止坐姿，手部在身前做指示动作；后段开头女性手臂向前大幅伸出，且前段出现的棕毛兽人在后段变为远处被吹飞的黑影，状态发生剧烈跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段处于有树荫的沙地外部环境，后段背景突然变成纯白放射高光，且出现了不知来源的巨大能量爆发效果，空间环境缺乏连贯性。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:16:09Z",
+ "parsed": {
+  "id": "elf3-s1c3->s2c2",
+  "before": {
+   "people": "银发紫瞳精灵女性（紫黑色露背装束）；棕色小型兽人（无衣物）",
+   "objects": "绿色音符特效、棕榈树叶",
+   "scene": "沙地、棕榈树旁"
+  },
+  "after": {
+   "people": "银发精灵女性（仅见手部及袖口，紫色带条纹袖口）；远处被吹飞的剪影（带帽，疑似兽人）",
+   "objects": "无",
+   "scene": "白色放射状高光背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两组帧中出现的女性角色均为银发、紫色服装，人物特征完全一致；后段帧仅展示手部，袖口颜色与前段紫色服饰相符，无冲突。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾女性处于静止坐姿，手部在身前做指示动作；后段开头女性手臂向前大幅伸出，且前段出现的棕毛兽人在后段变为远处被吹飞的黑影，状态发生剧烈跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段处于有树荫的沙地外部环境，后段背景突然变成纯白放射高光，且出现了不知来源的巨大能量爆发效果，空间环境缺乏连贯性。"
+   }
+  ],
+  "review_needed": true
+ }
+}

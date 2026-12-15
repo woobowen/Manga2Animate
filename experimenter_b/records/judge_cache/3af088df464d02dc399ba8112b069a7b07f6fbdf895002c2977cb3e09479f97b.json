@@ -1,0 +1,101 @@
+{
+ "key": "3af088df464d02dc399ba8112b069a7b07f6fbdf895002c2977cb3e09479f97b",
+ "tag": "R063ctl/SPEC/s2c1__orig/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 703,
+  "completion_tokens": 593,
+  "total_tokens": 1296,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 575
+ },
+ "elapsed_s": 3.28,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__orig"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 3: 一根木柱（one wooden pillar）\", \"status\": \"CONSISTENT\", \"quote\": \"木刺：从木柱内部刺出，浅棕色，1根\", \"t0\": 0.0, \"t1\": 0.62}, {\"spec\": \"clip 3: 一根水平木质横栏（one horizontal wooden ledge）\", \"status\": \"CONSISTENT\", \"quote\": \"双手扒在木质横栏上\", \"t0\": 0.0, \"t1\": 0.62}, {\"spec\": \"clip 3: 一把木剑的尖端（the tip of one wooden sword）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一副眼镜（one pair of glasses）\", \"status\": \"CONSISTENT\", \"quote\": \"戴圆框眼镜\", \"t0\": 0.0, \"t1\": 0.62}, {\"spec\": \"clip 3: 惊恐表情、圆点状瞪大眼睛、汗滴（terrified expression with wide, dot-like eyes and sweat drops）\", \"status\": \"CONSISTENT\", \"quote\": \"表情惊恐、张嘴喊叫\", \"t0\": 0.0, \"t1\": 0.62}, {\"spec\": \"clip 4: 一把木剑（one wooden sword）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一根小棍（one small stick）\", \"status\": \"CONSISTENT\", \"quote\": \"木棍：女性背后斜靠，浅棕色，1根\", \"t0\": 0.67, \"t1\": 1.25}, {\"spec\": \"clip 4: 一副眼镜（one pair of glasses）\", \"status\": \"CONSISTENT\", \"quote\": \"戴眼镜\", \"t0\": 0.67, \"t1\": 1.25}, {\"spec\": \"clip 4: 刺猬状头发竖起（spiky hair standing on end）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一根小棍击中后脑（one small stick hits the back of his head）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:28:42Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: 一根木柱（one wooden pillar）",
+    "status": "CONSISTENT",
+    "quote": "木刺：从木柱内部刺出，浅棕色，1根",
+    "t0": 0.0,
+    "t1": 0.62
+   },
+   {
+    "spec": "clip 3: 一根水平木质横栏（one horizontal wooden ledge）",
+    "status": "CONSISTENT",
+    "quote": "双手扒在木质横栏上",
+    "t0": 0.0,
+    "t1": 0.62
+   },
+   {
+    "spec": "clip 3: 一把木剑的尖端（the tip of one wooden sword）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一副眼镜（one pair of glasses）",
+    "status": "CONSISTENT",
+    "quote": "戴圆框眼镜",
+    "t0": 0.0,
+    "t1": 0.62
+   },
+   {
+    "spec": "clip 3: 惊恐表情、圆点状瞪大眼睛、汗滴（terrified expression with wide, dot-like eyes and sweat drops）",
+    "status": "CONSISTENT",
+    "quote": "表情惊恐、张嘴喊叫",
+    "t0": 0.0,
+    "t1": 0.62
+   },
+   {
+    "spec": "clip 4: 一把木剑（one wooden sword）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一根小棍（one small stick）",
+    "status": "CONSISTENT",
+    "quote": "木棍：女性背后斜靠，浅棕色，1根",
+    "t0": 0.67,
+    "t1": 1.25
+   },
+   {
+    "spec": "clip 4: 一副眼镜（one pair of glasses）",
+    "status": "CONSISTENT",
+    "quote": "戴眼镜",
+    "t0": 0.67,
+    "t1": 1.25
+   },
+   {
+    "spec": "clip 4: 刺猬状头发竖起（spiky hair standing on end）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一根小棍击中后脑（one small stick hits the back of his head）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

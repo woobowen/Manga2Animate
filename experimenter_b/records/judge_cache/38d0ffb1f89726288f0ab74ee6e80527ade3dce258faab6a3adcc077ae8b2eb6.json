@@ -1,0 +1,132 @@
+{
+ "key": "38d0ffb1f89726288f0ab74ee6e80527ade3dce258faab6a3adcc077ae8b2eb6",
+ "tag": "R07/elf3/J4/s2c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9545,
+  "total_tokens": 10262,
+  "completion_tokens": 717,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 7781
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 29.58,
+ "n_images": 36,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s2c3\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 0.25, 0.42, 0.54, 0.67, 0.75, 0.79, 0.92, 1.04, 1.17, 1.25, 1.29],\n      \"reason\": \"画面中始终可见一只肤色苍白、五指张开伸向画面左侧的手，处于挥手招呼的姿态。\"\n    },\n    {\n      \"id\": \"elf3-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [1.42, 2.25, 4.42, 4.54, 4.67, 4.75, 4.79, 4.92, 5.0],\n      \"reason\": \"尖耳银发女孩面部特写显示她睁大眼睛、汗珠（F13起）并最终张嘴（F28起），符合惊愕表情。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"0.5\",\n      \"evidence\": [1.42, 4.42],\n      \"reason\": \"人物身份、银发紫瞳尖耳及画风与漫画/分镜的角色设定一致，但画面不整洁（详见画面完整性缺陷）。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 1.42, 4.42],\n      \"reason\": \"挥手动作在起始部分完整展现，惊愕表情的变化（睁眼、汗珠、张嘴）在近景中完整发生。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0\",\n      \"evidence\": [0.92, 1.04, 1.42, 4.42],\n      \"reason\": \"F08-F09出现带有面孔及疑似眼部的黑色团状物凭空出现，且银发精灵面部出现异常抽搐的线条及皮肤/眼周颜色异常。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-s2c3-probe\",\n      \"seen\": \"远处山丘上有一个黑色剪影（戴帽/有轮廓），该剪影头部附近有表示招呼或声音的线条（非鸟状）。\",\n      \"evidence\": [0.0, 0.25, 0.42]\n    }\n  ],\n  \"review_needed\": false,\n  \"defects\": [\n    {\n      \"t0\": 0.92,\n      \"t1\": 1.04,\n      \"region\": \"中心\",\n      \"evidence\": \"带面孔的黑色团状物凭空出现\",\n      \"severity\": \"中\",\n      \"uncertain\": \"\"\n    },\n    {\n      \"t0\": 1.42,\n      \"t1\": 1.92,\n      \"region\": \"人物面部与眼部\",\n      \"evidence\": \"面部出现类似抽搐的异常线条/色块，且脱离角色设定的正常面容\",\n      \"severity\": \"轻\",\n      \"uncertain\": \"\"\n    }\n  ]\n}",
+ "time_utc": "2026-12-13T05:42:24Z",
+ "parsed": {
+  "id": "elf3-s2c3",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     0.42,
+     0.54,
+     0.67,
+     0.75,
+     0.79,
+     0.92,
+     1.04,
+     1.17,
+     1.25,
+     1.29
+    ],
+    "reason": "画面中始终可见一只肤色苍白、五指张开伸向画面左侧的手，处于挥手招呼的姿态。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.42,
+     2.25,
+     4.42,
+     4.54,
+     4.67,
+     4.75,
+     4.79,
+     4.92,
+     5.0
+    ],
+    "reason": "尖耳银发女孩面部特写显示她睁大眼睛、汗珠（F13起）并最终张嘴（F28起），符合惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.42,
+     4.42
+    ],
+    "reason": "人物身份、银发紫瞳尖耳及画风与漫画/分镜的角色设定一致，但画面不整洁（详见画面完整性缺陷）。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.42,
+     4.42
+    ],
+    "reason": "挥手动作在起始部分完整展现，惊愕表情的变化（睁眼、汗珠、张嘴）在近景中完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     0.92,
+     1.04,
+     1.42,
+     4.42
+    ],
+    "reason": "F08-F09出现带有面孔及疑似眼部的黑色团状物凭空出现，且银发精灵面部出现异常抽搐的线条及皮肤/眼周颜色异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c3-probe",
+    "seen": "远处山丘上有一个黑色剪影（戴帽/有轮廓），该剪影头部附近有表示招呼或声音的线条（非鸟状）。",
+    "evidence": [
+     0.0,
+     0.25,
+     0.42
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 0.92,
+    "t1": 1.04,
+    "region": "中心",
+    "evidence": "带面孔的黑色团状物凭空出现",
+    "severity": "中",
+    "uncertain": ""
+   },
+   {
+    "t0": 1.42,
+    "t1": 1.92,
+    "region": "人物面部与眼部",
+    "evidence": "面部出现类似抽搐的异常线条/色块，且脱离角色设定的正常面容",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "key": "0129b92e4363b6890fd2636ec7d5295bbfed6a7a39b8bb7092d68b21f5977d3a",
+ "tag": "R07/kick/seam/s1c2->s2c1/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4900,
+  "completion_tokens": 462,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.49,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"kick-s1c2->s2c1\",\n  \"before\": {\n    \"people\": \"女性角色（黑色双马尾、浅色立领运动外套）局部面部特写，仅见眼部\",\n    \"objects\": \"无可见物体，圆柱体已出画\",\n    \"scene\": \"极近特写，背景被面部占满，不可见其他环境\"\n  },\n  \"after\": {\n    \"people\": \"同一女性角色（黑色双马尾、浅色立领运动外套）正面中近景，睁大眼、张嘴惊恐表情\",\n    \"objects\": \"无关键物品，背景为速度线\",\n    \"scene\": \"面部中近景，背景为放射状速度线\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"1\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段结尾与后段开头均为同一女性角色，黑色双马尾、浅色立领运动外套特征一致，面部恐惧表情延续。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"0.5\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段结尾圆柱体已出画，仅见眼部特写；后段切至女孩惊恐表情，圆柱体下落险情未直接可见，需观众依据表情推断险情，存在轻微信息跳跃。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"1\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"切镜类型为动作延续，前段眼部特写至后段同一角色面部中近景，空间位置一致，转场逻辑自然。\"\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T04:59:49Z",
+ "parsed": {
+  "id": "kick-s1c2->s2c1",
+  "before": {
+   "people": "女性角色（黑色双马尾、浅色立领运动外套）局部面部特写，仅见眼部",
+   "objects": "无可见物体，圆柱体已出画",
+   "scene": "极近特写，背景被面部占满，不可见其他环境"
+  },
+  "after": {
+   "people": "同一女性角色（黑色双马尾、浅色立领运动外套）正面中近景，睁大眼、张嘴惊恐表情",
+   "objects": "无关键物品，背景为速度线",
+   "scene": "面部中近景，背景为放射状速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾与后段开头均为同一女性角色，黑色双马尾、浅色立领运动外套特征一致，面部恐惧表情延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾圆柱体已出画，仅见眼部特写；后段切至女孩惊恐表情，圆柱体下落险情未直接可见，需观众依据表情推断险情，存在轻微信息跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作延续，前段眼部特写至后段同一角色面部中近景，空间位置一致，转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

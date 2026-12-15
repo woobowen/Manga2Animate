@@ -1,0 +1,104 @@
+{
+ "key": "a78db0adcb54152f5293c4d83d1c65d6a1c434e1228146a9ad0d9dad60047901",
+ "tag": "R04/whole/seam/D01c1w1->D01c1w2/J1-seam/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4223,
+  "completion_tokens": 486,
+  "total_tokens": 4709,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4223
+ },
+ "elapsed_s": 5.95,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w1->D01c1w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "frame_times": [
+   1.9583,
+   2.0833,
+   2.2083,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w1->D01c1w2\", \"before\": {\"people\": \"素子：黑色长直发齐刘海，白色短袖上衣，深色百褶裙，表情愤怒；浦岛景太郎：黑色短发，戴圆框眼镜，白色衬衫，表情惊讶\", \"objects\": \"素子手中的木刀和黑色长包，方向为右手侧\", \"scene\": \"木制走廊/缘侧，背景有绿树和天空\"}, \"after\": {\"people\": \"浦岛景太郎：黑色短发，戴圆框眼镜，白色衬衫，表情惊恐流汗，双手扶在木柱/栏杆上\", \"objects\": \"木刀（已脱手）从画面左侧飞来，刀尖插入木柱，木柱有裂纹\", \"scene\": \"木制走廊特写，木柱和栏杆，背景为蓝天白云\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [1.96, 2.08, 2.71], \"evidence_after\": [2.75, 3.12], \"reason\": \"前后段可见人物分别为素子和景太郎，服饰和发型与各自动作一致，没有出现同一人服饰突变，正常反打允许左右方向变化。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [2.08, 2.33, 2.58], \"evidence_after\": [2.88, 3.0, 3.12], \"reason\": \"前段素子挥动木刀，木刀在其手中；后段木刀脱手插在木柱上，景太郎受惊，符合‘动作接反应’的因果关系，速度线转木柱特写允许。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [1.96, 2.46], \"evidence_after\": [2.75, 3.38], \"reason\": \"前段在走廊缘侧，后段在木柱特写，属于同一场景的局部切换，使用动作接反应合理，空间关系不矛盾。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:52:38Z",
+ "parsed": {
+  "id": "lovehina-D01c1w1->D01c1w2",
+  "before": {
+   "people": "素子：黑色长直发齐刘海，白色短袖上衣，深色百褶裙，表情愤怒；浦岛景太郎：黑色短发，戴圆框眼镜，白色衬衫，表情惊讶",
+   "objects": "素子手中的木刀和黑色长包，方向为右手侧",
+   "scene": "木制走廊/缘侧，背景有绿树和天空"
+  },
+  "after": {
+   "people": "浦岛景太郎：黑色短发，戴圆框眼镜，白色衬衫，表情惊恐流汗，双手扶在木柱/栏杆上",
+   "objects": "木刀（已脱手）从画面左侧飞来，刀尖插入木柱，木柱有裂纹",
+   "scene": "木制走廊特写，木柱和栏杆，背景为蓝天白云"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.08,
+     2.71
+    ],
+    "evidence_after": [
+     2.75,
+     3.12
+    ],
+    "reason": "前后段可见人物分别为素子和景太郎，服饰和发型与各自动作一致，没有出现同一人服饰突变，正常反打允许左右方向变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     2.08,
+     2.33,
+     2.58
+    ],
+    "evidence_after": [
+     2.88,
+     3.0,
+     3.12
+    ],
+    "reason": "前段素子挥动木刀，木刀在其手中；后段木刀脱手插在木柱上，景太郎受惊，符合‘动作接反应’的因果关系，速度线转木柱特写允许。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.46
+    ],
+    "evidence_after": [
+     2.75,
+     3.38
+    ],
+    "reason": "前段在走廊缘侧，后段在木柱特写，属于同一场景的局部切换，使用动作接反应合理，空间关系不矛盾。"
+   }
+  ],
+  "review_needed": false
+ }
+}

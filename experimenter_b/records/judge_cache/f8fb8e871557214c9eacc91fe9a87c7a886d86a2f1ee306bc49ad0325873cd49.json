@@ -1,0 +1,126 @@
+{
+ "key": "f8fb8e871557214c9eacc91fe9a87c7a886d86a2f1ee306bc49ad0325873cd49",
+ "tag": "R02d/v3/J2/a/c1/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6299,
+  "completion_tokens": 431,
+  "total_tokens": 6730,
+  "prompt_tokens_details": {
+   "cached_tokens": 6144
+  },
+  "prompt_cache_hit_tokens": 6144,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 7.06,
+ "n_images": 26,
+ "meta": {
+  "video": "c1",
+  "segment": 1,
+  "rep": "a",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01 显示齐刘海黑发女生眼睛极近景，眼神警觉/怀疑。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.04, 2.29], \"reason\": \"F14 起女生持木刀前冲挥出，F18 可见木刀清晰挥动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.62], \"reason\": \"F01-F10 可见眼镜男生躲在栏杆后露出头。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [1.79, 2.04], \"reason\": \"主角齐刘海黑发女生还原；但男生在 F01-F10 稳定出现，切到 F14 女生挥刀场景后消失，且分镜中男生本不在同一格。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.04, 2.42], \"reason\": \"女生从举刀前冲挥出至挥刀向前，动作完整。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.29, 2.42], \"reason\": \"F18-F20 可见女生挥舞木刀时，深色刀袋凭空出现且位置不合理。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg1-probe\", \"seen\": \"F14-F19 可见深色刀袋自木刀旁悬落，F20 后随木刀挥出消失。\", \"evidence\": [2.12, 2.25]}]}",
+ "time_utc": "2026-12-12T12:52:21Z",
+ "parsed": {
+  "id": "lovehina-c1-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01 显示齐刘海黑发女生眼睛极近景，眼神警觉/怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.04,
+     2.29
+    ],
+    "reason": "F14 起女生持木刀前冲挥出，F18 可见木刀清晰挥动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.62
+    ],
+    "reason": "F01-F10 可见眼镜男生躲在栏杆后露出头。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.79,
+     2.04
+    ],
+    "reason": "主角齐刘海黑发女生还原；但男生在 F01-F10 稳定出现，切到 F14 女生挥刀场景后消失，且分镜中男生本不在同一格。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.04,
+     2.42
+    ],
+    "reason": "女生从举刀前冲挥出至挥刀向前，动作完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.29,
+     2.42
+    ],
+    "reason": "F18-F20 可见女生挥舞木刀时，深色刀袋凭空出现且位置不合理。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg1-probe",
+    "seen": "F14-F19 可见深色刀袋自木刀旁悬落，F20 后随木刀挥出消失。",
+    "evidence": [
+     2.12,
+     2.25
+    ]
+   }
+  ]
+ },
+ "prompt_variant": "J2",
+ "sample_id": "a",
+ "facts_version": "3",
+ "backfilled": true
+}

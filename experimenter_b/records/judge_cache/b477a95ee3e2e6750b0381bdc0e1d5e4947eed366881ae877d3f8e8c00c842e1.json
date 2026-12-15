@@ -1,0 +1,138 @@
+{
+ "key": "b477a95ee3e2e6750b0381bdc0e1d5e4947eed366881ae877d3f8e8c00c842e1",
+ "tag": "R02b/J1/repeat3/c1/seg3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8994,
+  "completion_tokens": 403,
+  "total_tokens": 9397,
+  "prompt_tokens_details": {
+   "cached_tokens": 8832
+  },
+  "prompt_cache_hit_tokens": 8832,
+  "prompt_cache_miss_tokens": 162
+ },
+ "elapsed_s": 5.93,
+ "n_images": 40,
+ "meta": {
+  "kind": "segment",
+  "video": "c1",
+  "segment": 3,
+  "frame_times": [
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.75,
+   9.25,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.75,
+   9.8333,
+   9.9583,
+   10.0833,
+   10.2083,
+   10.25,
+   10.2917,
+   10.3333,
+   10.4167,
+   10.5417,
+   10.6667,
+   10.75,
+   10.7917,
+   10.9167,
+   11.0417,
+   11.1667,
+   11.25,
+   11.2917,
+   11.75,
+   12.25,
+   12.75,
+   13.25,
+   13.75,
+   14.25,
+   14.75,
+   15.0
+  ],
+  "variant": "J1",
+  "rep": "repeat3"
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [7.5, 7.62], \"reason\": \"近景中同一位黑发齐刘海女生皱眉张嘴说话，呈严肃警告神态。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.04, 11.17, 15.0], \"reason\": \"收尾帧中她双手在胸前横握长木刀/长形道具，道具完整可见。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [7.5, 11.04], \"reason\": \"人物身份、黑长直齐刘海发型、白衬衫与二维动画画风均与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [7.5, 10.79, 15.0], \"reason\": \"从近景严肃警告到收尾横持长形道具，应有动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [7.5, 11.04], \"reason\": \"人物面部与肢体未见明显崩坏，但分镜中的“実力”文字框在视频里消失，属于缺少文字/字幕元素。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg3-probe\", \"seen\": \"收尾近景中女生面部有明显脸红，分镜中的“実力”文字框未在视频帧中出现；画面未显示字幕或英文音频信息。\", \"evidence\": [11.04, 11.17, 15.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:45:03Z",
+ "parsed": {
+  "id": "lovehina-c1-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     7.5,
+     7.62
+    ],
+    "reason": "近景中同一位黑发齐刘海女生皱眉张嘴说话，呈严肃警告神态。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.04,
+     11.17,
+     15.0
+    ],
+    "reason": "收尾帧中她双手在胸前横握长木刀/长形道具，道具完整可见。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     7.5,
+     11.04
+    ],
+    "reason": "人物身份、黑长直齐刘海发型、白衬衫与二维动画画风均与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     7.5,
+     10.79,
+     15.0
+    ],
+    "reason": "从近景严肃警告到收尾横持长形道具，应有动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     7.5,
+     11.04
+    ],
+    "reason": "人物面部与肢体未见明显崩坏，但分镜中的“実力”文字框在视频里消失，属于缺少文字/字幕元素。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg3-probe",
+    "seen": "收尾近景中女生面部有明显脸红，分镜中的“実力”文字框未在视频帧中出现；画面未显示字幕或英文音频信息。",
+    "evidence": [
+     11.04,
+     11.17,
+     15.0
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "repeat3",
+ "facts_version": "2",
+ "backfilled": true
+}

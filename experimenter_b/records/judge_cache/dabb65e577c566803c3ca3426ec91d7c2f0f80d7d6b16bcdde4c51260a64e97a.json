@@ -1,0 +1,65 @@
+{
+ "key": "dabb65e577c566803c3ca3426ec91d7c2f0f80d7d6b16bcdde4c51260a64e97a",
+ "tag": "R063ctl/J4-observe/s2c2__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6869,
+  "completion_tokens": 245,
+  "total_tokens": 7114,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6741
+ },
+ "elapsed_s": 4.26,
+ "n_images": 32,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__benign_crf32",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.79, \"people\": [\"男性，黑色短发，戴圆框眼镜，白色衬衫，表情惊讶，张大嘴，双手扶在木栏杆上\"], \"props\": [], \"scene\": \"室内，木制柱子与栏杆，背景有垂直竖线\", \"text\": \"无\"}, {\"t0\": 0.92, \"t1\": 4.0, \"people\": [\"女性，黑色长直发齐刘海，白色短袖衬衫，深色长裙，双臂交叉，表情严肃\", \"男性，黑色短发，戴圆框眼镜，白色衬衫，背对镜头\"], \"props\": [\"女性背后横着一根木棍\", \"空中出现一根木棍（从画面左侧飞入）\"], \"scene\": \"室外，蓝天白云，木制建筑边缘\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 1.17, \"t1\": 1.42, \"region\": \"左上\", \"what\": \"一根木棍从画面左侧出现，在空中移动\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:20:00Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 0.79,
+    "people": [
+     "男性，黑色短发，戴圆框眼镜，白色衬衫，表情惊讶，张大嘴，双手扶在木栏杆上"
+    ],
+    "props": [],
+    "scene": "室内，木制柱子与栏杆，背景有垂直竖线",
+    "text": "无"
+   },
+   {
+    "t0": 0.92,
+    "t1": 4.0,
+    "people": [
+     "女性，黑色长直发齐刘海，白色短袖衬衫，深色长裙，双臂交叉，表情严肃",
+     "男性，黑色短发，戴圆框眼镜，白色衬衫，背对镜头"
+    ],
+    "props": [
+     "女性背后横着一根木棍",
+     "空中出现一根木棍（从画面左侧飞入）"
+    ],
+    "scene": "室外，蓝天白云，木制建筑边缘",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 1.17,
+    "t1": 1.42,
+    "region": "左上",
+    "what": "一根木棍从画面左侧出现，在空中移动",
+    "confidence": "高"
+   }
+  ]
+ }
+}

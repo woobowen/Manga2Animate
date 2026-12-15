@@ -1,0 +1,67 @@
+{
+ "key": "2f02b5fb873037f03896db3759b83de478bc971a93f6c0d59d8e57ae55b75dbc",
+ "tag": "R063/J4-observe/s1c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6057,
+  "completion_tokens": 270,
+  "total_tokens": 6327,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888
+  },
+  "prompt_cache_hit_tokens": 5888,
+  "prompt_cache_miss_tokens": 169
+ },
+ "elapsed_s": 6.03,
+ "n_images": 28,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.5, \"people\": [\"左侧女子：黑色长直发齐刘海，穿深色上衣，表情严肃，眼望右前方\", \"右侧男孩：黑色短发，戴圆框眼镜，穿白色短袖，表情惊讶，双手扶在木栏杆上\"], \"props\": [\"木栏杆：男孩面前，木制，浅棕色\"], \"scene\": \"日间木质走廊/阳台，背景有绿树和蓝天\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 4.0, \"people\": [\"女子：黑色长直发，穿白色短袖上衣和深色百褶裙，表情愤怒，挥舞木刀\"], \"props\": [\"木刀：女子右手持，木制，棕色\", \"深蓝色书包：悬挂在右侧空中，布制\"], \"scene\": \"白色背景，带有黑白速度线\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.5, \"t1\": 4.0, \"region\": \"右中\", \"what\": \"深蓝色书包悬浮在空中，没有可见的支撑物或悬挂点\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:00:12Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.5,
+    "people": [
+     "左侧女子：黑色长直发齐刘海，穿深色上衣，表情严肃，眼望右前方",
+     "右侧男孩：黑色短发，戴圆框眼镜，穿白色短袖，表情惊讶，双手扶在木栏杆上"
+    ],
+    "props": [
+     "木栏杆：男孩面前，木制，浅棕色"
+    ],
+    "scene": "日间木质走廊/阳台，背景有绿树和蓝天",
+    "text": "无"
+   },
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "people": [
+     "女子：黑色长直发，穿白色短袖上衣和深色百褶裙，表情愤怒，挥舞木刀"
+    ],
+    "props": [
+     "木刀：女子右手持，木制，棕色",
+     "深蓝色书包：悬挂在右侧空中，布制"
+    ],
+    "scene": "白色背景，带有黑白速度线",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "region": "右中",
+    "what": "深蓝色书包悬浮在空中，没有可见的支撑物或悬挂点",
+    "confidence": "高"
+   }
+  ]
+ }
+}

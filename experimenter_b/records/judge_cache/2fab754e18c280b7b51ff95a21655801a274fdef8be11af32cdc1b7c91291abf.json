@@ -1,0 +1,123 @@
+{
+ "key": "2fab754e18c280b7b51ff95a21655801a274fdef8be11af32cdc1b7c91291abf",
+ "tag": "R07/kick/seg/s2c1/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7026,
+  "completion_tokens": 352,
+  "total_tokens": 7378,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 6770
+ },
+ "elapsed_s": 4.9,
+ "n_images": 29,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.25,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c1\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.0], \"reason\": \"从0.0秒起，画面为双马尾女孩的近景，她睁大眼睛、张嘴，呈现惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 3.25], \"reason\": \"从2.5秒起，画面切到一只睁大的眼睛特写，表现察觉到险情的瞬间。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.5], \"reason\": \"女孩的双马尾、浅色外套和画风与角色设定一致，特写眼部结构正常。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"惊恐表情与睁眼特写两个应有画面均完整出现，动作幅度虽小但已到位。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"逐帧检查未发现肢体崩坏、道具突变、多余色块或画面文字。\"}], \"observations\": [{\"id\": \"kick-s2c1-probe\", \"seen\": \"画面未包含音轨信息；本段未出现赶来的人。\", \"evidence\": [0.0, 5.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:49:53Z",
+ "parsed": {
+  "id": "kick-s2c1",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.0
+    ],
+    "reason": "从0.0秒起，画面为双马尾女孩的近景，她睁大眼睛、张嘴，呈现惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     3.25
+    ],
+    "reason": "从2.5秒起，画面切到一只睁大的眼睛特写，表现察觉到险情的瞬间。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.5
+    ],
+    "reason": "女孩的双马尾、浅色外套和画风与角色设定一致，特写眼部结构正常。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "惊恐表情与睁眼特写两个应有画面均完整出现，动作幅度虽小但已到位。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "逐帧检查未发现肢体崩坏、道具突变、多余色块或画面文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c1-probe",
+    "seen": "画面未包含音轨信息；本段未出现赶来的人。",
+    "evidence": [
+     0.0,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

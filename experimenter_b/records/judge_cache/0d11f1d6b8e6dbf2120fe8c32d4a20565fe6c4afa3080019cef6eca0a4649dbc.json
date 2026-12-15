@@ -1,0 +1,106 @@
+{
+ "key": "0d11f1d6b8e6dbf2120fe8c32d4a20565fe6c4afa3080019cef6eca0a4649dbc",
+ "tag": "R05b/seam/s1c2->s2c3/S2/t5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4321,
+  "total_tokens": 4813,
+  "completion_tokens": 492,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 46.57,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "t5",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2->s2c3\", \"before\": {\"people\": \"黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙，腰系白色细带，挥刀动作中\", \"objects\": \"双手各持一把木刀（共两把），右侧有一根黑色背带及深色方包\", \"scene\": \"带竖线速度线的动态背景\"}, \"after\": {\"people\": \"黑发戴圆框眼镜男生，穿浅色衬衫，趴在木栏杆上，表情由闭眼切齿变为瞪眼张嘴受惊\", \"objects\": \"一根木刀刀尖插入左侧木柱，木屑飞溅\", \"scene\": \"木制走廊/栏杆处，竖线速度线背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为动作接反应，允许人物不同屏，因此该项不适用；两侧人物分属不同角色。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [3.25, 3.5, 4.0], \"evidence_after\": [0.0, 0.25, 0.5], \"reason\": \"前段女生双手各握一把带护手的木刀（共两把），后段插入木柱的只有一根无护手的木刀刀尖；后段所见的武器与前段女生所持两把木刀在数量、形制上无法对应，且前段并未出现刀脱手插入木柱的动作。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为带速度线的动态挥刀特写，后段转为木柱与男生反应，速度线背景可延续；但前段背景只有速度线，看不出木柱与男生的空间关系，切到男生的反应镜头缺少明确的空间过渡。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T14:13:31Z",
+ "parsed": {
+  "id": "lovehina-s1c2->s2c3",
+  "before": {
+   "people": "黑发齐刘海长发女生，穿白色短袖上衣、深色百褶裙，腰系白色细带，挥刀动作中",
+   "objects": "双手各持一把木刀（共两把），右侧有一根黑色背带及深色方包",
+   "scene": "带竖线速度线的动态背景"
+  },
+  "after": {
+   "people": "黑发戴圆框眼镜男生，穿浅色衬衫，趴在木栏杆上，表情由闭眼切齿变为瞪眼张嘴受惊",
+   "objects": "一根木刀刀尖插入左侧木柱，木屑飞溅",
+   "scene": "木制走廊/栏杆处，竖线速度线背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作接反应，允许人物不同屏，因此该项不适用；两侧人物分属不同角色。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     3.25,
+     3.5,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.25,
+     0.5
+    ],
+    "reason": "前段女生双手各握一把带护手的木刀（共两把），后段插入木柱的只有一根无护手的木刀刀尖；后段所见的武器与前段女生所持两把木刀在数量、形制上无法对应，且前段并未出现刀脱手插入木柱的动作。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为带速度线的动态挥刀特写，后段转为木柱与男生反应，速度线背景可延续；但前段背景只有速度线，看不出木柱与男生的空间关系，切到男生的反应镜头缺少明确的空间过渡。"
+   }
+  ],
+  "review_needed": true
+ }
+}

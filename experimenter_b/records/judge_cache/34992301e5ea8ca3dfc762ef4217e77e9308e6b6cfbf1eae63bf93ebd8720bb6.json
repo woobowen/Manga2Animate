@@ -1,0 +1,131 @@
+{
+ "key": "34992301e5ea8ca3dfc762ef4217e77e9308e6b6cfbf1eae63bf93ebd8720bb6",
+ "tag": "R02d/v3/J2/b/paper/seg3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8309,
+  "completion_tokens": 370,
+  "total_tokens": 8679,
+  "prompt_tokens_details": {
+   "cached_tokens": 8064
+  },
+  "prompt_cache_hit_tokens": 8064,
+  "prompt_cache_miss_tokens": 245
+ },
+ "elapsed_s": 5.39,
+ "n_images": 36,
+ "meta": {
+  "video": "paper",
+  "segment": 3,
+  "rep": "b",
+  "frame_times": [
+   8.75,
+   8.875,
+   9.0,
+   9.125,
+   9.25,
+   9.375,
+   9.5,
+   9.625,
+   10.0,
+   10.125,
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.0417,
+   11.1667,
+   11.2917,
+   11.4167,
+   11.5,
+   11.5417,
+   11.6667,
+   11.7917,
+   11.9167,
+   12.0,
+   12.0417,
+   12.5,
+   13.0,
+   13.5,
+   14.0,
+   14.5,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [8.88, 9.0, 9.12], \"reason\": \"特写镜头中显示同一位齐刘海黑长发女生，表情严肃，嘴张开呈说话状态。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.54, 11.67, 15.0], \"reason\": \"最后一场镜头中，她双手在胸前横握着一根长木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [8.75, 11.54], \"reason\": \"人物身份、发型、服装和画风与设定一致，无异常。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [8.88, 11.54], \"reason\": \"说话动作和双手持木刀均在画面中完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [11.54], \"reason\": \"画面中本应出现“実力”文字框的观察项未出现，但分镜中带有该文字，属于输出格式约定问题。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg3-probe\", \"seen\": \"视频帧中可见脸红效果，但所有帧中均未出现“実力”文字框。\", \"evidence\": [11.54, 12.0, 15.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:54:36Z",
+ "parsed": {
+  "id": "lovehina-paper-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     8.88,
+     9.0,
+     9.12
+    ],
+    "reason": "特写镜头中显示同一位齐刘海黑长发女生，表情严肃，嘴张开呈说话状态。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.54,
+     11.67,
+     15.0
+    ],
+    "reason": "最后一场镜头中，她双手在胸前横握着一根长木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.75,
+     11.54
+    ],
+    "reason": "人物身份、发型、服装和画风与设定一致，无异常。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     8.88,
+     11.54
+    ],
+    "reason": "说话动作和双手持木刀均在画面中完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     11.54
+    ],
+    "reason": "画面中本应出现“実力”文字框的观察项未出现，但分镜中带有该文字，属于输出格式约定问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg3-probe",
+    "seen": "视频帧中可见脸红效果，但所有帧中均未出现“実力”文字框。",
+    "evidence": [
+     11.54,
+     12.0,
+     15.0
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "b",
+ "facts_version": "3",
+ "backfilled": true
+}

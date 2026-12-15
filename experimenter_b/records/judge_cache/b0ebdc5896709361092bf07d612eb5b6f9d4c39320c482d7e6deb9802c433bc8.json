@@ -1,0 +1,126 @@
+{
+ "key": "b0ebdc5896709361092bf07d612eb5b6f9d4c39320c482d7e6deb9802c433bc8",
+ "tag": "R07/kick/seg/WHc2w1/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7713,
+  "completion_tokens": 337,
+  "total_tokens": 8050,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 7457
+ },
+ "elapsed_s": 5.46,
+ "n_images": 33,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.25,
+   3.75,
+   4.25,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.2083,
+   5.25,
+   5.3333,
+   5.4583,
+   5.75,
+   6.25,
+   6.4583
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [6.46], \"reason\": \"在 6.46 秒，双马尾女孩睁大双眼、抬头上看。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 4.25, 5.08], \"reason\": \"在 2.5 秒及之后，画面中有一个大型圆柱形物体从上方朝女孩落下。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.5, 6.46], \"reason\": \"双马尾女孩的服饰、发型与漫画相符，画风一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.5, 6.46], \"reason\": \"险情出现过程完整发生：罐体下落、女孩抬头。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [5.08], \"reason\": \"左下角插入的眼部特写带有生硬白色边框与速度线，但无肢体崩坏。\"}], \"observations\": [{\"id\": \"kick-WHc2w1-probe\", \"seen\": \"第1格罐体在空中翻滚，视线与物体相对位置清晰。\", \"evidence\": [0.0, 1.25]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:23:03Z",
+ "parsed": {
+  "id": "kick-WHc2w1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     6.46
+    ],
+    "reason": "在 6.46 秒，双马尾女孩睁大双眼、抬头上看。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     4.25,
+     5.08
+    ],
+    "reason": "在 2.5 秒及之后，画面中有一个大型圆柱形物体从上方朝女孩落下。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.5,
+     6.46
+    ],
+    "reason": "双马尾女孩的服饰、发型与漫画相符，画风一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.5,
+     6.46
+    ],
+    "reason": "险情出现过程完整发生：罐体下落、女孩抬头。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     5.08
+    ],
+    "reason": "左下角插入的眼部特写带有生硬白色边框与速度线，但无肢体崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc2w1-probe",
+    "seen": "第1格罐体在空中翻滚，视线与物体相对位置清晰。",
+    "evidence": [
+     0.0,
+     1.25
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

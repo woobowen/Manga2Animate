@@ -1,0 +1,133 @@
+{
+ "key": "e5eff31467723a1632051a325a44e5ca981e8023fd42e5e48b2c7a76d090695e",
+ "tag": "R02c/v2.2/J2/b/c1/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6994,
+  "total_tokens": 7416,
+  "completion_tokens": 422,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5863
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.71,
+ "n_images": 29,
+ "meta": {
+  "video": "c1",
+  "rep": "b",
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [2.75, 3.08], \"reason\": \"眼镜男生在木柱或栏杆旁有受惊退缩的反应，表情惊恐、张嘴、身体后倾并有冷汗。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.58, 4.0], \"reason\": \"宽视角下女生抱臂持木刀、张嘴质问，男生背对画面、面对女生慌张，呈现对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [3.0, 3.12], \"reason\": \"在眼镜男生惊恐特写画面中，可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.75, 3.58], \"reason\": \"人物身份、发型服饰与画风同角色设定一致，无崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.88, 3.12], \"reason\": \"木刀击中木柱、男生受惊退缩等动作完整表现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.08, 4.0], \"reason\": \"在宽视角切换时，木刀可能因遮挡或抽帧短暂消失，但不影响整体。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg2-probe\", \"seen\": \"木刀击中木柱边缘，男生受惊，未出现小木棍打到后脑。\", \"evidence\": [3.08, 3.12]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:50:57Z",
+ "parsed": {
+  "id": "lovehina-c1-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.08
+    ],
+    "reason": "眼镜男生在木柱或栏杆旁有受惊退缩的反应，表情惊恐、张嘴、身体后倾并有冷汗。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.58,
+     4.0
+    ],
+    "reason": "宽视角下女生抱臂持木刀、张嘴质问，男生背对画面、面对女生慌张，呈现对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     3.0,
+     3.12
+    ],
+    "reason": "在眼镜男生惊恐特写画面中，可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.75,
+     3.58
+    ],
+    "reason": "人物身份、发型服饰与画风同角色设定一致，无崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.88,
+     3.12
+    ],
+    "reason": "木刀击中木柱、男生受惊退缩等动作完整表现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.08,
+     4.0
+    ],
+    "reason": "在宽视角切换时，木刀可能因遮挡或抽帧短暂消失，但不影响整体。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg2-probe",
+    "seen": "木刀击中木柱边缘，男生受惊，未出现小木棍打到后脑。",
+    "evidence": [
+     3.08,
+     3.12
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "b",
+ "facts_version": "2.2",
+ "backfilled": true
+}

@@ -1,0 +1,130 @@
+{
+ "key": "f31c95bcf62ef5c1251a59fdf7f01e3485dc91ea2239fc1a9fc1009b75c4017e",
+ "tag": "R02d/v3/J2/a/paper/seg3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8309,
+  "completion_tokens": 390,
+  "total_tokens": 8699,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 8053
+ },
+ "elapsed_s": 5.61,
+ "n_images": 36,
+ "meta": {
+  "video": "paper",
+  "segment": 3,
+  "rep": "a",
+  "frame_times": [
+   8.75,
+   8.875,
+   9.0,
+   9.125,
+   9.25,
+   9.375,
+   9.5,
+   9.625,
+   10.0,
+   10.125,
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.0417,
+   11.1667,
+   11.2917,
+   11.4167,
+   11.5,
+   11.5417,
+   11.6667,
+   11.7917,
+   11.9167,
+   12.0,
+   12.0417,
+   12.5,
+   13.0,
+   13.5,
+   14.0,
+   14.5,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [8.75, 9, 9.25], \"reason\": \"F01-F22 中近景显示同一名齐刘海黑长发女生，表情严肃，在 F02、F03 等帧中嘴部张开，有说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.54, 11.67, 12.5], \"reason\": \"最后一个镜头从 F23 到 F34 显示她在胸前横握一根长木刀，双手握持，且持续到最后。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [8.75, 11.54], \"reason\": \"人物身份、齐刘海黑长发、西装与分镜一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [9, 11.54], \"reason\": \"近景说话动作有连续张口，最后镜头中双手横握木刀完整出现并保持。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [11.54], \"reason\": \"未见明显肢体或面部崩坏，但分镜中的“实力”文字框在视频中未出现，与观察项提示的输出约定不符。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg3-probe\", \"seen\": \"脸颊红晕出现，但未见“实力”文字框。\", \"evidence\": [11.54, 12.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:54:30Z",
+ "parsed": {
+  "id": "lovehina-paper-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     8.75,
+     9,
+     9.25
+    ],
+    "reason": "F01-F22 中近景显示同一名齐刘海黑长发女生，表情严肃，在 F02、F03 等帧中嘴部张开，有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.54,
+     11.67,
+     12.5
+    ],
+    "reason": "最后一个镜头从 F23 到 F34 显示她在胸前横握一根长木刀，双手握持，且持续到最后。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.75,
+     11.54
+    ],
+    "reason": "人物身份、齐刘海黑长发、西装与分镜一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     9,
+     11.54
+    ],
+    "reason": "近景说话动作有连续张口，最后镜头中双手横握木刀完整出现并保持。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     11.54
+    ],
+    "reason": "未见明显肢体或面部崩坏，但分镜中的“实力”文字框在视频中未出现，与观察项提示的输出约定不符。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg3-probe",
+    "seen": "脸颊红晕出现，但未见“实力”文字框。",
+    "evidence": [
+     11.54,
+     12.5
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "a",
+ "facts_version": "3",
+ "backfilled": true
+}

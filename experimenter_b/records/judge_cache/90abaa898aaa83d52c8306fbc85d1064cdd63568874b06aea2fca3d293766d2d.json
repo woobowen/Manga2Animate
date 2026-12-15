@@ -1,0 +1,102 @@
+{
+ "key": "90abaa898aaa83d52c8306fbc85d1064cdd63568874b06aea2fca3d293766d2d",
+ "tag": "R07/kick/seam/s2c3->s3c3/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4458,
+  "completion_tokens": 453,
+  "total_tokens": 4911,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4458
+ },
+ "elapsed_s": 7.75,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c3->s3c3\", \"before\": {\"people\": \"双马尾女孩，浅米色立领运动外套，黑色双马尾，神态紧张冒汗\", \"objects\": \"无（仅人物特写）\", \"scene\": \"无背景，速度线特效场景\"}, \"after\": {\"people\": \"棕发男生，灰色西装外套、白衬衫、深色领带、深灰长裤，米棕拼色登山靴，神态焦急\", \"objects\": \"无（仅脚部与人物特写）\", \"scene\": \"灰白格子瓷砖地面\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾为双马尾女孩的眼睛特写，后段开头为男生的靴子与面部特写，人物性别、发型、服饰完全不一致，无法对应为同一人。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾是女孩察觉险情的静态特写（睁大眼、流汗），没有踢击动作；后段开头直接跳到男生靴子踏地和面部咬牙特写，动作状态从“察觉”直接跳至“攻击”，缺少过渡且人物不同。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段背景为速度线特效，没有明确空间信息；后段为灰白格子瓷砖地面。两者空间环境不连续，且女孩与圆柱体的相对位置在前段未出现（圆柱体未在特写中），后段也未出现圆柱体与女孩的相对位置，无法验证位置一致性。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:07:09Z",
+ "parsed": {
+  "id": "kick-s2c3->s3c3",
+  "before": {
+   "people": "双马尾女孩，浅米色立领运动外套，黑色双马尾，神态紧张冒汗",
+   "objects": "无（仅人物特写）",
+   "scene": "无背景，速度线特效场景"
+  },
+  "after": {
+   "people": "棕发男生，灰色西装外套、白衬衫、深色领带、深灰长裤，米棕拼色登山靴，神态焦急",
+   "objects": "无（仅脚部与人物特写）",
+   "scene": "灰白格子瓷砖地面"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾为双马尾女孩的眼睛特写，后段开头为男生的靴子与面部特写，人物性别、发型、服饰完全不一致，无法对应为同一人。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾是女孩察觉险情的静态特写（睁大眼、流汗），没有踢击动作；后段开头直接跳到男生靴子踏地和面部咬牙特写，动作状态从“察觉”直接跳至“攻击”，缺少过渡且人物不同。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段背景为速度线特效，没有明确空间信息；后段为灰白格子瓷砖地面。两者空间环境不连续，且女孩与圆柱体的相对位置在前段未出现（圆柱体未在特写中），后段也未出现圆柱体与女孩的相对位置，无法验证位置一致性。"
+   }
+  ],
+  "review_needed": true
+ }
+}

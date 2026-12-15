@@ -1,0 +1,51 @@
+{
+ "key": "2911abf9ab6a8819766588fe1822111a748d0e3646a41ecbcb672301400389de",
+ "tag": "R07devctl/L1b/s3c1__local_glitch/4.25/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3215,
+  "completion_tokens": 263,
+  "total_tokens": 3478,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 3087
+ },
+ "elapsed_s": 4.61,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__local_glitch",
+  "t": 4.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 4.0, \"content\": \"框内是角色张开的嘴/下巴区域，无其他物体。\"}, {\"t\": 4.12, \"content\": \"框内突然出现一只由木条组成的方块状手/结构，遮挡嘴部，弯曲手指的轮廓清晰，持续到4.38s。\"}, {\"t\": 4.5, \"content\": \"异常结构消失，框内恢复为角色张开的嘴部。\"}], \"verdict\": \"DEFECT\", \"type\": \"短时错误\", \"t0\": 4.12, \"t1\": 4.38, \"region\": \"画面中心偏下，x 640–731，y 405–450\", \"evidence\": \"4.12s–4.38s期间，角色嘴部/下巴位置凭空出现由木条构成的异常方块结构，与前后帧及分镜中角色仅手持木刀的状态不符，随后又凭空消失。\", \"reason\": \"该木条结构在视频中短暂出现并遮挡角色面部，属于无来源的物体凭空出现/闪烁，是短时生成错误；分镜中对应区域仅有角色面部和木刀，无此结构。\"}",
+ "time_utc": "2026-12-13T03:23:01Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 4.0,
+    "content": "框内是角色张开的嘴/下巴区域，无其他物体。"
+   },
+   {
+    "t": 4.12,
+    "content": "框内突然出现一只由木条组成的方块状手/结构，遮挡嘴部，弯曲手指的轮廓清晰，持续到4.38s。"
+   },
+   {
+    "t": 4.5,
+    "content": "异常结构消失，框内恢复为角色张开的嘴部。"
+   }
+  ],
+  "verdict": "DEFECT",
+  "type": "短时错误",
+  "t0": 4.12,
+  "t1": 4.38,
+  "region": "画面中心偏下，x 640–731，y 405–450",
+  "evidence": "4.12s–4.38s期间，角色嘴部/下巴位置凭空出现由木条构成的异常方块结构，与前后帧及分镜中角色仅手持木刀的状态不符，随后又凭空消失。",
+  "reason": "该木条结构在视频中短暂出现并遮挡角色面部，属于无来源的物体凭空出现/闪烁，是短时生成错误；分镜中对应区域仅有角色面部和木刀，无此结构。"
+ }
+}

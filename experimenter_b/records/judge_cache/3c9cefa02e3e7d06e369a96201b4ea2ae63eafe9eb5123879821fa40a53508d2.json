@@ -1,0 +1,115 @@
+{
+ "key": "3c9cefa02e3e7d06e369a96201b4ea2ae63eafe9eb5123879821fa40a53508d2",
+ "tag": "R07/elf3/seam/s2c3->s3c3/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5182,
+  "completion_tokens": 415,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 21.26,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3->s3c3\", \"before\": {\"people\": \"银发紫瞳精灵女性，紫黑色服饰，表情惊讶流汗\", \"objects\": \"无\", \"scene\": \"近景特写，纯色背景\"}, \"after\": {\"people\": \"黑发蓝瞳男性，蓝白铠甲，手持剑奔跑；多只绿色魔兽\", \"objects\": \"剑、铠甲、魔兽\", \"scene\": \"户外沙地，有大量烟尘\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 4.38, 4.5, 4.62, 4.75, 4.88, 5.0], \"evidence_after\": [0.0, 0.12, 0.25, 0.38, 0.5, 0.62, 0.75], \"reason\": \"切镜类型为反应转揭示，前后段展示了不同人物，服装完全不同，属于合理的场景转换。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女性处于惊讶静止状态，后段男性处于奔跑状态并持有剑，符合'惊讶之后揭示追逐场面'的预期，动作状态接续自然。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"从人物的惊讶反应特写直接切至揭示追逐的全景，符合反应转揭示的镜头逻辑，并通过后段逐渐露出的魔兽完成了对前段惊讶原因的揭示。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:43:43Z",
+ "parsed": {
+  "id": "elf3-s2c3->s3c3",
+  "before": {
+   "people": "银发紫瞳精灵女性，紫黑色服饰，表情惊讶流汗",
+   "objects": "无",
+   "scene": "近景特写，纯色背景"
+  },
+  "after": {
+   "people": "黑发蓝瞳男性，蓝白铠甲，手持剑奔跑；多只绿色魔兽",
+   "objects": "剑、铠甲、魔兽",
+   "scene": "户外沙地，有大量烟尘"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     4.38,
+     4.5,
+     4.62,
+     4.75,
+     4.88,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.12,
+     0.25,
+     0.38,
+     0.5,
+     0.62,
+     0.75
+    ],
+    "reason": "切镜类型为反应转揭示，前后段展示了不同人物，服装完全不同，属于合理的场景转换。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女性处于惊讶静止状态，后段男性处于奔跑状态并持有剑，符合'惊讶之后揭示追逐场面'的预期，动作状态接续自然。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "从人物的惊讶反应特写直接切至揭示追逐的全景，符合反应转揭示的镜头逻辑，并通过后段逐渐露出的魔兽完成了对前段惊讶原因的揭示。"
+   }
+  ],
+  "review_needed": false
+ }
+}

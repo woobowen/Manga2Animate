@@ -1,0 +1,5517 @@
+{
+ "j4": [
+  {
+   "unit": "s1c1",
+   "seg": 1,
+   "sample": "u1",
+   "observe": {
+    "key": "8f4a710b2d4dbaecd75c2ff52a234cb96c29b0b3c4dc63c35079a1b2244e19bc",
+    "cached": false,
+    "elapsed_s": 4.61,
+    "usage": {
+     "prompt_tokens": 6869,
+     "completion_tokens": 241,
+     "total_tokens": 7110,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 6741
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "ed29683323c37634a6e57a679b1c8c44b6d504ce6c8aad2399121d8725291dea",
+    "cached": false,
+    "elapsed_s": 21.34,
+    "usage": {
+     "prompt_tokens": 9083,
+     "total_tokens": 9479,
+     "completion_tokens": 396,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 7397
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.46, \"people\": [\"深蓝色短发带一撮浅色挑染的男性角色，穿蓝色立领外套配白色内衬，左肩佩戴金属护肩，微笑，表情从浅笑变为张嘴笑，头部略微转动\"], \"props\": [\"男性角色：1个灰色带十字纹的金属护肩，1条棕色背带，1枚金属扣\"], \"scene\": \"白色背景\", \"text\": \"无\"}, {\"t0\": 2.58, \"t1\": 5.0, \"people\": [\"银灰色长发的精灵耳女性，穿紫色长袍配白色内衬，表情从思索转为略显不满并伸手指向前方\", \"棕色小型兽形生物，站立着，张嘴笑，双臂摆动，尾巴摇摆\"], \"props\": [\"精灵女性：无\", \"棕色生物：1个附着在颈部的灰色小物件\"], \"scene\": \"左侧有棕榈树干和绿叶，地面为沙地，白色背景\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.46
+      ],
+      "evidence_on_frames": true,
+      "reason": "0.0-2.46秒为深蓝色短发带浅色挑染男孩微笑的近景。"
+     },
+     "elf3-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.58,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "2.58秒起出现银白长发、尖耳朵的女孩。"
+     },
+     "elf3-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       2.58,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳女孩画面右侧有一只棕色小动物。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s1c1",
+   "seg": 1,
+   "sample": "u2",
+   "observe": {
+    "key": "40a4a1dba4b793a2c1cb6ffec77aa4ca2d4d073c289c1d442e64783c1556e2f7",
+    "cached": false,
+    "elapsed_s": 14.68,
+    "usage": {
+     "prompt_tokens": 6869,
+     "total_tokens": 7093,
+     "completion_tokens": 224,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 6144
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "3dbd744b38f0867202ff8f180a45195bf3706dd64da927be45beb3165835a92b",
+    "cached": false,
+    "elapsed_s": 8.65,
+    "usage": {
+     "prompt_tokens": 9065,
+     "completion_tokens": 394,
+     "total_tokens": 9459,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 8553
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.46, \"people\": [\"黑发带浅色挑染的男孩，穿蓝色立领上衣，面带微笑，表情由微笑变为张嘴说话\"], \"props\": [\"左肩有灰色肩甲，肩甲上有棕色十字纹样\", \"肩部有棕色皮带\", \"背后有灰色弧形道具（疑似背带或武器柄）\"], \"scene\": \"白色背景\", \"text\": \"无\"}, {\"t0\": 2.58, \"t1\": 5.0, \"people\": [\"银发紫瞳的长耳精灵女孩，穿紫色长袍，坐在地上，右手食指指向右侧\", \"棕色小兽，站在沙地上，张嘴开心，双手举起\"], \"props\": [\"小兽脖子佩戴项圈\", \"小兽右侧有两个黑色音符符头\"], \"scene\": \"沙滩，左侧有棕榈树树干和绿叶，地面有沙土和阴影\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.46
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场近景中深色头发带浅色挑染的男孩面带微笑。"
+     },
+     "elf3-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.58
+      ],
+      "evidence_on_frames": true,
+      "reason": "出现银白长发、尖耳朵紫瞳的女孩。"
+     },
+     "elf3-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       2.58,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳女孩旁有一只棕色小动物站在沙地上。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s1c1",
+   "seg": 1,
+   "sample": "u3",
+   "observe": {
+    "key": "49bf385ba40f4a13269ec2edb315796539718cda6c389185073e42bc95241f73",
+    "cached": false,
+    "elapsed_s": 5.66,
+    "usage": {
+     "prompt_tokens": 6869,
+     "completion_tokens": 225,
+     "total_tokens": 7094,
+     "prompt_tokens_details": {
+      "cached_tokens": 6656
+     },
+     "prompt_cache_hit_tokens": 6656,
+     "prompt_cache_miss_tokens": 213
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "c56b33dd1c461c5cf946063c5e86f82ef9293f7cd10d8adde0811792ee71d6c1",
+    "cached": false,
+    "elapsed_s": 20.3,
+    "usage": {
+     "prompt_tokens": 9067,
+     "total_tokens": 9460,
+     "completion_tokens": 393,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 7397
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.58, \"people\": [\"男性角色：深蓝色短发带浅色挑染，穿带白色镶边的蓝色上衣、灰色铠甲，表情从微笑变为张嘴笑，头部微动\"], \"props\": [\"男性角色：左肩灰色铠甲带棕色皮带和十字形标记；右肩灰色肩带\"], \"scene\": \"白底人物特写\", \"text\": \"无\"}, {\"t0\": 2.58, \"t1\": 5.0, \"people\": [\"女性角色：银色长直发、精灵耳，穿紫色长袍，坐在地上，表情从张嘴笑变为抿嘴担忧，手指向右侧\", \"小型棕色兽：全身棕色毛发、尖耳、胸前浅色，张开双臂跳着舞\"], \"props\": [\"女性角色：无\", \"小型棕色兽：无\"], \"scene\": \"沙滩，左侧有棕榈树，背景为白色天空\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01显示深色头发男孩微笑的近景。"
+     },
+     "elf3-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.58
+      ],
+      "evidence_on_frames": true,
+      "reason": "F15起出现银白长发、尖耳朵的女孩。"
+     },
+     "elf3-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       2.58
+      ],
+      "evidence_on_frames": true,
+      "reason": "F15中女孩旁边有一只棕色小动物。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.58,
+     "t1": 5.0,
+     "region": "画面右上方小动物周围",
+     "evidence": "存在两个漂浮的音符符号。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c2",
+   "seg": 1,
+   "sample": "u1",
+   "observe": {
+    "key": "21090e805934ca214b0cda19351af3674847f8311f5f9f1eae6529539105e3fe",
+    "cached": false,
+    "elapsed_s": 12.35,
+    "usage": {
+     "prompt_tokens": 8087,
+     "total_tokens": 8267,
+     "completion_tokens": 180,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 7296
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "636aafaf096bc956dd779964a57e17aa588d99be114d249e39f3c52d79b73dd3",
+    "cached": false,
+    "elapsed_s": 12.7,
+    "usage": {
+     "prompt_tokens": 10239,
+     "total_tokens": 10601,
+     "completion_tokens": 362,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 8549
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.96, \"people\": [\"男性，深蓝色短发带浅色挑染，穿蓝色衣服，从微笑变为张嘴大笑的兴奋表情\"], \"props\": [], \"scene\": \"白色背景特写\", \"text\": \"无\"}, {\"t0\": 2.96, \"t1\": 5.0, \"people\": [\"精灵女性，浅紫色长银发，尖耳，穿紫色斗篷，坐着并指向右侧\", \"棕色小型毛茸茸生物，胸前有浅色V形图案，挥舞双臂跳舞\"], \"props\": [\"音符符号：生物头顶，橙色、蓝色、紫色，漂浮\"], \"scene\": \"棕榈树下沙地，海边背景\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "深蓝色短发带浅色挑染的男孩从微笑变为大笑，近景特写。"
+     },
+     "elf3-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.96
+      ],
+      "evidence_on_frames": true,
+      "reason": "银白长发、尖耳朵的女孩坐在棕榈树下。"
+     },
+     "elf3-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       2.96
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳女孩右侧有一只棕色小动物在跳舞。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s1c2",
+   "seg": 1,
+   "sample": "u2",
+   "observe": {
+    "key": "df78c727f941cedec6a0088836f571e31d94512a354f8bc405c7fb6f5cf5605c",
+    "cached": false,
+    "elapsed_s": 11.18,
+    "usage": {
+     "prompt_tokens": 8087,
+     "total_tokens": 8288,
+     "completion_tokens": 201,
+     "prompt_tokens_details": {
+      "cached_tokens": 7936,
+      "image_tokens": 7296
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "46dbb785cae67795e71c17b4abcec9465368593630ce2630c241e70927287b7c",
+    "cached": false,
+    "elapsed_s": 11.32,
+    "usage": {
+     "prompt_tokens": 10260,
+     "completion_tokens": 531,
+     "total_tokens": 10791,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 9748
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.96, \"people\": [\"少年：深蓝色短发带浅色挑染、浅蓝色上衣、表情由平静微笑变为张嘴笑、仅头部特写无明显肢体动作\"], \"props\": [], \"scene\": \"纯白背景\", \"text\": \"无\"}, {\"t0\": 2.96, \"t1\": 5.0, \"people\": [\"精灵少女：银灰色长发、尖耳、紫色披风与紫色上衣、平静表情、坐着并用右手食指指向右侧\", \"棕色小兽：棕色绒毛、浅色腹部、张嘴笑、双臂抬起跳舞晃动\"], \"props\": [\"五线音符：悬浮在空中，由橙、蓝、绿、紫等颜色组成，共约5个\"], \"scene\": \"沙滩，左侧有椰子树干和绿叶\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.12,
+       0.25,
+       2.96
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01-F15显示深蓝发带浅色挑染的男孩面部近景，F01平静微笑，F04起张嘴笑。"
+     },
+     "elf3-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.96,
+       3.08,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F16-F38显示银灰长发、尖耳、紫披风的女孩。"
+     },
+     "elf3-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       2.96,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F16-F38中尖耳女孩右侧有一只棕色小兽，随女孩同框出现。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.96,
+     "t1": 5.0,
+     "region": "小兽周围空中",
+     "evidence": "彩色音符在无支撑的情况下持续悬浮并随小兽跳动变化位置。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c2",
+   "seg": 1,
+   "sample": "u3",
+   "observe": {
+    "key": "a9bf1a32c050e0a7aeb57670a60d86e35d9b509ba2773dc61dde480163e353e2",
+    "cached": false,
+    "elapsed_s": 4.89,
+    "usage": {
+     "prompt_tokens": 8087,
+     "completion_tokens": 243,
+     "total_tokens": 8330,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 7959
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "6ea5c7119f3ee25ea9b6bbfec73ea61fe5786310ae4cc77c32caa0bf3ca28105",
+    "cached": false,
+    "elapsed_s": 13.63,
+    "usage": {
+     "prompt_tokens": 10303,
+     "total_tokens": 10748,
+     "completion_tokens": 445,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 8549
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.96, \"people\": [\"男性角色：深蓝色短发夹杂一缕灰白色挑染，刘海遮住部分额头，身穿蓝色外衣，领口有白色内衬，表情从微笑变为张嘴大笑，面部朝向画面左侧略微倾斜\"], \"props\": [], \"scene\": \"纯白色背景，无可见环境细节\", \"text\": \"无\"}, {\"t0\": 2.96, \"t1\": 5.0, \"people\": [\"精灵女性：银白色长发，有尖耳，身穿紫色长袍，内搭浅紫色衣物，坐在地面上，表情平静微带疑惑，右手抬起食指指向画面右侧\", \"棕色毛茸茸小生物：体型圆胖，有尖耳，胸前有浅色毛和深色条纹图案，表情开心大笑，手臂挥动、单脚跳动，做跳舞状\"], \"props\": [], \"scene\": \"户外，左侧有棕榈树树干和绿叶，地面为沙地，背景为浅白色天空\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "深蓝色短发男孩以近景出现，面带微笑，画面为纯白背景。"
+     },
+     "elf3-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.96
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面切至银白色长发、尖耳朵的精灵女性，身穿紫色长袍。"
+     },
+     "elf3-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       2.96
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳女孩画面右侧有一只棕色毛茸茸小动物。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.96,
+     "t1": 5.0,
+     "region": "小动物周围",
+     "evidence": "彩色音符悬浮在角色上方，未见任何支撑物。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c3",
+   "seg": 1,
+   "sample": "u1",
+   "observe": {
+    "key": "80ad0965c303bb5b06aa59a9d72bd3f82e6ee83d17d04dc0ac5902220bc53ba0",
+    "cached": false,
+    "elapsed_s": 4.37,
+    "usage": {
+     "prompt_tokens": 6666,
+     "completion_tokens": 186,
+     "total_tokens": 6852,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 6538
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "bb0cd1fbbdad4d8a123fa9024b4a10b39cf92b93244b762f0ab056f6d2da87c9",
+    "cached": false,
+    "elapsed_s": 8.89,
+    "usage": {
+     "prompt_tokens": 8825,
+     "completion_tokens": 393,
+     "total_tokens": 9218,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 8313
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.88, \"people\": [\"男性角色：深蓝黑色短发，有浅色挑染，棕色眼睛，微笑，随后张嘴笑，抬头看向左上方\"], \"props\": [], \"scene\": \"白色背景，角色面部特写\", \"text\": \"无\"}, {\"t0\": 3.0, \"t1\": 5.0, \"people\": [\"精灵女性：银色长发，尖耳，紫色眼睛，略带惊讶的表情，紫色长袍，坐着并用左手食指指向右侧\", \"棕色小兽：圆耳，浅色肚皮，开心的表情，举起双臂原地舞蹈\"], \"props\": [], \"scene\": \"户外，沙滩，左侧有椰子树和棕榈叶，右侧是小兽\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场帧显示深蓝黑色短发、有浅色挑染的男孩近景微笑。"
+     },
+     "elf3-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.0,
+       3.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "3.0秒起出现银白长发、尖耳朵、紫瞳的女孩。"
+     },
+     "elf3-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       3.0,
+       3.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳女孩旁边有一只棕色小兽。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s1c3",
+   "seg": 1,
+   "sample": "u2",
+   "observe": {
+    "key": "2f500cf6fea4f2229a9a95380cfe54b3a56fd37aa679363d937fedaa08502659",
+    "cached": false,
+    "elapsed_s": 10.49,
+    "usage": {
+     "prompt_tokens": 6666,
+     "total_tokens": 6875,
+     "completion_tokens": 209,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 5952
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "2dd217d7b6960a351af9f955ac7284f5145b0e2e3ae4934eaca7ead14002e273",
+    "cached": false,
+    "elapsed_s": 14.82,
+    "usage": {
+     "prompt_tokens": 8847,
+     "total_tokens": 9199,
+     "completion_tokens": 352,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 7205
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.88, \"people\": [\"黑发带浅色挑染的少年，蓝白相间立领服装，微笑，轻微转头和面部表情变化\"], \"props\": [\"无可见道具\"], \"scene\": \"纯白背景\", \"text\": \"无\"}, {\"t0\": 3.0, \"t1\": 5.0, \"people\": [\"银白长发精灵耳的女性，紫色长袍，表情平静，右手食指指向右侧，左手食指抬起\", \"棕色毛茸茸的小型生物，站立，张嘴笑，双手举起随音乐摆动\"], \"props\": [\"漂浮的彩色音符（橙色、绿色、紫色、蓝色），非实体道具；小型生物腰间有蓝灰色带扣（1个，材质不确定）\"], \"scene\": \"海滩边，有棕榈树干和树叶，沙地\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "开场为深色头发带浅色挑染男孩的微笑近景。"
+     },
+     "elf3-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "出现银白长发、尖耳朵的女孩。"
+     },
+     "elf3-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳女孩旁边有一只棕色毛茸茸的小动物。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s1c3",
+   "seg": 1,
+   "sample": "u3",
+   "observe": {
+    "key": "2cb5f7234b33345ae88e343549e5dc48f68b622af9cab95263076d0727aeb75a",
+    "cached": false,
+    "elapsed_s": 4.78,
+    "usage": {
+     "prompt_tokens": 6666,
+     "completion_tokens": 159,
+     "total_tokens": 6825,
+     "prompt_tokens_details": {
+      "cached_tokens": 6528
+     },
+     "prompt_cache_hit_tokens": 6528,
+     "prompt_cache_miss_tokens": 138
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "47f40e216227c252cc0d61bce880b79d1d00827fb1dd1464f895ccc4187c2985",
+    "cached": false,
+    "elapsed_s": 7.25,
+    "usage": {
+     "prompt_tokens": 8798,
+     "completion_tokens": 369,
+     "total_tokens": 9167,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 8158
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.88, \"people\": [\"少年：深蓝色短发带浅色挑染，蓝白色服装，起初微笑，后张嘴笑\"], \"props\": [], \"scene\": \"纯色背景特写\", \"text\": \"无\"}, {\"t0\": 3.0, \"t1\": 5.0, \"people\": [\"精灵少女：银色长发，紫色披风与白色内衬，表情平静，双手食指指向右侧\", \"棕色小型生物：站立并用前肢摆动，张嘴\"], \"props\": [], \"scene\": \"沙地，左侧有棕榈树干与叶片\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01-F14 显示深色头发的男孩微笑特写。"
+     },
+     "elf3-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F15 及之后显示银发、尖耳的精灵女孩。"
+     },
+     "elf3-S1-F3": {
+      "status": "PASS",
+      "evidence": [
+       3.0,
+       4.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "精灵女孩旁有一只棕色小动物。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s2c1",
+   "seg": 2,
+   "sample": "u1",
+   "observe": {
+    "key": "e4f8c9114d6a7191b3e71feb799313bcaa8456824a6a5b26abd853abadd3ebdb",
+    "cached": false,
+    "elapsed_s": 6.34,
+    "usage": {
+     "prompt_tokens": 7884,
+     "completion_tokens": 222,
+     "total_tokens": 8106,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 7756
+    },
+    "parse_error": "parse: Expecting ',' delimiter: line 1 column 197 (char 196)"
+   },
+   "compare": {
+    "key": "d06a3d636eaeb21c0e7a6e87e5e607a701ff9dccf5cefdea8fa43232542771a7",
+    "cached": false,
+    "elapsed_s": 9.66,
+    "usage": {
+     "prompt_tokens": 9875,
+     "completion_tokens": 356,
+     "total_tokens": 10231,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 9235
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.79, \"people\": [\"画面前方的人物：只可见伸出的右手，皮肤色，五指张开，掌心朝向画面，动作僵硬；袖口为紫色和深紫色\"], \"props\": [], \"scene\": \"蓝天背景，有放射状的速度线；画面左边是浅色岩壁的边缘，天空放射出白色闪光；岩壁边缘有两个黑色剪影：一个戴尖帽、穿长袍，形状细长，另一个是坐着的团块状\"], \"text\": \"无\"}, {\"t0\": 3.92, \"t1\": 5.0, \"people\": [\"精灵少女：银白色长直发，有刘海，尖耳，紫色眼睛；表情是惊讶、害怕，嘴巴张开，露出牙齿，额头和脸颊有阴影线，脸左侧有一滴汗珠\"], \"props\": [], \"scene\": \"背景是模糊的蓝灰色竖向纹理\"], \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 0,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "前景中清晰可见一只手的手指张开，掌心朝前，做出挥手招呼的动作。"
+     },
+     "elf3-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.92,
+       4.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳女孩的近景中可见睁大的双眼（瞳孔缩小）、张开的嘴以及脸颊上的汗珠，表现出惊愕。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s2c1",
+   "seg": 2,
+   "sample": "u2",
+   "observe": {
+    "key": "ec0058814bb51c95f923506202cd56718f8916eaed2f23647179ed293d19735c",
+    "cached": false,
+    "elapsed_s": 4.94,
+    "usage": {
+     "prompt_tokens": 7884,
+     "completion_tokens": 242,
+     "total_tokens": 8126,
+     "prompt_tokens_details": {
+      "cached_tokens": 7680
+     },
+     "prompt_cache_hit_tokens": 7680,
+     "prompt_cache_miss_tokens": 204
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "0af04d456409043b61d2c195d6e568d57e577968d014edfadffa1fe30ad2993c",
+    "cached": false,
+    "elapsed_s": 7.32,
+    "usage": {
+     "prompt_tokens": 10106,
+     "completion_tokens": 452,
+     "total_tokens": 10558,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 9594
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.79, \"people\": [\"画面右侧：仅见一只浅肤色右手，五指张开，背景中远处有一戴高帽者与一圆头形人影的黑色剪影\"], \"props\": [\"无可见道具\"], \"scene\": \"蓝色放射状线条天空与灰色岩石边缘，远处强烈白光\", \"text\": \"无\"}, {\"t0\": 3.92, \"t1\": 5.0, \"people\": [\"银白长发、尖耳、紫色眼睛的女性角色，面部特写，神情震惊，额头有竖线阴影，脸颊有汗珠，嘴微张\"], \"props\": [\"无可见道具\"], \"scene\": \"深蓝背景，角色面部特写\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 0.0, \"t1\": 3.79, \"region\": \"右中\", \"what\": \"右手为五根手指，但大拇指与其余手指的朝向和关节结构不符，呈六个指节状轮廓\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 0.0,
+      "t1": 3.79,
+      "region": "右中",
+      "what": "右手为五根手指，但大拇指与其余手指的朝向和关节结构不符，呈六个指节状轮廓",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.58,
+       3.79
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧可见浅肤色的右手五指张开向远处招手。"
+     },
+     "elf3-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.92,
+       4.25,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "银白长发尖耳女孩近景，双眼睁大、嘴微张、脸颊有汗珠。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 0.0,
+     "t1": 3.79,
+     "region": "右中招手手部",
+     "evidence": "五指张开，但拇指根部与其余手指之间出现多余关节轮廓，形似六个指节。",
+     "severity": "中",
+     "uncertain": "观察记录显示中等置信度，帧中可确认手部结构异常。"
+    }
+   ]
+  },
+  {
+   "unit": "s2c1",
+   "seg": 2,
+   "sample": "u3",
+   "observe": {
+    "key": "ff522117444dba8a23f1f73b7368ec3e4aa71d3823cf3b7b2cd4db9edd194026",
+    "cached": false,
+    "elapsed_s": 4.65,
+    "usage": {
+     "prompt_tokens": 7884,
+     "completion_tokens": 168,
+     "total_tokens": 8052,
+     "prompt_tokens_details": {
+      "cached_tokens": 7680
+     },
+     "prompt_cache_hit_tokens": 7680,
+     "prompt_cache_miss_tokens": 204
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "f682d2472ecc64e56a6e4633ec087c71909f6ce1b86f836a4484562439176deb",
+    "cached": false,
+    "elapsed_s": 21.94,
+    "usage": {
+     "prompt_tokens": 10032,
+     "total_tokens": 10408,
+     "completion_tokens": 376,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 8357
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.79, \"people\": [\"画面内没有完整的人物，只有一只伸出的右手，肤色，五指张开；背景远处有一个戴帽子的黑色剪影小人，帽顶冒出几个白色小点\"], \"props\": [\"无\"], \"scene\": \"灰色岩石地面，背景是放射状白色光芒和蓝色天空\", \"text\": \"无\"}, {\"t0\": 3.92, \"t1\": 5.0, \"people\": [\"银白色长发的女性精灵，紫色眼睛，大眼睛，精灵耳，表情惊讶，脸上有汗滴，微微张嘴\"], \"props\": [\"无\"], \"scene\": \"深色背景\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       3.79
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面中可见一只张开五指、掌心朝向镜头的手，持续呈现招呼姿态。"
+     },
+     "elf3-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.92,
+       4.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳银发女孩近景中睁大双眼、微微张嘴，脸上有汗滴，呈惊愕表情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s2c2",
+   "seg": 2,
+   "sample": "u1",
+   "observe": {
+    "key": "2ba772f9d0c3fd0051f3fbc23af206335fb30e074352b1c5ee52bfa149d91b96",
+    "cached": false,
+    "elapsed_s": 4.72,
+    "usage": {
+     "prompt_tokens": 7884,
+     "completion_tokens": 208,
+     "total_tokens": 8092,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 7756
+    },
+    "parse_error": "parse: Expecting ',' delimiter: line 1 column 172 (char 171)"
+   },
+   "compare": {
+    "key": "04dec61fdec8b3862fef370e7a1471aa66d482ca5ca7153758145faf62021168",
+    "cached": false,
+    "elapsed_s": 22.93,
+    "usage": {
+     "prompt_tokens": 9875,
+     "total_tokens": 10322,
+     "completion_tokens": 447,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 8357
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.46, \"people\": [\"白发精灵耳女性：闭眼皱眉，表情痛苦；随后睁眼张嘴，表情震惊，头部略微抬起\"], \"props\": [], \"scene\": \"画面右侧为一只戴着紫色袖口、白色皮肤的人手，向前伸出，背景为放射状的刺眼白光；镜头切到白发精灵女性面部的特写，背景为白色\"], \"text\": \"无\"}, {\"t0\": 1.58, \"t1\": 5.0, \"people\": [\"白发精灵耳女性：紫瞳，眉眼低垂，张着嘴，表情从闭眼皱眉痛苦转变为睁大眼张嘴震惊，右侧脸颊有汗珠，左侧耳垂戴金色耳钉，下方有红色挂坠\"], \"props\": [], \"scene\": \"白发精灵女性面部特写，背景为纯白色\"], \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 0,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.92
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面中可见一只手张开手掌，向画面左侧做出招呼的动作。"
+     },
+     "elf3-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.71,
+       1.83,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳女孩的近景中眼睛睁大、嘴巴微张，并带有汗滴，符合惊愕表情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 1.46,
+     "t1": 1.58,
+     "region": "画面左侧",
+     "evidence": "F17中张开的手掌和远处黑影同时可见，F18切至近景后手掌无过渡地消失，画面内只剩女孩面部。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s2c2",
+   "seg": 2,
+   "sample": "u2",
+   "observe": {
+    "key": "14beb44ce267c42ed11e5d989c7b3887966b1505a1ea596f2f336ca2346fb3f7",
+    "cached": false,
+    "elapsed_s": 4.62,
+    "usage": {
+     "prompt_tokens": 7884,
+     "completion_tokens": 191,
+     "total_tokens": 8075,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 7756
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "dc09d6ba8515307ada9b875462196289a799100de24aa2bb8ed16485068a442d",
+    "cached": false,
+    "elapsed_s": 19.78,
+    "usage": {
+     "prompt_tokens": 10055,
+     "total_tokens": 10411,
+     "completion_tokens": 356,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 8357
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.46, \"people\": [\"角色A：只看到手和手腕，肤色，画面右下伸向中央，张开五指，穿紫袖条纹衣着\"], \"props\": [], \"scene\": \"放射状线条背景，强光中有一黑色人形剪影\", \"text\": \"无\"}, {\"t0\": 1.58, \"t1\": 5.0, \"people\": [\"角色B：银白长发精灵，紫眼，戴红色吊坠耳环，皮肤色，表情从闭眼咬牙变为睁大睁圆眼张嘴惊讶，脸带红晕汗滴\"], \"props\": [\"角色B：左耳一只红色吊坠耳环，材质不确定\"], \"scene\": \"白色背景，角色B面部特写\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.46
+      ],
+      "evidence_on_frames": true,
+      "reason": "视频中可见一只张开五指的右手掌伸向画面中央，形成挥手招呼的动作。"
+     },
+     "elf3-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.71,
+       1.96,
+       4.83
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳银发女孩近景中双眼圆睁、嘴巴张开，并有汗滴，呈现惊愕表情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s2c2",
+   "seg": 2,
+   "sample": "u3",
+   "observe": {
+    "key": "5d3db4c062dbb0b1e2450a1528736895b46e62f429bcb4101e7a8599d43b8005",
+    "cached": false,
+    "elapsed_s": 4.68,
+    "usage": {
+     "prompt_tokens": 7884,
+     "completion_tokens": 238,
+     "total_tokens": 8122,
+     "prompt_tokens_details": {
+      "cached_tokens": 7680
+     },
+     "prompt_cache_hit_tokens": 7680,
+     "prompt_cache_miss_tokens": 204
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "36bba58f0bbb8bf0d25d87e1a5c008a569f5e2d5d2f98fdb790d76788a59902b",
+    "cached": false,
+    "elapsed_s": 21.64,
+    "usage": {
+     "prompt_tokens": 10102,
+     "total_tokens": 10456,
+     "completion_tokens": 354,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 8357
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.46, \"people\": [\"右手：五根手指张开、掌心朝向画面左前方，皮肤呈肉色，穿淡紫色带深紫色条纹的袖口，动作静止或轻微移动；远处剪影：黑色人形，帽状轮廓，旁边有较小的黑色剪影\"], \"props\": [], \"scene\": \"白色放射状线条背景，中央偏左有强光\", \"text\": \"无\"}, {\"t0\": 1.58, \"t1\": 5.0, \"people\": [\"银灰色长直发精灵耳女性：紫瞳，深色眼影，尖耳戴金色耳环和红色坠饰，表情从闭眼皱眉变为睁大双眼、张嘴惊愕，面部有阴影线和汗珠，动作基本静止\"], \"props\": [\"耳环：戴在双耳，金属材质，金色；坠饰：戴在双耳，红色\"], \"scene\": \"浅色纯白背景，人物面部特写\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.46
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧可见一只张开五指、掌心朝前的挥手手掌，持续到约1.46秒。"
+     },
+     "elf3-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.71,
+       1.96
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳银发女孩眼部特写，双眼睁大发紫、张嘴且脸颊有汗珠，呈惊愕表情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s2c3",
+   "seg": 2,
+   "sample": "u1",
+   "observe": {
+    "key": "f2c3fa83774f8981b1ee876eae1264f5cb9995e033d0c2b686daec53c62993d9",
+    "cached": false,
+    "elapsed_s": 26.68,
+    "usage": {
+     "prompt_tokens": 7275,
+     "total_tokens": 7609,
+     "completion_tokens": 334,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 6528
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "38d0ffb1f89726288f0ab74ee6e80527ade3dce258faab6a3adcc077ae8b2eb6",
+    "cached": false,
+    "elapsed_s": 29.58,
+    "usage": {
+     "prompt_tokens": 9545,
+     "total_tokens": 10262,
+     "completion_tokens": 717,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 7781
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\n  \"shots\": [\n    {\n      \"t0\": 0.00,\n      \"t1\": 1.29,\n      \"people\": [\n        \"右手：肤色苍白，五指张开伸向画面左侧，静止，手腕处可见紫色袖口\",\n        \"远处人物：戴宽檐帽，穿长斗篷，黑色剪影，站立在亮光中，静止\"\n      ],\n      \"props\": [],\n      \"scene\": \"以旋涡状高强度放射线为背景，强光集中在画面左侧偏中，周围有类似速度线的线条\",\n      \"text\": \"无\"\n    },\n    {\n      \"t0\": 1.42,\n      \"t1\": 5.00,\n      \"people\": [\n        \"银发精灵女性：长直银发，紫瞳，尖耳，穿紫色衣领，表情为惊讶、冒汗、屏息，脸部闪烁阴影线（F13-F27有抽搐般的嘴部动作，F28-F34嘴巴张开）\"\n      ],\n      \"props\": [],\n      \"scene\": \"人物面部特写，背景为白色\",\n      \"text\": \"无\"\n    }\n  ],\n  \"anomalies\": [\n    {\n      \"t0\": 0.92,\n      \"t1\": 1.04,\n      \"region\": \"中心\",\n      \"what\": \"一只模糊的、带有面孔的黑色团状物突然出现在伸出的手和远处人物之间，朝向手指方向，上一帧和下一帧均无此物体\",\n      \"confidence\": \"高\"\n    }\n  ]\n}",
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 0.92,
+      "t1": 1.04,
+      "region": "中心",
+      "what": "一只模糊的、带有面孔的黑色团状物突然出现在伸出的手和远处人物之间，朝向手指方向，上一帧和下一帧均无此物体",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.25,
+       0.42,
+       0.54,
+       0.67,
+       0.75,
+       0.79,
+       0.92,
+       1.04,
+       1.17,
+       1.25,
+       1.29
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面中始终可见一只肤色苍白、五指张开伸向画面左侧的手，处于挥手招呼的姿态。"
+     },
+     "elf3-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.42,
+       2.25,
+       4.42,
+       4.54,
+       4.67,
+       4.75,
+       4.79,
+       4.92,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳银发女孩面部特写显示她睁大眼睛、汗珠（F13起）并最终张嘴（F28起），符合惊愕表情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 0.92,
+     "t1": 1.04,
+     "region": "中心",
+     "evidence": "带面孔的黑色团状物凭空出现",
+     "severity": "中",
+     "uncertain": ""
+    },
+    {
+     "t0": 1.42,
+     "t1": 1.92,
+     "region": "人物面部与眼部",
+     "evidence": "面部出现类似抽搐的异常线条/色块，且脱离角色设定的正常面容",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s2c3",
+   "seg": 2,
+   "sample": "u2",
+   "observe": {
+    "key": "deb87fe638900fd449733bc4882401fa5ecaa1f0d73654965e27bd510599b075",
+    "cached": false,
+    "elapsed_s": 23.31,
+    "usage": {
+     "prompt_tokens": 7275,
+     "total_tokens": 7551,
+     "completion_tokens": 276,
+     "prompt_tokens_details": {
+      "cached_tokens": 7168,
+      "image_tokens": 6528
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "b3dd93956b4792f551093656456bf800c2bc471cf188114748a08de8b734e694",
+    "cached": false,
+    "elapsed_s": 28.62,
+    "usage": {
+     "prompt_tokens": 9530,
+     "total_tokens": 10114,
+     "completion_tokens": 584,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 7781
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.29, \"people\": [\"画面右侧：一只肤色偏白的手伸向画面中心，张开五指，手掌张开；只能看到紫色袖口\", \"画面左侧：一个角色剪影，戴宽檐帽，穿长外套，站立不动；轮廓模糊\"], \"props\": [], \"scene\": \"背景为放射状深色线条，中央发白，角色位于白色高光里；整体是动漫静态构图\", \"text\": \"无\"}, {\"t0\": 1.29, \"t1\": 5.0, \"people\": [\"银白长发、尖耳的精灵少女，齐刘海，紫色眼睛；最初眉头微皱、视线偏左，随后睁大眼睛、嘴微张，表情紧张；脸上有汗珠和竖向阴影线\"], \"props\": [], \"scene\": \"角色面部特写，背景纯白\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 0.54, \"t1\": 0.92, \"region\": \"左中\", \"what\": \"角色剪影旁边出现一团模糊的深色块，从画面左侧向中心移动，短暂形成类似脸部的形状后消失\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 0.54,
+      "t1": 0.92,
+      "region": "左中",
+      "what": "角色剪影旁边出现一团模糊的深色块，从画面左侧向中心移动，短暂形成类似脸部的形状后消失",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.17
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧可见肤色偏白的手张开五指、手掌朝前伸出，在0.0秒至1.17秒期间持续保持招呼手势。"
+     },
+     "elf3-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.42,
+       4.79
+      ],
+      "evidence_on_frames": true,
+      "reason": "尖耳银发女孩特写呈现双眼圆睁、张嘴及脸颊汗珠，构成惊愕表情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 0.54,
+     "t1": 0.92,
+     "region": "左中",
+     "evidence": "角色剪影旁出现一团模糊深色块，短暂形成类似脸部的形状后消失，无支撑且无对应实体。",
+     "severity": "中",
+     "uncertain": "该色块可能为运动模糊或特效，但帧内显示为无支撑悬浮，需确认是否为渲染异常。"
+    }
+   ]
+  },
+  {
+   "unit": "s2c3",
+   "seg": 2,
+   "sample": "u3",
+   "observe": {
+    "key": "dbbbb5dee11792b7cd92d27b664d6b53ea34633c737c200dffc012a166fe13e9",
+    "cached": false,
+    "elapsed_s": 21.44,
+    "usage": {
+     "prompt_tokens": 7275,
+     "total_tokens": 7631,
+     "completion_tokens": 356,
+     "prompt_tokens_details": {
+      "cached_tokens": 7168,
+      "image_tokens": 6528
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "cc7e152c264063763e9ecef8a3d3744567db0dc186d669e6f956b156ff6df21c",
+    "cached": false,
+    "elapsed_s": 8.67,
+    "usage": {
+     "prompt_tokens": 9610,
+     "completion_tokens": 453,
+     "total_tokens": 10063,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 9098
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.42, \"people\": [\"背景剪影人物：戴宽檐帽，穿深色长外衣，看不清面部，静止站立\", \"前景人物：只露出右手手臂，肤色，穿深紫色衣袖，右手张开伸向前方\"], \"props\": [\"无\"], \"scene\": \"从画面中心放射出白色强光与灰色放射状速度线\", \"text\": \"无\"}, {\"t0\": 1.42, \"t1\": 5.0, \"people\": [\"精灵少女：银白发，尖耳，紫色眼睛，表情震惊、紧张，张嘴或咬紧牙，脸上有汗珠，几乎静止\"], \"props\": [\"无\"], \"scene\": \"人物面部特写，背景为纯白/淡色\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 0.67, \"t1\": 1.04, \"region\": \"中心\", \"what\": \"剪影人物旁出现一团深色、模糊的团状物，随后迅速扩大并变形，最终消失\", \"confidence\": \"中\"}, {\"t0\": 1.04, \"t1\": 1.42, \"region\": \"中心\", \"what\": \"前景的右手下方/后方出现一团深色阴影，随后消失\", \"confidence\": \"低\"}, {\"t0\": 1.92, \"t1\": 2.25, \"region\": \"右下\", \"what\": \"人物嘴角附近出现白色、类似医用胶布或纸条的矩形物体，覆盖在嘴部\", \"confidence\": \"高\"}]}",
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 0.67,
+      "t1": 1.04,
+      "region": "中心",
+      "what": "剪影人物旁出现一团深色、模糊的团状物，随后迅速扩大并变形，最终消失",
+      "confidence": "中"
+     },
+     {
+      "t0": 1.04,
+      "t1": 1.42,
+      "region": "中心",
+      "what": "前景的右手下方/后方出现一团深色阴影，随后消失",
+      "confidence": "低"
+     },
+     {
+      "t0": 1.92,
+      "t1": 2.25,
+      "region": "右下",
+      "what": "人物嘴角附近出现白色、类似医用胶布或纸条的矩形物体，覆盖在嘴部",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "前景右手张开五指，手掌朝前，呈挥手招呼状，持续到镜头切换。"
+     },
+     "elf3-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.42,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "银发尖耳女孩近景：双眼睁大、张嘴、脸颊有汗珠，呈惊愕表情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 1.92,
+     "t1": 2.25,
+     "region": "女孩嘴部",
+     "evidence": "嘴角附近出现白色矩形物体，像胶布或纸条覆盖在嘴上。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s3c1",
+   "seg": 3,
+   "sample": "u1",
+   "observe": {
+    "key": "f633e363e2c550e31873f1cbdb08a2a1d860a9d869bc6db2856dccbfeb7f1cfc",
+    "cached": false,
+    "elapsed_s": 5.26,
+    "usage": {
+     "prompt_tokens": 6869,
+     "completion_tokens": 476,
+     "total_tokens": 7345,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 6741
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "bc2deea8b84805eaccaffe9b5b32f36610a4afd08136ad7e6f9caff1db0008f4",
+    "cached": false,
+    "elapsed_s": 6.27,
+    "usage": {
+     "prompt_tokens": 9343,
+     "completion_tokens": 503,
+     "total_tokens": 9846,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 8831
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.38, \"people\": [\"黑发少年：深蓝色刺猬头，蓝白相间长袍，表情兴奋，手握长剑向前奔跑\"], \"props\": [\"少年手持一把银色金属长剑\", \"少年腰后刀鞘内有一把深色带柄短剑\"], \"scene\": \"沙地上，背景是大量翻滚的灰尘云\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 2.88, \"people\": [\"黑发少年：深蓝色刺猬头，蓝白相间长袍，闭眼大笑，将剑举过头顶\"], \"props\": [\"少年双手持一把银色金属长剑\"], \"scene\": \"白色背景，带有放射状速度线\", \"text\": \"无\"}, {\"t0\": 3.0, \"t1\": 3.0, \"people\": [\"无可见人物\"], \"props\": [\"一道白色弧线光效\"], \"scene\": \"黑屏，画面中有一道白色弧形光效\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 5.0, \"people\": [\"黑发少年：深蓝色刺猬头，蓝白相间长袍，闭眼微笑，单膝抬起做踢击或闪避动作\", \"左侧绿色爬行类怪物：张嘴露出尖牙，眼睛呈叉形，表情痛苦\"], \"props\": [\"少年背后有一把带鞘的深色金属长剑\", \"少年腰侧有一把带柄短刀\"], \"scene\": \"白色背景，带有放射状速度线和黑色拟声符号\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.38, \"t1\": 2.5, \"region\": \"中心\", \"what\": \"画面从全身奔跑镜头瞬间切换为头部特写，再切换到举剑姿势，动作不连贯\", \"confidence\": \"低\"}, {\"t0\": 3.0, \"t1\": 3.12, \"region\": \"中心\", \"what\": \"黑屏和白色弧光闪现，画面断裂\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 4,
+    "anomalies": [
+     {
+      "t0": 2.38,
+      "t1": 2.5,
+      "region": "中心",
+      "what": "画面从全身奔跑镜头瞬间切换为头部特写，再切换到举剑姿势，动作不连贯",
+      "confidence": "低"
+     },
+     {
+      "t0": 3.0,
+      "t1": 3.12,
+      "region": "中心",
+      "what": "黑屏和白色弧光闪现，画面断裂",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.5,
+       0.88,
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "男孩在前方奔跑，身后有多只张大嘴露出尖牙的生物追赶。"
+     },
+     "elf3-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.12,
+       3.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "左侧绿色生物眼睛呈叉形（X），张嘴痛苦。"
+     },
+     "elf3-S3-F3": {
+      "status": "PASS",
+      "evidence": [
+       3.12,
+       3.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "被打倒的生物旁边，男孩单膝抬起，手里握着剑做动作。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 3.12,
+     "t1": 5.0,
+     "region": "左侧生物面部左眼",
+     "evidence": "生物左眼处出现黑色叉形标记，属于额外线条/标记，非角色设定。",
+     "severity": "轻",
+     "uncertain": "该叉形标记为漫画表现打倒的常见符号，但按检查项b可能视为多余线条。"
+    }
+   ]
+  },
+  {
+   "unit": "s3c1",
+   "seg": 3,
+   "sample": "u2",
+   "observe": {
+    "key": "e2e1b47735924759b36c790eb57532a298e7be7228c9f23b7daa33984fb128ba",
+    "cached": false,
+    "elapsed_s": 6.17,
+    "usage": {
+     "prompt_tokens": 6869,
+     "completion_tokens": 526,
+     "total_tokens": 7395,
+     "prompt_tokens_details": {
+      "cached_tokens": 6656
+     },
+     "prompt_cache_hit_tokens": 6656,
+     "prompt_cache_miss_tokens": 213
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "6635c5fe1100262ab8f6590122fff26376e2dfeea3d9e8c73706e0ebe692f1a3",
+    "cached": false,
+    "elapsed_s": 7.24,
+    "usage": {
+     "prompt_tokens": 9393,
+     "completion_tokens": 642,
+     "total_tokens": 10035,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "prompt_cache_hit_tokens": 768,
+     "prompt_cache_miss_tokens": 8625
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.38, \"people\": [\"少年：深蓝短发，白色内衬、蓝色外套、黑色长裤，表情从微笑变为张嘴大笑，双臂持剑向前奔跑\"], \"props\": [\"剑：少年手持，1把，金属，银灰\", \"剑鞘：背后/腰间，1个，深棕\"], \"scene\": \"尘土飞扬的土路上，背景为云状烟雾\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 2.88, \"people\": [\"少年：深蓝短发，白色内衬、蓝色外套，闭眼大笑，双手举剑过顶\"], \"scene\": \"白色放射状速度线背景\", \"text\": \"无\"}, {\"t0\": 3.0, \"t1\": 3.0, \"people\": [\"无清晰人物\"], \"props\": [\"白色发光线条\"], \"scene\": \"黑色背景\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 5.0, \"people\": [\"少年：深蓝短发，蓝色外套，闭眼微笑，单腿抬起作踢击状\", \"怪兽：绿色，长有尖牙，眼冒十字标记，张嘴\"], \"props\": [\"剑：少年背后，1把，金属，银灰\", \"剑鞘：少年腰间，1个，棕\"], \"scene\": \"白色放射状速度线背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 0.5, \"t1\": 2.38, \"region\": \"中心\", \"what\": \"画面中央少年身后多只怪兽出现并逐渐增多\", \"confidence\": \"中\"}, {\"t0\": 2.5, \"t1\": 2.88, \"region\": \"中心\", \"what\": \"画面切换为特写，少年双手举剑姿势与前后帧连贯性不明确\", \"confidence\": \"低\"}, {\"t0\": 3.0, \"t1\": 3.0, \"region\": \"中心\", \"what\": \"单帧黑色背景白色线条，与前后帧画面风格突变\", \"confidence\": \"高\"}, {\"t0\": 3.12, \"t1\": 5.0, \"region\": \"中心\", \"what\": \"怪兽脸部出现黑色十字标记，前后帧持续存在\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 4,
+    "anomalies": [
+     {
+      "t0": 0.5,
+      "t1": 2.38,
+      "region": "中心",
+      "what": "画面中央少年身后多只怪兽出现并逐渐增多",
+      "confidence": "中"
+     },
+     {
+      "t0": 2.5,
+      "t1": 2.88,
+      "region": "中心",
+      "what": "画面切换为特写，少年双手举剑姿势与前后帧连贯性不明确",
+      "confidence": "低"
+     },
+     {
+      "t0": 3.0,
+      "t1": 3.0,
+      "region": "中心",
+      "what": "单帧黑色背景白色线条，与前后帧画面风格突变",
+      "confidence": "高"
+     },
+     {
+      "t0": 3.12,
+      "t1": 5.0,
+      "region": "中心",
+      "what": "怪兽脸部出现黑色十字标记，前后帧持续存在",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.5,
+       1.0,
+       1.5,
+       2.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面中男孩在尘土飞扬的道路上向前奔跑，身后多只张着嘴的绿色/褐色生物紧追。"
+     },
+     "elf3-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.12,
+       3.5,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面左侧出现一只绿色生物，其眼部有一个清晰的黑色叉形标记，嘴部张开。"
+     },
+     "elf3-S3-F3": {
+      "status": "PARTIAL",
+      "evidence": [
+       3.12,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "男孩与倒地生物同框并抬腿，但剑在背后/腰间，手上没有挥剑，且抬腿动作不明确是跃起。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 2.5,
+     "t1": 5.0,
+     "region": "男孩背部/腰间",
+     "evidence": "男孩手中无剑，剑出现在背后剑鞘中，且腰部/背部多出深色刀柄状部件，与前半段造型不一致；结尾生物已倒地但无挥剑动作。",
+     "severity": "中",
+     "uncertain": "剑消失为手持与背后状态切换，可能为镜头切换，但连续帧中未展示收剑过程。"
+    }
+   ]
+  },
+  {
+   "unit": "s3c1",
+   "seg": 3,
+   "sample": "u3",
+   "observe": {
+    "key": "cecddfb2ee9c604ca72fa5119a06ca37a31d8b36665ab93d956b4a8c54411b79",
+    "cached": false,
+    "elapsed_s": 5.54,
+    "usage": {
+     "prompt_tokens": 6869,
+     "completion_tokens": 591,
+     "total_tokens": 7460,
+     "prompt_tokens_details": {
+      "cached_tokens": 6656
+     },
+     "prompt_cache_hit_tokens": 6656,
+     "prompt_cache_miss_tokens": 213
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "f5f4e3c83e48f8985b74b3a41dd55956aa688fabaa6cb282e96f5b064ba1e5b8",
+    "cached": false,
+    "elapsed_s": 24.14,
+    "usage": {
+     "prompt_tokens": 9458,
+     "total_tokens": 10081,
+     "completion_tokens": 623,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 7397
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.50, \"people\": [\"黑发少年，蓝色披风、白色上衣、蓝色裤子、黑色靴子，大笑张嘴，向前奔跑，双手握剑\"], \"props\": [\"少年手持一把银色金属长剑\", \"少年背后背着一把带棕色刀鞘的备用剑\"], \"scene\": \"黄褐色沙地，背后有巨大褐色云团，天空浅蓝\", \"text\": \"无\"}, {\"t0\": 0.62, \"t1\": 2.38, \"people\": [\"黑发少年，蓝色披风、白色上衣、蓝色裤子、黑色靴子，张嘴大笑，向前奔跑，双手握剑\", \"5只棕色、灰绿色变异怪兽，张嘴露出红色口腔和白色尖牙，跟在少年身后奔跑\"], \"props\": [\"少年手持一把银色金属长剑\", \"少年背后背着一把带棕色刀鞘的备用剑\"], \"scene\": \"黄褐色沙地，背后有巨大褐色云团\", \"text\": \"无\"}, {\"t0\": 2.50, \"t1\": 2.88, \"people\": [\"黑发少年，蓝色披风、白色上衣，闭眼张嘴大笑，双手握剑举过头顶，上半身前倾\"], \"props\": [\"银色金属长剑，被举过头顶\"], \"scene\": \"灰白色放射状速度线背景\", \"text\": \"无\"}, {\"t0\": 3.00, \"t1\": 3.00, \"people\": [], \"props\": [], \"scene\": \"黑色背景，有一道白色亮光划过\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 5.00, \"people\": [\"黑发少年，蓝色披风、白色上衣、蓝色裤子，闭眼微笑，单腿踢出\", \"灰绿色变异怪兽，张嘴露出红色口腔和白色尖牙，头部有黑色X形标记，表情痛苦\"], \"props\": [\"少年背后背着一把带棕色刀鞘的剑\", \"少年腰间挂着一把带鞘的剑\"], \"scene\": \"灰白色放射状速度线背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 3.00, \"t1\": 3.00, \"region\": \"中心\", \"what\": \"画面突然变成黑色背景，一道白色亮光斜向划过，与前后镜头画面差异很大\", \"confidence\": \"高\"}, {\"t0\": 0.62, \"t1\": 2.38, \"region\": \"中心\", \"what\": \"少年手中的剑与身后怪兽的相对位置和大小在不同帧之间反复轻微变化，背景中怪兽的数量和位置也有跳动\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 5,
+    "anomalies": [
+     {
+      "t0": 3.0,
+      "t1": 3.0,
+      "region": "中心",
+      "what": "画面突然变成黑色背景，一道白色亮光斜向划过，与前后镜头画面差异很大",
+      "confidence": "高"
+     },
+     {
+      "t0": 0.62,
+      "t1": 2.38,
+      "region": "中心",
+      "what": "少年手中的剑与身后怪兽的相对位置和大小在不同帧之间反复轻微变化，背景中怪兽的数量和位置也有跳动",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.5,
+       0.62,
+       1.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面中男孩在前方奔跑，身后有多只张嘴的变异生物在追赶。"
+     },
+     "elf3-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.12,
+       3.38,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面左侧出现一只眼睛为叉形、下颌松垂的生物。"
+     },
+     "elf3-S3-F3": {
+      "status": "PASS",
+      "evidence": [
+       3.12,
+       3.25,
+       3.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "被打倒的生物出现在画面中时，男孩在它旁边做出踢腿/跃起的动作。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 3,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 3.0,
+     "t1": 3.12,
+     "region": "全画面",
+     "evidence": "画面突然变为全黑底白线闪光，与前后镜头画面差异极大。",
+     "severity": "中",
+     "uncertain": "可能是转场特效，但导致前后画面不连贯。"
+    },
+    {
+     "t0": 3.12,
+     "t1": 5.0,
+     "region": "男孩手部与背部",
+     "evidence": "男孩手中原本握着的金属长剑消失，背后和腰间出现带鞘的剑，且画面中出现了漫画式的拟声词线条和文字。",
+     "severity": "重",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s3c2",
+   "seg": 3,
+   "sample": "u1",
+   "observe": {
+    "key": "e53d880eadf8b286b77ad3c4e11f8c0009616b9b01c302273bc87e0c3ade72fe",
+    "cached": false,
+    "elapsed_s": 6.42,
+    "usage": {
+     "prompt_tokens": 6260,
+     "completion_tokens": 843,
+     "total_tokens": 7103,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 6132
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "9b97926b5202a70729e77591b9fb71af94b8b0d09234c1a1424f6ccf07d21059",
+    "cached": false,
+    "elapsed_s": 5.91,
+    "usage": {
+     "prompt_tokens": 8994,
+     "completion_tokens": 578,
+     "total_tokens": 9572,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 8482
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\n  \"shots\": [\n    {\n      \"t0\": 0.0,\n      \"t1\": 0.12,\n      \"people\": [\n        \"黑发少年，蓝白相间的长袍，深色裤子，黑色靴子；表情紧张，向前奔跑，右手握剑，左手握拳\"\n      ],\n      \"props\": [\n        \"少年右手：单手握着一把银色金属剑，剑身有光泽\",\n        \"少年左腰：悬挂着一把棕色刀鞘的短剑/匕首\"\n      ],\n      \"scene\": \"大片棕色烟雾弥漫的户外，蓝天，地面为沙土\",\n      \"text\": \"无\"\n    },\n    {\n      \"t0\": 0.25,\n      \"t1\": 1.25,\n      \"people\": [\n        \"黑发少年，蓝白相间的长袍，深色裤子，黑色靴子；表情紧张，向前奔跑，右手握剑，左手握拳\"\n      ],\n      \"props\": [\n        \"少年右手：单手握着一把银色金属剑，剑身有光泽\",\n        \"少年左腰：悬挂着一把棕色刀鞘的短剑/匕首\"\n      ],\n      \"scene\": \"大片棕色烟雾弥漫的户外，蓝天，地面为沙土；烟雾中逐渐出现多只绿色和棕色的恐龙形生物，张着嘴露出牙齿\",\n      \"text\": \"无\"\n    },\n    {\n      \"t0\": 1.58,\n      \"t1\": 2.71,\n      \"people\": [\n        \"黑发少年，蓝白相间的长袍，深色裤子，黑色靴子；表情变得坚定/紧张，继续向前奔跑，右手握剑，左手握拳\"\n      ],\n      \"props\": [\n        \"少年右手：单手握着一把银色金属剑，剑身有光泽\",\n        \"少年左腰：悬挂着一把棕色刀鞘的短剑/匕首\"\n      ],\n      \"scene\": \"大片棕色烟雾弥漫的户外，蓝天，地面为沙土；后方有多只绿色和棕色的恐龙形生物追赶，张着嘴露出牙齿\",\n      \"text\": \"无\"\n    },\n    {\n      \"t0\": 2.75,\n      \"t1\": 2.83,\n      \"people\": [\n        \"黑发少年，蓝白相间的长袍，深色裤子，黑色靴子；表情自信带笑，侧身看向左侧，右手举起剑\"\n      ],\n      \"props\": [\n        \"少年右手：单手握着一把银色金属剑，剑身有光泽\",\n        \"少年左腰：悬挂着一把棕色刀鞘的短剑/匕首\"\n      ],\n      \"scene\": \"特写镜头，左侧是一只巨大张嘴的绿色恐龙头部，右侧是少年，背景为放射状线条\",\n      \"text\": \"无\"\n    },\n    {\n      \"t0\": 2.96,\n      \"t1\": 5.0,\n      \"people\": [\n        \"黑发少年，蓝白相间的长袍，深色裤子，黑色靴子；表情自信带笑，侧身看向左侧，右手举起剑\"\n      ],\n      \"props\": [\n        \"少年右手：单手握着一把银色金属剑，剑身有光泽\",\n        \"少年左腰：悬挂着一把棕色刀鞘的短剑/匕首\"\n      ],\n      \"scene\": \"特写镜头，左侧是一只巨大绿色恐龙头部，恐龙眼睛呈闭眼或半闭状态，鼻子上有一个黑色的十字形标记，右侧是少年，背景为放射状线条\",\n      \"text\": \"无\"\n    }\n  ],\n  \"anomalies\": [\n    {\n      \"t0\": 2.96,\n      \"t1\": 5.0,\n      \"region\": \"中心\",\n      \"what\": \"左侧绿色恐龙的鼻子上出现了一个黑色的十字形标记，在之前的镜头中（2.83s及以前）该恐龙面部没有此标记。\",\n      \"confidence\": \"高\"\n    }\n  ]\n}",
+   "observation": {
+    "shots": 5,
+    "anomalies": [
+     {
+      "t0": 2.96,
+      "t1": 5.0,
+      "region": "中心",
+      "what": "左侧绿色恐龙的鼻子上出现了一个黑色的十字形标记，在之前的镜头中（2.83s及以前）该恐龙面部没有此标记。",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.25,
+       2.58
+      ],
+      "evidence_on_frames": true,
+      "reason": "视频中男孩在前方奔跑，身后有多只张着嘴的绿色和棕色恐龙形生物追赶。"
+     },
+     "elf3-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.96,
+       3.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面左侧生物眼睛呈闭眼状态，鼻子上有黑色叉形标记，符合被打倒的视觉特征。"
+     },
+     "elf3-S3-F3": {
+      "status": "PARTIAL",
+      "evidence": [
+       2.75,
+       2.96
+      ],
+      "evidence_on_frames": true,
+      "reason": "视频显示男孩在打倒的生物旁呈蹲姿且举着剑，但并未看到跃起或挥剑的动作过程。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.96,
+     "t1": 5.0,
+     "region": "中心",
+     "evidence": "左侧绿色恐龙的鼻子上出现黑色十字形标记，而此前的镜头（如2.83s）中该恐龙面部并无此标记。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s3c2",
+   "seg": 3,
+   "sample": "u2",
+   "observe": {
+    "key": "f497d1bfba652624990cd7c4aab5404e83826d8c429b5d1d685941dae788d88c",
+    "cached": false,
+    "elapsed_s": 5.35,
+    "usage": {
+     "prompt_tokens": 6260,
+     "completion_tokens": 474,
+     "total_tokens": 6734,
+     "prompt_tokens_details": {
+      "cached_tokens": 6016
+     },
+     "prompt_cache_hit_tokens": 6016,
+     "prompt_cache_miss_tokens": 244
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "3f0773123d51c09e6b65e1a746b515c4b23e930c5e7b32a7222eb62e927b3dfe",
+    "cached": false,
+    "elapsed_s": 7.58,
+    "usage": {
+     "prompt_tokens": 8668,
+     "completion_tokens": 457,
+     "total_tokens": 9125,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 8028
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\n  \"shots\": [\n    {\n      \"t0\": 0.0,\n      \"t1\": 1.96,\n      \"people\": [\n        \"少年：深蓝色短发，身穿蓝色镶白边的上衣，黑色长裤，表情紧张，持剑向前奔跑\"\n      ],\n      \"props\": [\n        \"长剑（手中，1把，金属，银白/灰色）\",\n        \"短剑（腰间/背后，1把，金属，深色/银色）\"\n      ],\n      \"scene\": \"干涸大地被大量巨大尘土云团包围，天空为蓝色\",\n      \"text\": \"无\"\n    },\n    {\n      \"t0\": 2.08,\n      \"t1\": 2.71,\n      \"people\": [\n        \"少年：深蓝色短发，身穿蓝色镶白边的上衣，黑色长裤，表情紧张，持剑奔跑\",\n        \"恐龙形怪物：灰绿色皮肤，张嘴，呈现冲跑姿态（6只）\",\n        \"恐龙形怪物：红褐色皮肤，张嘴，呈现冲跑姿态（1只）\"\n      ],\n      \"props\": [\n        \"长剑（少年手中，1把，金属，银白/灰色）\",\n        \"短剑（少年腰间/背后，1把，金属，深色/银色）\"\n      ],\n      \"scene\": \"尘土飞扬，恐龙怪物从尘土中现身追击少年\",\n      \"text\": \"无\"\n    },\n    {\n      \"t0\": 2.71,\n      \"t1\": 5.0,\n      \"people\": [\n        \"少年：深蓝色短发，身穿蓝色镶白边的上衣，黑色长裤，右肩有盾状护甲，表情坚定，双手握剑\",\n        \"恐龙形怪物：灰绿色皮肤，一侧眼睛紧闭，另一侧睁大，张嘴，头部可见（1只）\"\n      ],\n      \"props\": [\n        \"长剑（少年手中，1把，金属，银白/灰色）\",\n        \"短剑（少年腰间/背后，1把，金属，深色/银色）\"\n      ],\n      \"scene\": \"蓝色放射状背景，近距离对峙\",\n      \"text\": \"无\"\n    }\n  ],\n  \"anomalies\": []\n}",
+   "observation": {
+    "shots": 3,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.25,
+       0.5,
+       1.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F03至F19中，男孩在前方持剑奔跑，身后有多只张大嘴的恐龙形生物追赶。"
+     },
+     "elf3-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.96,
+       3.08,
+       4.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "F23起怪物眼部出现叉形标记，下颌松垂，呈现被打倒状态。"
+     },
+     "elf3-S3-F3": {
+      "status": "UNKNOWN",
+      "evidence": [
+       2.71,
+       2.83,
+       2.96
+      ],
+      "evidence_on_frames": true,
+      "reason": "F21-F22男孩举剑，F23怪物已倒下，两帧间未清晰看到跃起或挥剑过程，需要2.83-2.96秒加密帧。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 1,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": []
+  },
+  {
+   "unit": "s3c2",
+   "seg": 3,
+   "sample": "u3",
+   "observe": {
+    "key": "5d6dd28bc27bcc36f3ddce8a491910fb0df6cc04e126f0d30e5faa1b080b731e",
+    "cached": false,
+    "elapsed_s": 5.86,
+    "usage": {
+     "prompt_tokens": 6260,
+     "completion_tokens": 446,
+     "total_tokens": 6706,
+     "prompt_tokens_details": {
+      "cached_tokens": 6016
+     },
+     "prompt_cache_hit_tokens": 6016,
+     "prompt_cache_miss_tokens": 244
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "41787f51ffa29cca6d1da966dcde47b808609e0a256e4c5df215630283f04e82",
+    "cached": false,
+    "elapsed_s": 13.47,
+    "usage": {
+     "prompt_tokens": 8704,
+     "completion_tokens": 529,
+     "total_tokens": 9233,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 8064
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.58, \"people\": [\"黑发少年：深蓝色短发，身穿蓝色白边短袖外衣，内搭白色长袖，深色裤子，黑色长靴，表情紧张、张嘴喊叫，双臂向前冲刺奔跑\"], \"props\": [\"剑（少年右手持，金属，银灰色）\", \"短剑/匕首（少年左腰悬挂，金属，银灰色）\"], \"scene\": \"尘土飞扬的野外，背景是大量棕灰色烟尘和浅蓝色天空\", \"text\": \"无\"}, {\"t0\": 2.71, \"t1\": 5.0, \"people\": [\"黑发少年：深蓝色短发，蓝色白边短袖外衣，内搭白色长袖，肩部有带十字纹路的护肩，深色裤子，表情自信微笑，身体前倾、双手握剑\"], \"props\": [\"剑（少年双手持，金属，银灰色，部分在画面中仅见剑柄和护手）\"], \"scene\": \"浅蓝色放射状集中线背景，左侧为大型怪兽头部特写\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.71, \"t1\": 5.0, \"region\": \"左中\", \"what\": \"怪兽头部在t=2.96s前没有鼻侧的黑色十字标记；t=2.96s至5.0s该黑色十字标记出现在怪兽鼻侧，属于帧间突然出现的面部标记\", \"confidence\": \"中\"}, {\"t0\": 2.71, \"t1\": 5.0, \"region\": \"右中\", \"what\": \"少年肩部护甲的十字纹路在t=2.71s至2.83s未清晰出现，t=2.96s后以带十字缝线的护肩形式出现，且画面右侧只可见其上半身，下半身和手中剑身被画框裁切，无法完整核对肢体和道具\", \"confidence\": \"低\"}]}",
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 2.71,
+      "t1": 5.0,
+      "region": "左中",
+      "what": "怪兽头部在t=2.96s前没有鼻侧的黑色十字标记；t=2.96s至5.0s该黑色十字标记出现在怪兽鼻侧，属于帧间突然出现的面部标记",
+      "confidence": "中"
+     },
+     {
+      "t0": 2.71,
+      "t1": 5.0,
+      "region": "右中",
+      "what": "少年肩部护甲的十字纹路在t=2.71s至2.83s未清晰出现，t=2.96s后以带十字缝线的护肩形式出现，且画面右侧只可见其上半身，下半身和手中剑身被画框裁切，无法完整核对肢体和道具",
+      "confidence": "低"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "在t=0.38s，男孩在生物前方奔跑，身后是一群张大嘴的生物。"
+     },
+     "elf3-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.96
+      ],
+      "evidence_on_frames": true,
+      "reason": "在t=2.96s，怪物眼睛变成叉形，下颌松垂。"
+     },
+     "elf3-S3-F3": {
+      "status": "PARTIAL",
+      "evidence": [
+       2.96,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "生物被击败时，男孩在t=2.96s起蹲/跪在它的脸旁，但未显示他跃起或挥剑；他将剑持于下方。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.71,
+     "t1": 2.96,
+     "region": "左中",
+     "evidence": "怪物鼻侧的黑色十字标记在t=2.96s突然出现，t=2.96s前没有；属于无来源的面部标记。",
+     "severity": "中",
+     "uncertain": "该标记出现前，帧间隔较大，无法确认是否有绘制"
+    }
+   ]
+  },
+  {
+   "unit": "s3c3",
+   "seg": 3,
+   "sample": "u1",
+   "observe": {
+    "key": "cf8cf6e8b2affc699d12bb3cd6cf60e346b585d1291e4578f95f7206afaf8f82",
+    "cached": false,
+    "elapsed_s": 6.28,
+    "usage": {
+     "prompt_tokens": 6057,
+     "completion_tokens": 453,
+     "total_tokens": 6510,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 5929
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "f21023c5aae0455b6a2e17a11d562e1de30e0830d665425e112e675237851acf",
+    "cached": false,
+    "elapsed_s": 6.43,
+    "usage": {
+     "prompt_tokens": 8508,
+     "completion_tokens": 595,
+     "total_tokens": 9103,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 7996
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.38, \"people\": [\"深蓝短发少年，身穿蓝白相间上衣、深色长裤、黑色长靴，表情吃力地奔跑，右手握剑向前跑\"], \"props\": [\"少年：1把金属剑，剑身为银灰色，剑柄为棕色；鞘为棕色，挂在左侧腰间\"], \"scene\": \"沙土地上，少年身后有巨大的棕褐色烟尘，天空为蓝色\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 5.0, \"people\": [\"深蓝短发少年，身穿蓝白相间上衣、深色长裤、黑色长靴，表情自信地微笑，扭头向后看；画面左侧有巨嘴的绿色恐龙型怪兽，张着嘴，有尖牙\"], \"props\": [\"少年：1把金属剑，剑身为银灰色，剑柄为棕色；鞘为棕色，挂在左侧腰间\"], \"scene\": \"背景为带有放射状速度线的浅色背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 0.75, \"t1\": 1.25, \"region\": \"上中\", \"what\": \"烟尘中先后出现3个绿色恐龙型怪兽的头部，随后消失\", \"confidence\": \"中\"}, {\"t0\": 1.75, \"t1\": 2.38, \"region\": \"左中\", \"what\": \"绿色恐龙型怪兽从烟尘中出现并逐渐变大\", \"confidence\": \"高\"}, {\"t0\": 2.5, \"t1\": 3.75, \"region\": \"左中\", \"what\": \"画面左侧出现一只张着巨嘴、有尖牙的绿色恐龙型怪兽，表情发生变化并出现叉号标记\", \"confidence\": \"高\"}, {\"t0\": 3.75, \"t1\": 5.0, \"region\": \"中心\", \"what\": \"画面下方出现一只向上伸出的灰色爪状手，位置和形状异常\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 0.75,
+      "t1": 1.25,
+      "region": "上中",
+      "what": "烟尘中先后出现3个绿色恐龙型怪兽的头部，随后消失",
+      "confidence": "中"
+     },
+     {
+      "t0": 1.75,
+      "t1": 2.38,
+      "region": "左中",
+      "what": "绿色恐龙型怪兽从烟尘中出现并逐渐变大",
+      "confidence": "高"
+     },
+     {
+      "t0": 2.5,
+      "t1": 3.75,
+      "region": "左中",
+      "what": "画面左侧出现一只张着巨嘴、有尖牙的绿色恐龙型怪兽，表情发生变化并出现叉号标记",
+      "confidence": "高"
+     },
+     {
+      "t0": 3.75,
+      "t1": 5.0,
+      "region": "中心",
+      "what": "画面下方出现一只向上伸出的灰色爪状手，位置和形状异常",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.3333,
+    "items": {
+     "score": 0.3333,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 0.5,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       1.0,
+       2.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "F06至F15中，男孩在前方奔跑，身后有多只张着大嘴的绿色恐龙型生物追赶。"
+     },
+     "elf3-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.88,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F19起，画面左侧的生物眼睛已变成叉形标记（×），处于被打倒状态。"
+     },
+     "elf3-S3-F3": {
+      "status": "PARTIAL",
+      "evidence": [
+       2.88,
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "被打倒的生物出现时，男孩仅在F19-F20短暂呈现抬腿跃起的姿态，未见明显的挥剑动作。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 2.5,
+     "t1": 5.0,
+     "region": "男孩右手",
+     "evidence": "男孩手中应握着的银色金属剑在F16后消失，变为一把棕色长弓。",
+     "severity": "重",
+     "uncertain": ""
+    },
+    {
+     "t0": 3.75,
+     "t1": 5.0,
+     "region": "画面下方",
+     "evidence": "画面下方出现一只向上伸出的灰色爪状手，位置和形状异常。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s3c3",
+   "seg": 3,
+   "sample": "u2",
+   "observe": {
+    "key": "25bd46a95d267e05c071d7d701347e5c758ed8241580a42e786a31c3b1d159ce",
+    "cached": false,
+    "elapsed_s": 19.14,
+    "usage": {
+     "prompt_tokens": 6057,
+     "total_tokens": 6395,
+     "completion_tokens": 338,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 5376
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "0106228d81bdbab1accb4718400b0da1f21a3f3d46532c8ccd0ed6c19ce15d95",
+    "cached": false,
+    "elapsed_s": 10.09,
+    "usage": {
+     "prompt_tokens": 8392,
+     "completion_tokens": 548,
+     "total_tokens": 8940,
+     "prompt_tokens_details": {
+      "cached_tokens": 768
+     },
+     "prompt_cache_hit_tokens": 768,
+     "prompt_cache_miss_tokens": 7624
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.38, \"people\": [\"蓝发少年，蓝白相间上衣、黑色长裤、蓝色靴子，神情紧张地向前奔跑\"], \"props\": [\"少年手持一把银色长剑，腰间剑鞘呈棕色\"], \"scene\": \"干燥的荒野地面上，少年身后扬起巨大的尘土云\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 5.0, \"people\": [\"蓝发少年，蓝白相间上衣、黑色长裤，闭眼张嘴大笑并向右侧身跃起\"], \"props\": [\"少年手中握持一把长弓，弓身为木色\"], \"scene\": \"背景为白色放射状速度线，左侧有一只张着大嘴的灰绿色奇幻兽\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.5, \"t1\": 5.0, \"region\": \"中心\", \"what\": \"少年手中的道具从长剑变为长弓，且剑鞘消失\", \"confidence\": \"高\"}, {\"t0\": 0.75, \"t1\": 2.38, \"region\": \"左上|上中|右上\", \"what\": \"尘土中浮现出多只灰绿色奇幻兽的头部和身体\", \"confidence\": \"高\"}, {\"t0\": 2.88, \"t1\": 5.0, \"region\": \"中心\", \"what\": \"左侧奇幻兽头上出现深色X形标记\", \"confidence\": \"高\"}]}",
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 2.5,
+      "t1": 5.0,
+      "region": "中心",
+      "what": "少年手中的道具从长剑变为长弓，且剑鞘消失",
+      "confidence": "高"
+     },
+     {
+      "t0": 0.75,
+      "t1": 2.38,
+      "region": "左上|上中|右上",
+      "what": "尘土中浮现出多只灰绿色奇幻兽的头部和身体",
+      "confidence": "高"
+     },
+     {
+      "t0": 2.88,
+      "t1": 5.0,
+      "region": "中心",
+      "what": "左侧奇幻兽头上出现深色X形标记",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.5,
+    "items": {
+     "score": 0.5,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.75,
+       1.12,
+       2.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "蓝发少年在前方奔跑，身后尘土中多只张大嘴的灰绿色生物紧随其后。"
+     },
+     "elf3-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.88,
+       3.5
+      ],
+      "evidence_on_frames": true,
+      "reason": "左侧灰绿色生物头部出现深色X形标记，眼睛变为叉形。"
+     },
+     "elf3-S3-F3": {
+      "status": "FAIL",
+      "evidence": [
+       2.88,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "被打倒生物出现时，少年在旁跃起但手中握着长弓，未见挥剑。"
+     }
+    },
+    "fact_fail": true,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.5,
+     "t1": 5.0,
+     "region": "中心",
+     "evidence": "少年手中的道具从银色长剑变为木色长弓，且腰间剑鞘消失。",
+     "severity": "重",
+     "uncertain": ""
+    },
+    {
+     "t0": 2.88,
+     "t1": 5.0,
+     "region": "左侧",
+     "evidence": "左侧生物头部突然出现深色X形标记。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s3c3",
+   "seg": 3,
+   "sample": "u3",
+   "observe": {
+    "key": "fc25acfee75fcc7c086254ffff077b454e8ad7f23654ebbeb54b8e6eca875fb0",
+    "cached": false,
+    "elapsed_s": 6.78,
+    "usage": {
+     "prompt_tokens": 6057,
+     "completion_tokens": 424,
+     "total_tokens": 6481,
+     "prompt_tokens_details": {
+      "cached_tokens": 5888
+     },
+     "prompt_cache_hit_tokens": 5888,
+     "prompt_cache_miss_tokens": 169
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "5f9a25538cf40fd74fd3085cb5d97f55396e055ce13b525019c1ca4734dc5de1",
+    "cached": false,
+    "elapsed_s": 5.84,
+    "usage": {
+     "prompt_tokens": 8517,
+     "completion_tokens": 502,
+     "total_tokens": 9019,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 7877
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\":[{\"t0\":0.0,\"t1\":1.25,\"people\":[\"主角：深蓝色乱翘短发，白色内衬、蓝色短袖外套、深蓝色长裤，表情严肃专注，双手握剑向前奔跑\"],\"props\":[\"剑：主角手持，1把，金属，银色剑身、棕色剑柄\",\"剑鞘：主角腰间，1个，棕色\"],\"scene\":\"荒野土地，背景有巨大烟尘/尘土云，天空浅蓝带放射状线条\",\"text\":\"无\"},{\"t0\":1.75,\"t1\":2.38,\"people\":[\"主角：深蓝色乱翘短发，白色内衬、蓝色短袖外套、深蓝色长裤，表情自信微笑，双手握剑向前奔跑\"],\"props\":[\"剑：主角手持，1把，金属，银色剑身、棕色剑柄\",\"剑鞘：主角腰间，1个，棕色\",\"绿色小恐龙：背景烟尘中，多只，绿色皮肤、红色大嘴\",\"棕色小恐龙：背景烟尘中，1只，棕色皮肤\"],\"scene\":\"荒野土地，背景有巨大烟尘/尘土云，多只小恐龙从烟尘中追出\",\"text\":\"无\"},{\"t0\":2.5,\"t1\":5.0,\"people\":[\"主角：深蓝色乱翘短发，白色内衬、蓝色短袖外套、深蓝色长裤，闭眼大笑，身体向后仰/跳跃，双手握着背后的弓\",\"恐龙：左侧，绿色皮肤，头上有一个黑色×形标记，张嘴露出牙齿，表情惊讶/痛苦\"],\"scene\":\"白色放射状背景\",\"text\":\"无\"}],\"anomalies\":[{\"t0\":2.5,\"t1\":5.0,\"region\":\"中心\",\"what\":\"主角手中武器从剑突然变成弓（背后原本的剑也消失，腰间的剑鞘消失），背景从荒野烟尘突变为白色放射状线条，恐龙头上出现黑色×形标记\",\"confidence\":\"高\"}]}",
+   "observation": {
+    "shots": 3,
+    "anomalies": [
+     {
+      "t0": 2.5,
+      "t1": 5.0,
+      "region": "中心",
+      "what": "主角手中武器从剑突然变成弓（背后原本的剑也消失，腰间的剑鞘消失），背景从荒野烟尘突变为白色放射状线条，恐龙头上出现黑色×形标记",
+      "confidence": "高"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.3333,
+    "items": {
+     "score": 0.3333,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 0.5,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "elf3-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       1.75,
+       2.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "主角在前方奔跑，身后烟尘中多只张大红嘴的生物追出。"
+     },
+     "elf3-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.75,
+       2.88
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面左侧生物头上出现黑色×形标记，嘴张开。"
+     },
+     "elf3-S3-F3": {
+      "status": "PARTIAL",
+      "evidence": [
+       2.5,
+       2.75,
+       2.88
+      ],
+      "evidence_on_frames": true,
+      "reason": "男孩在生物旁边跃起，但手中武器为弓，未见挥剑动作。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 2.5,
+     "t1": 5.0,
+     "region": "中心/主角手部",
+     "evidence": "主角手中武器从剑突然变成弓，腰间剑鞘消失，背景从烟尘突变为白色放射状线条。",
+     "severity": "重",
+     "uncertain": ""
+    }
+   ]
+  }
+ ],
+ "l1": {
+  "windows": {
+   "s1c1": [
+    {
+     "t": 2.75,
+     "box": [
+      0,
+      0,
+      1188,
+      675
+     ]
+    },
+    {
+     "t": 4.5,
+     "box": [
+      0,
+      45,
+      1188,
+      675
+     ]
+    }
+   ],
+   "s1c2": [
+    {
+     "t": 3.5,
+     "box": [
+      0,
+      0,
+      1188,
+      675
+     ]
+    },
+    {
+     "t": 5.0,
+     "box": [
+      0,
+      0,
+      1234,
+      675
+     ]
+    }
+   ],
+   "s1c3": [
+    {
+     "t": 3.0,
+     "box": [
+      0,
+      90,
+      1280,
+      675
+     ]
+    },
+    {
+     "t": 4.25,
+     "box": [
+      0,
+      90,
+      1234,
+      675
+     ]
+    }
+   ],
+   "s2c1": [
+    {
+     "t": 0.0,
+     "box": [
+      1005,
+      675,
+      1097,
+      720
+     ]
+    },
+    {
+     "t": 3.25,
+     "box": [
+      548,
+      0,
+      1188,
+      135
+     ]
+    }
+   ],
+   "s2c2": [
+    {
+     "t": 1.5,
+     "box": [
+      411,
+      135,
+      1188,
+      720
+     ]
+    },
+    {
+     "t": 0.25,
+     "box": [
+      411,
+      675,
+      457,
+      720
+     ]
+    }
+   ],
+   "s2c3": [
+    {
+     "t": 1.0,
+     "box": [
+      228,
+      0,
+      1280,
+      675
+     ]
+    },
+    {
+     "t": 0.0,
+     "box": [
+      228,
+      360,
+      274,
+      405
+     ]
+    }
+   ],
+   "s3c1": [
+    {
+     "t": 3.0,
+     "box": [
+      0,
+      0,
+      1280,
+      720
+     ]
+    },
+    {
+     "t": 1.75,
+     "box": [
+      182,
+      45,
+      914,
+      720
+     ]
+    }
+   ],
+   "s3c2": [
+    {
+     "t": 4.25,
+     "box": [
+      182,
+      180,
+      1097,
+      405
+     ]
+    },
+    {
+     "t": 3.0,
+     "box": [
+      182,
+      180,
+      1142,
+      225
+     ]
+    }
+   ],
+   "s3c3": [
+    {
+     "t": 0.0,
+     "box": [
+      0,
+      0,
+      1280,
+      720
+     ]
+    },
+    {
+     "t": 1.0,
+     "box": [
+      0,
+      0,
+      1280,
+      720
+     ]
+    }
+   ]
+  },
+  "rows": [
+   {
+    "unit": "s1c1",
+    "variant": "L1",
+    "window_t": 2.75,
+    "box": [
+     0,
+     0,
+     1188,
+     675
+    ],
+    "call": {
+     "key": "91b998a484ffaccb24a32da39746eb6a665f21e2a55ffea71ce2eecf408e0fc2",
+     "cached": false,
+     "elapsed_s": 5.64,
+     "usage": {
+      "prompt_tokens": 3082,
+      "completion_tokens": 311,
+      "total_tokens": 3393,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3082
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 2.5,
+     "t1": 3.0,
+     "region": "整幅画面",
+     "evidence": "t=2.50s 至 t=2.62s 发生场景硬切，从蓝发男性角色特写切换至精灵女性与小兽跳舞，符合分镜 Panel 1 到 Panel 2 的叙事顺序。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c1",
+    "variant": "L1",
+    "window_t": 4.5,
+    "box": [
+     0,
+     45,
+     1188,
+     675
+    ],
+    "call": {
+     "key": "8fb6ec36107e065e45f1dc937d27a67758bcfc334cb5f335fee1bfd7bf53015a",
+     "cached": false,
+     "elapsed_s": 13.08,
+     "usage": {
+      "prompt_tokens": 2677,
+      "total_tokens": 2918,
+      "completion_tokens": 241,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2172
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 3.75,
+     "t1": 4.75,
+     "region": "中心及周围画面",
+     "evidence": "4.25s至4.62s期间，角色动作连贯，无任何物体凭空出现或消失，表情与肢体正常，画面无闪烁撕裂。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c2",
+    "variant": "L1",
+    "window_t": 3.5,
+    "box": [
+     0,
+     0,
+     1188,
+     675
+    ],
+    "call": {
+     "key": "3c145d7fbcef98a7a3d5e88557940974662ca47c1ce76340024e298969f22a79",
+     "cached": false,
+     "elapsed_s": 4.78,
+     "usage": {
+      "prompt_tokens": 3082,
+      "completion_tokens": 236,
+      "total_tokens": 3318,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3082
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 3.25,
+     "t1": 3.75,
+     "region": "全框",
+     "evidence": "标记的 3.25–3.75 秒窗口对应从 Panel 1 到 Panel 2 的硬切；Panel 2 的内容（精灵少女、小怪兽、音符）自然延续，没有错误。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c2",
+    "variant": "L1",
+    "window_t": 5.0,
+    "box": [
+     0,
+     0,
+     1234,
+     675
+    ],
+    "call": {
+     "key": "b7409fb1357d6272ca9d2c5c0beed8131d3a6f5b0f677dda908d2c4e32fb8817",
+     "cached": false,
+     "elapsed_s": 9.32,
+     "usage": {
+      "prompt_tokens": 1867,
+      "total_tokens": 2074,
+      "completion_tokens": 207,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 1404
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.75,
+     "t1": 5.25,
+     "region": "中心区域",
+     "evidence": "4.75秒至5.0秒连续帧显示小生物跳跃动作及音符特效，与分镜格(Panel 2)表现一致，无异常突变。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c3",
+    "variant": "L1",
+    "window_t": 3.0,
+    "box": [
+     0,
+     90,
+     1280,
+     675
+    ],
+    "call": {
+     "key": "bdaff8ab7b76a63da6c8e27eedb65d895069f988ee0423cf4cb772c71d55b023",
+     "cached": false,
+     "elapsed_s": 10.15,
+     "usage": {
+      "prompt_tokens": 3082,
+      "total_tokens": 3372,
+      "completion_tokens": 290,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2556
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 2.75,
+     "t1": 3.25,
+     "region": "中心约在中心，像素框 x 0–1280，y 90–675",
+     "evidence": "在约 3.00s 处，画面从单人特写镜头切换至另一场景（少女与跳舞的小动物），并未在同一镜头内发生物体凭空出现或消失、变形、变色等生成错误。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c3",
+    "variant": "L1",
+    "window_t": 4.25,
+    "box": [
+     0,
+     90,
+     1234,
+     675
+    ],
+    "call": {
+     "key": "9937c0eb9dac9766d1cab0005ea0a49e1e9a36e944ec86aa78c811ad1c0a2f9c",
+     "cached": false,
+     "elapsed_s": 11.37,
+     "usage": {
+      "prompt_tokens": 3082,
+      "total_tokens": 3360,
+      "completion_tokens": 278,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2556
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.0,
+     "t1": 4.5,
+     "region": "中心偏右，小兽及其周围音乐符号",
+     "evidence": "4.00s–4.50s 之间小兽的跳舞动作连续，肢体、尾巴、表情和音乐符号均未出现凭空出现、消失或变形，符合分镜 Panel 2 的跳舞场景。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c1",
+    "variant": "L1",
+    "window_t": 0.0,
+    "box": [
+     1005,
+     675,
+     1097,
+     720
+    ],
+    "call": {
+     "key": "6a7fdb437019113316a3ddfdfd77c8f8bd43e040e4b12334a2eb7d8e10409c57",
+     "cached": false,
+     "elapsed_s": 4.67,
+     "usage": {
+      "prompt_tokens": 1884,
+      "completion_tokens": 243,
+      "total_tokens": 2127,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1884
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.25,
+     "region": "右下（x 1005–1097, y 675–720）",
+     "evidence": "标记区域在F01–F03中始终为连续的紫色衣袖纹理，未见物体凭空出现、消失或材质突变；与分镜格Panel 3中角色伸手动作一致。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c1",
+    "variant": "L1",
+    "window_t": 3.25,
+    "box": [
+     548,
+     0,
+     1188,
+     135
+    ],
+    "call": {
+     "key": "d8affc0046ed33ac7fc0ca3133ec1898ac3c244f59df2ac12e264834c974fcdf",
+     "cached": false,
+     "elapsed_s": 5.2,
+     "usage": {
+      "prompt_tokens": 3062,
+      "completion_tokens": 338,
+      "total_tokens": 3400,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3062
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 3.0,
+     "t1": 3.5,
+     "region": "右上区域（x 548–1188, y 0–135）",
+     "evidence": "框内只有前景手部的指尖与背景速度线，逐帧只发生轻微位移，无可疑闪烁、消失、变形或凭空出现的元素。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c2",
+    "variant": "L1",
+    "window_t": 1.5,
+    "box": [
+     411,
+     135,
+     1188,
+     720
+    ],
+    "call": {
+     "key": "b74c9784d5d0e53d2befc90d371cf4de8464358f823bc7922e82ef2287911bb7",
+     "cached": false,
+     "elapsed_s": 6.66,
+     "usage": {
+      "prompt_tokens": 3067,
+      "completion_tokens": 291,
+      "total_tokens": 3358,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3067
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 1.25,
+     "t1": 1.75,
+     "region": "x 411–1188, y 135–720",
+     "evidence": "1.25-1.50秒手部连续稳定，手指数量和形态正常；1.62秒起切换为角色面部特写，分镜格Panel 3→Panel 4对应这一镜头切换，角色表情和汗滴属于正常表演",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c2",
+    "variant": "L1",
+    "window_t": 0.25,
+    "box": [
+     411,
+     675,
+     457,
+     720
+    ],
+    "call": {
+     "key": "da9b18e1eb731b378d58c69e1cae7ea5a0a0cb2ebd5552ec5091ebd5603a05fc",
+     "cached": false,
+     "elapsed_s": 9.1,
+     "usage": {
+      "prompt_tokens": 2684,
+      "completion_tokens": 296,
+      "total_tokens": 2980,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2684
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.12,
+     "t1": 0.5,
+     "region": "画面中下方，像素框 x 411–457，y 675–720",
+     "evidence": "可疑窗口内的标记区域始终只是放射状速度线背景的一部分；随动画镜头缩放或压缩，速度线的密度和明暗有变化，但框内没有出现独立物体、色块或文字。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c3",
+    "variant": "L1",
+    "window_t": 1.0,
+    "box": [
+     228,
+     0,
+     1280,
+     675
+    ],
+    "call": {
+     "key": "5317f9b6597283a20ed941af65a9dc2f091d50f6eedea32c3cd80f607c771dd4",
+     "cached": false,
+     "elapsed_s": 7.27,
+     "usage": {
+      "prompt_tokens": 3082,
+      "completion_tokens": 369,
+      "total_tokens": 3451,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3082
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.75,
+     "t1": 1.25,
+     "region": "中心约在中心，像素框 x 228–1280，y 0–675",
+     "evidence": "0.75s 至 1.0s 出现的带脸深色团块及其向右扩展的拖影，与分镜格 Panel 3 中角色所在位置的剪影及运动表现相符；1.12s 后拖影消失，手掌的五指结构连贯，没有变形。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c3",
+    "variant": "L1",
+    "window_t": 0.0,
+    "box": [
+     228,
+     360,
+     274,
+     405
+    ],
+    "call": {
+     "key": "fe93fe715994d5b8ff85c2deaaa7103c60014617d1ec45de0700ce85008468fc",
+     "cached": false,
+     "elapsed_s": 4.8,
+     "usage": {
+      "prompt_tokens": 1877,
+      "completion_tokens": 252,
+      "total_tokens": 2129,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1877
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.25,
+     "region": "左中，像素框 x 228–274，y 360–405",
+     "evidence": "0.00s–0.25s 框内始终是同一远处剪影的下部，仅出现正常线条/边缘像素位移，无消失、数量或材质突变；分镜格 Panel 3 中对应远景剪影构图与此一致。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c1",
+    "variant": "L1",
+    "window_t": 3.0,
+    "box": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "e2c0de5b15845b77e5c2bcfd0aec9974864ff03feb3128f986e300ca09f3289b",
+     "cached": false,
+     "elapsed_s": 4.55,
+     "usage": {
+      "prompt_tokens": 3082,
+      "completion_tokens": 206,
+      "total_tokens": 3288,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3082
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 2.75,
+     "t1": 3.25,
+     "region": "画面中心区域",
+     "evidence": "2.75s-2.88s为主角蓄力，3.00s插入刀光帧，3.12s切至踢击画面；与分镜格Panel 5到Panel 6的叙事顺序一致。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c1",
+    "variant": "L1",
+    "window_t": 1.75,
+    "box": [
+     182,
+     45,
+     914,
+     720
+    ],
+    "call": {
+     "key": "aad2d826069f2466a0ee154b493616897391f321e20f5f6a444ba0b2efb32ee4",
+     "cached": false,
+     "elapsed_s": 7.39,
+     "usage": {
+      "prompt_tokens": 3066,
+      "completion_tokens": 309,
+      "total_tokens": 3375,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3066
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 1.5,
+     "t1": 2.0,
+     "region": "中心 x182–914, y45–720",
+     "evidence": "连续运动帧之间主体、怪物、剑及背景的形体和数量都稳定，只有正常的奔跑和灰尘运动；没有生成错误。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c2",
+    "variant": "L1",
+    "window_t": 4.25,
+    "box": [
+     182,
+     180,
+     1097,
+     405
+    ],
+    "call": {
+     "key": "9d2362843c07c49b0a3c07d43964cfa79072a5f6ca35abc13eb30d66f9a5e311",
+     "cached": false,
+     "elapsed_s": 7.29,
+     "usage": {
+      "prompt_tokens": 3077,
+      "completion_tokens": 318,
+      "total_tokens": 3395,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3077
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.0,
+     "t1": 4.5,
+     "region": "中心约在中心，像素框 x 182–1097，y 180–405",
+     "evidence": "4.00s–4.50s 框内怪物眼睛、X 图案、少年面部及肩甲连续稳定，无物体凭空出现或消失，无材质突变与撕裂",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c2",
+    "variant": "L1",
+    "window_t": 3.0,
+    "box": [
+     182,
+     180,
+     1142,
+     225
+    ],
+    "call": {
+     "key": "331ab1e6f5127762836516eff904de4e0e059494cc77b5724d2ba6ad6733fbc3",
+     "cached": false,
+     "elapsed_s": 6.04,
+     "usage": {
+      "prompt_tokens": 3002,
+      "completion_tokens": 237,
+      "total_tokens": 3239,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3002
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 2.75,
+     "t1": 3.25,
+     "region": "中心偏上，怪物眼部及男孩头顶附近",
+     "evidence": "2.88s 的光效与十字标记在分镜格 Panel 6 中均为角色设定内的战斗表现，非生成错误",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c3",
+    "variant": "L1",
+    "window_t": 0.0,
+    "box": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "0ec24f6a5ce3304431f7294f869274ebb0cca2fd54cb21b65edd25f4406da225",
+     "cached": false,
+     "elapsed_s": 5.11,
+     "usage": {
+      "prompt_tokens": 1867,
+      "completion_tokens": 218,
+      "total_tokens": 2085,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1867
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.25,
+     "region": "全画面",
+     "evidence": "0.00s-0.25s 角色奔跑，尘土云连续运动，无凭空出现或消失；0.75s 怪物从尘埃中显现，与分镜第5格相符。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c3",
+    "variant": "L1",
+    "window_t": 1.0,
+    "box": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "3a60be3cc9411ba20224f889e7d0905d3fc7354a617cbb741d6b583da561e528",
+     "cached": false,
+     "elapsed_s": 14.15,
+     "usage": {
+      "prompt_tokens": 3082,
+      "total_tokens": 3400,
+      "completion_tokens": 318,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2556
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.75,
+     "t1": 1.25,
+     "region": "全画面尘埃云区域",
+     "evidence": "生物从尘埃中逐渐显现是漫画分镜中表现群体冲锋的常见手法，分镜格Panel 5明确展示了多只生物环绕主角的构图，视频帧的显现顺序与分镜一致，未出现凭空出现或消失、道具突变、色块异常等生成错误。",
+     "type": "合法差异"
+    }
+   }
+  ]
+ },
+ "l1b": {
+  "windows": {
+   "s1c1": [
+    {
+     "t": 2.0,
+     "box": [
+      365,
+      585,
+      502,
+      720
+     ]
+    },
+    {
+     "t": 2.75,
+     "box": [
+      0,
+      0,
+      91,
+      675
+     ]
+    }
+   ],
+   "s1c2": [
+    {
+     "t": 5.0,
+     "box": [
+      868,
+      45,
+      1097,
+      135
+     ]
+    }
+   ],
+   "s1c3": [
+    {
+     "t": 3.0,
+     "box": [
+      0,
+      90,
+      91,
+      495
+     ]
+    }
+   ],
+   "s2c1": [
+    {
+     "t": 0.0,
+     "box": [
+      1005,
+      675,
+      1097,
+      720
+     ]
+    }
+   ],
+   "s2c2": [
+    {
+     "t": 1.5,
+     "box": [
+      1097,
+      135,
+      1188,
+      180
+     ]
+    }
+   ],
+   "s2c3": [
+    {
+     "t": 1.0,
+     "box": [
+      1097,
+      0,
+      1280,
+      450
+     ]
+    }
+   ],
+   "s3c1": [
+    {
+     "t": 0.5,
+     "box": [
+      1051,
+      270,
+      1097,
+      360
+     ]
+    },
+    {
+     "t": 3.0,
+     "box": [
+      0,
+      0,
+      1280,
+      720
+     ]
+    }
+   ],
+   "s3c2": [
+    {
+     "t": 0.0,
+     "box": [
+      1051,
+      0,
+      1097,
+      45
+     ]
+    },
+    {
+     "t": 2.75,
+     "box": [
+      868,
+      495,
+      914,
+      585
+     ]
+    }
+   ],
+   "s3c3": [
+    {
+     "t": 0.0,
+     "box": [
+      45,
+      0,
+      228,
+      135
+     ]
+    },
+    {
+     "t": 2.5,
+     "box": [
+      0,
+      90,
+      91,
+      315
+     ]
+    }
+   ]
+  },
+  "rows": [
+   {
+    "unit": "s1c1",
+    "variant": "L1b",
+    "window_t": 2.0,
+    "box": [
+     365,
+     585,
+     502,
+     720
+    ],
+    "call": {
+     "key": "922bd6a42554b4618d62392b096befc74993ce64acbaff01165a4aecdaa72e2e",
+     "cached": false,
+     "elapsed_s": 6.39,
+     "usage": {
+      "prompt_tokens": 3179,
+      "completion_tokens": 289,
+      "total_tokens": 3468,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3051
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 1.75,
+     "t1": 2.25,
+     "region": "中心约在下中，像素框 x 365–502，y 585–720",
+     "evidence": "框内始终为角色肩部的护肩、棕色皮带及带X形装饰的银色皮带扣，相邻帧之间没有变化。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c1",
+    "variant": "L1b",
+    "window_t": 2.75,
+    "box": [
+     0,
+     0,
+     91,
+     675
+    ],
+    "call": {
+     "key": "3f23db7508e4af9bd3b014942d4f3a1c39994d694aebc4dc9d94b55d66656abd",
+     "cached": false,
+     "elapsed_s": 4.94,
+     "usage": {
+      "prompt_tokens": 3375,
+      "completion_tokens": 313,
+      "total_tokens": 3688,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3247
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 2.5,
+     "t1": 3.0,
+     "region": "左中，x0–91, y0–675",
+     "evidence": "框内场景在2.62s后从空白切换为棕榈树树干，与分镜Panel 2的棕榈树背景一致；该切换为镜头拼接/机位变化导致的背景更新，并非凭空出现的道具或异常",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c2",
+    "variant": "L1b",
+    "window_t": 5.0,
+    "box": [
+     868,
+     45,
+     1097,
+     135
+    ],
+    "call": {
+     "key": "cc18bd9cf5a0370bfd1167b838f56b9bda861f7390bd19a6f980750418002f36",
+     "cached": false,
+     "elapsed_s": 4.21,
+     "usage": {
+      "prompt_tokens": 1971,
+      "completion_tokens": 209,
+      "total_tokens": 2180,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1843
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.75,
+     "t1": 5.25,
+     "region": "右上区域 x 868–1097, y 45–135",
+     "evidence": "标记框内仅为空白天空背景和左上角的棕榈叶边缘，未见任何角色、道具或异常色块；前后帧内容稳定，无凭空出现或消失的物体。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c3",
+    "variant": "L1b",
+    "window_t": 3.0,
+    "box": [
+     0,
+     90,
+     91,
+     495
+    ],
+    "call": {
+     "key": "89116b9e356b1c7397eaf4775374bb3f2518e352b2ea8ddd14198a66952ffaee",
+     "cached": false,
+     "elapsed_s": 27.59,
+     "usage": {
+      "prompt_tokens": 3270,
+      "total_tokens": 3602,
+      "completion_tokens": 332,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2656
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 2.75,
+     "t1": 3.25,
+     "region": "左侧竖长条区域（x 0–91, y 90–495）",
+     "evidence": "2.75s–2.88s 框内为角色面部特写的白色背景和发丝边缘；3.00s 起切换至丛林场景，框内被棕榈树干占据，3.00s–3.25s 之间树干纹理与位置保持稳定，无凭空出现或拼接错误。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c1",
+    "variant": "L1b",
+    "window_t": 0.0,
+    "box": [
+     1005,
+     675,
+     1097,
+     720
+    ],
+    "call": {
+     "key": "cf3e771af3f6ffd9372ca6a783e4dbe0bc4c22945b4020ab23c18f727806397a",
+     "cached": false,
+     "elapsed_s": 4.61,
+     "usage": {
+      "prompt_tokens": 1972,
+      "completion_tokens": 207,
+      "total_tokens": 2179,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1844
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.25,
+     "region": "右下角",
+     "evidence": "框内仅有角色紫色衣袖的纯色区域，无多出物体、道具或异常标记；与分镜Panel 3中对应的紫色袖口一致，属于绘画风格差异与轻微构图偏移。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c2",
+    "variant": "L1b",
+    "window_t": 1.5,
+    "box": [
+     1097,
+     135,
+     1188,
+     180
+    ],
+    "call": {
+     "key": "53646faa532d2765e16c3a0cd412298ba47c721445086aa926860f1027aa81cf",
+     "cached": false,
+     "elapsed_s": 4.84,
+     "usage": {
+      "prompt_tokens": 3221,
+      "completion_tokens": 316,
+      "total_tokens": 3537,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3093
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 1.25,
+     "t1": 1.75,
+     "region": "画面右上角（x 1097–1188，y 135–180）",
+     "evidence": "1.25s–1.50s 框内仅包含放射状背景的速度线/模糊，没有独立的物体或人物部分；1.62s–1.75s 因景别切换为角色面部特写，框内变为头发和背景，属于正常的镜头切换构图差异。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c3",
+    "variant": "L1b",
+    "window_t": 1.0,
+    "box": [
+     1097,
+     0,
+     1280,
+     450
+    ],
+    "call": {
+     "key": "3ccfff55c6e0f6212491f76bc7a42d3c44bd8b5bcc4ff64f92f12290f62bc9f3",
+     "cached": false,
+     "elapsed_s": 4.81,
+     "usage": {
+      "prompt_tokens": 3271,
+      "completion_tokens": 324,
+      "total_tokens": 3595,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3143
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "DEFECT",
+     "t0": 0.75,
+     "t1": 1.25,
+     "region": "画面右上（x 1097–1280，y 0–450）",
+     "evidence": "在 t=1.00s 帧中，该区域出现一帧突然的大块深色阴影/模糊轮廓，前后帧（0.88s、1.12s）均为干净的放射状速度线背景，该阴影未在分镜中找到对应内容，且仅持续约一帧。",
+     "type": "短时错误"
+    }
+   },
+   {
+    "unit": "s3c1",
+    "variant": "L1b",
+    "window_t": 0.5,
+    "box": [
+     1051,
+     270,
+     1097,
+     360
+    ],
+    "call": {
+     "key": "3637ee0e5cd27d081055b5b3aac1cd3b8150420309b4cd84346aa701e643cbf4",
+     "cached": false,
+     "elapsed_s": 4.54,
+     "usage": {
+      "prompt_tokens": 2843,
+      "completion_tokens": 247,
+      "total_tokens": 3090,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2715
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.25,
+     "t1": 0.75,
+     "region": "中心约在右中 (1051-1097, 270-360)",
+     "evidence": "该区域中的棕色怪兽头部与分镜格中的怪物轮廓一致，属于正常的背景填充与景深表现，并非凭空多出的道具或错误色块。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c1",
+    "variant": "L1b",
+    "window_t": 3.0,
+    "box": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "849ce84d9b9e6edc9dd2b02dbf2a4e4053df6c3e9356c237ca4e6a09416ee5ff",
+     "cached": false,
+     "elapsed_s": 36.54,
+     "usage": {
+      "prompt_tokens": 3170,
+      "total_tokens": 3522,
+      "completion_tokens": 352,
+      "prompt_tokens_details": {
+       "cached_tokens": 256,
+       "image_tokens": 2556
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 2.75,
+     "t1": 3.25,
+     "region": "中心全画面",
+     "evidence": "2.75-2.88s展示少年挥剑动作，3.00s为黑场白光特效，3.12-3.25s为少年与怪兽对峙，动作和角色均与分镜5、6的连续动作一致。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c2",
+    "variant": "L1b",
+    "window_t": 0.0,
+    "box": [
+     1051,
+     0,
+     1097,
+     45
+    ],
+    "call": {
+     "key": "917afd1e5df25372e7fceb7f465731e328f7b4271e6c4cfea26a67c674b8acc0",
+     "cached": false,
+     "elapsed_s": 21.32,
+     "usage": {
+      "prompt_tokens": 1960,
+      "total_tokens": 2118,
+      "completion_tokens": 158,
+      "prompt_tokens_details": {
+       "cached_tokens": 256,
+       "image_tokens": 1408
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.25,
+     "region": "右上角（x 1051–1097，y 0–45）",
+     "evidence": "框内仅见蓝天背景，既无角色也无道具；分镜格中天空区域也对应蓝色背景，前后帧无异常变化。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c2",
+    "variant": "L1b",
+    "window_t": 2.75,
+    "box": [
+     868,
+     495,
+     914,
+     585
+    ],
+    "call": {
+     "key": "73029e4b28a4912ba11d3a7b61449985ff969cb2e04c498127ad9e6c7ef52a06",
+     "cached": false,
+     "elapsed_s": 21.12,
+     "usage": {
+      "prompt_tokens": 3264,
+      "total_tokens": 3608,
+      "completion_tokens": 344,
+      "prompt_tokens_details": {
+       "cached_tokens": 256,
+       "image_tokens": 2651
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 2.5,
+     "t1": 3.0,
+     "region": "画面右下，像素框 x 868–914，y 495–585",
+     "evidence": "2.50s–2.62s 框内为角色戴黑色手套的握拳及剑柄，2.75s 起镜头切换至近景特写，该构图区域变为放射状速度线背景。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c3",
+    "variant": "L1b",
+    "window_t": 0.0,
+    "box": [
+     45,
+     0,
+     228,
+     135
+    ],
+    "call": {
+     "key": "49594a34c523226efd3a830529dca9b2f310c236383485b4adc9717bb33600f3",
+     "cached": false,
+     "elapsed_s": 4.4,
+     "usage": {
+      "prompt_tokens": 1970,
+      "completion_tokens": 275,
+      "total_tokens": 2245,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1842
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.25,
+     "region": "左上区域（x 45–228，y 0–135）",
+     "evidence": "框内前后帧仅见天空及尘土云边缘，扬尘形态随奔跑动作自然微调，未出现多余道具、角色异常色块或闪烁撕裂。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c3",
+    "variant": "L1b",
+    "window_t": 2.5,
+    "box": [
+     0,
+     90,
+     91,
+     315
+    ],
+    "call": {
+     "key": "1fe9c01ead24b37199ad440f7eab46f7a4f677200f55b146e9a8b7b2c72718ad",
+     "cached": false,
+     "elapsed_s": 5.0,
+     "usage": {
+      "prompt_tokens": 3254,
+      "completion_tokens": 346,
+      "total_tokens": 3600,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3126
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 2.25,
+     "t1": 2.75,
+     "region": "左上角像素框 x 0–91, y 90–315",
+     "evidence": "2.25–2.38秒框内为天空和烟尘；2.50秒后切至特写，框内为怪物头壳局部。分镜格 Panel 5 为全景，Panel 6 为特写且怪物头部是画面主体，框内内容与分镜相吻合，属于分镜切换造成的合法取景差异。",
+     "type": "合法差异"
+    }
+   }
+  ]
+ },
+ "spec": [
+  {
+   "unit": "s1c1",
+   "sample": "u1",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "58e2acd008b8cef43b6cb81cebeb3fe91cd8971e4e3813b375af11dafa68812a",
+     "cached": false,
+     "elapsed_s": 2.09,
+     "usage": {
+      "prompt_tokens": 603,
+      "completion_tokens": 224,
+      "total_tokens": 827,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 603
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "[opening close-up] Exactly one character is visible.",
+       "status": "CONSISTENT",
+       "quote": "深蓝色短发带一撮浅色挑染的男性角色"
+      },
+      {
+       "spec": "[small animal] On the right, one small, chubby, reptilian monster wearing a patterned bandana collar is surrounded by floating musical notes.",
+       "status": "NOT_OBSERVED",
+       "quote": "棕色小型兽形生物，站立着，张嘴笑，双臂摆动，尾巴摇摆"
+      },
+      {
+       "spec": "[Character 3 (elf)] long straight silver-white hair with neat bangs and longer sidelocks; fair skin with purple eyes, prominent pointed elf ears.",
+       "status": "NOT_OBSERVED",
+       "quote": "银灰色长发的精灵耳女性"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c1",
+   "sample": "u2",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "76c1ff89c2653f3f42cd9bd51dccd0593769fdfb2d7a5db18ac1c6bdda55b3ae",
+     "cached": false,
+     "elapsed_s": 8.61,
+     "usage": {
+      "prompt_tokens": 585,
+      "total_tokens": 858,
+      "completion_tokens": 273,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "[opening close-up] Exactly one character is visible. (allowed: none)",
+       "status": "CONSISTENT",
+       "quote": "黑发带浅色挑染的男孩，穿蓝色立领上衣，面带微笑，表情由微笑变为张嘴说话"
+      },
+      {
+       "spec": "[small animal] On the right, one small, chubby, reptilian monster wearing a patterned bandana collar is surrounded by floating musical notes.",
+       "status": "CONSISTENT",
+       "quote": "棕色小兽，站在沙地上，张嘴开心，双手举起；小兽脖子佩戴项圈；小兽右侧有两个黑色音符符头"
+      },
+      {
+       "spec": "[Character 3 (elf)] long straight silver-white hair with neat bangs and longer sidelocks; fair skin with purple eyes, prominent pointed elf ears (allowed: eye colour not checked)",
+       "status": "CONSISTENT",
+       "quote": "银发紫瞳的长耳精灵女孩，穿紫色长袍，坐在地上，右手食指指向右侧"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c1",
+   "sample": "u3",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "7bba1ed20dd016dc9e28388adfd225e5ef2af71fa379eefc7d835d57f6762a94",
+     "cached": false,
+     "elapsed_s": 2.35,
+     "usage": {
+      "prompt_tokens": 587,
+      "completion_tokens": 357,
+      "total_tokens": 944,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 587
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Opening close-up: exactly one character is visible (allowed: none)",
+       "status": "CONSISTENT",
+       "quote": "男性角色：深蓝色短发带浅色挑染，穿带白色镶边的蓝色上衣、灰色铠甲，表情从微笑变为张嘴笑，头部微动"
+      },
+      {
+       "spec": "On the right, one small, chubby, reptilian monster wearing a patterned bandana collar is surrounded by floating musical notes (allowed: musical notes may be absent)",
+       "status": "CONSISTENT",
+       "quote": "小型棕色兽：全身棕色毛发、尖耳、胸前浅色，张开双臂跳着舞"
+      },
+      {
+       "spec": "Character 3 (elf): long straight silver-white hair with neat bangs and longer sidelocks",
+       "status": "CONSISTENT",
+       "quote": "女性角色：银色长直发、精灵耳，穿紫色长袍，坐在地上，表情从张嘴笑变为抿嘴担忧，手指向右侧"
+      },
+      {
+       "spec": "Character 3 (elf): fair skin with purple eyes, prominent pointed elf ears (allowed: eye colour not checked)",
+       "status": "CONSISTENT",
+       "quote": "女性角色：银色长直发、精灵耳，穿紫色长袍，坐在地上，表情从张嘴笑变为抿嘴担忧，手指向右侧"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c2",
+   "sample": "u1",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "efa20e9d3200d6bd45a563d92b2aef74996941ab3bc0db1e410f370fb9eca084",
+     "cached": false,
+     "elapsed_s": 2.19,
+     "usage": {
+      "prompt_tokens": 541,
+      "completion_tokens": 227,
+      "total_tokens": 768,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 413
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "开场特写画面中恰好出现一个角色（允许：零个）",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "右侧有一只小型、圆胖、戴图案头巾项圈的爬行类怪物，周围环绕漂浮音符（允许：音符可缺席）",
+       "status": "CONTRADICT",
+       "quote": "棕色小型毛茸茸生物，胸前有浅色V形图案，挥舞双臂跳舞"
+      },
+      {
+       "spec": "角色3（精灵）有长直银白头发、齐刘海和较长的侧发；白皙皮肤、紫色眼睛、明显的尖精灵耳（允许：不检查眼睛颜色）",
+       "status": "CONSISTENT",
+       "quote": "精灵女性，浅紫色长银发，尖耳"
+      }
+     ],
+     "contradict": [
+      {
+       "spec": "右侧有一只小型、圆胖、戴图案头巾项圈的爬行类怪物，周围环绕漂浮音符（允许：音符可缺席）",
+       "status": "CONTRADICT",
+       "quote": "棕色小型毛茸茸生物，胸前有浅色V形图案，挥舞双臂跳舞"
+      }
+     ]
+    },
+    "flag": true
+   }
+  },
+  {
+   "unit": "s1c2",
+   "sample": "u2",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "ae6813075fc1d7f58be0be84413321c134e2b244874aefe248cccd1fa4f46c28",
+     "cached": false,
+     "elapsed_s": 2.21,
+     "usage": {
+      "prompt_tokens": 562,
+      "completion_tokens": 251,
+      "total_tokens": 813,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 434
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "开头特写：恰好一个角色可见（允许没有角色）",
+       "status": "CONSISTENT",
+       "quote": "少年：深蓝色短发带浅色挑染、浅蓝色上衣、表情由平静微笑变为张嘴笑、仅头部特写无明显肢体动作"
+      },
+      {
+       "spec": "右侧有一只小巧、圆胖、爬行类小怪物，戴着有图案的头巾项圈，周围有漂浮音符（允许音符缺失）",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "角色3（精灵）：长直银白色头发，齐刘海和较长的两侧鬓发；白皙皮肤、紫色眼睛、明显的尖精灵耳（眼睛颜色不检查）",
+       "status": "CONSISTENT",
+       "quote": "精灵少女：银灰色长发、尖耳、紫色披风与紫色上衣、平静表情、坐着并用右手食指指向右侧"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c2",
+   "sample": "u3",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "5927221b96577aa232bc15223a97b47e3b31990ef95933123455bc6a8f44773d",
+     "cached": false,
+     "elapsed_s": 2.5,
+     "usage": {
+      "prompt_tokens": 605,
+      "completion_tokens": 197,
+      "total_tokens": 802,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 477
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "[opening close-up] Exactly one character is visible. (allowed: none)",
+       "status": "CONSISTENT",
+       "quote": ""
+      },
+      {
+       "spec": "[small animal] On the right, one small, chubby, reptilian monster wearing a patterned bandana collar, surrounded by floating musical notes (notes may be absent)",
+       "status": "CONSISTENT",
+       "quote": ""
+      },
+      {
+       "spec": "[Character 3 (elf)] long straight silver-white hair with neat bangs and longer sidelocks; fair skin with purple eyes, prominent pointed elf ears (eye colour not checked)",
+       "status": "CONSISTENT",
+       "quote": ""
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c3",
+   "sample": "u1",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "1a6c340ad826ec358702eaeaba6416819edbe4488437e6ecd382e392fee5b78c",
+     "cached": false,
+     "elapsed_s": 10.01,
+     "usage": {
+      "prompt_tokens": 548,
+      "total_tokens": 996,
+      "completion_tokens": 448,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "开场特写：画面中恰好可见一个角色（允许：无角色）",
+       "status": "CONSISTENT",
+       "quote": "男性角色：深蓝黑色短发，有浅色挑染，棕色眼睛，微笑，随后张嘴笑，抬头看向左上方"
+      },
+      {
+       "spec": "右侧有一只小型、圆胖、爬行动物样的小怪物，戴着有图案的方巾项圈",
+       "status": "CONSISTENT",
+       "quote": "棕色小兽：圆耳，浅色肚皮，开心的表情，举起双臂原地舞蹈"
+      },
+      {
+       "spec": "小怪物周围漂浮着音符（允许：音符可以缺席）",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "角色3（精灵）：长直银白色头发，齐刘海，两侧鬓角较长",
+       "status": "CONSISTENT",
+       "quote": "精灵女性：银色长发，尖耳，紫色眼睛，略带惊讶的表情，紫色长袍，坐着并用左手食指指向右侧"
+      },
+      {
+       "spec": "角色3（精灵）：白皙皮肤，紫色眼睛（允许：不检查眼睛颜色）",
+       "status": "CONSISTENT",
+       "quote": "精灵女性：银色长发，尖耳，紫色眼睛，略带惊讶的表情，紫色长袍，坐着并用左手食指指向右侧"
+      },
+      {
+       "spec": "角色3（精灵）：明显的尖精灵耳",
+       "status": "CONSISTENT",
+       "quote": "精灵女性：银色长发，尖耳，紫色眼睛，略带惊讶的表情，紫色长袍，坐着并用左手食指指向右侧"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c3",
+   "sample": "u2",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "c73613b3285dcd89adeee6c0d71d8a8588e90d798d504025bc45bfa343b4e474",
+     "cached": false,
+     "elapsed_s": 6.3,
+     "usage": {
+      "prompt_tokens": 570,
+      "total_tokens": 843,
+      "completion_tokens": 273,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "[opening close-up] Exactly one character is visible. (allowed: none)",
+       "status": "CONSISTENT",
+       "quote": "黑发带浅色挑染的少年，蓝白相间立领服装，微笑，轻微转头和面部表情变化"
+      },
+      {
+       "spec": "[small animal] On the right, one small, chubby, reptilian monster wearing a patterned bandana collar is surrounded by floating musical notes. (allowed: musical notes may be absent)",
+       "status": "NOT_OBSERVED",
+       "quote": "棕色毛茸茸的小型生物，站立，张嘴笑，双手举起随音乐摆动"
+      },
+      {
+       "spec": "[Character 3 (elf)] long straight silver-white hair with neat bangs and longer sidelocks; fair skin with purple eyes, prominent pointed elf ears (allowed: eye colour not checked)",
+       "status": "CONSISTENT",
+       "quote": "银白长发精灵耳的女性，紫色长袍，表情平静，右手食指指向右侧，左手食指抬起"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c3",
+   "sample": "u3",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "ab04a982b46eea247450a244860f5754638cfc2c874dfaf1e352fd888f227637",
+     "cached": false,
+     "elapsed_s": 2.35,
+     "usage": {
+      "prompt_tokens": 521,
+      "completion_tokens": 252,
+      "total_tokens": 773,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 393
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "开场特写中恰好只有一个人物可见（允许：无人物）",
+       "status": "CONSISTENT",
+       "quote": "少年：深蓝色短发带浅色挑染，蓝白色服装，起初微笑，后张嘴笑"
+      },
+      {
+       "spec": "右侧有一只小型、圆胖、爬行类怪物，戴着有图案的头巾项圈，周围有漂浮音符（允许：音符可缺席）",
+       "status": "NOT_OBSERVED",
+       "quote": "棕色小型生物：站立并用前肢摆动，张嘴"
+      },
+      {
+       "spec": "精灵角色有长直银白色头发，齐刘海和较长的鬓发；白皙皮肤、紫色眼睛、明显的尖精灵耳（允许：不检查眼睛颜色）",
+       "status": "NOT_OBSERVED",
+       "quote": "精灵少女：银色长发，紫色披风与白色内衬，表情平静，双手食指指向右侧"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c1",
+   "sample": "u1",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": "NO_OBSERVATION"
+  },
+  {
+   "unit": "s2c1",
+   "sample": "u2",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "1b57b78dea7898a94eaa28902023224dc93bba752a58cd4086c9240cd5ba8682",
+     "cached": false,
+     "elapsed_s": 2.16,
+     "usage": {
+      "prompt_tokens": 515,
+      "completion_tokens": 265,
+      "total_tokens": 780,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 515
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 3 (elf) 脸颊上恰好一滴汗珠滴落",
+       "status": "NOT_OBSERVED",
+       "quote": "脸颊有汗珠"
+      },
+      {
+       "spec": "Character 3 (elf) 长直银白色头发，齐刘海，鬓角较长",
+       "status": "CONSISTENT",
+       "quote": "银白长发"
+      },
+      {
+       "spec": "Character 3 (elf) 白皙皮肤",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "Character 3 (elf) 紫色眼睛",
+       "status": "CONSISTENT",
+       "quote": "紫色眼睛"
+      },
+      {
+       "spec": "Character 3 (elf) 明显的尖精灵耳",
+       "status": "CONSISTENT",
+       "quote": "尖耳"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c1",
+   "sample": "u3",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "4047db58028ec9e05a52c4195fe90d70f794557d12aa2d8bf4936b7086704d2c",
+     "cached": false,
+     "elapsed_s": 2.02,
+     "usage": {
+      "prompt_tokens": 502,
+      "completion_tokens": 238,
+      "total_tokens": 740,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 374
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "正好一滴汗从她的脸颊上滴下",
+       "status": "NOT_OBSERVED",
+       "quote": "脸上有汗滴"
+      },
+      {
+       "spec": "长而直的银白色头发，齐刘海，两侧鬓角较长",
+       "status": "CONSISTENT",
+       "quote": "银白色长发的女性精灵"
+      },
+      {
+       "spec": "白皙的皮肤",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "紫色的眼睛",
+       "status": "CONSISTENT",
+       "quote": "紫色眼睛"
+      },
+      {
+       "spec": "明显的尖尖精灵耳",
+       "status": "CONSISTENT",
+       "quote": "精灵耳"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c2",
+   "sample": "u1",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": "NO_OBSERVATION"
+  },
+  {
+   "unit": "s2c2",
+   "sample": "u2",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "f3a6bed26e81b22b4378e4e631386266096effe186ff32539e7a1f4c2e5286cd",
+     "cached": false,
+     "elapsed_s": 2.67,
+     "usage": {
+      "prompt_tokens": 525,
+      "completion_tokens": 257,
+      "total_tokens": 782,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 397
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "角色3（精灵）脸颊上恰好一滴汗水",
+       "status": "NOT_OBSERVED",
+       "quote": "脸带红晕汗滴"
+      },
+      {
+       "spec": "角色3（精灵）长直银白色头发，齐刘海和较长侧发",
+       "status": "CONSISTENT",
+       "quote": "银白长发精灵"
+      },
+      {
+       "spec": "角色3（精灵）白皙皮肤，紫色眼睛",
+       "status": "CONSISTENT",
+       "quote": "紫眼，皮肤色"
+      },
+      {
+       "spec": "角色3（精灵）明显的尖精灵耳",
+       "status": "NOT_OBSERVED",
+       "quote": "角色B：银白长发精灵，紫眼，戴红色吊坠耳环，皮肤色，表情从闭眼咬牙变为睁大睁圆眼张嘴惊讶，脸带红晕汗滴"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c2",
+   "sample": "u3",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "8ef814b43dcad32e1cbd66f3cf549f7f36a73f8dcc16eb4ea1a7f8331a2ddb72",
+     "cached": false,
+     "elapsed_s": 6.05,
+     "usage": {
+      "prompt_tokens": 572,
+      "total_tokens": 855,
+      "completion_tokens": 283,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 3 (elf) shock close-up: exactly one drop of sweat drips down her cheek",
+       "status": "NOT_OBSERVED",
+       "quote": "面部有阴影线和汗珠"
+      },
+      {
+       "spec": "Character 3 (elf): long straight silver-white hair with neat bangs and longer sidelocks",
+       "status": "CONSISTENT",
+       "quote": "银灰色长直发精灵耳女性"
+      },
+      {
+       "spec": "Character 3 (elf): fair skin",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "Character 3 (elf): purple eyes",
+       "status": "CONSISTENT",
+       "quote": "紫瞳"
+      },
+      {
+       "spec": "Character 3 (elf): prominent pointed elf ears",
+       "status": "CONSISTENT",
+       "quote": "尖耳戴金色耳环和红色坠饰"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c3",
+   "sample": "u1",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "db93e542554a66ea1f235fd0b7ed2886c882e2681e7f7cc69ce6402b78ce998e",
+     "cached": false,
+     "elapsed_s": 2.46,
+     "usage": {
+      "prompt_tokens": 554,
+      "completion_tokens": 273,
+      "total_tokens": 827,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 426
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 3 (elf) shock close-up: exactly one drop of sweat drips down her cheek",
+       "status": "NOT_OBSERVED",
+       "quote": "表情为惊讶、冒汗、屏息"
+      },
+      {
+       "spec": "Character 3 (elf): long straight silver-white hair with neat bangs and longer sidelocks",
+       "status": "CONSISTENT",
+       "quote": "长直银发"
+      },
+      {
+       "spec": "Character 3 (elf): fair skin",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "Character 3 (elf): purple eyes",
+       "status": "CONSISTENT",
+       "quote": "紫瞳"
+      },
+      {
+       "spec": "Character 3 (elf): prominent pointed elf ears",
+       "status": "CONSISTENT",
+       "quote": "尖耳"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c3",
+   "sample": "u2",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "211612608a29236b6769968d0cc7fabf852f73779788e405a124fe0b3330e644",
+     "cached": false,
+     "elapsed_s": 2.05,
+     "usage": {
+      "prompt_tokens": 545,
+      "completion_tokens": 218,
+      "total_tokens": 763,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 417
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "恰好一滴汗水从她的脸颊滑落",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "长直银白色头发，整齐刘海和较长鬓发",
+       "status": "CONSISTENT",
+       "quote": "银白长发、尖耳的精灵少女，齐刘海，紫色眼睛"
+      },
+      {
+       "spec": "白皙皮肤、紫色眼睛",
+       "status": "CONSISTENT",
+       "quote": "银白长发、尖耳的精灵少女，齐刘海，紫色眼睛"
+      },
+      {
+       "spec": "明显的尖精灵耳",
+       "status": "CONSISTENT",
+       "quote": "银白长发、尖耳的精灵少女"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c3",
+   "sample": "u3",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "cb89ba2bd71cc30d0a40bf580188ca4daf512dd844757a081ae8545ae4aa123f",
+     "cached": false,
+     "elapsed_s": 2.04,
+     "usage": {
+      "prompt_tokens": 526,
+      "completion_tokens": 183,
+      "total_tokens": 709,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 398
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "精灵少女脸颊上恰好一滴汗珠流下",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "精灵少女拥有长直银白色头发、整齐刘海和较长侧发",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "精灵少女肤色白皙、紫色眼睛、突出的尖精灵耳",
+       "status": "CONSISTENT",
+       "quote": "精灵少女：银白发，尖耳，紫色眼睛，表情震惊、紧张，张嘴或咬紧牙，脸上有汗珠，几乎静止"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c1",
+   "sample": "u1",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "58a0668235bc52f0158f340582fcb407dba772c4629e05bc35918793e4107e83",
+     "cached": false,
+     "elapsed_s": 1.99,
+     "usage": {
+      "prompt_tokens": 706,
+      "completion_tokens": 192,
+      "total_tokens": 898,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 706
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 1 (boy) 有短而分层的双色深蓝/黑发，带明显浅色条纹（允许条纹较小）",
+       "status": "CONSISTENT",
+       "quote": "黑发少年：深蓝色刺猬头"
+      },
+      {
+       "spec": "strike shot 中恰好有两个主要主体可见：右侧一个人物角色，左侧一个大怪物头",
+       "status": "CONSISTENT",
+       "quote": "黑发少年：深蓝色刺猬头，蓝白相间长袍，闭眼微笑，单膝抬起做踢击或闪避动作\", \"左侧绿色爬行类怪物：张嘴露出尖牙，眼睛呈叉形，表情痛苦"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c1",
+   "sample": "u2",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "ab8a6f8765f774c20cb7819c6b8bc7bb22704ca31a2b17a99aed74d6190fa97f",
+     "cached": false,
+     "elapsed_s": 2.12,
+     "usage": {
+      "prompt_tokens": 664,
+      "completion_tokens": 224,
+      "total_tokens": 888,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 536
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 1 (boy) has short, layered two-tone dark blue/black hair",
+       "status": "NOT_OBSERVED",
+       "quote": "少年：深蓝短发"
+      },
+      {
+       "spec": "Character 1's hair has prominent light streaks (streak may be small)",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "In the strike shot, exactly two main subjects are visible: one human character on the right and one large monster head on the left (left/right may mirror)",
+       "status": "CONSISTENT",
+       "quote": "少年：深蓝短发，蓝色外套，闭眼微笑，单腿抬起作踢击状\", \"怪兽：绿色，长有尖牙，眼冒十字标记，张嘴"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c1",
+   "sample": "u3",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "9853987c2094ee12885305bb391ce05b81bed5e5f8a50c99e0f0d7c5fa2d0eb8",
+     "cached": false,
+     "elapsed_s": 8.56,
+     "usage": {
+      "prompt_tokens": 807,
+      "total_tokens": 1110,
+      "completion_tokens": 303,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 1 (boy) has short, layered two-tone dark blue/black hair",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "Character 1 (boy) has prominent light streaks in hair (allowed: streak may be small)",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "Strike shot shows exactly two main subjects",
+       "status": "CONSISTENT",
+       "quote": "黑发少年，蓝色披风、白色上衣，闭眼张嘴大笑，双手握剑举过头顶，上半身前倾"
+      },
+      {
+       "spec": "Exactly one human character is visible",
+       "status": "CONSISTENT",
+       "quote": "黑发少年，蓝色披风、白色上衣，闭眼张嘴大笑，双手握剑举过头顶，上半身前倾"
+      },
+      {
+       "spec": "One large monster head is visible on the left",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c2",
+   "sample": "u1",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "91f383614a00db35e5a660ea7212dcce9675dfa7549335eee562d24ca3d89553",
+     "cached": false,
+     "elapsed_s": 1.87,
+     "usage": {
+      "prompt_tokens": 1000,
+      "completion_tokens": 139,
+      "total_tokens": 1139,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 872
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 1 (boy) has short, layered two-tone dark blue/black hair with prominent light streaks (streak may be small)",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "In the strike shot, exactly two main subjects are visible: one human character on the right and one large monster head on the left (left/right may mirror)",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c2",
+   "sample": "u2",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "af48086a40aaa720ad6783de0dc9d7f91ace5b9f8536aea077871fea6ef15911",
+     "cached": false,
+     "elapsed_s": 10.21,
+     "usage": {
+      "prompt_tokens": 742,
+      "total_tokens": 1055,
+      "completion_tokens": 313,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 1 (boy) has short, layered two-tone dark blue/black hair",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "Character 1 (boy) has prominent light streaks in hair (streak may be small)",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "Strike shot shows exactly two main subjects",
+       "status": "CONTRADICT",
+       "quote": "恐龙形怪物：灰绿色皮肤，张嘴，呈现冲跑姿态（6只）"
+      },
+      {
+       "spec": "One human character visible",
+       "status": "CONSISTENT",
+       "quote": "少年：深蓝色短发，身穿蓝色镶白边的上衣，黑色长裤，表情紧张，持剑奔跑"
+      },
+      {
+       "spec": "One large monster head visible on the left",
+       "status": "CONSISTENT",
+       "quote": "恐龙形怪物：灰绿色皮肤，一侧眼睛紧闭，另一侧睁大，张嘴，头部可见（1只）"
+      }
+     ],
+     "contradict": [
+      {
+       "spec": "Strike shot shows exactly two main subjects",
+       "status": "CONTRADICT",
+       "quote": "恐龙形怪物：灰绿色皮肤，张嘴，呈现冲跑姿态（6只）"
+      }
+     ]
+    },
+    "flag": true
+   }
+  },
+  {
+   "unit": "s3c2",
+   "sample": "u3",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "2351196fc800d55357c4210317c1f5e1e01783e71967c574d4810bd2de16dad4",
+     "cached": false,
+     "elapsed_s": 2.06,
+     "usage": {
+      "prompt_tokens": 593,
+      "completion_tokens": 160,
+      "total_tokens": 753,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 465
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 1 (boy) 的头发：短、分层、双色深蓝/黑，带明显浅色挑染（允许挑染较小）",
+       "status": "CONSISTENT",
+       "quote": "黑发少年：深蓝色短发"
+      },
+      {
+       "spec": "[strike shot] 画面中恰好有两个主体：右侧一个人物角色，左侧一个大型怪兽头（允许左右镜像）",
+       "status": "CONSISTENT",
+       "quote": "浅蓝色放射状集中线背景，左侧为大型怪兽头部特写"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c3",
+   "sample": "u1",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "b8ca2876cd4b0f90e3e2218f611c1a5c84131efc83bb41133b6f60771d4ec9b2",
+     "cached": false,
+     "elapsed_s": 2.05,
+     "usage": {
+      "prompt_tokens": 573,
+      "completion_tokens": 154,
+      "total_tokens": 727,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 445
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 1 (boy) 发型：短、分层、双色深蓝/黑，带明显浅色挑染（允许挑染较小）",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "strike shot 中恰好两个主要主体可见：右侧一个人类角色，左侧一个巨大怪物头（允许左右镜像）",
+       "status": "CONSISTENT",
+       "quote": "画面左侧有巨嘴的绿色恐龙型怪兽，张着嘴，有尖牙"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c3",
+   "sample": "u2",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "8ae940c956982a99b4c111309c748dfb03d569e1520c27d53500147f4c412732",
+     "cached": false,
+     "elapsed_s": 2.11,
+     "usage": {
+      "prompt_tokens": 521,
+      "completion_tokens": 154,
+      "total_tokens": 675,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 393
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 1 (boy) 的发型：short, layered two-tone dark blue/black hair with prominent light streaks（允许 streak 较小）",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "strike shot 中恰好有两个主要主体：右侧一个人物角色，左侧一个大型怪物头部（允许左右镜像）",
+       "status": "CONSISTENT",
+       "quote": "背景为白色放射状速度线，左侧有一只张着大嘴的灰绿色奇幻兽"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c3",
+   "sample": "u3",
+   "items": 3,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "0016f5a78bbac417713afdf76ff6e942b1614422461965846e7bafe651174be2",
+     "cached": false,
+     "elapsed_s": 6.84,
+     "usage": {
+      "prompt_tokens": 717,
+      "total_tokens": 859,
+      "completion_tokens": 142,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "[Character 1 (boy)] short, layered two-tone dark blue/black hair with prominent light streaks (allowed: streak may be small)",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "[strike shot] Exactly two main subjects are visible: one human character on the right and one large monster head on the left. (allowed: left/right may mirror)",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  }
+ ]
+}

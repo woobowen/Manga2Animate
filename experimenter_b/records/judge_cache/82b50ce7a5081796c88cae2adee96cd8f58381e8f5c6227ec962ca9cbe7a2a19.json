@@ -1,0 +1,146 @@
+{
+ "key": "82b50ce7a5081796c88cae2adee96cd8f58381e8f5c6227ec962ca9cbe7a2a19",
+ "tag": "R05b/seg/s3c2/P2/J3/t5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10056,
+  "total_tokens": 10514,
+  "completion_tokens": 458,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 8708
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 19.39,
+ "n_images": 44,
+ "prompt_variant": "J3",
+ "sample_id": "t5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "t5",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.875,
+   1.9167,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   4.25,
+   4.75,
+   5.25,
+   5.75,
+   6.25,
+   6.75,
+   7.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-s3c2\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 0.5, 1.25],\n      \"reason\": \"特写帧显示同一位齐刘海黑长发女生，表情严肃，嘴巴在0.5s和1.25s处张开，呈现说话动作。\"\n    },\n    {\n      \"id\": \"lovehina-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.25, 3.75, 4.25],\n      \"reason\": \"最后一组镜头中，她双手在胸前横握一根木刀，动作在3.25s至4.25s清晰可见。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 3.25],\n      \"reason\": \"人物身份、发型服饰、画风与角色设定一致，面部无崩坏。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.5, 1.25, 3.25, 4.25],\n      \"reason\": \"说话动作和双手横握木刀的动作均完整发生。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [3.25, 4.25],\n      \"reason\": \"画面中出现“実力”文字框，属于输出格式问题（规则1要求不画文字）。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-s3c2-probe\",\n      \"seen\": \"脸颊有脸红效果，并在3.25s-4.25s出现“実力”文字框。\",\n      \"evidence\": [3.25, 3.75, 4.25]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T14:11:42Z",
+ "parsed": {
+  "id": "lovehina-s3c2",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5,
+     1.25
+    ],
+    "reason": "特写帧显示同一位齐刘海黑长发女生，表情严肃，嘴巴在0.5s和1.25s处张开，呈现说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.25,
+     3.75,
+     4.25
+    ],
+    "reason": "最后一组镜头中，她双手在胸前横握一根木刀，动作在3.25s至4.25s清晰可见。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25
+    ],
+    "reason": "人物身份、发型服饰、画风与角色设定一致，面部无崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.5,
+     1.25,
+     3.25,
+     4.25
+    ],
+    "reason": "说话动作和双手横握木刀的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.25,
+     4.25
+    ],
+    "reason": "画面中出现“実力”文字框，属于输出格式问题（规则1要求不画文字）。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c2-probe",
+    "seen": "脸颊有脸红效果，并在3.25s-4.25s出现“実力”文字框。",
+    "evidence": [
+     3.25,
+     3.75,
+     4.25
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

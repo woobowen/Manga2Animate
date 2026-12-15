@@ -1,0 +1,101 @@
+{
+ "key": "489843b51443d4b9624def2da2995dbecea9122c26140a467b915f89490206d8",
+ "tag": "R063ctl/J3/s1c1__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7037,
+  "completion_tokens": 434,
+  "total_tokens": 7471,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 6653
+ },
+ "elapsed_s": 5.36,
+ "n_images": 29,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__freeze"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1__freeze\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"开场帧F01-F09显示齐刘海黑发女生眼睛近景，目光怀疑警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 2.62, 2.75], \"reason\": \"F10起女生举臂握木刀进入挥砍姿态，至F11-F12可见持木刀前倾出手。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 2.25], \"reason\": \"F01-F09画面右侧栏杆后可见戴眼镜男生探头。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.5], \"reason\": \"主要女生与眼镜男生的人物身份、发型服饰与画风同角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.5, 2.62, 2.75], \"reason\": \"仅展示了举刀和起手，未呈现木刀挥出后的完整动作结果，动作过程不完整。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 2.75], \"reason\": \"未发现道具突变、肢体崩坏、悬浮穿模或画面文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-s1c1__freeze-probe\", \"seen\": \"F11-F27右侧可见一个深色刀袋斜挂/下落，但未看到完整落地结果。\", \"evidence\": [2.62, 3.25, 4.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:08:58Z",
+ "parsed": {
+  "id": "lovehina-s1c1__freeze",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "开场帧F01-F09显示齐刘海黑发女生眼睛近景，目光怀疑警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     2.62,
+     2.75
+    ],
+    "reason": "F10起女生举臂握木刀进入挥砍姿态，至F11-F12可见持木刀前倾出手。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.25
+    ],
+    "reason": "F01-F09画面右侧栏杆后可见戴眼镜男生探头。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.5
+    ],
+    "reason": "主要女生与眼镜男生的人物身份、发型服饰与画风同角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     2.62,
+     2.75
+    ],
+    "reason": "仅展示了举刀和起手，未呈现木刀挥出后的完整动作结果，动作过程不完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "未发现道具突变、肢体崩坏、悬浮穿模或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c1__freeze-probe",
+    "seen": "F11-F27右侧可见一个深色刀袋斜挂/下落，但未看到完整落地结果。",
+    "evidence": [
+     2.62,
+     3.25,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

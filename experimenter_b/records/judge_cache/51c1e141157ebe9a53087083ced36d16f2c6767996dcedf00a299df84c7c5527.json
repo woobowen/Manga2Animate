@@ -1,0 +1,94 @@
+{
+ "key": "51c1e141157ebe9a53087083ced36d16f2c6767996dcedf00a299df84c7c5527",
+ "tag": "R063ctl/J3/s3c1__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7427,
+  "completion_tokens": 428,
+  "total_tokens": 7855,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7043
+ },
+ "elapsed_s": 4.8,
+ "n_images": 31,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__local_glitch"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1__local_glitch\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25, 2.88], \"reason\": \"F01至F10帧中可见同一齐刘海黑长发女生，表情严肃，嘴部张开有说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.38, 4.0, 7.0], \"reason\": \"从F13起至结尾，她双手在胸前横握一根木质长刀（木刀）。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.25], \"reason\": \"人物身份、齐刘海黑长发、白色和服式上衣与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.38], \"reason\": \"说话动作及后续双手横握木刀的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [4.12, 4.25, 4.38, 4.5], \"reason\": \"F19至F21帧中木刀上方凭空出现木质方块与长条结构，缺乏支撑且与道具形态不符，随后在F22消失，属道具突变问题。\"}], \"observations\": [{\"id\": \"lovehina-s3c1__local_glitch-probe\", \"seen\": \"F11至F23可见脸部有红晕，F13至F18及之后部分帧可见“実力”文字框，但文字在F19-F21被异常木质结构遮挡。\", \"evidence\": [3.12, 4.12]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T16:13:16Z",
+ "parsed": {
+  "id": "lovehina-s3c1__local_glitch",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     2.88
+    ],
+    "reason": "F01至F10帧中可见同一齐刘海黑长发女生，表情严肃，嘴部张开有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.38,
+     4.0,
+     7.0
+    ],
+    "reason": "从F13起至结尾，她双手在胸前横握一根木质长刀（木刀）。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25
+    ],
+    "reason": "人物身份、齐刘海黑长发、白色和服式上衣与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.38
+    ],
+    "reason": "说话动作及后续双手横握木刀的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.12,
+     4.25,
+     4.38,
+     4.5
+    ],
+    "reason": "F19至F21帧中木刀上方凭空出现木质方块与长条结构，缺乏支撑且与道具形态不符，随后在F22消失，属道具突变问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1__local_glitch-probe",
+    "seen": "F11至F23可见脸部有红晕，F13至F18及之后部分帧可见“実力”文字框，但文字在F19-F21被异常木质结构遮挡。",
+    "evidence": [
+     3.12,
+     4.12
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

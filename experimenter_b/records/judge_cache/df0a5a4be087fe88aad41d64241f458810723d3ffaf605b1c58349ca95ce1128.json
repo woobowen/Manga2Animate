@@ -1,0 +1,47 @@
+{
+ "key": "df0a5a4be087fe88aad41d64241f458810723d3ffaf605b1c58349ca95ce1128",
+ "tag": "R063/SPEC/s3c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 540,
+  "total_tokens": 647,
+  "completion_tokens": 107,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 3.51,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：少女双手持握，1把，木质，棕色，横于胸前\", \"t0\": 3.25, \"t1\": 3.75}, {\"spec\": \"one small text box\", \"status\": \"NOT_OBSERVED\", \"quote\": \"无\", \"t0\": 0.0, \"t1\": 3.25}]}",
+ "time_utc": "2026-12-12T16:14:22Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "木刀：少女双手持握，1把，木质，棕色，横于胸前",
+    "t0": 3.25,
+    "t1": 3.75
+   },
+   {
+    "spec": "one small text box",
+    "status": "NOT_OBSERVED",
+    "quote": "无",
+    "t0": 0.0,
+    "t1": 3.25
+   }
+  ]
+ }
+}

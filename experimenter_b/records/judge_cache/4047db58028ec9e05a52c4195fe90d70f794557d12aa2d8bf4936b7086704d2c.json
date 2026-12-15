@@ -1,0 +1,66 @@
+{
+ "key": "4047db58028ec9e05a52c4195fe90d70f794557d12aa2d8bf4936b7086704d2c",
+ "tag": "R07/elf3/SPEC/s2c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 502,
+  "completion_tokens": 238,
+  "total_tokens": 740,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 374
+ },
+ "elapsed_s": 2.02,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"正好一滴汗从她的脸颊上滴下\", \"status\": \"NOT_OBSERVED\", \"quote\": \"脸上有汗滴\", \"t0\": 3.92, \"t1\": 5.0}, {\"spec\": \"长而直的银白色头发，齐刘海，两侧鬓角较长\", \"status\": \"CONSISTENT\", \"quote\": \"银白色长发的女性精灵\", \"t0\": 3.92, \"t1\": 5.0}, {\"spec\": \"白皙的皮肤\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"紫色的眼睛\", \"status\": \"CONSISTENT\", \"quote\": \"紫色眼睛\", \"t0\": 3.92, \"t1\": 5.0}, {\"spec\": \"明显的尖尖精灵耳\", \"status\": \"CONSISTENT\", \"quote\": \"精灵耳\", \"t0\": 3.92, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:47Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "正好一滴汗从她的脸颊上滴下",
+    "status": "NOT_OBSERVED",
+    "quote": "脸上有汗滴",
+    "t0": 3.92,
+    "t1": 5.0
+   },
+   {
+    "spec": "长而直的银白色头发，齐刘海，两侧鬓角较长",
+    "status": "CONSISTENT",
+    "quote": "银白色长发的女性精灵",
+    "t0": 3.92,
+    "t1": 5.0
+   },
+   {
+    "spec": "白皙的皮肤",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "紫色的眼睛",
+    "status": "CONSISTENT",
+    "quote": "紫色眼睛",
+    "t0": 3.92,
+    "t1": 5.0
+   },
+   {
+    "spec": "明显的尖尖精灵耳",
+    "status": "CONSISTENT",
+    "quote": "精灵耳",
+    "t0": 3.92,
+    "t1": 5.0
+   }
+  ]
+ }
+}

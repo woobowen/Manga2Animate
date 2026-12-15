@@ -1,0 +1,102 @@
+{
+ "key": "fae0e08d7a26e5fa4f03861ac9f114af6b00b0399290eda41b09d71226a9e820",
+ "tag": "R07/kick/seam/s1c2->s2c3/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "completion_tokens": 455,
+  "total_tokens": 4893,
+  "prompt_tokens_details": {
+   "cached_tokens": 4224
+  },
+  "prompt_cache_hit_tokens": 4224,
+  "prompt_cache_miss_tokens": 214
+ },
+ "elapsed_s": 10.2,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c2->s2c3\", \"before\": {\"people\": \"双马尾黑发女孩，浅色拉链高领外套，仅眼部特写可见，表情极度惊恐\", \"objects\": \"无归属物体（圆柱体已出画）\", \"scene\": \"眼部大特写，背景虚化，无明确空间信息\"}, \"after\": {\"people\": \"同一位双马尾黑发女孩，浅色拉链高领外套，面部中景，表情惊恐、张嘴冒汗，可见耳朵\", \"objects\": \"无归属物体（圆柱体未入画）\", \"scene\": \"人物面部特写，背景为放射状速度线，无具体环境\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧均为同一双马尾黑发女孩、浅色拉链高领外套，仅由眼部特写切至面部中景，人物特征与服饰一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾为惊恐凝视的眼部特写，后段开头延续同一惊恐表情并出现张嘴、冒汗，情绪状态可衔接；但前段所强调的圆柱体落下的险情在前后两段中均未在画面出现，仅靠人物反应暗示，物体状态缺少可见证据。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为动作延续且允许切至面部，前段眼部特写与后段面部中景属于同一人物同一时刻的连续表情，空间位置一致，转场自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:00:57Z",
+ "parsed": {
+  "id": "kick-s1c2->s2c3",
+  "before": {
+   "people": "双马尾黑发女孩，浅色拉链高领外套，仅眼部特写可见，表情极度惊恐",
+   "objects": "无归属物体（圆柱体已出画）",
+   "scene": "眼部大特写，背景虚化，无明确空间信息"
+  },
+  "after": {
+   "people": "同一位双马尾黑发女孩，浅色拉链高领外套，面部中景，表情惊恐、张嘴冒汗，可见耳朵",
+   "objects": "无归属物体（圆柱体未入画）",
+   "scene": "人物面部特写，背景为放射状速度线，无具体环境"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧均为同一双马尾黑发女孩、浅色拉链高领外套，仅由眼部特写切至面部中景，人物特征与服饰一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾为惊恐凝视的眼部特写，后段开头延续同一惊恐表情并出现张嘴、冒汗，情绪状态可衔接；但前段所强调的圆柱体落下的险情在前后两段中均未在画面出现，仅靠人物反应暗示，物体状态缺少可见证据。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作延续且允许切至面部，前段眼部特写与后段面部中景属于同一人物同一时刻的连续表情，空间位置一致，转场自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

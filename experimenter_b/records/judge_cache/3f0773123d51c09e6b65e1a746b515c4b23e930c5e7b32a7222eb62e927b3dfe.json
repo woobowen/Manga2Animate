@@ -1,0 +1,105 @@
+{
+ "key": "3f0773123d51c09e6b65e1a746b515c4b23e930c5e7b32a7222eb62e927b3dfe",
+ "tag": "R07/elf3/J4/s3c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8668,
+  "completion_tokens": 457,
+  "total_tokens": 9125,
+  "prompt_tokens_details": {
+   "cached_tokens": 640
+  },
+  "prompt_cache_hit_tokens": 640,
+  "prompt_cache_miss_tokens": 8028
+ },
+ "elapsed_s": 7.58,
+ "n_images": 31,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"id\": \"elf3-s3c2\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.25, 0.5, 1.25], \"reason\": \"F03至F19中，男孩在前方持剑奔跑，身后有多只张大嘴的恐龙形生物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.96, 3.08, 4.25], \"reason\": \"F23起怪物眼部出现叉形标记，下颌松垂，呈现被打倒状态。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"UNKNOWN\", \"evidence\": [2.71, 2.83, 2.96], \"reason\": \"F21-F22男孩举剑，F23怪物已倒下，两帧间未清晰看到跃起或挥剑过程，需要2.83-2.96秒加密帧。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.71, 4.25], \"reason\": \"人物身份、发型服饰、画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.83, 2.96], \"reason\": \"男孩举剑后怪物直接呈现被打倒状态，挥剑或跃起过程未完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 2.71, 4.25], \"reason\": \"未发现肢体崩坏、道具异常、文字或字幕等画面完整性问题。\"}], \"observations\": [{\"id\": \"elf3-s3c2-probe\", \"seen\": \"画面中可见6只灰绿色和1只红褐色恐龙形生物追赶男孩，数量不作要求。\", \"evidence\": [0.25, 0.5]}], \"review_needed\": true, \"defects\": []}",
+ "time_utc": "2026-12-13T05:42:50Z",
+ "parsed": {
+  "id": "elf3-s3c2",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.25,
+     0.5,
+     1.25
+    ],
+    "reason": "F03至F19中，男孩在前方持剑奔跑，身后有多只张大嘴的恐龙形生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.96,
+     3.08,
+     4.25
+    ],
+    "reason": "F23起怪物眼部出现叉形标记，下颌松垂，呈现被打倒状态。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "UNKNOWN",
+    "evidence": [
+     2.71,
+     2.83,
+     2.96
+    ],
+    "reason": "F21-F22男孩举剑，F23怪物已倒下，两帧间未清晰看到跃起或挥剑过程，需要2.83-2.96秒加密帧。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.71,
+     4.25
+    ],
+    "reason": "人物身份、发型服饰、画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.83,
+     2.96
+    ],
+    "reason": "男孩举剑后怪物直接呈现被打倒状态，挥剑或跃起过程未完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.71,
+     4.25
+    ],
+    "reason": "未发现肢体崩坏、道具异常、文字或字幕等画面完整性问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c2-probe",
+    "seen": "画面中可见6只灰绿色和1只红褐色恐龙形生物追赶男孩，数量不作要求。",
+    "evidence": [
+     0.25,
+     0.5
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": []
+ }
+}

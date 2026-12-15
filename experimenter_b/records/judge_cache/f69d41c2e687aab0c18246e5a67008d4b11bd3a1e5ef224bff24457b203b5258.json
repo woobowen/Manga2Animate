@@ -1,0 +1,102 @@
+{
+ "key": "f69d41c2e687aab0c18246e5a67008d4b11bd3a1e5ef224bff24457b203b5258",
+ "tag": "R063/J4/s3c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10089,
+  "completion_tokens": 459,
+  "total_tokens": 10548,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 9577
+ },
+ "elapsed_s": 5.18,
+ "n_images": 42,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.58, 2.88], \"reason\": \"近景中为同一位齐刘海黑长发女生，表情严肃/愤怒，嘴部在0.0-2.88秒间有张合说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.5, 7.0], \"reason\": \"最后一个镜头中她双手在胸前横握一根棕色木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.5], \"reason\": \"人物身份、发型、白色交领上衣及画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.5], \"reason\": \"从近景说话到双手横握木刀的镜头完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [4.79, 7.0], \"reason\": \"4.79秒起人物脸颊出现漫画/分镜中也有的粉红色块，属于观察记录确认的异常，但未见文字、肢体崩坏或道具突变。\"}], \"observations\": [{\"id\": \"lovehina-s3c3-probe\", \"seen\": \"视频中4.79秒起脸颊出现粉红色块，但全片未见“実力”文字框，也未见字幕或对话框。\", \"evidence\": [4.79, 7.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 4.79, \"t1\": 7.0, \"region\": \"中心面部\", \"evidence\": \"人物脸颊出现粉红色块，与漫画和分镜一致，但观察记录标记为异常。\", \"severity\": \"轻\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:04:01Z",
+ "parsed": {
+  "id": "lovehina-s3c3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.58,
+     2.88
+    ],
+    "reason": "近景中为同一位齐刘海黑长发女生，表情严肃/愤怒，嘴部在0.0-2.88秒间有张合说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.5,
+     7.0
+    ],
+    "reason": "最后一个镜头中她双手在胸前横握一根棕色木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.5
+    ],
+    "reason": "人物身份、发型、白色交领上衣及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.5
+    ],
+    "reason": "从近景说话到双手横握木刀的镜头完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.79,
+     7.0
+    ],
+    "reason": "4.79秒起人物脸颊出现漫画/分镜中也有的粉红色块，属于观察记录确认的异常，但未见文字、肢体崩坏或道具突变。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c3-probe",
+    "seen": "视频中4.79秒起脸颊出现粉红色块，但全片未见“実力”文字框，也未见字幕或对话框。",
+    "evidence": [
+     4.79,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 4.79,
+    "t1": 7.0,
+    "region": "中心面部",
+    "evidence": "人物脸颊出现粉红色块，与漫画和分镜一致，但观察记录标记为异常。",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

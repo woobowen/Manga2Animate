@@ -1,0 +1,100 @@
+{
+ "key": "7e6c2d54b131b0010186d7a4ca69241daa78559bd8155ddd889377f07c0f5f73",
+ "tag": "R07/elf3/seam/WHc2w2->WHc2w3/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4770,
+  "completion_tokens": 383,
+  "total_tokens": 5153,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4770
+ },
+ "elapsed_s": 5.77,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2->WHc2w3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   9.7083,
+   9.8333,
+   9.9583,
+   10.0833,
+   10.2083,
+   10.3333,
+   10.4583,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.125,
+   11.25
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w2->WHc2w3\", \"before\": {\"people\": \"精灵少女玛丽，银色长发、紫色吊带衣、粉色耳坠，处于极度惊讶表情\", \"objects\": \"无\", \"scene\": \"漫画分镜格中的近景特写，背景带有惊讶效果的闪电符号\"}, \"after\": {\"people\": \"黑发少年（KAZUHIHO），蓝黑色轻甲、手持长剑；多只绿色和粉色的大型怪兽\", \"objects\": \"长剑、怪兽群、奔跑扬起的沙尘\", \"scene\": \"户外土地，背景是蓝天白云和因奔跑扬起的巨大沙尘\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [9.71, 10.46], \"evidence_after\": [10.5, 11.25], \"reason\": \"前段结尾为精灵少女特写，后段开头为黑发少年奔跑全景，人物完全改变且无同框过渡。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [10.46], \"evidence_after\": [10.5], \"reason\": \"前段是静态的惊讶表情，后段直接变为激烈的奔跑打斗，动作状态发生明显跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [9.71, 10.46], \"evidence_after\": [10.5, 11.25], \"reason\": \"符合反应转揭示的切镜逻辑（从惊讶反应切到追逐场面），但由特写突然切换至大远景，空间和景别变化剧烈。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:31:53Z",
+ "parsed": {
+  "id": "elf3-WHc2w2->WHc2w3",
+  "before": {
+   "people": "精灵少女玛丽，银色长发、紫色吊带衣、粉色耳坠，处于极度惊讶表情",
+   "objects": "无",
+   "scene": "漫画分镜格中的近景特写，背景带有惊讶效果的闪电符号"
+  },
+  "after": {
+   "people": "黑发少年（KAZUHIHO），蓝黑色轻甲、手持长剑；多只绿色和粉色的大型怪兽",
+   "objects": "长剑、怪兽群、奔跑扬起的沙尘",
+   "scene": "户外土地，背景是蓝天白云和因奔跑扬起的巨大沙尘"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     9.71,
+     10.46
+    ],
+    "evidence_after": [
+     10.5,
+     11.25
+    ],
+    "reason": "前段结尾为精灵少女特写，后段开头为黑发少年奔跑全景，人物完全改变且无同框过渡。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     10.46
+    ],
+    "evidence_after": [
+     10.5
+    ],
+    "reason": "前段是静态的惊讶表情，后段直接变为激烈的奔跑打斗，动作状态发生明显跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     9.71,
+     10.46
+    ],
+    "evidence_after": [
+     10.5,
+     11.25
+    ],
+    "reason": "符合反应转揭示的切镜逻辑（从惊讶反应切到追逐场面），但由特写突然切换至大远景，空间和景别变化剧烈。"
+   }
+  ],
+  "review_needed": false
+ }
+}

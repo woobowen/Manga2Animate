@@ -1,0 +1,139 @@
+{
+ "key": "8081ce39044f64cdb785b6fb3e423041636db4761dca50200f48a44a28ece7d9",
+ "tag": "R02b/J2/j2a/paper/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7167,
+  "completion_tokens": 550,
+  "total_tokens": 7717,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 6911
+ },
+ "elapsed_s": 5.93,
+ "n_images": 30,
+ "meta": {
+  "kind": "segment",
+  "video": "paper",
+  "segment": 2,
+  "frame_times": [
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75,
+   7.125,
+   7.625,
+   8.125,
+   8.625,
+   8.7083
+  ],
+  "variant": "J2",
+  "rep": "j2a"
+ },
+ "raw_text": "```json\n{\n  \"id\": \"lovehina-paper-seg2\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [4.00, 4.12, 4.25],\n      \"reason\": \"画面显示戴眼镜的男生在木柱旁，满头大汗、表情惊恐，呈现受惊退缩的反应。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [4.88, 5.00, 6.50],\n      \"reason\": \"较宽视角中，女生双手抱胸、表情严肃，男生背对镜头、头部有大滴汗珠，呈现质问与慌张的对峙关系。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F3\",\n      \"status\": \"FAIL\",\n      \"evidence\": [6.12, 6.25, 6.38],\n      \"reason\": \"视频中木刀（或木棍）击中了男生后脑并碎裂，而非插在脸旁的木柱上擦脸而过；F02-F08展示的木棍插柱画面并未擦脸。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [4.00, 5.00],\n      \"reason\": \"人物身份、发型、服饰及画风与原作基本一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"0.5\",\n      \"evidence\": [6.12, 6.38],\n      \"reason\": \"缺少‘木刀插在柱上擦脸’的动作，且出现了木棍击中男生后脑的额外动作。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [6.12, 6.38, 8.71],\n      \"reason\": \"木棍碎裂后有碎片在空中悬浮的穿帮现象，存在物体运动不自然的问题。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-paper-seg2-probe\",\n      \"seen\": \"画面中出现了小木棍（或木片）在男生后脑处碎裂并飞散的镜头。\",\n      \"evidence\": [6.12, 6.25, 6.38]\n    }\n  ],\n  \"review_needed\": false\n}\n```",
+ "time_utc": "2026-12-12T12:46:44Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.0,
+     4.12,
+     4.25
+    ],
+    "reason": "画面显示戴眼镜的男生在木柱旁，满头大汗、表情惊恐，呈现受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.88,
+     5.0,
+     6.5
+    ],
+    "reason": "较宽视角中，女生双手抱胸、表情严肃，男生背对镜头、头部有大滴汗珠，呈现质问与慌张的对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     6.12,
+     6.25,
+     6.38
+    ],
+    "reason": "视频中木刀（或木棍）击中了男生后脑并碎裂，而非插在脸旁的木柱上擦脸而过；F02-F08展示的木棍插柱画面并未擦脸。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.0,
+     5.0
+    ],
+    "reason": "人物身份、发型、服饰及画风与原作基本一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     6.12,
+     6.38
+    ],
+    "reason": "缺少‘木刀插在柱上擦脸’的动作，且出现了木棍击中男生后脑的额外动作。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     6.12,
+     6.38,
+     8.71
+    ],
+    "reason": "木棍碎裂后有碎片在空中悬浮的穿帮现象，存在物体运动不自然的问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "画面中出现了小木棍（或木片）在男生后脑处碎裂并飞散的镜头。",
+    "evidence": [
+     6.12,
+     6.25,
+     6.38
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "j2a",
+ "facts_version": "2",
+ "backfilled": true
+}

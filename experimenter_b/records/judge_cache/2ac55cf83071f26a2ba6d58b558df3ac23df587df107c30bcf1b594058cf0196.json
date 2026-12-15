@@ -1,0 +1,61 @@
+{
+ "key": "2ac55cf83071f26a2ba6d58b558df3ac23df587df107c30bcf1b594058cf0196",
+ "tag": "R063ctl/L1/s2c1__benign_zoom/1.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3099,
+  "total_tokens": 3364,
+  "completion_tokens": 265,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2581
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.71,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__benign_zoom",
+  "t": 1.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.75, \"content\": \"前景是男主角的后脑勺，隔着木栏杆望向站在蓝天下的女主角，她手里拿着一根木棍\"}, {\"t\": 0.88, \"content\": \"一根木棍从画面左侧飞入，击中了男主角的头部\"}, {\"t\": 1.0, \"content\": \"木棍击中后消失，男主角头发竖起\"}, {\"t\": 1.12, \"content\": \"男主角保持被击中后头发竖起的状态\"}, {\"t\": 1.25, \"content\": \"男主角保持被击中后头发竖起的状态，女主角站立不动\"}], \"verdict\": \"LEGAL\", \"t0\": 0.75, \"t1\": 1.25, \"region\": \"全画面\", \"evidence\": \"在前景角色身上发生了一次由场外飞来木棍造成的击中，这与分镜格Panel 4中表现出的喜剧性击中完全一致。击中后木棍消失、头发竖起，属于预先设计的动画效果，而非生成错误。\", \"reason\": \"该变化与源分镜格中描画的笑点相符：木棍飞来击中男主角后消失。属于合法的动画、漫画式击中表现，不是生成错误。\"}",
+ "time_utc": "2026-12-12T16:26:48Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.75,
+    "content": "前景是男主角的后脑勺，隔着木栏杆望向站在蓝天下的女主角，她手里拿着一根木棍"
+   },
+   {
+    "t": 0.88,
+    "content": "一根木棍从画面左侧飞入，击中了男主角的头部"
+   },
+   {
+    "t": 1.0,
+    "content": "木棍击中后消失，男主角头发竖起"
+   },
+   {
+    "t": 1.12,
+    "content": "男主角保持被击中后头发竖起的状态"
+   },
+   {
+    "t": 1.25,
+    "content": "男主角保持被击中后头发竖起的状态，女主角站立不动"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 0.75,
+  "t1": 1.25,
+  "region": "全画面",
+  "evidence": "在前景角色身上发生了一次由场外飞来木棍造成的击中，这与分镜格Panel 4中表现出的喜剧性击中完全一致。击中后木棍消失、头发竖起，属于预先设计的动画效果，而非生成错误。",
+  "reason": "该变化与源分镜格中描画的笑点相符：木棍飞来击中男主角后消失。属于合法的动画、漫画式击中表现，不是生成错误。"
+ }
+}

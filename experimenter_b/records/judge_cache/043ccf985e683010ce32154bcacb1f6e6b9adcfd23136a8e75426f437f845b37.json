@@ -1,0 +1,104 @@
+{
+ "key": "043ccf985e683010ce32154bcacb1f6e6b9adcfd23136a8e75426f437f845b37",
+ "tag": "R04/dispute/seam/s1c3->s2c2/J1-seam/s6",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "total_tokens": 4717,
+  "completion_tokens": 498,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 28.35,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s6",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s6",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3->s2c2\", \"before\": {\"people\": \"黑发齐刘海长发的女生，穿白色短袖上衣和深灰蓝色百褶裙，神情愤怒，正在挥动木刀\", \"objects\": \"女生手持木刀，右侧有一个深蓝色带背带的包，背景有速度线\", \"scene\": \"户外走廊或道场边缘，背景为速度线特效\"}, \"after\": {\"people\": \"黑发短发戴圆框眼镜的男生，穿白色衬衫，表情惊恐、流汗，双手扶在木栏杆上\", \"objects\": \"画面左侧有一根粗木柱，一根木刀正插在木柱上；男生双手扶着的木栏杆\", \"scene\": \"户外走廊，有木柱和栏杆，背景有速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后段为不同人物，按动作接反应类型允许不同人物同屏，但前段女生与后段男生之间没有直接出现在同一画面，无法从视觉上确认服饰的连贯性，只能看出各自服饰与前段/原漫画设定一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生高举木刀准备挥出，后段木刀已扎入木柱，且男生受惊，动作有承接，但木刀从女生手中到插在柱上的过程（投掷或刺出）被省略，存在可察觉的跳跃。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为速度线背景的女生挥刀，后段切到木柱特写和男生反应，符合动作接反应切镜类型，允许速度线转木柱特写，空间逻辑成立。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:50:10Z",
+ "parsed": {
+  "id": "lovehina-s1c3->s2c2",
+  "before": {
+   "people": "黑发齐刘海长发的女生，穿白色短袖上衣和深灰蓝色百褶裙，神情愤怒，正在挥动木刀",
+   "objects": "女生手持木刀，右侧有一个深蓝色带背带的包，背景有速度线",
+   "scene": "户外走廊或道场边缘，背景为速度线特效"
+  },
+  "after": {
+   "people": "黑发短发戴圆框眼镜的男生，穿白色衬衫，表情惊恐、流汗，双手扶在木栏杆上",
+   "objects": "画面左侧有一根粗木柱，一根木刀正插在木柱上；男生双手扶着的木栏杆",
+   "scene": "户外走廊，有木柱和栏杆，背景有速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段为不同人物，按动作接反应类型允许不同人物同屏，但前段女生与后段男生之间没有直接出现在同一画面，无法从视觉上确认服饰的连贯性，只能看出各自服饰与前段/原漫画设定一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生高举木刀准备挥出，后段木刀已扎入木柱，且男生受惊，动作有承接，但木刀从女生手中到插在柱上的过程（投掷或刺出）被省略，存在可察觉的跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为速度线背景的女生挥刀，后段切到木柱特写和男生反应，符合动作接反应切镜类型，允许速度线转木柱特写，空间逻辑成立。"
+   }
+  ],
+  "review_needed": false
+ }
+}

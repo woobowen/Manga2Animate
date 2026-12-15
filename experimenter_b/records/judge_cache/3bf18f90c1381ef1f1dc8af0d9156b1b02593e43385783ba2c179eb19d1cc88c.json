@@ -1,0 +1,133 @@
+{
+ "key": "3bf18f90c1381ef1f1dc8af0d9156b1b02593e43385783ba2c179eb19d1cc88c",
+ "tag": "R07/elf3/seg/s3c1/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8615,
+  "completion_tokens": 360,
+  "total_tokens": 8975,
+  "prompt_tokens_details": {
+   "cached_tokens": 8448
+  },
+  "prompt_cache_hit_tokens": 8448,
+  "prompt_cache_miss_tokens": 167
+ },
+ "elapsed_s": 5.71,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s3c1\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.0], \"reason\": \"F08显示男孩在前方奔跑，身后有多只张着嘴的怪物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.5], \"reason\": \"F28显示一只眼睛处画有叉形标记的怪物，呈现被打倒的状态。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [3.5], \"reason\": \"F28显示被打倒的怪物身旁，男孩正跃起并举着剑。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.5], \"reason\": \"男孩发型服饰与设定一致，怪物画风符合。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.5], \"reason\": \"追逐奔跑和挥剑收尾动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [3.5], \"reason\": \"F28等帧中男孩身前凭空悬浮着怪物断爪，且画面有文字状符号。\"}], \"observations\": [{\"id\": \"elf3-s3c1-probe\", \"seen\": \"追赶画面中有5只生物，随后出现1只眼睛变叉形被打倒的生物。\", \"evidence\": [1.0, 3.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:09:06Z",
+ "parsed": {
+  "id": "elf3-s3c1",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.0
+    ],
+    "reason": "F08显示男孩在前方奔跑，身后有多只张着嘴的怪物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.5
+    ],
+    "reason": "F28显示一只眼睛处画有叉形标记的怪物，呈现被打倒的状态。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     3.5
+    ],
+    "reason": "F28显示被打倒的怪物身旁，男孩正跃起并举着剑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.5
+    ],
+    "reason": "男孩发型服饰与设定一致，怪物画风符合。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.5
+    ],
+    "reason": "追逐奔跑和挥剑收尾动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     3.5
+    ],
+    "reason": "F28等帧中男孩身前凭空悬浮着怪物断爪，且画面有文字状符号。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c1-probe",
+    "seen": "追赶画面中有5只生物，随后出现1只眼睛变叉形被打倒的生物。",
+    "evidence": [
+     1.0,
+     3.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "key": "7c54488468a5334e5defbb36d8316358859b07baa08cd7037e80b298b934ba2b",
+ "tag": "R07/kick/L1b/s2c1/5.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1964,
+  "completion_tokens": 244,
+  "total_tokens": 2208,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 1836
+ },
+ "elapsed_s": 6.65,
+ "n_images": 7,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "t": 5.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 4.75, \"content\": \"画面左中区域：黑发人物的头发（黑色、发丝细节），背景为黑白速度线，右侧可见左眼。\"}, {\"t\": 4.88, \"content\": \"同一人物头发、速度线背景，头发随镜头运动有轻微位移，眼睛变大。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 4.75, \"t1\": 5.25, \"region\": \"左中区域（x 137–640，y 45–720）\", \"evidence\": \"框内主要包含人物黑发、侧脸和背景速度线，与分镜 Panel 4 的局部特写构图一致；窗口内仅见头发随运镜轻微位移、背景速度线细节变化，未见多出道具、凭空消失或肢体异常。\", \"reason\": \"框内内容为分镜 Panel 4 中眼睛特写的合法放大与运镜差异，头发和速度线的变化属于构图/背景细节和运动导致的合法差异，没有持续矛盾或短时错误。\"}",
+ "time_utc": "2026-12-13T05:38:56Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 4.75,
+    "content": "画面左中区域：黑发人物的头发（黑色、发丝细节），背景为黑白速度线，右侧可见左眼。"
+   },
+   {
+    "t": 4.88,
+    "content": "同一人物头发、速度线背景，头发随镜头运动有轻微位移，眼睛变大。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 4.75,
+  "t1": 5.25,
+  "region": "左中区域（x 137–640，y 45–720）",
+  "evidence": "框内主要包含人物黑发、侧脸和背景速度线，与分镜 Panel 4 的局部特写构图一致；窗口内仅见头发随运镜轻微位移、背景速度线细节变化，未见多出道具、凭空消失或肢体异常。",
+  "reason": "框内内容为分镜 Panel 4 中眼睛特写的合法放大与运镜差异，头发和速度线的变化属于构图/背景细节和运动导致的合法差异，没有持续矛盾或短时错误。"
+ }
+}

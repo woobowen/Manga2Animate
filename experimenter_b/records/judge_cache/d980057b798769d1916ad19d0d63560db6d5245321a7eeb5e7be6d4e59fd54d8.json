@@ -1,0 +1,98 @@
+{
+ "key": "d980057b798769d1916ad19d0d63560db6d5245321a7eeb5e7be6d4e59fd54d8",
+ "tag": "R07/elf3/seam/WHc2w1->WHc2w2/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4766,
+  "completion_tokens": 393,
+  "total_tokens": 5159,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4766
+ },
+ "elapsed_s": 6.01,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w1->WHc2w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w1->WHc2w2\", \"before\": {\"people\": \"银发尖耳女性（紫黑色露肩上衣，白色内衬），坐姿；棕色小型兽人（戴项圈），站立举手\", \"objects\": \"无\", \"scene\": \"沙地，上方有棕榈叶，蓝天\"}, \"after\": {\"people\": \"银发尖耳女性（紫黑色上衣），仅见手部和手臂，手张开；远处剪影（长耳帽人物与小型兽人）\", \"objects\": \"无\", \"scene\": \"石质悬崖边，背景有放射线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.71, 4.46], \"evidence_after\": [4.5, 5.25], \"reason\": \"两段均出现银发尖耳女性，服饰颜色（紫黑上衣）一致，前后可对应为同一人物。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.46], \"evidence_after\": [4.5], \"reason\": \"前段女性坐姿、手部指向并对话；后段切换为张开的手部特写与远处剪影，动作不连续，但符合人物切换与视点变化。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.46], \"evidence_after\": [5.25], \"reason\": \"前段为沙地棕榈场景，后段变为石崖与放射线背景，背景变化虽在允许范围内，但空间跳跃较突兀，需视为景别与视点切换。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:31:14Z",
+ "parsed": {
+  "id": "elf3-WHc2w1->WHc2w2",
+  "before": {
+   "people": "银发尖耳女性（紫黑色露肩上衣，白色内衬），坐姿；棕色小型兽人（戴项圈），站立举手",
+   "objects": "无",
+   "scene": "沙地，上方有棕榈叶，蓝天"
+  },
+  "after": {
+   "people": "银发尖耳女性（紫黑色上衣），仅见手部和手臂，手张开；远处剪影（长耳帽人物与小型兽人）",
+   "objects": "无",
+   "scene": "石质悬崖边，背景有放射线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.71,
+     4.46
+    ],
+    "evidence_after": [
+     4.5,
+     5.25
+    ],
+    "reason": "两段均出现银发尖耳女性，服饰颜色（紫黑上衣）一致，前后可对应为同一人物。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.46
+    ],
+    "evidence_after": [
+     4.5
+    ],
+    "reason": "前段女性坐姿、手部指向并对话；后段切换为张开的手部特写与远处剪影，动作不连续，但符合人物切换与视点变化。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.46
+    ],
+    "evidence_after": [
+     5.25
+    ],
+    "reason": "前段为沙地棕榈场景，后段变为石崖与放射线背景，背景变化虽在允许范围内，但空间跳跃较突兀，需视为景别与视点切换。"
+   }
+  ],
+  "review_needed": false
+ }
+}

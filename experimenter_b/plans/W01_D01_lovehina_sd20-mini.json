@@ -1,0 +1,113 @@
+{
+  "kind": "frozen_run_plan",
+  "wave_id": "W01",
+  "story": "lovehina",
+  "cards": [
+    "D01"
+  ],
+  "wave_cap_cny": 15.05,
+  "wave_cap_note": "D01 only: 2 x 15 s seedance-2.0-mini 720p (observed-billing estimate) + 0.1 margin",
+  "ledger_dir": "experimenter_b/ledger",
+  "output_dir": "private_data/runs/W01",
+  "records_dir": "experimenter_b/records/runs/W01",
+  "budget": {
+    "currency": "CNY",
+    "max_total_amount": 300,
+    "operations": {
+      "video": {
+        "max_amount": 200,
+        "max_concurrent": 3
+      }
+    }
+  },
+  "comparison_contract_id": null,
+  "deviations_from_upstream_B0": [
+    "video model changed to doubao-seedance-2-0-mini-260615 (paper: Seedance 2.0 standard); report as 'upstream route on mini', not as the original B0",
+    "channel: Volcengine Ark (ark.cn-beijing.volces.com) with doubao-seedance-2-0-260128; paper: BytePlus with dreamina-seedance-2-0-260128",
+    "image sent as base64 data URI; upstream uploads to ImgBB and sends the URL",
+    "watermark=false and return_last_frame=false sent explicitly (upstream omits them; documented defaults are false)",
+    "winner selection: upstream Gemini 3.1 Pro pairwise review is unavailable (no Gemini account yet); both raw candidates are kept and the choice is made by human review, recorded separately"
+  ],
+  "input_manifest": {
+    "upstream_commit": "9f9d3d454c913f9e50eba9ba99b7d5b40e9c2999",
+    "template": {
+      "path": "upstream/Manga2Animate/prompts/video_generation_storyboard.txt",
+      "sha256": "e4474ddc197872be3fd5d629c3082dabd2992158bfca44a40d4d6351373dd10f"
+    },
+    "script_json": {
+      "path": "private_data/m2a_eval/lovehina/ours_gemini/script.json",
+      "sha256": "189ec72d40a49b9feecd71e1fca7dce102da4d4bfb09597c5dc5b3405e0cd938",
+      "source": "Manga2Animate eval data, lovehina/ours_gemini"
+    },
+    "storyboard_png": {
+      "path": "private_data/m2a_eval/lovehina/ours_gemini/storyboard.png",
+      "sha256": "3326d86e697015c0ef72d1327858441d1478876af17165377a5d85ca0c22f25f",
+      "source": "Manga2Animate eval data, lovehina/ours_gemini"
+    },
+    "prompt": {
+      "path": "experimenter_b/plans/inputs/lovehina_D01_ref_prompt.txt",
+      "sha256": "0f1b921901693a1157519db6c541b858a7276a49614c02fd33f9a33c8380c025"
+    },
+    "paper_reference_video": {
+      "path": "private_data/m2a_eval/lovehina/ours_gemini/video_seedance2.mp4",
+      "sha256": "0f94ca48fd7fa69b41b966a81e022b837174ec559201da628d1837f239690471"
+    }
+  },
+  "execution_protocol": [
+    "submit c1 only; wait; check task id, download, media (1280x720, 24 fps, ~15 s, audio) and booked cost",
+    "only if c1 is clean: submit c2; wait; same checks",
+    "no automatic retries; a failed or uncertain submit is reconciled before any new attempt"
+  ],
+  "jobs": [
+    {
+      "card": "D01",
+      "group": "upstream_ref_route__seedance-2.0-mini",
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "prompt_file": "experimenter_b/plans/inputs/lovehina_D01_ref_prompt.txt",
+      "images": [
+        "private_data/m2a_eval/lovehina/ours_gemini/storyboard.png"
+      ],
+      "duration": 15,
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "source_panels": [
+        "lovehina page, panels 1-6 (paper reading order)"
+      ],
+      "logical_job_id": "W01/D01/ref/c1",
+      "generation_order": 1,
+      "expected_input_hash": "e16bf8903a3431197bfa334505e8bed6ec5ca41a8a4130b93fd2c586af0d79f6"
+    },
+    {
+      "card": "D01",
+      "group": "upstream_ref_route__seedance-2.0-mini",
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "prompt_file": "experimenter_b/plans/inputs/lovehina_D01_ref_prompt.txt",
+      "images": [
+        "private_data/m2a_eval/lovehina/ours_gemini/storyboard.png"
+      ],
+      "duration": 15,
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "source_panels": [
+        "lovehina page, panels 1-6 (paper reading order)"
+      ],
+      "logical_job_id": "W01/D01/ref/c2",
+      "generation_order": 2,
+      "expected_input_hash": "e16bf8903a3431197bfa334505e8bed6ec5ca41a8a4130b93fd2c586af0d79f6"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "key": "6a7fdb437019113316a3ddfdfd77c8f8bd43e040e4b12334a2eb7d8e10409c57",
+ "tag": "R07/elf3/L1/s2c1/0.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1884,
+  "completion_tokens": 243,
+  "total_tokens": 2127,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1884
+ },
+ "elapsed_s": 4.67,
+ "n_images": 7,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "t": 0.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.0, \"content\": \"右下角像素框内为紫色衣袖的局部，无异常标记。\"}, {\"t\": 0.12, \"content\": \"框内仍为平滑的紫色衣袖，边缘有浅色衣领边，未出现物体、色块或数量变化。\"}, {\"t\": 0.25, \"content\": \"框内紫色衣袖保持不变，仅在画面左上有丝状深色线条掠过，属镜头运动/背景速度线，无闪烁或撕裂。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.0, \"t1\": 0.25, \"region\": \"右下（x 1005–1097, y 675–720）\", \"evidence\": \"标记区域在F01–F03中始终为连续的紫色衣袖纹理，未见物体凭空出现、消失或材质突变；与分镜格Panel 3中角色伸手动作一致。\", \"reason\": \"框内变化仅为速度线掠过背景所致，衣袖本身保持连续稳定，无生成错误或异常标记。\"}",
+ "time_utc": "2026-12-13T05:43:53Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.0,
+    "content": "右下角像素框内为紫色衣袖的局部，无异常标记。"
+   },
+   {
+    "t": 0.12,
+    "content": "框内仍为平滑的紫色衣袖，边缘有浅色衣领边，未出现物体、色块或数量变化。"
+   },
+   {
+    "t": 0.25,
+    "content": "框内紫色衣袖保持不变，仅在画面左上有丝状深色线条掠过，属镜头运动/背景速度线，无闪烁或撕裂。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.0,
+  "t1": 0.25,
+  "region": "右下（x 1005–1097, y 675–720）",
+  "evidence": "标记区域在F01–F03中始终为连续的紫色衣袖纹理，未见物体凭空出现、消失或材质突变；与分镜格Panel 3中角色伸手动作一致。",
+  "reason": "框内变化仅为速度线掠过背景所致，衣袖本身保持连续稳定，无生成错误或异常标记。"
+ }
+}

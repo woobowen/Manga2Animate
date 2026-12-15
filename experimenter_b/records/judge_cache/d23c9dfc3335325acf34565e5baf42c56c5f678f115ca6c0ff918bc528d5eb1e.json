@@ -1,0 +1,149 @@
+{
+ "key": "d23c9dfc3335325acf34565e5baf42c56c5f678f115ca6c0ff918bc528d5eb1e",
+ "tag": "R07/kick/seg/s3c3/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10701,
+  "total_tokens": 11085,
+  "completion_tokens": 384,
+  "prompt_tokens_details": {
+   "cached_tokens": 10496,
+   "image_tokens": 9364
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.93,
+ "n_images": 47,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0417,
+   2.0833,
+   2.1667,
+   2.2083,
+   2.25,
+   2.2917,
+   2.3333,
+   2.4167,
+   2.4583,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.25,
+   3.75,
+   4.0833,
+   4.2083,
+   4.25,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   4.9583,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [2.17, 2.42, 4.96], \"reason\": \"浅色头发、穿西装打领带的男性角色明显做出了高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PARTIAL\", \"evidence\": [2.42, 2.54, 4.96], \"reason\": \"视频显示角色朝大圆柱体踢出，但脚与物体始终未接触，踢击悬停在物体前方。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.17, 2.42, 4.96], \"reason\": \"人物身份、服装和画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.42, 2.54], \"reason\": \"高踢已启动并维持，但本段应有的接触与破碎动作未能发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.42, 2.54, 4.96], \"reason\": \"脚与圆柱体始终未接触，画面中却出现破碎线和裂纹，缺乏因果支撑。\"}], \"observations\": [{\"id\": \"kick-s3c3-probe\", \"seen\": \"特写显示脚步落地；接近动作约在 2.42 秒开始，但脚从未接触大圆柱形物体，因此没有接触时间可记录。\", \"evidence\": [0.0, 0.12, 2.42]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:52:09Z",
+ "parsed": {
+  "id": "kick-s3c3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     2.17,
+     2.42,
+     4.96
+    ],
+    "reason": "浅色头发、穿西装打领带的男性角色明显做出了高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     2.42,
+     2.54,
+     4.96
+    ],
+    "reason": "视频显示角色朝大圆柱体踢出，但脚与物体始终未接触，踢击悬停在物体前方。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.17,
+     2.42,
+     4.96
+    ],
+    "reason": "人物身份、服装和画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.42,
+     2.54
+    ],
+    "reason": "高踢已启动并维持，但本段应有的接触与破碎动作未能发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.42,
+     2.54,
+     4.96
+    ],
+    "reason": "脚与圆柱体始终未接触，画面中却出现破碎线和裂纹，缺乏因果支撑。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c3-probe",
+    "seen": "特写显示脚步落地；接近动作约在 2.42 秒开始，但脚从未接触大圆柱形物体，因此没有接触时间可记录。",
+    "evidence": [
+     0.0,
+     0.12,
+     2.42
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

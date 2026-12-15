@@ -1,0 +1,96 @@
+{
+ "key": "b33858eb19b9c636cd574d01e62e1dd3ef74c01ac10d1b1c73dec7ebcf316e68",
+ "tag": "R07/elf3/seam/WHc1w1->WHc1w2/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4766,
+  "completion_tokens": 477,
+  "total_tokens": 5243,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 158
+ },
+ "elapsed_s": 11.64,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w1->WHc1w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.2083,
+   5.25,
+   5.375,
+   5.5,
+   5.625,
+   5.75,
+   5.875,
+   6.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc1w1->WHc1w2\", \"before\": {\"people\": \"银发紫瞳精灵耳少女，穿紫色露肩袍，坐姿，双手食指交叠；带角的小型棕色使魔，戴红黄花纹方巾，站立挥动前爪\", \"objects\": \"使魔身上的花纹方巾；粉色音符特效；沙地与棕榈树\", \"scene\": \"明亮的沙滩/棕榈树下，蓝天\"}, \"after\": {\"people\": \"画面下方第一人称视角的手（属于银发少女，紫色袖口）；远处崖边黑色剪影（带角生物和另一小剪影）；画面右侧向崖边奔跑的深蓝发少年（KAZUHO）\", \"objects\": \"崖壁边缘、手\", \"scene\": \"强逆光/速度线的悬崖边缘\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [5.21], \"evidence_after\": [5.25], \"reason\": \"前段结尾的悬崖剪影与后段开头完全一致，画面下方的手与银发少女的紫色袖口/肤色吻合。但后段新增了前段结尾画面中本应已在场的深蓝发少年，在本段才以人影形式跑入画面，存在轻微人物出入。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [5.21], \"evidence_after\": [5.25], \"reason\": \"前段结尾少女伸手向前方，后段开头保持伸手状态（手背面）。但前段结尾的使魔和手部的紧握姿势在后段没有连续体现，且少年动作起始突兀。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [5.21], \"evidence_after\": [5.25], \"reason\": \"切镜类型为人物切换，允许切换视点和景别。前段结尾已切至悬崖背面视角，后段开头延续同一视角的景别拉近，背景（崖壁）与空间关系自然衔接，无冲突。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:28:52Z",
+ "parsed": {
+  "id": "elf3-WHc1w1->WHc1w2",
+  "before": {
+   "people": "银发紫瞳精灵耳少女，穿紫色露肩袍，坐姿，双手食指交叠；带角的小型棕色使魔，戴红黄花纹方巾，站立挥动前爪",
+   "objects": "使魔身上的花纹方巾；粉色音符特效；沙地与棕榈树",
+   "scene": "明亮的沙滩/棕榈树下，蓝天"
+  },
+  "after": {
+   "people": "画面下方第一人称视角的手（属于银发少女，紫色袖口）；远处崖边黑色剪影（带角生物和另一小剪影）；画面右侧向崖边奔跑的深蓝发少年（KAZUHO）",
+   "objects": "崖壁边缘、手",
+   "scene": "强逆光/速度线的悬崖边缘"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     5.21
+    ],
+    "evidence_after": [
+     5.25
+    ],
+    "reason": "前段结尾的悬崖剪影与后段开头完全一致，画面下方的手与银发少女的紫色袖口/肤色吻合。但后段新增了前段结尾画面中本应已在场的深蓝发少年，在本段才以人影形式跑入画面，存在轻微人物出入。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     5.21
+    ],
+    "evidence_after": [
+     5.25
+    ],
+    "reason": "前段结尾少女伸手向前方，后段开头保持伸手状态（手背面）。但前段结尾的使魔和手部的紧握姿势在后段没有连续体现，且少年动作起始突兀。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     5.21
+    ],
+    "evidence_after": [
+     5.25
+    ],
+    "reason": "切镜类型为人物切换，允许切换视点和景别。前段结尾已切至悬崖背面视角，后段开头延续同一视角的景别拉近，背景（崖壁）与空间关系自然衔接，无冲突。"
+   }
+  ],
+  "review_needed": false
+ }
+}

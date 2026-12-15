@@ -1,0 +1,132 @@
+{
+ "key": "2671c6cd9e86191bb71c29bf01c0abf46d29f441f3366e665c076f4a4cbb2332",
+ "tag": "R07/elf3/seg/s3c2/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8006,
+  "completion_tokens": 512,
+  "total_tokens": 8518,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 7750
+ },
+ "elapsed_s": 7.31,
+ "n_images": 31,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0833,
+   2.2083,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s3c2\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [1.58],\n      \"reason\": \"在前方尘土中，男孩奔跑在几只张着大嘴、吐出舌头的生物前面，显然正被追赶。\"\n    },\n    {\n      \"id\": \"elf3-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.08],\n      \"reason\": \"画面左侧出现一只眼睛被画成叉形的生物，下颌松垂，明确显示它已被打倒。\"\n    },\n    {\n      \"id\": \"elf3-S3-F3\",\n      \"status\": \"PARTIAL\",\n      \"evidence\": [3.08],\n      \"reason\": \"被打倒的生物出现在男孩旁边时，男孩处于蹲姿并手持剑，并未跃起或挥剑。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 3.08],\n      \"reason\": \"男孩和生物的画风与角色设定一致，身份、发型和服饰均无明显错误。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"0.5\",\n      \"evidence\": [2.83, 3.08],\n      \"reason\": \"男孩在镜头切换后从进攻姿态变为蹲姿，挥剑动作的过程可能被镜头切换打断，未能完整展示。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0\",\n      \"evidence\": [0.25, 0.38, 0.50],\n      \"reason\": \"在F03-F04-F05等帧中，男孩手中握着的剑出现了明显的穿模或幻影现象（一截短刃突然出现在拳头下方），且剑身与剑柄的连接处存在断裂感，属于明显的物体生成/消失错误。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-s3c2-probe\",\n      \"seen\": \"画面中出现了6只生物，其中一只是棕色，其余为绿色，且均张大嘴巴追赶男孩。\",\n      \"evidence\": [1.58]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:09:28Z",
+ "parsed": {
+  "id": "elf3-s3c2",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.58
+    ],
+    "reason": "在前方尘土中，男孩奔跑在几只张着大嘴、吐出舌头的生物前面，显然正被追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.08
+    ],
+    "reason": "画面左侧出现一只眼睛被画成叉形的生物，下颌松垂，明确显示它已被打倒。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PARTIAL",
+    "evidence": [
+     3.08
+    ],
+    "reason": "被打倒的生物出现在男孩旁边时，男孩处于蹲姿并手持剑，并未跃起或挥剑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.08
+    ],
+    "reason": "男孩和生物的画风与角色设定一致，身份、发型和服饰均无明显错误。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.83,
+     3.08
+    ],
+    "reason": "男孩在镜头切换后从进攻姿态变为蹲姿，挥剑动作的过程可能被镜头切换打断，未能完整展示。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     0.25,
+     0.38,
+     0.5
+    ],
+    "reason": "在F03-F04-F05等帧中，男孩手中握着的剑出现了明显的穿模或幻影现象（一截短刃突然出现在拳头下方），且剑身与剑柄的连接处存在断裂感，属于明显的物体生成/消失错误。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c2-probe",
+    "seen": "画面中出现了6只生物，其中一只是棕色，其余为绿色，且均张大嘴巴追赶男孩。",
+    "evidence": [
+     1.58
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

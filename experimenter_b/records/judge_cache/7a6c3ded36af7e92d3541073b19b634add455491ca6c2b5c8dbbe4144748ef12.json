@@ -1,0 +1,125 @@
+{
+ "key": "7a6c3ded36af7e92d3541073b19b634add455491ca6c2b5c8dbbe4144748ef12",
+ "tag": "R07/kick/seg/WHc1w3/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8066,
+  "completion_tokens": 343,
+  "total_tokens": 8409,
+  "prompt_tokens_details": {
+   "cached_tokens": 7932
+  },
+  "prompt_cache_hit_tokens": 7932,
+  "prompt_cache_miss_tokens": 134
+ },
+ "elapsed_s": 6.93,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.5,
+   11.5833,
+   11.7083,
+   11.8333,
+   11.9583,
+   12.0,
+   12.0833,
+   12.2083,
+   12.3333,
+   12.4583,
+   12.5,
+   13.0,
+   13.0833,
+   13.2083,
+   13.3333,
+   13.4583,
+   13.5,
+   13.5833,
+   13.7083,
+   13.8333,
+   13.9583,
+   14.0,
+   14.5,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [12.08], \"reason\": \"画面中可见一名浅色刺猬头、穿西装打领带的男生做出高踢腿动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [12.08], \"reason\": \"男生的脚清楚接触大圆柱形物体表面，接触处出现裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [12.08], \"reason\": \"男生西装领带、浅色刺猬头及双马尾女生的形象与设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [10.25, 12.08], \"reason\": \"重踏落地与高踢接触圆柱形物体的动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [10.25, 12.08], \"reason\": \"未发现道具突变、多余色块、无支撑悬浮、肢体异常或画面文字字幕。\"}], \"observations\": [{\"id\": \"kick-WHc1w3-probe\", \"seen\": \"先看到脚落地特写，随后脚接触并踢裂圆柱形物体；未看到物体偏转或女孩脱险。\", \"evidence\": [10.25, 12.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:21:15Z",
+ "parsed": {
+  "id": "kick-WHc1w3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     12.08
+    ],
+    "reason": "画面中可见一名浅色刺猬头、穿西装打领带的男生做出高踢腿动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     12.08
+    ],
+    "reason": "男生的脚清楚接触大圆柱形物体表面，接触处出现裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     12.08
+    ],
+    "reason": "男生西装领带、浅色刺猬头及双马尾女生的形象与设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     10.25,
+     12.08
+    ],
+    "reason": "重踏落地与高踢接触圆柱形物体的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     10.25,
+     12.08
+    ],
+    "reason": "未发现道具突变、多余色块、无支撑悬浮、肢体异常或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w3-probe",
+    "seen": "先看到脚落地特写，随后脚接触并踢裂圆柱形物体；未看到物体偏转或女孩脱险。",
+    "evidence": [
+     10.25,
+     12.08
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

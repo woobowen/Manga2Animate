@@ -1,0 +1,102 @@
+{
+ "key": "0b8849edfcf39071d0d252873ec6c6fd1042245bf5f654840719b601156ebaad",
+ "tag": "R07/elf3/seam/s1c3->s2c3/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 411,
+  "total_tokens": 5174,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 5.78,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c3->s2c3\", \"before\": {\"people\": \"银发精灵耳女性（紫披风白裙）；棕色小兽（无衣）\", \"objects\": \"无\", \"scene\": \"沙地，左侧有棕榈叶\"}, \"after\": {\"people\": \"紫袖手臂（推测为前段女性）；远处帽状黑影\", \"objects\": \"无\", \"scene\": \"高对比度放射线背景，完全不同于前段沙地\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": 0.5, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾为银发精灵女性中景，后段开头仅见紫袖手臂，可推断为同一人物但未露脸，服饰配色与披风袖口一致，延续性可察觉但不完整。\"}, {\"name\": \"动作和物品状态\", \"score\": 0, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女性手指指向小兽，表情轻松；后段同一服装的手臂伸向画面中心放射光，远处有帽状黑影，动作目标与情绪均由轻松转为紧张，存在明显跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": 0, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为沙地树荫下的日常场景，后段为高对比度放射线背景且出现远处帽状黑影，空间与光照逻辑完全断裂，虽允许切换视点，但背景与事件逻辑无过渡。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:16:21Z",
+ "parsed": {
+  "id": "elf3-s1c3->s2c3",
+  "before": {
+   "people": "银发精灵耳女性（紫披风白裙）；棕色小兽（无衣）",
+   "objects": "无",
+   "scene": "沙地，左侧有棕榈叶"
+  },
+  "after": {
+   "people": "紫袖手臂（推测为前段女性）；远处帽状黑影",
+   "objects": "无",
+   "scene": "高对比度放射线背景，完全不同于前段沙地"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 0.5,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾为银发精灵女性中景，后段开头仅见紫袖手臂，可推断为同一人物但未露脸，服饰配色与披风袖口一致，延续性可察觉但不完整。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 0,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女性手指指向小兽，表情轻松；后段同一服装的手臂伸向画面中心放射光，远处有帽状黑影，动作目标与情绪均由轻松转为紧张，存在明显跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 0,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为沙地树荫下的日常场景，后段为高对比度放射线背景且出现远处帽状黑影，空间与光照逻辑完全断裂，虽允许切换视点，但背景与事件逻辑无过渡。"
+   }
+  ],
+  "review_needed": true
+ }
+}

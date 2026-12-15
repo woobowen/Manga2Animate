@@ -1,0 +1,53 @@
+{
+ "key": "2cb5f7234b33345ae88e343549e5dc48f68b622af9cab95263076d0727aeb75a",
+ "tag": "R07/elf3/J4-observe/s1c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6666,
+  "completion_tokens": 159,
+  "total_tokens": 6825,
+  "prompt_tokens_details": {
+   "cached_tokens": 6528
+  },
+  "prompt_cache_hit_tokens": 6528,
+  "prompt_cache_miss_tokens": 138
+ },
+ "elapsed_s": 4.78,
+ "n_images": 31,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.88, \"people\": [\"少年：深蓝色短发带浅色挑染，蓝白色服装，起初微笑，后张嘴笑\"], \"props\": [], \"scene\": \"纯色背景特写\", \"text\": \"无\"}, {\"t0\": 3.0, \"t1\": 5.0, \"people\": [\"精灵少女：银色长发，紫色披风与白色内衬，表情平静，双手食指指向右侧\", \"棕色小型生物：站立并用前肢摆动，张嘴\"], \"props\": [], \"scene\": \"沙地，左侧有棕榈树干与叶片\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:40:42Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.88,
+    "people": [
+     "少年：深蓝色短发带浅色挑染，蓝白色服装，起初微笑，后张嘴笑"
+    ],
+    "props": [],
+    "scene": "纯色背景特写",
+    "text": "无"
+   },
+   {
+    "t0": 3.0,
+    "t1": 5.0,
+    "people": [
+     "精灵少女：银色长发，紫色披风与白色内衬，表情平静，双手食指指向右侧",
+     "棕色小型生物：站立并用前肢摆动，张嘴"
+    ],
+    "props": [],
+    "scene": "沙地，左侧有棕榈树干与叶片",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

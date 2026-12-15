@@ -1,0 +1,55 @@
+{
+ "key": "0ec24f6a5ce3304431f7294f869274ebb0cca2fd54cb21b65edd25f4406da225",
+ "tag": "R07/elf3/L1/s3c3/0.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1867,
+  "completion_tokens": 218,
+  "total_tokens": 2085,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1867
+ },
+ "elapsed_s": 5.11,
+ "n_images": 7,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "t": 0.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.0, \"content\": \"角色在尘土云前奔跑，持剑。\"}, {\"t\": 0.12, \"content\": \"角色向前移动，尘土云随镜头平移。\"}, {\"t\": 0.25, \"content\": \"角色继续奔跑，尘土云保持连续。\"}, {\"t\": 0.75, \"content\": \"尘土云中出现怪物，与分镜格第5格一致。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.0, \"t1\": 0.25, \"region\": \"全画面\", \"evidence\": \"0.00s-0.25s 角色奔跑，尘土云连续运动，无凭空出现或消失；0.75s 怪物从尘埃中显现，与分镜第5格相符。\", \"reason\": \"短窗口内为正常奔跑和镜头平移，后续怪物出现为分镜安排的合法出场，非生成错误。\"}",
+ "time_utc": "2026-12-13T05:44:19Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.0,
+    "content": "角色在尘土云前奔跑，持剑。"
+   },
+   {
+    "t": 0.12,
+    "content": "角色向前移动，尘土云随镜头平移。"
+   },
+   {
+    "t": 0.25,
+    "content": "角色继续奔跑，尘土云保持连续。"
+   },
+   {
+    "t": 0.75,
+    "content": "尘土云中出现怪物，与分镜格第5格一致。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.0,
+  "t1": 0.25,
+  "region": "全画面",
+  "evidence": "0.00s-0.25s 角色奔跑，尘土云连续运动，无凭空出现或消失；0.75s 怪物从尘埃中显现，与分镜第5格相符。",
+  "reason": "短窗口内为正常奔跑和镜头平移，后续怪物出现为分镜安排的合法出场，非生成错误。"
+ }
+}

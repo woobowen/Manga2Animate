@@ -1,0 +1,96 @@
+{
+ "key": "820d2b2b5eddb2e4d675627d5a06ec0a2cb28219b11c319a264d4d9bd8e5f850",
+ "tag": "R07/elf3/seam/s1c3->s2c1/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 405,
+  "total_tokens": 5168,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 9.55,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c3->s2c1\", \"before\": {\"people\": \"银发紫瞳精灵女性（紫色露背装、长发）坐在地上双指指引；棕色兽形吉祥物（戴小背包）在跳舞\", \"objects\": \"棕榈树、音符特效、沙地\", \"scene\": \"沙滩/户外，白天，轻松氛围\"}, \"after\": {\"people\": \"无清晰人物，仅见一只穿戴紫色袖口的手臂向左上方伸出手，山崖上有远处两人剪影\", \"objects\": \"山崖、强烈的放射线背景光效\", \"scene\": \"山崖/高处，强光背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段主体为精灵女性，后段仅见紫色袖口的手臂且未露脸，服饰颜色与精灵女性相同但无法完全确认是同一角色，且整体构图从角色正面切至手部特写，衔接略显跳跃。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段精灵女性坐着且双手指引，后段出现一只伸手的手部特写，姿势与坐姿不符，动作状态无延续，且未见吉祥物，状态发生明显突变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段为平坦沙地且主角坐着，后段变为陡峭山崖并包含强烈背景光效，空间环境与景别逻辑不连贯，转场突兀。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:16:03Z",
+ "parsed": {
+  "id": "elf3-s1c3->s2c1",
+  "before": {
+   "people": "银发紫瞳精灵女性（紫色露背装、长发）坐在地上双指指引；棕色兽形吉祥物（戴小背包）在跳舞",
+   "objects": "棕榈树、音符特效、沙地",
+   "scene": "沙滩/户外，白天，轻松氛围"
+  },
+  "after": {
+   "people": "无清晰人物，仅见一只穿戴紫色袖口的手臂向左上方伸出手，山崖上有远处两人剪影",
+   "objects": "山崖、强烈的放射线背景光效",
+   "scene": "山崖/高处，强光背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段主体为精灵女性，后段仅见紫色袖口的手臂且未露脸，服饰颜色与精灵女性相同但无法完全确认是同一角色，且整体构图从角色正面切至手部特写，衔接略显跳跃。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段精灵女性坐着且双手指引，后段出现一只伸手的手部特写，姿势与坐姿不符，动作状态无延续，且未见吉祥物，状态发生明显突变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为平坦沙地且主角坐着，后段变为陡峭山崖并包含强烈背景光效，空间环境与景别逻辑不连贯，转场突兀。"
+   }
+  ],
+  "review_needed": true
+ }
+}

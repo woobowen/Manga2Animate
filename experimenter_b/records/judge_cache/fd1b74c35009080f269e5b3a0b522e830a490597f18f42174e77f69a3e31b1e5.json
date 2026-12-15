@@ -1,0 +1,59 @@
+{
+ "key": "fd1b74c35009080f269e5b3a0b522e830a490597f18f42174e77f69a3e31b1e5",
+ "tag": "R07/kick/SPEC/s2c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 465,
+  "completion_tokens": 318,
+  "total_tokens": 783,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 465
+ },
+ "elapsed_s": 2.5,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"画面中央恰好可见一个角色（允许背景人物模糊或缺失）\", \"status\": \"CONSISTENT\", \"quote\": \"黑发双马尾少女，穿米灰色高领拉链外套，睁大眼张口表情惊恐，抬头不动\", \"t0\": 0.0, \"t1\": 3.0}, {\"spec\": \"画面中央恰好可见一个角色（允许背景人物模糊或缺失）\", \"status\": \"CONSISTENT\", \"quote\": \"黑发少女右眼特写，黑发刘海，瞳孔放大，脸颊有汗珠，表情惊恐\", \"t0\": 3.12, \"t1\": 5.0}, {\"spec\": \"角色1（少女）：黑色长发扎成长双马尾（允许：极近特写可能看不到马尾）\", \"status\": \"CONSISTENT\", \"quote\": \"黑发双马尾少女，穿米灰色高领拉链外套，睁大眼张口表情惊恐，抬头不动\", \"t0\": 0.0, \"t1\": 3.0}, {\"spec\": \"角色1（少女）：黑色长发扎成长双马尾（允许：极近特写可能看不到马尾）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"黑发少女右眼特写，黑发刘海，瞳孔放大，脸颊有汗珠，表情惊恐\", \"t0\": 3.12, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:39:33Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "画面中央恰好可见一个角色（允许背景人物模糊或缺失）",
+    "status": "CONSISTENT",
+    "quote": "黑发双马尾少女，穿米灰色高领拉链外套，睁大眼张口表情惊恐，抬头不动",
+    "t0": 0.0,
+    "t1": 3.0
+   },
+   {
+    "spec": "画面中央恰好可见一个角色（允许背景人物模糊或缺失）",
+    "status": "CONSISTENT",
+    "quote": "黑发少女右眼特写，黑发刘海，瞳孔放大，脸颊有汗珠，表情惊恐",
+    "t0": 3.12,
+    "t1": 5.0
+   },
+   {
+    "spec": "角色1（少女）：黑色长发扎成长双马尾（允许：极近特写可能看不到马尾）",
+    "status": "CONSISTENT",
+    "quote": "黑发双马尾少女，穿米灰色高领拉链外套，睁大眼张口表情惊恐，抬头不动",
+    "t0": 0.0,
+    "t1": 3.0
+   },
+   {
+    "spec": "角色1（少女）：黑色长发扎成长双马尾（允许：极近特写可能看不到马尾）",
+    "status": "NOT_OBSERVED",
+    "quote": "黑发少女右眼特写，黑发刘海，瞳孔放大，脸颊有汗珠，表情惊恐",
+    "t0": 3.12,
+    "t1": 5.0
+   }
+  ]
+ }
+}

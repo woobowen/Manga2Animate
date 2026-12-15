@@ -1,0 +1,142 @@
+{
+ "key": "c677f1d6d8b0265f7bf7144bc4a5dc8ec5486881bd50aa76b154811f0df5124f",
+ "tag": "R05b/seg/s2c3/P2/J3/t5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7939,
+  "completion_tokens": 481,
+  "total_tokens": 8420,
+  "prompt_tokens_details": {
+   "cached_tokens": 7805
+  },
+  "prompt_cache_hit_tokens": 7805,
+  "prompt_cache_miss_tokens": 134
+ },
+ "elapsed_s": 6.14,
+ "n_images": 33,
+ "prompt_variant": "J3",
+ "sample_id": "t5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "t5",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.25, 0.5], \"reason\": \"眼镜男生在木柱和栏杆旁面露惊恐，张嘴并冒汗退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 1.42, 2.25], \"reason\": \"宽镜头中女生站立抱臂面向眼镜男生，与其同处一个画面。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25, 0.75], \"reason\": \"眼镜男生惊恐特写时画面左侧可见一根木棍的端部插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [0.92, 1.17, 1.42], \"reason\": \"整体身份和画风基本一致，但女生从第12帧起肩上多出木刀，与第3格仅有桩上木刀的状态衔接突兀。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.12, 1.29], \"reason\": \"男生惊恐表情、退缩姿态以及女生抱臂俯视的对峙动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.92, 1.17, 1.42], \"reason\": \"第12帧后女生背后/肩部多出一根木刀，且柱子侧边出现无支撑悬浮的木棍，翻页前后道具状态发生突变。\"}], \"observations\": [{\"id\": \"lovehina-s2c3-probe\", \"seen\": \"未出现小木棍打到男生后脑的动作；画面表现为女生抱臂俯视，木柱上有插着的木刀，不确认是否有接触。\", \"evidence\": [0.0, 0.12, 1.29]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:11:20Z",
+ "parsed": {
+  "id": "lovehina-s2c3",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.25,
+     0.5
+    ],
+    "reason": "眼镜男生在木柱和栏杆旁面露惊恐，张嘴并冒汗退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     1.42,
+     2.25
+    ],
+    "reason": "宽镜头中女生站立抱臂面向眼镜男生，与其同处一个画面。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     0.75
+    ],
+    "reason": "眼镜男生惊恐特写时画面左侧可见一根木棍的端部插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     0.92,
+     1.17,
+     1.42
+    ],
+    "reason": "整体身份和画风基本一致，但女生从第12帧起肩上多出木刀，与第3格仅有桩上木刀的状态衔接突兀。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.12,
+     1.29
+    ],
+    "reason": "男生惊恐表情、退缩姿态以及女生抱臂俯视的对峙动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.92,
+     1.17,
+     1.42
+    ],
+    "reason": "第12帧后女生背后/肩部多出一根木刀，且柱子侧边出现无支撑悬浮的木棍，翻页前后道具状态发生突变。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3-probe",
+    "seen": "未出现小木棍打到男生后脑的动作；画面表现为女生抱臂俯视，木柱上有插着的木刀，不确认是否有接触。",
+    "evidence": [
+     0.0,
+     0.12,
+     1.29
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

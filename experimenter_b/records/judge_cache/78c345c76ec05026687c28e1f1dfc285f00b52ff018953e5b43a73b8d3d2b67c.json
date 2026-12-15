@@ -1,0 +1,94 @@
+{
+ "key": "78c345c76ec05026687c28e1f1dfc285f00b52ff018953e5b43a73b8d3d2b67c",
+ "tag": "R07/kick/J4/s3c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10964,
+  "total_tokens": 11328,
+  "completion_tokens": 364,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 9364
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 19.72,
+ "n_images": 47,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3"
+ },
+ "raw_text": "{\"id\": \"kick-s3c3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.75, 2.42], \"reason\": \"帧0.75秒起显示浅色头发、西装领带男生，帧2.42秒起显示其高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.54], \"reason\": \"帧2.54秒起脚与圆柱形物体接触，接触处出现裂纹与冲击线。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.75, 2.42], \"reason\": \"男生浅色头发、西装领带与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.17, 2.54], \"reason\": \"踢击起始、过程到接触圆柱物体均有呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [2.42, 4.96], \"reason\": \"未发现肢体崩坏、道具突变、悬浮穿透或画面文字。\"}], \"observations\": [{\"id\": \"kick-s3c3-probe\", \"seen\": \"脚接近圆柱的时间约在2.17秒至2.42秒，接触时间约2.54秒；后续画面未见圆柱明显偏转或女孩脱险。\", \"evidence\": [2.17, 2.42, 2.54]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:36:02Z",
+ "parsed": {
+  "id": "kick-s3c3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     2.42
+    ],
+    "reason": "帧0.75秒起显示浅色头发、西装领带男生，帧2.42秒起显示其高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.54
+    ],
+    "reason": "帧2.54秒起脚与圆柱形物体接触，接触处出现裂纹与冲击线。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.75,
+     2.42
+    ],
+    "reason": "男生浅色头发、西装领带与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.17,
+     2.54
+    ],
+    "reason": "踢击起始、过程到接触圆柱物体均有呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     2.42,
+     4.96
+    ],
+    "reason": "未发现肢体崩坏、道具突变、悬浮穿透或画面文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c3-probe",
+    "seen": "脚接近圆柱的时间约在2.17秒至2.42秒，接触时间约2.54秒；后续画面未见圆柱明显偏转或女孩脱险。",
+    "evidence": [
+     2.17,
+     2.42,
+     2.54
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

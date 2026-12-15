@@ -1,0 +1,102 @@
+{
+ "key": "963dd5149d686055dbc601ba2d62bc982d299114f041dca1703da072649e6c9a",
+ "tag": "R07/elf3/seam/s2c3->s3c2/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 417,
+  "total_tokens": 5184,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 5.98,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3->s3c2\", \"before\": {\"people\": \"银发紫瞳精灵女性，长直发，尖耳，穿深紫色/黑色上衣，瞪大眼睛、张嘴、流汗的极度惊讶表情\", \"objects\": \"无\", \"scene\": \"特写背景，浅色\"}, \"after\": {\"people\": \"黑发蓝眼少年，穿蓝白相间上衣、黑色长裤、腰带，手持长剑奔跑；多只绿色/棕色大型蜥蜴状生物在其后方追逐\", \"objects\": \"少年右手持一把长剑，剑在身体右侧；另一把剑斜挂于腰间\", \"scene\": \"户外沙土地面，背景有大量扬起的尘土与蓝天\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为精灵女性特写，后段切换到黑发少年与追逐的怪物群，属于不同人物，不适用延续性判断。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段精灵保持惊讶表情，后段少年持剑奔跑且怪物追逐，符合“反应转揭示”的切镜逻辑，动作状态衔接自然。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为局部特写，后段突然扩大景别揭示追逐场面，符合允许的“突然扩大景别”，空间转场逻辑合理。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:19:15Z",
+ "parsed": {
+  "id": "elf3-s2c3->s3c2",
+  "before": {
+   "people": "银发紫瞳精灵女性，长直发，尖耳，穿深紫色/黑色上衣，瞪大眼睛、张嘴、流汗的极度惊讶表情",
+   "objects": "无",
+   "scene": "特写背景，浅色"
+  },
+  "after": {
+   "people": "黑发蓝眼少年，穿蓝白相间上衣、黑色长裤、腰带，手持长剑奔跑；多只绿色/棕色大型蜥蜴状生物在其后方追逐",
+   "objects": "少年右手持一把长剑，剑在身体右侧；另一把剑斜挂于腰间",
+   "scene": "户外沙土地面，背景有大量扬起的尘土与蓝天"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为精灵女性特写，后段切换到黑发少年与追逐的怪物群，属于不同人物，不适用延续性判断。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段精灵保持惊讶表情，后段少年持剑奔跑且怪物追逐，符合“反应转揭示”的切镜逻辑，动作状态衔接自然。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为局部特写，后段突然扩大景别揭示追逐场面，符合允许的“突然扩大景别”，空间转场逻辑合理。"
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "key": "b7e62c3c8bceb38697c48224f5d446e60862f46af8f19e11ff6df190211ed5a7",
+ "tag": "R07/kick/seam/s1c1->s2c3/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "completion_tokens": 507,
+  "total_tokens": 4945,
+  "prompt_tokens_details": {
+   "cached_tokens": 4224
+  },
+  "prompt_cache_hit_tokens": 4224,
+  "prompt_cache_miss_tokens": 214
+ },
+ "elapsed_s": 5.97,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "```json\n{\n  \"id\": \"kick-s1c1->s2c3\",\n  \"before\": {\n    \"people\": \"黑发双马尾女孩，穿浅灰色立领运动外套，面露极度惊恐，左脸颊有汗珠\",\n    \"objects\": \"无可见物体（面部大特写）\",\n    \"scene\": \"背景模糊，看似室内浅色地面\"\n  },\n  \"after\": {\n    \"people\": \"同一位黑发双马尾女孩，穿同款浅灰色立领拉链运动外套，表情从呆滞惊恐转为张嘴惊呼，面颊有汗滴\",\n    \"objects\": \"背景有放射状黑色速度线及几何形状碎片\",\n    \"scene\": \"纯白背景带放射线，表现震惊情绪\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"1\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"两侧均为同一黑发双马尾女孩，浅灰色立领外套的款式、颜色及拉链细节完全一致。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"0.5\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段为极度惊恐的眼部大特写（瞳孔缩小、有汗），后段拉远至面部并张嘴惊呼，情绪状态连贯，但前段圆柱体落下的险情在画面上被完全切掉，仅通过表情间接传达，存在可察觉的视觉跳跃。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"0.5\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"允许切至面部，因此从眼部特写切至中景面部符合规则；但前段未展示圆柱体，后段直接跳至纯白放射线背景，空间关系完全依赖观众对原漫画险情的脑补，转场逻辑有轻微断层。\"\n    }\n  ],\n  \"review_needed\": false\n}\n```",
+ "time_utc": "2026-12-13T04:58:35Z",
+ "parsed": {
+  "id": "kick-s1c1->s2c3",
+  "before": {
+   "people": "黑发双马尾女孩，穿浅灰色立领运动外套，面露极度惊恐，左脸颊有汗珠",
+   "objects": "无可见物体（面部大特写）",
+   "scene": "背景模糊，看似室内浅色地面"
+  },
+  "after": {
+   "people": "同一位黑发双马尾女孩，穿同款浅灰色立领拉链运动外套，表情从呆滞惊恐转为张嘴惊呼，面颊有汗滴",
+   "objects": "背景有放射状黑色速度线及几何形状碎片",
+   "scene": "纯白背景带放射线，表现震惊情绪"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧均为同一黑发双马尾女孩，浅灰色立领外套的款式、颜色及拉链细节完全一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为极度惊恐的眼部大特写（瞳孔缩小、有汗），后段拉远至面部并张嘴惊呼，情绪状态连贯，但前段圆柱体落下的险情在画面上被完全切掉，仅通过表情间接传达，存在可察觉的视觉跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "允许切至面部，因此从眼部特写切至中景面部符合规则；但前段未展示圆柱体，后段直接跳至纯白放射线背景，空间关系完全依赖观众对原漫画险情的脑补，转场逻辑有轻微断层。"
+   }
+  ],
+  "review_needed": false
+ }
+}

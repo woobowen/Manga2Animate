@@ -1,0 +1,64 @@
+{
+ "key": "deb87fe638900fd449733bc4882401fa5ecaa1f0d73654965e27bd510599b075",
+ "tag": "R07/elf3/J4-observe/s2c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7275,
+  "total_tokens": 7551,
+  "completion_tokens": 276,
+  "prompt_tokens_details": {
+   "cached_tokens": 7168,
+   "image_tokens": 6528
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.31,
+ "n_images": 34,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.29, \"people\": [\"画面右侧：一只肤色偏白的手伸向画面中心，张开五指，手掌张开；只能看到紫色袖口\", \"画面左侧：一个角色剪影，戴宽檐帽，穿长外套，站立不动；轮廓模糊\"], \"props\": [], \"scene\": \"背景为放射状深色线条，中央发白，角色位于白色高光里；整体是动漫静态构图\", \"text\": \"无\"}, {\"t0\": 1.29, \"t1\": 5.0, \"people\": [\"银白长发、尖耳的精灵少女，齐刘海，紫色眼睛；最初眉头微皱、视线偏左，随后睁大眼睛、嘴微张，表情紧张；脸上有汗珠和竖向阴影线\"], \"props\": [], \"scene\": \"角色面部特写，背景纯白\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 0.54, \"t1\": 0.92, \"region\": \"左中\", \"what\": \"角色剪影旁边出现一团模糊的深色块，从画面左侧向中心移动，短暂形成类似脸部的形状后消失\", \"confidence\": \"中\"}]}",
+ "time_utc": "2026-12-13T05:41:53Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 1.29,
+    "people": [
+     "画面右侧：一只肤色偏白的手伸向画面中心，张开五指，手掌张开；只能看到紫色袖口",
+     "画面左侧：一个角色剪影，戴宽檐帽，穿长外套，站立不动；轮廓模糊"
+    ],
+    "props": [],
+    "scene": "背景为放射状深色线条，中央发白，角色位于白色高光里；整体是动漫静态构图",
+    "text": "无"
+   },
+   {
+    "t0": 1.29,
+    "t1": 5.0,
+    "people": [
+     "银白长发、尖耳的精灵少女，齐刘海，紫色眼睛；最初眉头微皱、视线偏左，随后睁大眼睛、嘴微张，表情紧张；脸上有汗珠和竖向阴影线"
+    ],
+    "props": [],
+    "scene": "角色面部特写，背景纯白",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 0.54,
+    "t1": 0.92,
+    "region": "左中",
+    "what": "角色剪影旁边出现一团模糊的深色块，从画面左侧向中心移动，短暂形成类似脸部的形状后消失",
+    "confidence": "中"
+   }
+  ]
+ }
+}

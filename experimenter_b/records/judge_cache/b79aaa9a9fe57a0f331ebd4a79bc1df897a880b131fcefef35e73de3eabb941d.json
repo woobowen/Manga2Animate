@@ -1,0 +1,73 @@
+{
+ "key": "b79aaa9a9fe57a0f331ebd4a79bc1df897a880b131fcefef35e73de3eabb941d",
+ "tag": "R063ctl/J4-observe/s3c1__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6869,
+  "total_tokens": 7124,
+  "completion_tokens": 255,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6144
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 10.91,
+ "n_images": 32,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__benign_zoom",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.0, \"people\": [\"黑长直齐刘海女性，白色上衣，表情愤怒，张口说话，头部微动\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 7.0, \"people\": [\"黑长直齐刘海女性，白色交领上衣，脸颊泛红，表情由怒转为紧张，双手握木刀横于胸前，身体轻微前后移动\"], \"props\": [\"女性，1把，木质，棕色木刀（带护手）\"], \"scene\": \"纯白背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 3.12, \"t1\": 3.25, \"region\": \"中心\", \"what\": \"背景由蓝天白云瞬间变为纯白\", \"confidence\": \"高\"}, {\"t0\": 3.5, \"t1\": 4.12, \"region\": \"中心\", \"what\": \"女性脸颊出现红色色块，且随时间逐渐变深\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:22:03Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.0,
+    "people": [
+     "黑长直齐刘海女性，白色上衣，表情愤怒，张口说话，头部微动"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.12,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海女性，白色交领上衣，脸颊泛红，表情由怒转为紧张，双手握木刀横于胸前，身体轻微前后移动"
+    ],
+    "props": [
+     "女性，1把，木质，棕色木刀（带护手）"
+    ],
+    "scene": "纯白背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 3.12,
+    "t1": 3.25,
+    "region": "中心",
+    "what": "背景由蓝天白云瞬间变为纯白",
+    "confidence": "高"
+   },
+   {
+    "t0": 3.5,
+    "t1": 4.12,
+    "region": "中心",
+    "what": "女性脸颊出现红色色块，且随时间逐渐变深",
+    "confidence": "高"
+   }
+  ]
+ }
+}

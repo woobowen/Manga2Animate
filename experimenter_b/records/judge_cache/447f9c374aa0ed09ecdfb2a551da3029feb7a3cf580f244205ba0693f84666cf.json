@@ -1,0 +1,89 @@
+{
+ "key": "447f9c374aa0ed09ecdfb2a551da3029feb7a3cf580f244205ba0693f84666cf",
+ "tag": "R063ctl/J3/s3c3__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9660,
+  "completion_tokens": 408,
+  "total_tokens": 10068,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 9276
+ },
+ "elapsed_s": 5.08,
+ "n_images": 42,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__benign_zoom"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c3__benign_zoom\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.62], \"reason\": \"F01 至 F18 的近景中均为同一名齐刘海黑长发女生，表情严肃，F01、F15、F18 可见嘴部开合说话。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.5, 7.0], \"reason\": \"F22 起她双手在胸前横握一根木色长形木刀，直至 F40 保持该姿势。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 4.67], \"reason\": \"黑长发、齐刘海、白色上衣与角色设定一致，画风稳定，未见明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.5], \"reason\": \"近景表情与嘴部说话动作连贯，随后完整出现双手横握木刀的收尾姿势。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [7.0], \"reason\": \"无字幕或崩坏，但 F31 以后面部出现原作没有的持续红晕色块，且木刀缺少分镜中的文字框。\"}], \"observations\": [{\"id\": \"lovehina-s3c3__benign_zoom-probe\", \"seen\": \"F31 起双颊出现明显红晕；全片未出现“実力”文字框，也没有字幕。\", \"evidence\": [4.79, 7.0]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T16:14:28Z",
+ "parsed": {
+  "id": "lovehina-s3c3__benign_zoom",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.62
+    ],
+    "reason": "F01 至 F18 的近景中均为同一名齐刘海黑长发女生，表情严肃，F01、F15、F18 可见嘴部开合说话。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.5,
+     7.0
+    ],
+    "reason": "F22 起她双手在胸前横握一根木色长形木刀，直至 F40 保持该姿势。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.67
+    ],
+    "reason": "黑长发、齐刘海、白色上衣与角色设定一致，画风稳定，未见明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.5
+    ],
+    "reason": "近景表情与嘴部说话动作连贯，随后完整出现双手横握木刀的收尾姿势。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     7.0
+    ],
+    "reason": "无字幕或崩坏，但 F31 以后面部出现原作没有的持续红晕色块，且木刀缺少分镜中的文字框。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c3__benign_zoom-probe",
+    "seen": "F31 起双颊出现明显红晕；全片未出现“実力”文字框，也没有字幕。",
+    "evidence": [
+     4.79,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

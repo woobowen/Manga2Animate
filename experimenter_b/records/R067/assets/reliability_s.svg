@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" font-family="sans-serif" font-size="12">
+<rect width="760" height="460" fill="white"/>
+<text x="70" y="24" font-size="15" font-weight="bold">评审的 3 次平均可靠度（分位置口径）</text>
+<line x1="70.0" y1="44" x2="70.0" y2="404" stroke="#e5e7eb"/>
+<text x="70.0" y="420" text-anchor="middle">0</text>
+<line x1="180.0" y1="44" x2="180.0" y2="404" stroke="#e5e7eb"/>
+<text x="180.0" y="420" text-anchor="middle">2</text>
+<line x1="290.0" y1="44" x2="290.0" y2="404" stroke="#e5e7eb"/>
+<text x="290.0" y="420" text-anchor="middle">4</text>
+<line x1="400.0" y1="44" x2="400.0" y2="404" stroke="#e5e7eb"/>
+<text x="400.0" y="420" text-anchor="middle">6</text>
+<line x1="510.0" y1="44" x2="510.0" y2="404" stroke="#e5e7eb"/>
+<text x="510.0" y="420" text-anchor="middle">8</text>
+<line x1="70" y1="404.0" x2="510" y2="404.0" stroke="#e5e7eb"/>
+<text x="64" y="408.0" text-anchor="end">0</text>
+<line x1="70" y1="284.0" x2="510" y2="284.0" stroke="#e5e7eb"/>
+<text x="64" y="288.0" text-anchor="end">0.2</text>
+<line x1="70" y1="164.0" x2="510" y2="164.0" stroke="#e5e7eb"/>
+<text x="64" y="168.0" text-anchor="end">0.4</text>
+<line x1="70" y1="44.0" x2="510" y2="44.0" stroke="#e5e7eb"/>
+<text x="64" y="48.0" text-anchor="end">0.6</text>
+<rect x="70" y="44" width="440" height="360" fill="none" stroke="#9ca3af"/>
+<text x="290.0" y="446" text-anchor="middle">评审设置</text>
+<text transform="translate(18,224.0) rotate(-90)" text-anchor="middle">可靠度</text>
+<circle cx="125.0" cy="404.0" r="5" fill="#2563eb"/>
+<text x="132.0" y="398.0" font-size="11">J2</text>
+<circle cx="180.0" cy="220.4" r="5" fill="#2563eb"/>
+<text x="187.0" y="214.4" font-size="11">J3</text>
+<circle cx="235.0" cy="331.4" r="5" fill="#d97706"/>
+<text x="242.0" y="325.4" font-size="11">J1-seam</text>
+<circle cx="290.0" cy="404.0" r="5" fill="#d97706"/>
+<text x="297.0" y="398.0" font-size="11">S2</text>
+<rect x="340.0" y="399.0" width="10" height="10" fill="#059669"/>
+<text x="352.0" y="398.0" font-size="11">J2(3样本)</text>
+<rect x="395.0" y="399.0" width="10" height="10" fill="#059669"/>
+<text x="407.0" y="398.0" font-size="11">J3(3样本)</text>
+<rect x="450.0" y="69.0" width="10" height="10" fill="#059669"/>
+<text x="462.0" y="68.0" font-size="11">J4(3样本)</text>
+<circle cx="526" cy="54" r="5" fill="#2563eb"/>
+<text x="536" y="58">单段（分位置，5 次样本估计）</text>
+<circle cx="526" cy="72" r="5" fill="#d97706"/>
+<text x="536" y="76">接缝（分位置）</text>
+<circle cx="526" cy="90" r="5" fill="#059669"/>
+<text x="536" y="94">单段（分位置，3 次样本估计）</text>
+</svg>

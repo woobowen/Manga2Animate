@@ -1,0 +1,118 @@
+{
+ "key": "0106228d81bdbab1accb4718400b0da1f21a3f3d46532c8ccd0ed6c19ce15d95",
+ "tag": "R07/elf3/J4/s3c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8392,
+  "completion_tokens": 548,
+  "total_tokens": 8940,
+  "prompt_tokens_details": {
+   "cached_tokens": 768
+  },
+  "prompt_cache_hit_tokens": 768,
+  "prompt_cache_miss_tokens": 7624
+ },
+ "elapsed_s": 10.09,
+ "n_images": 30,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3"
+ },
+ "raw_text": "{\"id\": \"elf3-s3c3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.75, 1.12, 2.38], \"reason\": \"蓝发少年在前方奔跑，身后尘土中多只张大嘴的灰绿色生物紧随其后。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.88, 3.5], \"reason\": \"左侧灰绿色生物头部出现深色X形标记，眼睛变为叉形。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"FAIL\", \"evidence\": [2.88, 5.0], \"reason\": \"被打倒生物出现时，少年在旁跃起但手中握着长弓，未见挥剑。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.88], \"reason\": \"人物身份、发型、蓝白服饰与画风在前后镜头中一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.88, 5.0], \"reason\": \"展现少年跃起和生物被打倒，但未出现挥剑动作，手中道具被替换为长弓。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.5, 5.0], \"reason\": \"少年手中长剑突然变为长弓，腰间剑鞘消失，且生物头部X标记在后续帧中突然出现。\"}], \"observations\": [{\"id\": \"elf3-s3c3-probe\", \"seen\": \"追赶的生物数量约5只（含一只红褐色），少年被追赶后回头跃起，一只灰绿色生物头部出现X形标记。\", \"evidence\": [1.0, 2.88]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.5, \"t1\": 5.0, \"region\": \"中心\", \"evidence\": \"少年手中的道具从银色长剑变为木色长弓，且腰间剑鞘消失。\", \"severity\": \"重\", \"uncertain\": \"\"}, {\"t0\": 2.88, \"t1\": 5.0, \"region\": \"左侧\", \"evidence\": \"左侧生物头部突然出现深色X形标记。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-13T05:43:23Z",
+ "parsed": {
+  "id": "elf3-s3c3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     1.12,
+     2.38
+    ],
+    "reason": "蓝发少年在前方奔跑，身后尘土中多只张大嘴的灰绿色生物紧随其后。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.5
+    ],
+    "reason": "左侧灰绿色生物头部出现深色X形标记，眼睛变为叉形。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "FAIL",
+    "evidence": [
+     2.88,
+     5.0
+    ],
+    "reason": "被打倒生物出现时，少年在旁跃起但手中握着长弓，未见挥剑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.88
+    ],
+    "reason": "人物身份、发型、蓝白服饰与画风在前后镜头中一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.88,
+     5.0
+    ],
+    "reason": "展现少年跃起和生物被打倒，但未出现挥剑动作，手中道具被替换为长弓。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.5,
+     5.0
+    ],
+    "reason": "少年手中长剑突然变为长弓，腰间剑鞘消失，且生物头部X标记在后续帧中突然出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c3-probe",
+    "seen": "追赶的生物数量约5只（含一只红褐色），少年被追赶后回头跃起，一只灰绿色生物头部出现X形标记。",
+    "evidence": [
+     1.0,
+     2.88
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.5,
+    "t1": 5.0,
+    "region": "中心",
+    "evidence": "少年手中的道具从银色长剑变为木色长弓，且腰间剑鞘消失。",
+    "severity": "重",
+    "uncertain": ""
+   },
+   {
+    "t0": 2.88,
+    "t1": 5.0,
+    "region": "左侧",
+    "evidence": "左侧生物头部突然出现深色X形标记。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

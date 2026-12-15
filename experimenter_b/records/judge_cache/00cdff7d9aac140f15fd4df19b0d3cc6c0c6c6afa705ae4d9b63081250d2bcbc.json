@@ -1,0 +1,52 @@
+{
+ "key": "00cdff7d9aac140f15fd4df19b0d3cc6c0c6c6afa705ae4d9b63081250d2bcbc",
+ "tag": "R063/SPEC/s1c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 537,
+  "completion_tokens": 187,
+  "total_tokens": 724,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 537
+ },
+ "elapsed_s": 2.32,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 1: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"右侧男性：黑色短发，戴圆框眼镜\", \"t0\": 0.0, \"t1\": 2.54}, {\"spec\": \"clip 2: one wooden sword\", \"status\": \"CONTRADICT\", \"quote\": \"女性：一把长刀，金属刀刃，棕色刀柄，双手握持\", \"t0\": 2.67, \"t1\": 4.0}, {\"spec\": \"clip 2: one dark scabbard bag\", \"status\": \"CONSISTENT\", \"quote\": \"一个深色长条包（似刀鞘包），背带甩动，悬浮在右侧\", \"t0\": 2.67, \"t1\": 4.0}]}",
+ "time_utc": "2026-12-12T16:13:07Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 1: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "右侧男性：黑色短发，戴圆框眼镜",
+    "t0": 0.0,
+    "t1": 2.54
+   },
+   {
+    "spec": "clip 2: one wooden sword",
+    "status": "CONTRADICT",
+    "quote": "女性：一把长刀，金属刀刃，棕色刀柄，双手握持",
+    "t0": 2.67,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 2: one dark scabbard bag",
+    "status": "CONSISTENT",
+    "quote": "一个深色长条包（似刀鞘包），背带甩动，悬浮在右侧",
+    "t0": 2.67,
+    "t1": 4.0
+   }
+  ]
+ }
+}

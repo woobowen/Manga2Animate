@@ -1,0 +1,52 @@
+{
+ "key": "8d0767d9a4fcfa5ab36b5314722d4c854e20e0c8163f276064ce45809260171f",
+ "tag": "R063/SPEC/s1c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 531,
+  "completion_tokens": 178,
+  "total_tokens": 709,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 403
+ },
+ "elapsed_s": 2.11,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 1: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"右侧：黑色短发戴圆框眼镜\", \"t0\": 0.0, \"t1\": 2.5}, {\"spec\": \"clip 2: one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"黑色长发人物：1把木色木刀\", \"t0\": 2.5, \"t1\": 4.0}, {\"spec\": \"clip 2: one dark scabbard bag\", \"status\": \"CONSISTENT\", \"quote\": \"黑色长发人物：1个深蓝/黑色带背带的包，悬浮在右侧空中\", \"t0\": 2.5, \"t1\": 4.0}]}",
+ "time_utc": "2026-12-12T16:13:16Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 1: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "右侧：黑色短发戴圆框眼镜",
+    "t0": 0.0,
+    "t1": 2.5
+   },
+   {
+    "spec": "clip 2: one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "黑色长发人物：1把木色木刀",
+    "t0": 2.5,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 2: one dark scabbard bag",
+    "status": "CONSISTENT",
+    "quote": "黑色长发人物：1个深蓝/黑色带背带的包，悬浮在右侧空中",
+    "t0": 2.5,
+    "t1": 4.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "key": "373511be9570c7e96fcdfc04bad0c5ae8ad812a8f6af1736bc69a126f2b3ab2c",
+ "tag": "R07/elf3/seam/s2c1->s3c3/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5301,
+  "completion_tokens": 534,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.5,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s2c1->s3c3\",\n  \"before\": {\n    \"people\": \"精灵女性（玛丽）：浅紫色长发，精灵耳，浅紫色上衣/披肩，因惊讶睁大双眼、流汗、张嘴\",\n    \"objects\": \"无可见关键物品\",\n    \"scene\": \"极近景人物面部，背景为模糊蓝色调\"\n  },\n  \"after\": {\n    \"people\": \"黑发男性（和真）：深蓝色短发，蓝白相间上衣、深蓝色护臂和裤子，双手持剑奔跑；背后有多个绿色/褐色怪物追赶\",\n    \"objects\": \"剑（和真持有，双手握持向前奔跑）；大型扬尘（场景内）\",\n    \"scene\": \"广阔户外沙地，背景为大片扬尘和蓝天\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"0.5\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段为精灵女性玛丽面部特写，后段为和真奔跑画面，人物发生切换，但符合'反应转揭示'的切镜逻辑；两侧角色服饰均与前段/后段维持一致，无服饰跳变。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"0.5\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段为静止惊讶表情，后段为剧烈奔跑动态，动作幅度发生明显变化；后段和真手持的剑及奔跑状态前后帧连贯，但由于切镜类型为反应转揭示，动作从静止到剧烈属于合理跳跃。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"1\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段为人物特写，后段切至大景别追逐场面，符合‘反应转揭示’切镜逻辑，成功揭示了玛丽惊讶所看到的追逐场面；背景由模糊色调变为户外沙地，属于允许的换景变化。\"\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:17:08Z",
+ "parsed": {
+  "id": "elf3-s2c1->s3c3",
+  "before": {
+   "people": "精灵女性（玛丽）：浅紫色长发，精灵耳，浅紫色上衣/披肩，因惊讶睁大双眼、流汗、张嘴",
+   "objects": "无可见关键物品",
+   "scene": "极近景人物面部，背景为模糊蓝色调"
+  },
+  "after": {
+   "people": "黑发男性（和真）：深蓝色短发，蓝白相间上衣、深蓝色护臂和裤子，双手持剑奔跑；背后有多个绿色/褐色怪物追赶",
+   "objects": "剑（和真持有，双手握持向前奔跑）；大型扬尘（场景内）",
+   "scene": "广阔户外沙地，背景为大片扬尘和蓝天"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为精灵女性玛丽面部特写，后段为和真奔跑画面，人物发生切换，但符合'反应转揭示'的切镜逻辑；两侧角色服饰均与前段/后段维持一致，无服饰跳变。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为静止惊讶表情，后段为剧烈奔跑动态，动作幅度发生明显变化；后段和真手持的剑及奔跑状态前后帧连贯，但由于切镜类型为反应转揭示，动作从静止到剧烈属于合理跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为人物特写，后段切至大景别追逐场面，符合‘反应转揭示’切镜逻辑，成功揭示了玛丽惊讶所看到的追逐场面；背景由模糊色调变为户外沙地，属于允许的换景变化。"
+   }
+  ],
+  "review_needed": false
+ }
+}

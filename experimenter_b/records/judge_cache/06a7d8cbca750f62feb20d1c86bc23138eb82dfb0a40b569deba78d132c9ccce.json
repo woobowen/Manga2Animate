@@ -1,0 +1,136 @@
+{
+ "key": "06a7d8cbca750f62feb20d1c86bc23138eb82dfb0a40b569deba78d132c9ccce",
+ "tag": "R07/kick/seg/s3c2/P2/J2/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7937,
+  "total_tokens": 8344,
+  "completion_tokens": 407,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936,
+   "image_tokens": 6868
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 38.57,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.2083,
+   1.25,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0833,
+   2.25,
+   2.75,
+   3.25,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c2\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.83, 1.96], \"reason\": \"画面中可见一名浅棕色短发、穿深色西装上衣与白衬衫、系深色领带的男生，右腿高高踢出。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [1.96, 2.08], \"reason\": \"他的靴子正接触并压入一个表面有裂纹的大圆柱形金属物体。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.71, 1.96], \"reason\": \"人物身份、着装和发型统一，男生浅发后梳，穿西装打领带，画风与设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.58, 1.83, 1.96], \"reason\": \"从脚步落地到踢腿、命中圆柱形物体，动作完整，踢击后保持姿态。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0, 1.21, 1.96, 4.0], \"reason\": \"无肢体崩坏、物体凭空消失或文字字幕，画面连贯。\"}], \"observations\": [{\"id\": \"kick-s3c2-probe\", \"seen\": \"第5格对应脚步重落特写出现在0.0–1.33秒；接触圆柱形物体约在1.96秒；物体发生偏转，并可见卡通女孩脱险，仅记录。\", \"evidence\": [0.0, 1.21, 1.96, 4.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:56:26Z",
+ "parsed": {
+  "id": "kick-s3c2",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.83,
+     1.96
+    ],
+    "reason": "画面中可见一名浅棕色短发、穿深色西装上衣与白衬衫、系深色领带的男生，右腿高高踢出。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     1.96,
+     2.08
+    ],
+    "reason": "他的靴子正接触并压入一个表面有裂纹的大圆柱形金属物体。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.71,
+     1.96
+    ],
+    "reason": "人物身份、着装和发型统一，男生浅发后梳，穿西装打领带，画风与设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.58,
+     1.83,
+     1.96
+    ],
+    "reason": "从脚步落地到踢腿、命中圆柱形物体，动作完整，踢击后保持姿态。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0,
+     1.21,
+     1.96,
+     4.0
+    ],
+    "reason": "无肢体崩坏、物体凭空消失或文字字幕，画面连贯。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c2-probe",
+    "seen": "第5格对应脚步重落特写出现在0.0–1.33秒；接触圆柱形物体约在1.96秒；物体发生偏转，并可见卡通女孩脱险，仅记录。",
+    "evidence": [
+     0.0,
+     1.21,
+     1.96,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

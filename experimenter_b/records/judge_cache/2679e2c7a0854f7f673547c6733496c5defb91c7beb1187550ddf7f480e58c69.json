@@ -1,0 +1,142 @@
+{
+ "key": "2679e2c7a0854f7f673547c6733496c5defb91c7beb1187550ddf7f480e58c69",
+ "tag": "R07/elf3/seg/s3c3/P2/J2/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7678,
+  "total_tokens": 8091,
+  "completion_tokens": 413,
+  "prompt_tokens_details": {
+   "cached_tokens": 7424,
+   "image_tokens": 6629
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 14.26,
+ "n_images": 30,
+ "prompt_variant": "J2",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s3c3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.88, 1.0, 1.12], \"reason\": \"F07-F09 显示男孩在奔跑，身后有一群张大嘴的生物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.88, 3.0, 3.12], \"reason\": \"F19 起左侧出现一只眼睛叉形、张开大嘴下垂的生物。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [2.75, 2.88, 3.0], \"reason\": \"F18-F20 中男孩在被打倒的生物旁屈膝跃起，手持剑。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.5, 3.0], \"reason\": \"男孩与生物的画风基本还原，但男孩的服饰颜色与装饰细节有局部差异。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.0, 2.88, 3.0], \"reason\": \"奔跑被追赶及跃起挥剑的动作均有完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [2.88, 3.0, 4.0], \"reason\": \"人物肢体与面部结构完整，未出现凭空消失或画面字幕。\"}], \"observations\": [{\"id\": \"elf3-s3c3-probe\", \"seen\": \"追赶生物群大致可见4只完整及部分露出的个体。\", \"evidence\": [1.0, 1.25]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:13:49Z",
+ "parsed": {
+  "id": "elf3-s3c3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.88,
+     1.0,
+     1.12
+    ],
+    "reason": "F07-F09 显示男孩在奔跑，身后有一群张大嘴的生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.0,
+     3.12
+    ],
+    "reason": "F19 起左侧出现一只眼睛叉形、张开大嘴下垂的生物。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     2.88,
+     3.0
+    ],
+    "reason": "F18-F20 中男孩在被打倒的生物旁屈膝跃起，手持剑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     3.0
+    ],
+    "reason": "男孩与生物的画风基本还原，但男孩的服饰颜色与装饰细节有局部差异。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.0,
+     2.88,
+     3.0
+    ],
+    "reason": "奔跑被追赶及跃起挥剑的动作均有完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     2.88,
+     3.0,
+     4.0
+    ],
+    "reason": "人物肢体与面部结构完整，未出现凭空消失或画面字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c3-probe",
+    "seen": "追赶生物群大致可见4只完整及部分露出的个体。",
+    "evidence": [
+     1.0,
+     1.25
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

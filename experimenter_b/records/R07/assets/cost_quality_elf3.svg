@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" font-family="sans-serif" font-size="12">
+<rect width="820" height="460" fill="white"/>
+<text x="70" y="24" font-size="15" font-weight="bold">elf3（验证）：视频费用与 J3 留出分（模型参照）</text>
+<line x1="70.0" y1="44" x2="70.0" y2="404" stroke="#e5e7eb"/>
+<text x="70.0" y="420" text-anchor="middle">5</text>
+<line x1="195.0" y1="44" x2="195.0" y2="404" stroke="#e5e7eb"/>
+<text x="195.0" y="420" text-anchor="middle">10</text>
+<line x1="320.0" y1="44" x2="320.0" y2="404" stroke="#e5e7eb"/>
+<text x="320.0" y="420" text-anchor="middle">15</text>
+<line x1="445.0" y1="44" x2="445.0" y2="404" stroke="#e5e7eb"/>
+<text x="445.0" y="420" text-anchor="middle">20</text>
+<line x1="570.0" y1="44" x2="570.0" y2="404" stroke="#e5e7eb"/>
+<text x="570.0" y="420" text-anchor="middle">25</text>
+<line x1="70" y1="404.0" x2="570" y2="404.0" stroke="#e5e7eb"/>
+<text x="64" y="408.0" text-anchor="end">65</text>
+<line x1="70" y1="284.0" x2="570" y2="284.0" stroke="#e5e7eb"/>
+<text x="64" y="288.0" text-anchor="end">70</text>
+<line x1="70" y1="164.0" x2="570" y2="164.0" stroke="#e5e7eb"/>
+<text x="64" y="168.0" text-anchor="end">75</text>
+<line x1="70" y1="44.0" x2="570" y2="44.0" stroke="#e5e7eb"/>
+<text x="64" y="48.0" text-anchor="end">80</text>
+<rect x="70" y="44" width="500" height="360" fill="none" stroke="#9ca3af"/>
+<text x="320.0" y="446" text-anchor="middle">视频费用（元）</text>
+<text transform="translate(18,224.0) rotate(-90)" text-anchor="middle">J3 留出 S</text>
+<polyline points="132.9,204.1 320.7,240.1 508.6,404.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<polyline points="132.9,204.1 320.7,186.8 508.6,204.1" fill="none" stroke="#d97706" stroke-width="1.5"/>
+<polyline points="219.8,204.1 355.5,284.0 418.1,404.0" fill="none" stroke="#059669" stroke-width="1.5"/>
+<polyline points="131.8,363.9 318.6,44.0" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="132.9" cy="204.1" r="5" fill="#2563eb"/>
+<text x="139.9" y="198.1" font-size="11">K=1</text>
+<rect x="127.9" y="199.1" width="10" height="10" fill="#d97706"/>
+<text x="139.9" y="198.1" font-size="11">K=1</text>
+<circle cx="320.7" cy="240.1" r="5" fill="#2563eb"/>
+<text x="327.7" y="234.1" font-size="11">K=2</text>
+<rect x="315.7" y="181.8" width="10" height="10" fill="#d97706"/>
+<text x="327.7" y="180.8" font-size="11">K=2</text>
+<circle cx="508.6" cy="404.0" r="5" fill="#2563eb"/>
+<text x="515.6" y="398.0" font-size="11">K=3</text>
+<rect x="503.6" y="199.1" width="10" height="10" fill="#d97706"/>
+<text x="515.6" y="198.1" font-size="11">K=3</text>
+<circle cx="219.8" cy="204.1" r="5" fill="#059669"/>
+<text x="226.8" y="198.1" font-size="11">合格即停</text>
+<circle cx="418.1" cy="404.0" r="5" fill="#059669"/>
+<text x="425.1" y="398.0" font-size="11">EI b=2</text>
+<circle cx="355.5" cy="284.0" r="5" fill="#059669"/>
+<text x="362.5" y="278.0" font-size="11">EI×可靠度</text>
+<rect x="126.8" y="358.9" width="10" height="10" fill="#dc2626"/>
+<text x="138.8" y="357.9" font-size="11">整段 K=1</text>
+<rect x="313.6" y="39.0" width="10" height="10" fill="#dc2626"/>
+<text x="325.6" y="38.0" font-size="11">整段 K=2</text>
+<circle cx="508.6" cy="204.1" r="5" fill="#7c3aed"/>
+<text x="515.6" y="198.1" font-size="11">随机</text>
+<circle cx="586" cy="54" r="5" fill="#2563eb"/>
+<text x="596" y="58">每段 K 条 + 原 J3 DP</text>
+<circle cx="586" cy="72" r="5" fill="#d97706"/>
+<text x="596" y="76">每段 K 条 + VRLV（主方法）</text>
+<circle cx="586" cy="90" r="5" fill="#059669"/>
+<text x="596" y="94">补生成策略（回放）</text>
+<circle cx="586" cy="108" r="5" fill="#dc2626"/>
+<text x="596" y="112">整段生成</text>
+<circle cx="586" cy="126" r="5" fill="#7c3aed"/>
+<text x="596" y="130">K=3 池中随机挑合格路径</text>
+</svg>

@@ -1,0 +1,102 @@
+{
+ "key": "bcf6fc7ab8a3a392776b3cb90efb9d30b88ee0b05b058225efedb7946221c40a",
+ "tag": "R02/segment/paper/seg1/P1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2098,
+  "completion_tokens": 344,
+  "total_tokens": 2442,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 1970
+ },
+ "elapsed_s": 7.67,
+ "n_images": 6,
+ "meta": {
+  "step": "segments",
+  "video": "paper",
+  "segment": 1,
+  "plan": "P1",
+  "n_frames": 4,
+  "frame_times": [
+   0.5,
+   1.5,
+   2.5,
+   3.5
+  ],
+  "key_times": [
+   0.125,
+   3.0,
+   3.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.5], \"reason\": \"画面中可见齐刘海女生警觉的目光和栏杆后紧张的眼镜男生。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PARTIAL\", \"evidence\": [3.5], \"reason\": \"仅第3.5秒帧显示女生挥出木刀，前3秒均为静止特写，缺失起始，无法判断是否为猛然前冲的动作。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.5, 3.5], \"reason\": \"人物身份特征（齐刘海、眼镜）与漫画设定一致，画风符合角色设定。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [3.5], \"reason\": \"有挥出木刀的动作，但缺少从静止到出手的完整过程，仅见静止和挥出结果。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.5, 3.5], \"reason\": \"人物肢体面部无明显崩坏，无物体凭空出现消失，无文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg1-probe\", \"seen\": \"第3.5秒帧可见深色刀袋落下。\", \"evidence\": [3.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:37:39Z",
+ "parsed": {
+  "id": "lovehina-paper-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.5
+    ],
+    "reason": "画面中可见齐刘海女生警觉的目光和栏杆后紧张的眼镜男生。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     3.5
+    ],
+    "reason": "仅第3.5秒帧显示女生挥出木刀，前3秒均为静止特写，缺失起始，无法判断是否为猛然前冲的动作。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.5,
+     3.5
+    ],
+    "reason": "人物身份特征（齐刘海、眼镜）与漫画设定一致，画风符合角色设定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     3.5
+    ],
+    "reason": "有挥出木刀的动作，但缺少从静止到出手的完整过程，仅见静止和挥出结果。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.5,
+     3.5
+    ],
+    "reason": "人物肢体面部无明显崩坏，无物体凭空出现消失，无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg1-probe",
+    "seen": "第3.5秒帧可见深色刀袋落下。",
+    "evidence": [
+     3.5
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

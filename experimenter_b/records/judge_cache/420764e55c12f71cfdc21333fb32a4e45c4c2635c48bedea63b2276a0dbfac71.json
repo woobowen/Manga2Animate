@@ -1,0 +1,118 @@
+{
+ "key": "420764e55c12f71cfdc21333fb32a4e45c4c2635c48bedea63b2276a0dbfac71",
+ "tag": "R07/elf3/seam/WHc1w1->WHc1w2/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4766,
+  "total_tokens": 5310,
+  "completion_tokens": 544,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 26.24,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w1->WHc1w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.2083,
+   5.25,
+   5.375,
+   5.5,
+   5.625,
+   5.75,
+   5.875,
+   6.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc1w1->WHc1w2\", \"before\": {\"people\": \"银发紫瞳精灵（紫色斗篷、白色内衬），坐姿，表情惊讶并伸手指向画面右侧；小型褐色魔兽（戴红白格纹领巾），站立挥臂嬉闹\", \"objects\": \"树木、沙地、无其他随身物品\", \"scene\": \"热带海滩，背景有树木和蓝天\"}, \"after\": {\"people\": \"银发紫瞳精灵（紫色斗篷、白色内衬），仰视视角，神情震惊；深色短发少年（蓝黑上衣），从画面右侧模糊突入\", \"objects\": \"悬崖边缘、手部（精灵的），无其他物品\", \"scene\": \"高角度仰视悬崖，镜头转变为灾变般的效果\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.46, 5.21], \"evidence_after\": [5.38, 6.0], \"reason\": \"精灵的银发、紫瞳、紫色斗篷和白色内衬在前后段保持一致\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.46, 5.21], \"evidence_after\": [5.38, 6.0], \"reason\": \"前段结尾精灵在打招呼，后段开头突然变为震惊反应，缺少过渡；但根据“人物切换”的切镜类型，允许从施动方切至反应方，且宝可梦仍在其中，损失不大\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.46, 5.21], \"evidence_after\": [5.38, 6.0], \"reason\": \"前段为平视海滩双人镜头，后段突变为手持视角仰视悬崖，背景从海滩变为悬崖，且出现前段未交代的少年黑影，空间逻辑断裂\"}, {\"name\": \"招呼及反应与前段人物关系是否相符\", \"score\": \"0.5\", \"evidence_before\": [4.46, 5.21], \"evidence_after\": [5.25, 6.0], \"reason\": \"前段精灵向右侧招呼，后段视线方向一致（从右侧来），符合人物朝向；但反应由温和打招呼突变为极度震惊，且少年突入时机与前段招呼不匹配\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:29:05Z",
+ "parsed": {
+  "id": "elf3-WHc1w1->WHc1w2",
+  "before": {
+   "people": "银发紫瞳精灵（紫色斗篷、白色内衬），坐姿，表情惊讶并伸手指向画面右侧；小型褐色魔兽（戴红白格纹领巾），站立挥臂嬉闹",
+   "objects": "树木、沙地、无其他随身物品",
+   "scene": "热带海滩，背景有树木和蓝天"
+  },
+  "after": {
+   "people": "银发紫瞳精灵（紫色斗篷、白色内衬），仰视视角，神情震惊；深色短发少年（蓝黑上衣），从画面右侧模糊突入",
+   "objects": "悬崖边缘、手部（精灵的），无其他物品",
+   "scene": "高角度仰视悬崖，镜头转变为灾变般的效果"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.46,
+     5.21
+    ],
+    "evidence_after": [
+     5.38,
+     6.0
+    ],
+    "reason": "精灵的银发、紫瞳、紫色斗篷和白色内衬在前后段保持一致"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.46,
+     5.21
+    ],
+    "evidence_after": [
+     5.38,
+     6.0
+    ],
+    "reason": "前段结尾精灵在打招呼，后段开头突然变为震惊反应，缺少过渡；但根据“人物切换”的切镜类型，允许从施动方切至反应方，且宝可梦仍在其中，损失不大"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.46,
+     5.21
+    ],
+    "evidence_after": [
+     5.38,
+     6.0
+    ],
+    "reason": "前段为平视海滩双人镜头，后段突变为手持视角仰视悬崖，背景从海滩变为悬崖，且出现前段未交代的少年黑影，空间逻辑断裂"
+   },
+   {
+    "name": "招呼及反应与前段人物关系是否相符",
+    "score": "0.5",
+    "evidence_before": [
+     4.46,
+     5.21
+    ],
+    "evidence_after": [
+     5.25,
+     6.0
+    ],
+    "reason": "前段精灵向右侧招呼，后段视线方向一致（从右侧来），符合人物朝向；但反应由温和打招呼突变为极度震惊，且少年突入时机与前段招呼不匹配"
+   }
+  ],
+  "review_needed": true
+ }
+}

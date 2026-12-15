@@ -1,0 +1,374 @@
+{
+  "kind": "segment_inputs",
+  "facts_version": 3,
+  "template": {
+    "path": "upstream/Manga2Animate/prompts/video_generation_storyboard.txt",
+    "sha256": "e4474ddc197872be3fd5d629c3082dabd2992158bfca44a40d4d6351373dd10f"
+  },
+  "method": "white-gutter panel detection; panels side by side with original labels; prompt = upstream template with the script restricted to the segment's clips",
+  "stories": [
+    {
+      "story": "lovehina",
+      "split": "development",
+      "storyboard": {
+        "path": "private_data/m2a_eval/lovehina/ours_gemini/storyboard.png",
+        "sha256": "3326d86e697015c0ef72d1327858441d1478876af17165377a5d85ca0c22f25f"
+      },
+      "script": {
+        "path": "private_data/m2a_eval/lovehina/ours_gemini/script.json",
+        "sha256": "189ec72d40a49b9feecd71e1fca7dce102da4d4bfb09597c5dc5b3405e0cd938"
+      },
+      "panel_boxes": [
+        {
+          "x": 26,
+          "y": 19,
+          "w": 436,
+          "h": 342
+        },
+        {
+          "x": 471,
+          "y": 19,
+          "w": 437,
+          "h": 342
+        },
+        {
+          "x": 917,
+          "y": 19,
+          "w": 436,
+          "h": 342
+        },
+        {
+          "x": 26,
+          "y": 399,
+          "w": 436,
+          "h": 335
+        },
+        {
+          "x": 471,
+          "y": 399,
+          "w": 437,
+          "h": 335
+        },
+        {
+          "x": 916,
+          "y": 399,
+          "w": 437,
+          "h": 335
+        }
+      ],
+      "whole": {
+        "prompt": "experimenter_b/plans/inputs/lovehina_whole_prompt.txt",
+        "prompt_sha256": "0f1b921901693a1157519db6c541b858a7276a49614c02fd33f9a33c8380c025",
+        "prompt_words": 815,
+        "image": "private_data/m2a_eval/lovehina/ours_gemini/storyboard.png",
+        "duration": 15,
+        "dialogue_words_en": 52,
+        "dialogue_words_per_s": 3.47
+      },
+      "segments": [
+        {
+          "segment": 1,
+          "clips": [
+            1,
+            2
+          ],
+          "duration": 4,
+          "image": {
+            "path": "private_data/inputs/lovehina/seg1_panels1-2.png",
+            "width": 962,
+            "height": 426,
+            "aspect": 2.258,
+            "sha256": "3bf305f3583fb39b59f5577f1c2ac3c5d285663f2c8efc979c73226b395dfcb0"
+          },
+          "prompt": "experimenter_b/plans/inputs/lovehina_seg1_prompt.txt",
+          "prompt_sha256": "2ebe29101f6e16b025e3bba2b70b936e7f1be9ccd4ebbebe2ac59f2a257183d5",
+          "prompt_words": 411,
+          "dialogue_words_en": 12,
+          "dialogue_words_per_s": 3.0
+        },
+        {
+          "segment": 2,
+          "clips": [
+            3,
+            4
+          ],
+          "duration": 4,
+          "image": {
+            "path": "private_data/inputs/lovehina/seg2_panels3-4.png",
+            "width": 970,
+            "height": 426,
+            "aspect": 2.277,
+            "sha256": "ed22b109320165dbb0c5cebd1164605ca4483915c70e382f4491dc3df601ed78"
+          },
+          "prompt": "experimenter_b/plans/inputs/lovehina_seg2_prompt.txt",
+          "prompt_sha256": "e4239c0b4c8bc7cf3621a28a156479ee23dad22949ff621f592cdf787fdde164",
+          "prompt_words": 490,
+          "dialogue_words_en": 12,
+          "dialogue_words_per_s": 3.0
+        },
+        {
+          "segment": 3,
+          "clips": [
+            5,
+            6
+          ],
+          "duration": 7,
+          "image": {
+            "path": "private_data/inputs/lovehina/seg3_panels5-6.png",
+            "width": 964,
+            "height": 419,
+            "aspect": 2.301,
+            "sha256": "aa6504899c0f9597a55d6fff5ff948db3cc4cdee4eadd3cc3ce7730ae5a2f8a3"
+          },
+          "prompt": "experimenter_b/plans/inputs/lovehina_seg3_prompt.txt",
+          "prompt_sha256": "11713d8c3dfac48d0f0b37f6ecf450ef4d07f8223f871482b8ab06e369142266",
+          "prompt_words": 374,
+          "dialogue_words_en": 28,
+          "dialogue_words_per_s": 4.0
+        }
+      ]
+    },
+    {
+      "story": "kick",
+      "split": "holdout",
+      "storyboard": {
+        "path": "private_data/m2a_eval/kick/ours_gemini/storyboard.png",
+        "sha256": "45c45df6c036dbfcd6b37ed2b55b7c28b837cc9231ce306e9e416deb0e1e810d"
+      },
+      "script": {
+        "path": "private_data/m2a_eval/kick/ours_gemini/script.json",
+        "sha256": "d30c3593ca205de1854b45b8fcec79b6e211b08d7d858e4880a7a36833d36c18"
+      },
+      "panel_boxes": [
+        {
+          "x": 13,
+          "y": 9,
+          "w": 443,
+          "h": 335
+        },
+        {
+          "x": 466,
+          "y": 9,
+          "w": 444,
+          "h": 335
+        },
+        {
+          "x": 920,
+          "y": 9,
+          "w": 443,
+          "h": 335
+        },
+        {
+          "x": 13,
+          "y": 393,
+          "w": 443,
+          "h": 324
+        },
+        {
+          "x": 466,
+          "y": 393,
+          "w": 443,
+          "h": 324
+        },
+        {
+          "x": 920,
+          "y": 393,
+          "w": 443,
+          "h": 324
+        }
+      ],
+      "whole": {
+        "prompt": "experimenter_b/plans/inputs/kick_whole_prompt.txt",
+        "prompt_sha256": "c3fedec9bdc131cc5887787592d567bb0c60afa315ca2f9017d29aaa5d3494b3",
+        "prompt_words": 861,
+        "image": "private_data/m2a_eval/kick/ours_gemini/storyboard.png",
+        "duration": 15,
+        "dialogue_words_en": 2,
+        "dialogue_words_per_s": 0.13
+      },
+      "segments": [
+        {
+          "segment": 1,
+          "clips": [
+            1,
+            2
+          ],
+          "duration": 5,
+          "image": {
+            "path": "private_data/inputs/kick/seg1_panels1-2.png",
+            "width": 976,
+            "height": 419,
+            "aspect": 2.329,
+            "sha256": "1da7f0ef26411a8f2c2a89c95f68287e43c01046a6512048b3d43f690da4b44c"
+          },
+          "prompt": "experimenter_b/plans/inputs/kick_seg1_prompt.txt",
+          "prompt_sha256": "456c4f4a849292306b27307672220e00685f531835aec028b1cee181a84c70b6",
+          "prompt_words": 452,
+          "dialogue_words_en": 0,
+          "dialogue_words_per_s": 0.0
+        },
+        {
+          "segment": 2,
+          "clips": [
+            3,
+            4
+          ],
+          "duration": 5,
+          "image": {
+            "path": "private_data/inputs/kick/seg2_panels3-4.png",
+            "width": 990,
+            "height": 419,
+            "aspect": 2.363,
+            "sha256": "f7431e81541f2bbac87b1ffca413a13f069996362f2ad32c9ae4623317d28abf"
+          },
+          "prompt": "experimenter_b/plans/inputs/kick_seg2_prompt.txt",
+          "prompt_sha256": "0ff3b23bd47397bb368b0a5f188e81042eff8175f6e3d3e5c009404b9700cb83",
+          "prompt_words": 381,
+          "dialogue_words_en": 1,
+          "dialogue_words_per_s": 0.2
+        },
+        {
+          "segment": 3,
+          "clips": [
+            5,
+            6
+          ],
+          "duration": 5,
+          "image": {
+            "path": "private_data/inputs/kick/seg3_panels5-6.png",
+            "width": 976,
+            "height": 408,
+            "aspect": 2.392,
+            "sha256": "baf202eb64e806cfbcbe541e7a0483891a0d71d1604e8cf2db9f8e2d4fb30e3e"
+          },
+          "prompt": "experimenter_b/plans/inputs/kick_seg3_prompt.txt",
+          "prompt_sha256": "fba796179c05f92d831f7fb9b33d34ccb6dc06f90f3661ee02b6cc45845ac69c",
+          "prompt_words": 464,
+          "dialogue_words_en": 1,
+          "dialogue_words_per_s": 0.2
+        }
+      ]
+    },
+    {
+      "story": "elf3",
+      "split": "holdout",
+      "storyboard": {
+        "path": "private_data/m2a_eval/elf3/ours_gemini/storyboard.png",
+        "sha256": "b71e9de1d4802e7eaede96de761b7576a47e194947e7bb0607f3506ff4988884"
+      },
+      "script": {
+        "path": "private_data/m2a_eval/elf3/ours_gemini/script.json",
+        "sha256": "30439b0392cfe2e6fe2de61b77e00250d7a85d7d5792639868146c0a304256a4"
+      },
+      "panel_boxes": [
+        {
+          "x": 14,
+          "y": 13,
+          "w": 442,
+          "h": 331
+        },
+        {
+          "x": 467,
+          "y": 13,
+          "w": 442,
+          "h": 331
+        },
+        {
+          "x": 920,
+          "y": 13,
+          "w": 442,
+          "h": 331
+        },
+        {
+          "x": 14,
+          "y": 390,
+          "w": 442,
+          "h": 322
+        },
+        {
+          "x": 467,
+          "y": 390,
+          "w": 442,
+          "h": 322
+        },
+        {
+          "x": 920,
+          "y": 390,
+          "w": 442,
+          "h": 322
+        }
+      ],
+      "whole": {
+        "prompt": "experimenter_b/plans/inputs/elf3_whole_prompt.txt",
+        "prompt_sha256": "80c9b0670d8123d2bf1447c5856db80d10423a66b278208aeab1b81068cb5777",
+        "prompt_words": 901,
+        "image": "private_data/m2a_eval/elf3/ours_gemini/storyboard.png",
+        "duration": 15,
+        "dialogue_words_en": 21,
+        "dialogue_words_per_s": 1.4
+      },
+      "segments": [
+        {
+          "segment": 1,
+          "clips": [
+            1,
+            2
+          ],
+          "duration": 5,
+          "image": {
+            "path": "private_data/inputs/elf3/seg1_panels1-2.png",
+            "width": 972,
+            "height": 415,
+            "aspect": 2.342,
+            "sha256": "89bea8268c15ba224335170a48f7e946c5dac3f229bd1e864d0dedcd17c4b776"
+          },
+          "prompt": "experimenter_b/plans/inputs/elf3_seg1_prompt.txt",
+          "prompt_sha256": "c78db0ab7b60b4fe365107a0eb6c450cf5970bcdc7741fb905aa347d5c6a5be6",
+          "prompt_words": 452,
+          "dialogue_words_en": 6,
+          "dialogue_words_per_s": 1.2
+        },
+        {
+          "segment": 2,
+          "clips": [
+            3,
+            4
+          ],
+          "duration": 5,
+          "image": {
+            "path": "private_data/inputs/elf3/seg2_panels3-4.png",
+            "width": 984,
+            "height": 415,
+            "aspect": 2.371,
+            "sha256": "58f01b338630a9baa4773c12613be4096a76e574b35b0f6e59064dd6c6aef02f"
+          },
+          "prompt": "experimenter_b/plans/inputs/elf3_seg2_prompt.txt",
+          "prompt_sha256": "7edc716c1abfdc0ecbc9278ba0ed9824f3d64f1c2260bade048559c07e7bdf25",
+          "prompt_words": 475,
+          "dialogue_words_en": 9,
+          "dialogue_words_per_s": 1.8
+        },
+        {
+          "segment": 3,
+          "clips": [
+            5,
+            6
+          ],
+          "duration": 5,
+          "image": {
+            "path": "private_data/inputs/elf3/seg3_panels5-6.png",
+            "width": 972,
+            "height": 406,
+            "aspect": 2.394,
+            "sha256": "c60eb34b38631602fcb88f712f9695182fb4670d896b21645f960673c957486b"
+          },
+          "prompt": "experimenter_b/plans/inputs/elf3_seg3_prompt.txt",
+          "prompt_sha256": "f052cff810d8c357bf9f754688ad9b42d5dd65497816f40bc8c4537911a9800c",
+          "prompt_words": 532,
+          "dialogue_words_en": 6,
+          "dialogue_words_per_s": 1.2
+        }
+      ]
+    }
+  ]
+}

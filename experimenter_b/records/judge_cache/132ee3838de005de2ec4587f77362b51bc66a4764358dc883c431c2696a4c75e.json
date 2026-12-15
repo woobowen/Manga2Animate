@@ -1,0 +1,141 @@
+{
+ "key": "132ee3838de005de2ec4587f77362b51bc66a4764358dc883c431c2696a4c75e",
+ "tag": "R07/elf3/seg/s1c2/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9683,
+  "total_tokens": 10015,
+  "completion_tokens": 332,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8549
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 17.11,
+ "n_images": 40,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.2917,
+   3.3333,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.5417,
+   4.6667,
+   4.75,
+   4.7917,
+   4.9167,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c2\", \"facts\": [{\"id\": \"elf3-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01显示一名深色头发男孩微笑的近景。\"}, {\"id\": \"elf3-S1-F2\", \"status\": \"PASS\", \"evidence\": [3.08], \"reason\": \"F17显示一名银白长发、尖耳朵的女孩。\"}, {\"id\": \"elf3-S1-F3\", \"status\": \"PASS\", \"evidence\": [3.08], \"reason\": \"F17显示一只小动物在尖耳女孩旁边。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.08], \"reason\": \"人物身份、发型、服饰和画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.08], \"reason\": \"男孩微笑和女孩指小动物的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [3.08], \"reason\": \"视频画面底部出现字幕文字（如F17的‘F15’）。\"}], \"observations\": [{\"id\": \"elf3-s1c2-probe\", \"seen\": \"小动物单脚抬起跳舞，周围有音符；女孩用手指着它。\", \"evidence\": [3.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:11:14Z",
+ "parsed": {
+  "id": "elf3-s1c2",
+  "facts": [
+   {
+    "id": "elf3-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01显示一名深色头发男孩微笑的近景。"
+   },
+   {
+    "id": "elf3-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     3.08
+    ],
+    "reason": "F17显示一名银白长发、尖耳朵的女孩。"
+   },
+   {
+    "id": "elf3-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     3.08
+    ],
+    "reason": "F17显示一只小动物在尖耳女孩旁边。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.08
+    ],
+    "reason": "人物身份、发型、服饰和画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.08
+    ],
+    "reason": "男孩微笑和女孩指小动物的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     3.08
+    ],
+    "reason": "视频画面底部出现字幕文字（如F17的‘F15’）。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s1c2-probe",
+    "seen": "小动物单脚抬起跳舞，周围有音符；女孩用手指着它。",
+    "evidence": [
+     3.08
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

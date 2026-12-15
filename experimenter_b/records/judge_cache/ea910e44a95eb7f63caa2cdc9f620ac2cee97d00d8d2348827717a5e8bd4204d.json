@@ -1,0 +1,94 @@
+{
+ "key": "ea910e44a95eb7f63caa2cdc9f620ac2cee97d00d8d2348827717a5e8bd4204d",
+ "tag": "R07/kick/J4/s2c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7289,
+  "total_tokens": 7646,
+  "completion_tokens": 357,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5908
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.18,
+ "n_images": 29,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"id\": \"kick-s2c1\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.75], \"reason\": \"女孩双马尾近景，眼睛睁大、嘴张开，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [2.38, 4.0], \"reason\": \"出现单只眼睛的大特写，瞳孔睁大，表现察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.38], \"reason\": \"女孩身份、双马尾发型、浅色高领外套与角色设定一致，画风符合漫画改编动画。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 2.38], \"reason\": \"惊恐近景和睁眼特写两个画面均完整呈现，动作（表情变化）完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"逐帧检查未发现肢体/面部崩坏、道具凭空出现消失或画面文字/字幕。\"}], \"observations\": [{\"id\": \"kick-s2c1-probe\", \"seen\": \"画面中未出现赶来的人，也无文字或对话框；画外喊声需听音轨。\", \"evidence\": [0.0, 5.0]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:33:56Z",
+ "parsed": {
+  "id": "kick-s2c1",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.75
+    ],
+    "reason": "女孩双马尾近景，眼睛睁大、嘴张开，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.38,
+     4.0
+    ],
+    "reason": "出现单只眼睛的大特写，瞳孔睁大，表现察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "女孩身份、双马尾发型、浅色高领外套与角色设定一致，画风符合漫画改编动画。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "惊恐近景和睁眼特写两个画面均完整呈现，动作（表情变化）完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "逐帧检查未发现肢体/面部崩坏、道具凭空出现消失或画面文字/字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c1-probe",
+    "seen": "画面中未出现赶来的人，也无文字或对话框；画外喊声需听音轨。",
+    "evidence": [
+     0.0,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "key": "4591957bf6233c8e8a002edb92745c0b028cda375f3f5865ce302653ee20c4c6",
+ "tag": "R07/kick/J4/s3c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7107,
+  "total_tokens": 7552,
+  "completion_tokens": 445,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 5716
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.58,
+ "n_images": 28,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1"
+ },
+ "raw_text": "{\"id\": \"kick-s3c1\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.75, 2.12], \"reason\": \"F12起可见穿西装打领带的浅色头发男生抬腿高踢。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.0, 2.38], \"reason\": \"F14起脚掌接触大圆罐表面并出现冲击裂纹，非踢空。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.75, 2.12], \"reason\": \"男生西装领带、浅色头发及画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.75, 2.12], \"reason\": \"踢击动作从抬腿到接触圆罐过程完整。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.0, 2.12], \"reason\": \"接触帧起圆罐周围出现黑色文字状线条/冲击符号，疑似画面文字或对话框。\"}], \"observations\": [{\"id\": \"kick-s3c1-probe\", \"seen\": \"接近约1.75秒，脚接触圆罐约2.0秒；接触后圆罐破损但未见明显偏转，女孩在前方保持背对状态。\", \"evidence\": [1.75, 2.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.0, \"t1\": 5.0, \"region\": \"大圆罐上方及右侧\", \"evidence\": \"接触圆罐后出现多个黑色粗笔画符号，形似日文拟声词或画面文字。\", \"severity\": \"中\", \"uncertain\": \"是否为风格化冲击特效线或字幕样式，需结合后续帧确认。\"}]}",
+ "time_utc": "2026-12-13T05:35:13Z",
+ "parsed": {
+  "id": "kick-s3c1",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     2.12
+    ],
+    "reason": "F12起可见穿西装打领带的浅色头发男生抬腿高踢。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0,
+     2.38
+    ],
+    "reason": "F14起脚掌接触大圆罐表面并出现冲击裂纹，非踢空。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.12
+    ],
+    "reason": "男生西装领带、浅色头发及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.12
+    ],
+    "reason": "踢击动作从抬腿到接触圆罐过程完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.0,
+     2.12
+    ],
+    "reason": "接触帧起圆罐周围出现黑色文字状线条/冲击符号，疑似画面文字或对话框。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c1-probe",
+    "seen": "接近约1.75秒，脚接触圆罐约2.0秒；接触后圆罐破损但未见明显偏转，女孩在前方保持背对状态。",
+    "evidence": [
+     1.75,
+     2.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.0,
+    "t1": 5.0,
+    "region": "大圆罐上方及右侧",
+    "evidence": "接触圆罐后出现多个黑色粗笔画符号，形似日文拟声词或画面文字。",
+    "severity": "中",
+    "uncertain": "是否为风格化冲击特效线或字幕样式，需结合后续帧确认。"
+   }
+  ]
+ }
+}

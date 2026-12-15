@@ -1,0 +1,137 @@
+{
+ "key": "c122f8b9439655f84f151fda862be36ce845671e4541cb305e60611df28f04b9",
+ "tag": "R07/kick/seg/s2c3/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8650,
+  "total_tokens": 9005,
+  "completion_tokens": 355,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7444
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 21.8,
+ "n_images": 37,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.0417,
+   3.125,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.5417,
+   4.6667,
+   4.75,
+   4.7917,
+   4.9167,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c3\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.75, 1.75, 2.5], \"reason\": \"女孩近景中眼睛睁大、嘴巴张开，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [2.75, 3.0, 4.0, 5.0], \"reason\": \"出现一只眼睛睁大的眼部特写，表现察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.75], \"reason\": \"双马尾女孩的服饰、发型与角色设定一致，画风与分镜相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 2.75], \"reason\": \"惊恐表情和睁大眼睛的特写均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.0], \"reason\": \"眼部特写右下方持续出现一小滴水珠或泪滴，与本段其他画面不一致，疑似多余色块或水珠。\"}], \"observations\": [{\"id\": \"kick-s2c3-probe\", \"seen\": \"画面中未出现赶来的人，也未出现喊声文字；仅图像审核，无法判断音轨。\", \"evidence\": [0.0, 2.75]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:50:37Z",
+ "parsed": {
+  "id": "kick-s2c3",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.75,
+     1.75,
+     2.5
+    ],
+    "reason": "女孩近景中眼睛睁大、嘴巴张开，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.0,
+     4.0,
+     5.0
+    ],
+    "reason": "出现一只眼睛睁大的眼部特写，表现察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "双马尾女孩的服饰、发型与角色设定一致，画风与分镜相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "惊恐表情和睁大眼睛的特写均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.0
+    ],
+    "reason": "眼部特写右下方持续出现一小滴水珠或泪滴，与本段其他画面不一致，疑似多余色块或水珠。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c3-probe",
+    "seen": "画面中未出现赶来的人，也未出现喊声文字；仅图像审核，无法判断音轨。",
+    "evidence": [
+     0.0,
+     2.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

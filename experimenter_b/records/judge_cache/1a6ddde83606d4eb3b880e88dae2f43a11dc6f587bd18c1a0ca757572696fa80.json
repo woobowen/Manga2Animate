@@ -1,0 +1,51 @@
+{
+ "key": "1a6ddde83606d4eb3b880e88dae2f43a11dc6f587bd18c1a0ca757572696fa80",
+ "tag": "R07devctl/L1b/s1c1__local_glitch/1.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3199,
+  "completion_tokens": 252,
+  "total_tokens": 3451,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 3071
+ },
+ "elapsed_s": 4.55,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__local_glitch",
+  "t": 1.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.75, \"content\": \"左侧为黑发女性面部，右侧木廊上有戴眼镜的男性。\"}, {\"t\": 1.0, \"content\": \"女性面部区域出现一块突兀的灰色矩形色块，覆盖在眼睛和头发上，该色块纹理像是一把灰色刀或物体，与画面风格不符。\"}, {\"t\": 1.25, \"content\": \"灰色矩形色块仍然存在并保持相似形态。\"}], \"verdict\": \"DEFECT\", \"type\": \"持续矛盾\", \"t0\": 0.75, \"t1\": 1.25, \"region\": \"中心约在中心，像素框 x 411–640，y 180–360\", \"evidence\": \"从t=1.0s开始，画面中心女性面部区域出现一块突兀的灰色色块/贴图，持续到至少t=1.25s，而分镜格中该区域为女性头发和眼睛，没有灰色物体。\", \"reason\": \"视频画面中出现了分镜中不存在且持续存在的灰色色块（可能为错误贴图或道具），属于持续矛盾。\"}",
+ "time_utc": "2026-12-13T03:20:57Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.75,
+    "content": "左侧为黑发女性面部，右侧木廊上有戴眼镜的男性。"
+   },
+   {
+    "t": 1.0,
+    "content": "女性面部区域出现一块突兀的灰色矩形色块，覆盖在眼睛和头发上，该色块纹理像是一把灰色刀或物体，与画面风格不符。"
+   },
+   {
+    "t": 1.25,
+    "content": "灰色矩形色块仍然存在并保持相似形态。"
+   }
+  ],
+  "verdict": "DEFECT",
+  "type": "持续矛盾",
+  "t0": 0.75,
+  "t1": 1.25,
+  "region": "中心约在中心，像素框 x 411–640，y 180–360",
+  "evidence": "从t=1.0s开始，画面中心女性面部区域出现一块突兀的灰色色块/贴图，持续到至少t=1.25s，而分镜格中该区域为女性头发和眼睛，没有灰色物体。",
+  "reason": "视频画面中出现了分镜中不存在且持续存在的灰色色块（可能为错误贴图或道具），属于持续矛盾。"
+ }
+}

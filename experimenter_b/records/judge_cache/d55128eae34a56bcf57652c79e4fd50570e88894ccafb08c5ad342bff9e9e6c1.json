@@ -1,0 +1,137 @@
+{
+ "key": "d55128eae34a56bcf57652c79e4fd50570e88894ccafb08c5ad342bff9e9e6c1",
+ "tag": "R07/elf3/seg/s3c3/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7678,
+  "total_tokens": 8060,
+  "completion_tokens": 382,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6629
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.62,
+ "n_images": 30,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s3c3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.0, 1.75], \"reason\": \"男孩在通道中向前奔跑，身后有一群张着嘴的生物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.88, 3.5], \"reason\": \"特写中出现一只眼睛被画成叉号、嘴巴大张的生物。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [2.88, 3.5], \"reason\": \"生物头部特写旁，男孩在画面右侧做出跃起挥剑的姿势。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.88], \"reason\": \"男孩发型、服饰与设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.5], \"reason\": \"奔跑、被追赶、跃起挥剑及生物被打倒均完整表现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.5, 3.5], \"reason\": \"跃起挥剑时，下方出现一只与画面风格不一致的手部特写，略显突兀。\"}], \"observations\": [{\"id\": \"elf3-s3c3-probe\", \"seen\": \"追赶的生物约为6只，有绿色和红色个体。\", \"evidence\": [1.0, 2.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:13:38Z",
+ "parsed": {
+  "id": "elf3-s3c3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.0,
+     1.75
+    ],
+    "reason": "男孩在通道中向前奔跑，身后有一群张着嘴的生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.5
+    ],
+    "reason": "特写中出现一只眼睛被画成叉号、嘴巴大张的生物。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.5
+    ],
+    "reason": "生物头部特写旁，男孩在画面右侧做出跃起挥剑的姿势。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.88
+    ],
+    "reason": "男孩发型、服饰与设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.5
+    ],
+    "reason": "奔跑、被追赶、跃起挥剑及生物被打倒均完整表现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     3.5
+    ],
+    "reason": "跃起挥剑时，下方出现一只与画面风格不一致的手部特写，略显突兀。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c3-probe",
+    "seen": "追赶的生物约为6只，有绿色和红色个体。",
+    "evidence": [
+     1.0,
+     2.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

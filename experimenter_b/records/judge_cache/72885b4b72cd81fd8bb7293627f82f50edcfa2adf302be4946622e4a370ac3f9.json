@@ -1,0 +1,96 @@
+{
+ "key": "72885b4b72cd81fd8bb7293627f82f50edcfa2adf302be4946622e4a370ac3f9",
+ "tag": "R07/elf3/seam/s1c1->s2c1/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 358,
+  "total_tokens": 5121,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 6.05,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c1->s2c1\", \"before\": {\"people\": \"银发紫瞳精灵少女，穿紫色露背长裙，坐在地上，手指指向右侧；小型棕色鸟形魔兽，站立，挥手跳舞\", \"objects\": \"棕榈树、沙地、音符特效\", \"scene\": \"海滩/沙地户外\"}, \"after\": {\"people\": \"一只手（腕部有紫色袖口）；远处悬崖上两个剪影（一个帽状、一个圆球状）\", \"objects\": \"岩石悬崖、放射状速度线\", \"scene\": \"悬崖边缘，强光背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段的主人物是紫衣精灵少女，后段只露出同色袖口的手，角色被裁切且距离拉远，不能确认是同一人。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段少女悠闲指路、魔兽跳舞，后段掌心张开作惊呼反应，动作、视线方向和情绪完全不连续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段中景沙地双人，后段直接切到悬崖边缘大远景，没有过渡，空间关系断裂。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:13:56Z",
+ "parsed": {
+  "id": "elf3-s1c1->s2c1",
+  "before": {
+   "people": "银发紫瞳精灵少女，穿紫色露背长裙，坐在地上，手指指向右侧；小型棕色鸟形魔兽，站立，挥手跳舞",
+   "objects": "棕榈树、沙地、音符特效",
+   "scene": "海滩/沙地户外"
+  },
+  "after": {
+   "people": "一只手（腕部有紫色袖口）；远处悬崖上两个剪影（一个帽状、一个圆球状）",
+   "objects": "岩石悬崖、放射状速度线",
+   "scene": "悬崖边缘，强光背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段的主人物是紫衣精灵少女，后段只露出同色袖口的手，角色被裁切且距离拉远，不能确认是同一人。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段少女悠闲指路、魔兽跳舞，后段掌心张开作惊呼反应，动作、视线方向和情绪完全不连续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段中景沙地双人，后段直接切到悬崖边缘大远景，没有过渡，空间关系断裂。"
+   }
+  ],
+  "review_needed": true
+ }
+}

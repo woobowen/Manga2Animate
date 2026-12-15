@@ -1,0 +1,53 @@
+{
+ "key": "bff31a542fae1d9408a220c6227cc37cb6f5a4d672dadfde71be59d78cf6a5d7",
+ "tag": "R063/L1/s3c3/5.50/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2983,
+  "total_tokens": 3219,
+  "completion_tokens": 236,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2471
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.59,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "t": 5.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 5.25, \"content\": \"框内是角色头顶的黑色直发、刘海以及白色背景，无其他物体。\"}, {\"t\": 5.5, \"content\": \"框内黑发与刘海保持不变，角色表情在下方框外发生变化（脸颊泛红、张嘴），头顶区域无突变。\"}, {\"t\": 5.75, \"content\": \"框内仍为连续的黑色直发与刘海，前后帧一致。\"}], \"verdict\": \"LEGAL\", \"t0\": 5.25, \"t1\": 5.75, \"region\": \"上中，像素框 x 320–914，y 90–180\", \"evidence\": \"证据帧 5.25s–5.75s 显示框内为角色头顶正常黑发，前后帧保持稳定；表情变化发生在框下方，属于正常角色表演。\", \"reason\": \"框内区域无物体凭空出现或消失，无材质突变或异常色块，标记区域内的变化为合法动画表现，自动标记属于误报。\"}",
+ "time_utc": "2026-12-12T16:07:55Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 5.25,
+    "content": "框内是角色头顶的黑色直发、刘海以及白色背景，无其他物体。"
+   },
+   {
+    "t": 5.5,
+    "content": "框内黑发与刘海保持不变，角色表情在下方框外发生变化（脸颊泛红、张嘴），头顶区域无突变。"
+   },
+   {
+    "t": 5.75,
+    "content": "框内仍为连续的黑色直发与刘海，前后帧一致。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 5.25,
+  "t1": 5.75,
+  "region": "上中，像素框 x 320–914，y 90–180",
+  "evidence": "证据帧 5.25s–5.75s 显示框内为角色头顶正常黑发，前后帧保持稳定；表情变化发生在框下方，属于正常角色表演。",
+  "reason": "框内区域无物体凭空出现或消失，无材质突变或异常色块，标记区域内的变化为合法动画表现，自动标记属于误报。"
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "key": "256c81a85169c01aa37761da4dbe0754a2b0139002113c5bc49025223233d771",
+ "tag": "R04/dispute/seg/s2c2/P2/J2/s10",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8017,
+  "total_tokens": 8443,
+  "completion_tokens": 426,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6823
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 25.99,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s10",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s10",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.5], \"reason\": \"眼镜男生在木柱旁张嘴瞪眼、冒汗，表现出受惊退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 3.75], \"reason\": \"宽景中女生抱臂站立，与眼镜男生同处一个画面并面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.5], \"reason\": \"眼镜男生惊恐特写里，可见木刀的刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"人物身份、眼镜、发型、校服及画风与原角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.04, 3.75], \"reason\": \"受惊反应与抱臂对峙的动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 1.42], \"reason\": \"未见肢体或面部崩坏；木棍掉落为观察项所述动作，未见画面文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-s2c2-probe\", \"seen\": \"宽景中有一根小木棍从男生后脑附近掉落，未明确拍到接触，属剧本误读的额外动作；柱上木刀未因此消失。\", \"evidence\": [1.17, 1.42, 1.75]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:50:07Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5
+    ],
+    "reason": "眼镜男生在木柱旁张嘴瞪眼、冒汗，表现出受惊退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     3.75
+    ],
+    "reason": "宽景中女生抱臂站立，与眼镜男生同处一个画面并面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5
+    ],
+    "reason": "眼镜男生惊恐特写里，可见木刀的刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "人物身份、眼镜、发型、校服及画风与原角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04,
+     3.75
+    ],
+    "reason": "受惊反应与抱臂对峙的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.42
+    ],
+    "reason": "未见肢体或面部崩坏；木棍掉落为观察项所述动作，未见画面文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "宽景中有一根小木棍从男生后脑附近掉落，未明确拍到接触，属剧本误读的额外动作；柱上木刀未因此消失。",
+    "evidence": [
+     1.17,
+     1.42,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

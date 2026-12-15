@@ -1,0 +1,139 @@
+{
+ "key": "b7d8557630af703a8b6541165fc68975c7289b0f65275550a7d1972c763a6dbf",
+ "tag": "R04/base/seg/s2c2/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8017,
+  "total_tokens": 8436,
+  "completion_tokens": 419,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936,
+   "image_tokens": 6823
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 25.06,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.79], \"reason\": \"眼镜男生在木柱和栏杆旁睁大眼睛、嘴巴张开，额头流汗，表现出受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 2.54], \"reason\": \"宽景中女生与眼镜男生同处一个画面，她站立并抱臂，面向男生。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [0.0], \"reason\": \"眼镜男生惊恐特写中，木柱上插着一根木棍，但看不到刀尖形状的木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"人物身份、服饰和画风与角色设定基本一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.0, 1.04], \"reason\": \"男生惊恐和女生抱臂对峙都完整发生，但木刀插柱的细节未出现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.29, 1.42], \"reason\": \"小木棍在空中出现并悬空，没有明显击中或接触，存在物体凭空出现消失的疑问。\"}], \"observations\": [{\"id\": \"lovehina-s2c2-probe\", \"seen\": \"画面中有一根小木棍飞向男生后脑方向，但未见明显接触或击中。\", \"evidence\": [1.25, 1.42]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:38:41Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.79
+    ],
+    "reason": "眼镜男生在木柱和栏杆旁睁大眼睛、嘴巴张开，额头流汗，表现出受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     2.54
+    ],
+    "reason": "宽景中女生与眼镜男生同处一个画面，她站立并抱臂，面向男生。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     0.0
+    ],
+    "reason": "眼镜男生惊恐特写中，木柱上插着一根木棍，但看不到刀尖形状的木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "人物身份、服饰和画风与角色设定基本一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "男生惊恐和女生抱臂对峙都完整发生，但木刀插柱的细节未出现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.29,
+     1.42
+    ],
+    "reason": "小木棍在空中出现并悬空，没有明显击中或接触，存在物体凭空出现消失的疑问。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "画面中有一根小木棍飞向男生后脑方向，但未见明显接触或击中。",
+    "evidence": [
+     1.25,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

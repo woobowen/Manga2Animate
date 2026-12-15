@@ -1,0 +1,105 @@
+{
+ "key": "560159c418cdcc2964792367da2f25aef1426490f09e87397f400e8b0ff8e84f",
+ "tag": "R07/kick/seam/s2c2->s3c2/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4458,
+  "total_tokens": 4867,
+  "completion_tokens": 409,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 28.25,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c2->s3c2\", \"before\": {\"people\": \"双马尾深色发女孩，穿浅米色立领外套，面部特写露出紧张睁大的眼睛和汗珠\", \"objects\": \"无明确归属物品，画面为眼部与发丝占用，背景为漫画式速度线\", \"scene\": \"近景特写，无完整空间参照，背景为速度线\"}, \"after\": {\"people\": \"仅见穿深色长裤与棕色厚底登山鞋的人物下肢，无其他人物\", \"objects\": \"棕色厚底系带登山鞋、深色长裤裹腿、浅灰色地面\", \"scene\": \"室内浅灰色平整地面，漫画式速度线覆盖\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为双马尾女孩的眼部特写，后段仅出现穿登山鞋的男性下肢，两边人物及服饰完全无法对应。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段是女孩察觉险情的静态神情，后段是鞋底踩地的动作，动作主体和状态均不承接。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段无空间参照，后段为地面与鞋的特写，缺少空间与事件上的连续过渡，直接拼接造成明显跳脱。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:05:10Z",
+ "parsed": {
+  "id": "kick-s2c2->s3c2",
+  "before": {
+   "people": "双马尾深色发女孩，穿浅米色立领外套，面部特写露出紧张睁大的眼睛和汗珠",
+   "objects": "无明确归属物品，画面为眼部与发丝占用，背景为漫画式速度线",
+   "scene": "近景特写，无完整空间参照，背景为速度线"
+  },
+  "after": {
+   "people": "仅见穿深色长裤与棕色厚底登山鞋的人物下肢，无其他人物",
+   "objects": "棕色厚底系带登山鞋、深色长裤裹腿、浅灰色地面",
+   "scene": "室内浅灰色平整地面，漫画式速度线覆盖"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为双马尾女孩的眼部特写，后段仅出现穿登山鞋的男性下肢，两边人物及服饰完全无法对应。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段是女孩察觉险情的静态神情，后段是鞋底踩地的动作，动作主体和状态均不承接。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段无空间参照，后段为地面与鞋的特写，缺少空间与事件上的连续过渡，直接拼接造成明显跳脱。"
+   }
+  ],
+  "review_needed": true
+ }
+}

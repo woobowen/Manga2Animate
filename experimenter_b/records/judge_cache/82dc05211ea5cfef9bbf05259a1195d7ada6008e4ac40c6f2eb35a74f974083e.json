@@ -1,0 +1,129 @@
+{
+ "key": "82dc05211ea5cfef9bbf05259a1195d7ada6008e4ac40c6f2eb35a74f974083e",
+ "tag": "R07/elf3/seg/WHc1w2/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8195,
+  "completion_tokens": 416,
+  "total_tokens": 8611,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7811
+ },
+ "elapsed_s": 5.7,
+ "n_images": 32,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   5.25,
+   5.375,
+   5.5,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.5,
+   7.0,
+   7.25,
+   7.375,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.5,
+   8.5833,
+   8.7083,
+   8.8333,
+   8.9583,
+   9.0,
+   9.0833,
+   9.2083,
+   9.3333,
+   9.4583,
+   9.5,
+   9.9583
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc1w2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [5.25, 7.62], \"reason\": \"F01–F13 中都能看到一只张开五指的张开手掌在前景中举起，与分镜第3格中挥手的姿势一致。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [7.75, 9.96], \"reason\": \"F14–F30 显示尖耳女孩的近景，瞪大眼睛、张嘴，额头出现竖线状阴影和汗珠，呈现惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [5.25, 7.75], \"reason\": \"前景中的手、远处带角剪影和尖耳银发女孩都与设定一致，画风与分镜的彩色插画风格相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [5.25, 7.62, 7.75, 9.96], \"reason\": \"张开手掌挥手并保持可见，随后切到女孩惊愕反应的近景，完整覆盖了打招呼和反应。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [5.25, 9.96], \"reason\": \"逐帧检查未发现多余道具、凭空出现或消失的物体、悬浮、肢体畸形或画面文字/字幕。\"}], \"observations\": [{\"id\": \"elf3-WHc1w2-probe\", \"seen\": \"远处山丘上有一个深色带角的小剪影，旁边还有一个较小的圆形轮廓；喊话者在画外。\", \"evidence\": [5.25, 7.62]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:27:01Z",
+ "parsed": {
+  "id": "elf3-WHc1w2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     5.25,
+     7.62
+    ],
+    "reason": "F01–F13 中都能看到一只张开五指的张开手掌在前景中举起，与分镜第3格中挥手的姿势一致。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     7.75,
+     9.96
+    ],
+    "reason": "F14–F30 显示尖耳女孩的近景，瞪大眼睛、张嘴，额头出现竖线状阴影和汗珠，呈现惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     5.25,
+     7.75
+    ],
+    "reason": "前景中的手、远处带角剪影和尖耳银发女孩都与设定一致，画风与分镜的彩色插画风格相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     5.25,
+     7.62,
+     7.75,
+     9.96
+    ],
+    "reason": "张开手掌挥手并保持可见，随后切到女孩惊愕反应的近景，完整覆盖了打招呼和反应。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     5.25,
+     9.96
+    ],
+    "reason": "逐帧检查未发现多余道具、凭空出现或消失的物体、悬浮、肢体畸形或画面文字/字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc1w2-probe",
+    "seen": "远处山丘上有一个深色带角的小剪影，旁边还有一个较小的圆形轮廓；喊话者在画外。",
+    "evidence": [
+     5.25,
+     7.62
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

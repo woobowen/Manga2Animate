@@ -1,0 +1,145 @@
+{
+ "key": "05655b37db85f98a0085a98876df912b82fee8bd06674a44b93ffae8d3988e44",
+ "tag": "R02b/J1/repeat2/paper/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7058,
+  "completion_tokens": 558,
+  "total_tokens": 7616,
+  "prompt_tokens_details": {
+   "cached_tokens": 6912
+  },
+  "prompt_cache_hit_tokens": 6912,
+  "prompt_cache_miss_tokens": 146
+ },
+ "elapsed_s": 6.87,
+ "n_images": 30,
+ "meta": {
+  "kind": "segment",
+  "video": "paper",
+  "segment": 2,
+  "frame_times": [
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75,
+   7.125,
+   7.625,
+   8.125,
+   8.625,
+   8.7083
+  ],
+  "variant": "J1",
+  "rep": "repeat2"
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.0, 4.12, 4.25], \"reason\": \"眼镜男生在木柱和栏杆旁满脸冷汗、咬牙惊恐，呈现受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.88, 5.0, 5.12], \"reason\": \"较宽视角中女生抱臂皱眉站立，男生只露后脑并冒汗，形成质问与慌张对峙的关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [4.0, 4.12, 4.25, 6.12, 6.25, 6.38], \"reason\": \"前段画面中木刀插在木柱上，但眼镜男生脸旁未见木刀擦脸而过的可见证据；后段木刀出现在女生肩上，被弹开的木头碎块在男生脑后，没有插在男生脸旁的木柱上擦脸而过。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.0, 4.88], \"reason\": \"眼镜男生黑短发、圆眼镜、白衬衫，女生黑长直、白上衣深色裙，画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [4.0, 6.12, 6.38], \"reason\": \"男生受惊与女生对峙均有表现，但木刀擦脸插柱的关键动作未按事实发生，后段出现的是木块在脑后弹开。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [6.12, 6.25, 6.38, 6.5], \"reason\": \"整体无明显崩坏，但木刀与木块的对象关系在前后镜头间不一致，木块凭空出现在男生脑后被弹开。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg2-probe\", \"seen\": \"后段有木块在男生脑后弹开、飞散，男生后脑冒汗，未见小木棍实际击中后脑。\", \"evidence\": [6.12, 6.25, 6.38, 6.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:46:34Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.0,
+     4.12,
+     4.25
+    ],
+    "reason": "眼镜男生在木柱和栏杆旁满脸冷汗、咬牙惊恐，呈现受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.88,
+     5.0,
+     5.12
+    ],
+    "reason": "较宽视角中女生抱臂皱眉站立，男生只露后脑并冒汗，形成质问与慌张对峙的关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     4.0,
+     4.12,
+     4.25,
+     6.12,
+     6.25,
+     6.38
+    ],
+    "reason": "前段画面中木刀插在木柱上，但眼镜男生脸旁未见木刀擦脸而过的可见证据；后段木刀出现在女生肩上，被弹开的木头碎块在男生脑后，没有插在男生脸旁的木柱上擦脸而过。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.0,
+     4.88
+    ],
+    "reason": "眼镜男生黑短发、圆眼镜、白衬衫，女生黑长直、白上衣深色裙，画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     4.0,
+     6.12,
+     6.38
+    ],
+    "reason": "男生受惊与女生对峙均有表现，但木刀擦脸插柱的关键动作未按事实发生，后段出现的是木块在脑后弹开。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     6.12,
+     6.25,
+     6.38,
+     6.5
+    ],
+    "reason": "整体无明显崩坏，但木刀与木块的对象关系在前后镜头间不一致，木块凭空出现在男生脑后被弹开。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "后段有木块在男生脑后弹开、飞散，男生后脑冒汗，未见小木棍实际击中后脑。",
+    "evidence": [
+     6.12,
+     6.25,
+     6.38,
+     6.5
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "repeat2",
+ "facts_version": "2",
+ "backfilled": true
+}

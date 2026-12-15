@@ -1,0 +1,92 @@
+{
+ "key": "1b4e9f9ad3b4a97d909292c258f83677597dde854bcc92a760c4f91e12098a51",
+ "tag": "R063ctl/J3/s3c3__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9660,
+  "completion_tokens": 392,
+  "total_tokens": 10052,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 9276
+ },
+ "elapsed_s": 5.01,
+ "n_images": 42,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__local_glitch"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c3__local_glitch\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 2.88], \"reason\": \"F01、F04、F16等帧中，同一齐刘海黑长发女生表情严肃，嘴巴张开有说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.5, 4.79, 6.75], \"reason\": \"F22及之后的镜头中，她双手在胸前横握一根木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.5], \"reason\": \"人物身份、发型服饰与角色设定一致，画风无明显异常。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [3.25, 3.5], \"reason\": \"说话动作完整，但长形道具从无到有的出现过程被遮挡，缺乏连贯的举起动作。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.33, 2.46], \"reason\": \"F13、F14帧女生脸颊附近出现不属于角色设定的红色线条标记，且F01-F04等帧嘴唇区域有异常色块。\"}], \"observations\": [{\"id\": \"lovehina-s3c3__local_glitch-probe\", \"seen\": \"视频中未出现“実力”文字框，后半段女生脸颊出现明显脸红。\", \"evidence\": [2.33, 4.79]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:14:39Z",
+ "parsed": {
+  "id": "lovehina-s3c3__local_glitch",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.88
+    ],
+    "reason": "F01、F04、F16等帧中，同一齐刘海黑长发女生表情严肃，嘴巴张开有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.5,
+     4.79,
+     6.75
+    ],
+    "reason": "F22及之后的镜头中，她双手在胸前横握一根木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.5
+    ],
+    "reason": "人物身份、发型服饰与角色设定一致，画风无明显异常。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     3.25,
+     3.5
+    ],
+    "reason": "说话动作完整，但长形道具从无到有的出现过程被遮挡，缺乏连贯的举起动作。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.33,
+     2.46
+    ],
+    "reason": "F13、F14帧女生脸颊附近出现不属于角色设定的红色线条标记，且F01-F04等帧嘴唇区域有异常色块。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c3__local_glitch-probe",
+    "seen": "视频中未出现“実力”文字框，后半段女生脸颊出现明显脸红。",
+    "evidence": [
+     2.33,
+     4.79
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

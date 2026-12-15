@@ -1,0 +1,105 @@
+{
+ "key": "41787f51ffa29cca6d1da966dcde47b808609e0a256e4c5df215630283f04e82",
+ "tag": "R07/elf3/J4/s3c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8704,
+  "completion_tokens": 529,
+  "total_tokens": 9233,
+  "prompt_tokens_details": {
+   "cached_tokens": 640
+  },
+  "prompt_cache_hit_tokens": 640,
+  "prompt_cache_miss_tokens": 8064
+ },
+ "elapsed_s": 13.47,
+ "n_images": 31,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"id\": \"elf3-s3c2\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.38], \"reason\": \"在t=0.38s，男孩在生物前方奔跑，身后是一群张大嘴的生物。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.96], \"reason\": \"在t=2.96s，怪物眼睛变成叉形，下颌松垂。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PARTIAL\", \"evidence\": [2.96, 5.0], \"reason\": \"生物被击败时，男孩在t=2.96s起蹲/跪在它的脸旁，但未显示他跃起或挥剑；他将剑持于下方。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.71, 2.96], \"reason\": \"男孩的设计一致，但怪物鼻侧的黑色十字标记仅在t=2.96s突然出现，此前没有，画面不连贯。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.0, 5.0], \"reason\": \"奔跑追逐清晰，但决定性一击未完全显示：未见跃起或挥剑，只显示蹲姿。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.96], \"reason\": \"怪物鼻侧的黑色十字标记在t=2.96s突然出现，属于无来源的面部标记；类似标记此前未见于该怪物。\"}], \"observations\": [{\"id\": \"elf3-s3c2-probe\", \"seen\": \"可见四只不同的追击生物：三只绿色和一只棕色；无可见被击败或消失。\", \"evidence\": [0.38]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.71, \"t1\": 2.96, \"region\": \"左中\", \"evidence\": \"怪物鼻侧的黑色十字标记在t=2.96s突然出现，t=2.96s前没有；属于无来源的面部标记。\", \"severity\": \"中\", \"uncertain\": \"该标记出现前，帧间隔较大，无法确认是否有绘制\"}]}",
+ "time_utc": "2026-12-13T05:43:06Z",
+ "parsed": {
+  "id": "elf3-s3c2",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.38
+    ],
+    "reason": "在t=0.38s，男孩在生物前方奔跑，身后是一群张大嘴的生物。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.96
+    ],
+    "reason": "在t=2.96s，怪物眼睛变成叉形，下颌松垂。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PARTIAL",
+    "evidence": [
+     2.96,
+     5.0
+    ],
+    "reason": "生物被击败时，男孩在t=2.96s起蹲/跪在它的脸旁，但未显示他跃起或挥剑；他将剑持于下方。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.71,
+     2.96
+    ],
+    "reason": "男孩的设计一致，但怪物鼻侧的黑色十字标记仅在t=2.96s突然出现，此前没有，画面不连贯。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "奔跑追逐清晰，但决定性一击未完全显示：未见跃起或挥剑，只显示蹲姿。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.96
+    ],
+    "reason": "怪物鼻侧的黑色十字标记在t=2.96s突然出现，属于无来源的面部标记；类似标记此前未见于该怪物。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c2-probe",
+    "seen": "可见四只不同的追击生物：三只绿色和一只棕色；无可见被击败或消失。",
+    "evidence": [
+     0.38
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.71,
+    "t1": 2.96,
+    "region": "左中",
+    "evidence": "怪物鼻侧的黑色十字标记在t=2.96s突然出现，t=2.96s前没有；属于无来源的面部标记。",
+    "severity": "中",
+    "uncertain": "该标记出现前，帧间隔较大，无法确认是否有绘制"
+   }
+  ]
+ }
+}

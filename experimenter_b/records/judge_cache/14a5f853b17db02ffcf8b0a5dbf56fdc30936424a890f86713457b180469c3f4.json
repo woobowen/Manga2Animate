@@ -1,0 +1,130 @@
+{
+ "key": "14a5f853b17db02ffcf8b0a5dbf56fdc30936424a890f86713457b180469c3f4",
+ "tag": "R02d/v3/J2/c/paper/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7207,
+  "total_tokens": 7587,
+  "completion_tokens": 380,
+  "prompt_tokens_details": {
+   "cached_tokens": 7168,
+   "image_tokens": 6055
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.53,
+ "n_images": 30,
+ "meta": {
+  "video": "paper",
+  "segment": 2,
+  "rep": "c",
+  "frame_times": [
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75,
+   7.125,
+   7.625,
+   8.125,
+   8.625,
+   8.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.0], \"reason\": \"眼镜男生在木柱旁流汗、瞪眼、身体后缩，呈受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.88], \"reason\": \"宽景中女生与男生同处画面，女生抱臂站立并面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.0], \"reason\": \"眼镜男生惊恐特写中可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.0], \"reason\": \"人物身份、发型服饰与画风同原作设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.0, 6.38], \"reason\": \"受惊、退缩及对峙动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [6.38], \"reason\": \"木刀在柱上消失后，又出现在男生头顶附近，有物体凭空出现/消失的问题。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg2-probe\", \"seen\": \"画面中只出现在木柱上的木刀刀尖震动，未见小木棍打到男生后脑的直接接触。\", \"evidence\": [4.0, 6.38]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:54:43Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.0
+    ],
+    "reason": "眼镜男生在木柱旁流汗、瞪眼、身体后缩，呈受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.88
+    ],
+    "reason": "宽景中女生与男生同处画面，女生抱臂站立并面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.0
+    ],
+    "reason": "眼镜男生惊恐特写中可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.0
+    ],
+    "reason": "人物身份、发型服饰与画风同原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.0,
+     6.38
+    ],
+    "reason": "受惊、退缩及对峙动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     6.38
+    ],
+    "reason": "木刀在柱上消失后，又出现在男生头顶附近，有物体凭空出现/消失的问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "画面中只出现在木柱上的木刀刀尖震动，未见小木棍打到男生后脑的直接接触。",
+    "evidence": [
+     4.0,
+     6.38
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "c",
+ "facts_version": "3",
+ "backfilled": true
+}

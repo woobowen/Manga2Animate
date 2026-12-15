@@ -1,0 +1,74 @@
+{
+ "key": "de183eb43289703912775b00de76b27b753868250b93b3dd0ce1a80703629242",
+ "tag": "R063ctl/J4-observe/s1c3__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6057,
+  "completion_tokens": 313,
+  "total_tokens": 6370,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 5929
+ },
+ "elapsed_s": 4.61,
+ "n_images": 28,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__freeze",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.5, \"people\": [\"左侧女子：长黑直发齐刘海、白色上衣深色裙、皱眉严肃表情、静止\", \"右侧男孩：黑短发戴圆框眼镜、白色短袖衬衫、惊恐表情、抓栏杆站立\"], \"props\": [\"无\"], \"scene\": \"日式木制走廊/缘侧，外侧有绿色树木与蓝天\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 4.0, \"people\": [\"女子：长黑直发、白色短袖上衣深色裙、张嘴怒吼表情、双手持木刀挥动\"], \"props\": [\"木刀：女子，1把，木制，棕黄色\", \"黑色挎包：悬浮，1个，布制，深灰色\"], \"scene\": \"白色背景，带垂直速度线\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.5, \"t1\": 4.0, \"region\": \"右中\", \"what\": \"黑色挎包在无人物握持的情况下悬浮于空中\", \"confidence\": \"高\"}, {\"t0\": 3.38, \"t1\": 3.46, \"region\": \"中心\", \"what\": \"女子面部表情从张嘴怒吼突变为闭嘴怒视，嘴型跳动不一致\", \"confidence\": \"中\"}]}",
+ "time_utc": "2026-12-12T16:19:00Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.5,
+    "people": [
+     "左侧女子：长黑直发齐刘海、白色上衣深色裙、皱眉严肃表情、静止",
+     "右侧男孩：黑短发戴圆框眼镜、白色短袖衬衫、惊恐表情、抓栏杆站立"
+    ],
+    "props": [
+     "无"
+    ],
+    "scene": "日式木制走廊/缘侧，外侧有绿色树木与蓝天",
+    "text": "无"
+   },
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "people": [
+     "女子：长黑直发、白色短袖上衣深色裙、张嘴怒吼表情、双手持木刀挥动"
+    ],
+    "props": [
+     "木刀：女子，1把，木制，棕黄色",
+     "黑色挎包：悬浮，1个，布制，深灰色"
+    ],
+    "scene": "白色背景，带垂直速度线",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "region": "右中",
+    "what": "黑色挎包在无人物握持的情况下悬浮于空中",
+    "confidence": "高"
+   },
+   {
+    "t0": 3.38,
+    "t1": 3.46,
+    "region": "中心",
+    "what": "女子面部表情从张嘴怒吼突变为闭嘴怒视，嘴型跳动不一致",
+    "confidence": "中"
+   }
+  ]
+ }
+}

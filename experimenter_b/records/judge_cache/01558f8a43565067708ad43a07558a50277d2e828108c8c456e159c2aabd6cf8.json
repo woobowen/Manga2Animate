@@ -1,0 +1,122 @@
+{
+ "key": "01558f8a43565067708ad43a07558a50277d2e828108c8c456e159c2aabd6cf8",
+ "tag": "R063/J4/s2c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8560,
+  "completion_tokens": 606,
+  "total_tokens": 9166,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 8048
+ },
+ "elapsed_s": 5.73,
+ "n_images": 33,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.25, 0.38], \"reason\": \"眼镜男生在木柱和横木后张口露齿、睁大眼、冒汗，明显受惊退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 1.04, 1.29], \"reason\": \"宽景中黑长直发女生与眼镜男生同画面，女生双臂交叉面向他站立。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.25], \"reason\": \"男生惊恐特写左侧可见木刀刀尖插入木柱并溅起木屑。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"人物身份、发型服饰与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"受惊反应、女生抱臂对峙及木刀插柱均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 1.25], \"reason\": \"F14 木柱前出现无人物握持的悬浮木刀，随后消失；F15-F16 男生头发边缘出现多余眼镜线条，属局部崩坏。\"}], \"observations\": [{\"id\": \"lovehina-s2c3-probe\", \"seen\": \"未出现小木棍打到男生后脑；木刀先插在木柱上，之后宽景中女生左肩后另有一根木刀。\", \"evidence\": [0.0, 0.92]}], \"review_needed\": true, \"defects\": [{\"t0\": 1.17, \"t1\": 1.25, \"region\": \"右上木柱前\", \"evidence\": \"F14 空中悬浮一把无人物握持的木刀，F15 该木刀消失。\", \"severity\": \"中\", \"uncertain\": \"\"}, {\"t0\": 1.25, \"t1\": 1.29, \"region\": \"男生头部侧面/头发边缘\", \"evidence\": \"F15-F16 男生头发边缘出现圆框眼镜线条，随后消失。\", \"severity\": \"轻\", \"uncertain\": \"线条较细，需加密帧确认\"}]}",
+ "time_utc": "2026-12-12T16:02:43Z",
+ "parsed": {
+  "id": "lovehina-s2c3",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25,
+     0.38
+    ],
+    "reason": "眼镜男生在木柱和横木后张口露齿、睁大眼、冒汗，明显受惊退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     1.04,
+     1.29
+    ],
+    "reason": "宽景中黑长直发女生与眼镜男生同画面，女生双臂交叉面向他站立。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25
+    ],
+    "reason": "男生惊恐特写左侧可见木刀刀尖插入木柱并溅起木屑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "人物身份、发型服饰与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "受惊反应、女生抱臂对峙及木刀插柱均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.25
+    ],
+    "reason": "F14 木柱前出现无人物握持的悬浮木刀，随后消失；F15-F16 男生头发边缘出现多余眼镜线条，属局部崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3-probe",
+    "seen": "未出现小木棍打到男生后脑；木刀先插在木柱上，之后宽景中女生左肩后另有一根木刀。",
+    "evidence": [
+     0.0,
+     0.92
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 1.17,
+    "t1": 1.25,
+    "region": "右上木柱前",
+    "evidence": "F14 空中悬浮一把无人物握持的木刀，F15 该木刀消失。",
+    "severity": "中",
+    "uncertain": ""
+   },
+   {
+    "t0": 1.25,
+    "t1": 1.29,
+    "region": "男生头部侧面/头发边缘",
+    "evidence": "F15-F16 男生头发边缘出现圆框眼镜线条，随后消失。",
+    "severity": "轻",
+    "uncertain": "线条较细，需加密帧确认"
+   }
+  ]
+ }
+}

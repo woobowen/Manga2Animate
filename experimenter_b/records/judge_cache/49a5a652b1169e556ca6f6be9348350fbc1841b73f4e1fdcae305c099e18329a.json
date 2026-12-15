@@ -1,0 +1,45 @@
+{
+ "key": "49a5a652b1169e556ca6f6be9348350fbc1841b73f4e1fdcae305c099e18329a",
+ "tag": "R063/SPEC/s3c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 518,
+  "completion_tokens": 104,
+  "total_tokens": 622,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 518
+ },
+ "elapsed_s": 1.69,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"木质刀：数量为一把\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：少女双手持握，1把，木质，棕色\", \"t0\": 3.5, \"t1\": 7.0}, {\"spec\": \"小文本框：数量为一个\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:14:32Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "木质刀：数量为一把",
+    "status": "CONSISTENT",
+    "quote": "木刀：少女双手持握，1把，木质，棕色",
+    "t0": 3.5,
+    "t1": 7.0
+   },
+   {
+    "spec": "小文本框：数量为一个",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

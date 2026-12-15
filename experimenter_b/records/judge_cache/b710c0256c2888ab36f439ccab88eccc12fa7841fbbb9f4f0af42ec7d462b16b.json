@@ -1,0 +1,61 @@
+{
+ "key": "b710c0256c2888ab36f439ccab88eccc12fa7841fbbb9f4f0af42ec7d462b16b",
+ "tag": "R063/L1/s1c1/1.25/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3077,
+  "total_tokens": 3344,
+  "completion_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2565
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 28.65,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "t": 1.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.0, \"content\": \"框内是固定背景：左侧黑色头发的边缘、中间绿色灌木/树、右侧建筑柱子与栏杆。\"}, {\"t\": 1.12, \"content\": \"框内背景保持不变，灌木和柱子的位置像素级一致。\"}, {\"t\": 1.25, \"content\": \"框内背景仍然不变，没有新物体出现或消失。\"}, {\"t\": 1.38, \"content\": \"框内背景保持稳定，栏杆和植被没有变形。\"}, {\"t\": 1.5, \"content\": \"框内背景仍然固定，没有任何突变。\"}], \"verdict\": \"LEGAL\", \"t0\": 1.0, \"t1\": 1.5, \"region\": \"中心偏右，背景灌木与建筑柱子/栏杆交界处\", \"evidence\": \"1.00s-1.50s 期间框内只有静态背景和左侧角色头发边缘，植被与建筑轮廓在全部采样帧中保持一致，无闪烁或撕裂。\", \"reason\": \"标记窗口内没有出现物体凭空生成/消失、道具突变、色块异常或肢体错误，属于正常的固定背景区域，为误报。\"}",
+ "time_utc": "2026-12-12T16:06:21Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.0,
+    "content": "框内是固定背景：左侧黑色头发的边缘、中间绿色灌木/树、右侧建筑柱子与栏杆。"
+   },
+   {
+    "t": 1.12,
+    "content": "框内背景保持不变，灌木和柱子的位置像素级一致。"
+   },
+   {
+    "t": 1.25,
+    "content": "框内背景仍然不变，没有新物体出现或消失。"
+   },
+   {
+    "t": 1.38,
+    "content": "框内背景保持稳定，栏杆和植被没有变形。"
+   },
+   {
+    "t": 1.5,
+    "content": "框内背景仍然固定，没有任何突变。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 1.0,
+  "t1": 1.5,
+  "region": "中心偏右，背景灌木与建筑柱子/栏杆交界处",
+  "evidence": "1.00s-1.50s 期间框内只有静态背景和左侧角色头发边缘，植被与建筑轮廓在全部采样帧中保持一致，无闪烁或撕裂。",
+  "reason": "标记窗口内没有出现物体凭空生成/消失、道具突变、色块异常或肢体错误，属于正常的固定背景区域，为误报。"
+ }
+}

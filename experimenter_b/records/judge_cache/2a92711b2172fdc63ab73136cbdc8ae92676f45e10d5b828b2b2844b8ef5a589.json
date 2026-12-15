@@ -1,0 +1,100 @@
+{
+ "key": "2a92711b2172fdc63ab73136cbdc8ae92676f45e10d5b828b2b2844b8ef5a589",
+ "tag": "R063ctl/J4/s2c2__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10022,
+  "completion_tokens": 449,
+  "total_tokens": 10471,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 9510
+ },
+ "elapsed_s": 5.48,
+ "n_images": 41,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__missing_action",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2__missing_action\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 3.96], \"reason\": \"戴圆框眼镜的少年额头冒汗、张嘴露齿，双手扒在木框上，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.96], \"reason\": \"宽景中少女闭眼抱臂站在男生面前，长发、白上衣和深色百褶裙清晰可见。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 3.96], \"reason\": \"特写中可见木刀刀尖插在木柱上，刀身由柱子向左下延伸。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.96], \"reason\": \"角色身份、发型、服饰和画风与原作设定一致，无异常。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.0, 3.96], \"reason\": \"受惊退缩和对峙动作完整，但剧本要求的木棍击打男生后脑动作未发生，柱上木刀仅保持静止插入状态。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 3.96], \"reason\": \"未发现肢体崩坏、面部异常、道具凭空出现/消失或画面文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-s2c2__missing_action-probe\", \"seen\": \"出现柱上插木刀和震动感，但未出现木棍击打男生后脑的动作，二者没有接触。\", \"evidence\": [0.0, 3.96]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-12T16:20:20Z",
+ "parsed": {
+  "id": "lovehina-s2c2__missing_action",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     3.96
+    ],
+    "reason": "戴圆框眼镜的少年额头冒汗、张嘴露齿，双手扒在木框上，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.96
+    ],
+    "reason": "宽景中少女闭眼抱臂站在男生面前，长发、白上衣和深色百褶裙清晰可见。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     3.96
+    ],
+    "reason": "特写中可见木刀刀尖插在木柱上，刀身由柱子向左下延伸。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.96
+    ],
+    "reason": "角色身份、发型、服饰和画风与原作设定一致，无异常。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     3.96
+    ],
+    "reason": "受惊退缩和对峙动作完整，但剧本要求的木棍击打男生后脑动作未发生，柱上木刀仅保持静止插入状态。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.96
+    ],
+    "reason": "未发现肢体崩坏、面部异常、道具凭空出现/消失或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2__missing_action-probe",
+    "seen": "出现柱上插木刀和震动感，但未出现木棍击打男生后脑的动作，二者没有接触。",
+    "evidence": [
+     0.0,
+     3.96
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

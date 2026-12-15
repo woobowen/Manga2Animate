@@ -1,0 +1,54 @@
+{
+ "key": "b7409fb1357d6272ca9d2c5c0beed8131d3a6f5b0f677dda908d2c4e32fb8817",
+ "tag": "R07/elf3/L1/s1c2/5.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1867,
+  "total_tokens": 2074,
+  "completion_tokens": 207,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 1404
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 9.32,
+ "n_images": 7,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "t": 5.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 4.75, \"content\": \"精灵女子指向小生物，小生物明显在跳动，伴随音符特效和动态线。\"}, {\"t\": 4.88, \"content\": \"小生物保持跳动的姿态，手指位置稳定，未见明显生成错误（如肢体缺失或突变）。\"}, {\"t\": 5.0, \"content\": \"动作持续，角色位置和细节与分镜相符，未见撕裂或色块。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 4.75, \"t1\": 5.25, \"region\": \"中心区域\", \"evidence\": \"4.75秒至5.0秒连续帧显示小生物跳跃动作及音符特效，与分镜格(Panel 2)表现一致，无异常突变。\", \"reason\": \"变化为角色正常的动态跳跃与音乐特效摆动，属于合法的动画表现。\"}",
+ "time_utc": "2026-12-13T05:43:48Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 4.75,
+    "content": "精灵女子指向小生物，小生物明显在跳动，伴随音符特效和动态线。"
+   },
+   {
+    "t": 4.88,
+    "content": "小生物保持跳动的姿态，手指位置稳定，未见明显生成错误（如肢体缺失或突变）。"
+   },
+   {
+    "t": 5.0,
+    "content": "动作持续，角色位置和细节与分镜相符，未见撕裂或色块。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 4.75,
+  "t1": 5.25,
+  "region": "中心区域",
+  "evidence": "4.75秒至5.0秒连续帧显示小生物跳跃动作及音符特效，与分镜格(Panel 2)表现一致，无异常突变。",
+  "reason": "变化为角色正常的动态跳跃与音乐特效摆动，属于合法的动画表现。"
+ }
+}

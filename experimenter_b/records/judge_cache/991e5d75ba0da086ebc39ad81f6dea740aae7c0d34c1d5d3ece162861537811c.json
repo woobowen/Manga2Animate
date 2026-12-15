@@ -1,0 +1,135 @@
+{
+ "key": "991e5d75ba0da086ebc39ad81f6dea740aae7c0d34c1d5d3ece162861537811c",
+ "tag": "R07/kick/seg/s1c1/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8443,
+  "total_tokens": 8857,
+  "completion_tokens": 414,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 7252
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 25.61,
+ "n_images": 36,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"UNKNOWN\", \"evidence\": [2.25, 3.25, 4.75], \"reason\": \"画面中女孩的面部朝前，视线方向不明确；各帧中没有清楚显示她抬头向上看，但也没有显示相矛盾的证据。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [3.25, 4.75], \"reason\": \"一个大型圆柱形物体出现在画面右上方、女孩的头顶上方并逐渐变大，看起来正在向她落下。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.25, 4.75], \"reason\": \"女孩和西装男子的人物身份、服装、画风与角色设定大体一致，但画面中的圆柱形物体是光滑的金属罐，与原漫画页中的混凝土柱状物明显不同。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.25, 4.75], \"reason\": \"女孩注视的动作只有部分完成；圆柱形物体向其头顶落下的过程可见，但本段中抬头的动作没有清楚呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [2.25, 4.75], \"reason\": \"未发现肢体或面部崩坏、物体凭空出现或消失，也没有画面文字或字幕。\"}], \"observations\": [{\"id\": \"kick-s1c1-probe\", \"seen\": \"第 1 格的罐状物在白色背景中旋转、在空中翻滚；女孩始终未移动，没有看到与之匹配的掉落运动。\", \"evidence\": [0.0, 1.88, 2.25]}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T04:48:32Z",
+ "parsed": {
+  "id": "kick-s1c1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "UNKNOWN",
+    "evidence": [
+     2.25,
+     3.25,
+     4.75
+    ],
+    "reason": "画面中女孩的面部朝前，视线方向不明确；各帧中没有清楚显示她抬头向上看，但也没有显示相矛盾的证据。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     3.25,
+     4.75
+    ],
+    "reason": "一个大型圆柱形物体出现在画面右上方、女孩的头顶上方并逐渐变大，看起来正在向她落下。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.25,
+     4.75
+    ],
+    "reason": "女孩和西装男子的人物身份、服装、画风与角色设定大体一致，但画面中的圆柱形物体是光滑的金属罐，与原漫画页中的混凝土柱状物明显不同。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.25,
+     4.75
+    ],
+    "reason": "女孩注视的动作只有部分完成；圆柱形物体向其头顶落下的过程可见，但本段中抬头的动作没有清楚呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     2.25,
+     4.75
+    ],
+    "reason": "未发现肢体或面部崩坏、物体凭空出现或消失，也没有画面文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c1-probe",
+    "seen": "第 1 格的罐状物在白色背景中旋转、在空中翻滚；女孩始终未移动，没有看到与之匹配的掉落运动。",
+    "evidence": [
+     0.0,
+     1.88,
+     2.25
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "key": "ce3dedaf49a16be770f01ff3c941715ab46772fb132cec982e30f01e7e616cf8",
+ "tag": "R07/kick/seam/s1c3->s2c1/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4921,
+  "completion_tokens": 483,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 25.31,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c3->s2c1\", \"before\": {\"people\": \"女孩：黑色双马尾，浅色连帽外套，深色短裙，坐在地上；另一名深色西装男子和一名浅色西装男子在背景中逃开\", \"objects\": \"带裂纹的大型圆柱形物体（柱子/圆柱）在右前方，地面有裂纹、瓷砖和碎屑\", \"scene\": \"室内铺瓷砖的地面，墙面/天花板开裂，周围有碎片\"}, \"after\": {\"people\": \"女孩：黑色双马尾，浅米色/浅色拉链外套，被单独展示\", \"objects\": \"无可见物体；漫画式速度线和漂浮的长方形碎片围绕她\", \"scene\": \"空白/风格化背景，带有放射状速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 4.88, 5.0], \"evidence_after\": [0.0, 0.5], \"reason\": \"A01 和 A05-A07 中女孩为黑色双马尾，穿浅色连帽外套；B01-B07 中同一发型和浅色拉链外套在面部表情中连续出现。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [5.0], \"evidence_after\": [0.0], \"reason\": \"A07 显示女孩僵立，旁边有大型开裂圆柱体；B01-B07 只显示她的惊恐表情，没有圆柱体。允许的切至面部和物体暂时出画解释了缺失，但 A07 中她的静止、发呆姿态与 B01-B07 中没有可见新动作之间的对比，使衔接略有可察觉。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"A07 到 B01 从地面全景切到面部特写，属于动作延续，符合允许的切至面部；面部画面在空间上成立，背景因切到表情而改变。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:01:45Z",
+ "parsed": {
+  "id": "kick-s1c3->s2c1",
+  "before": {
+   "people": "女孩：黑色双马尾，浅色连帽外套，深色短裙，坐在地上；另一名深色西装男子和一名浅色西装男子在背景中逃开",
+   "objects": "带裂纹的大型圆柱形物体（柱子/圆柱）在右前方，地面有裂纹、瓷砖和碎屑",
+   "scene": "室内铺瓷砖的地面，墙面/天花板开裂，周围有碎片"
+  },
+  "after": {
+   "people": "女孩：黑色双马尾，浅米色/浅色拉链外套，被单独展示",
+   "objects": "无可见物体；漫画式速度线和漂浮的长方形碎片围绕她",
+   "scene": "空白/风格化背景，带有放射状速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     4.88,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.5
+    ],
+    "reason": "A01 和 A05-A07 中女孩为黑色双马尾，穿浅色连帽外套；B01-B07 中同一发型和浅色拉链外套在面部表情中连续出现。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "A07 显示女孩僵立，旁边有大型开裂圆柱体；B01-B07 只显示她的惊恐表情，没有圆柱体。允许的切至面部和物体暂时出画解释了缺失，但 A07 中她的静止、发呆姿态与 B01-B07 中没有可见新动作之间的对比，使衔接略有可察觉。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "A07 到 B01 从地面全景切到面部特写，属于动作延续，符合允许的切至面部；面部画面在空间上成立，背景因切到表情而改变。"
+   }
+  ],
+  "review_needed": false
+ }
+}

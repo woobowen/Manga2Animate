@@ -1,0 +1,29 @@
+{
+ "key": "22225bf5669a186cbbdba05338f2dadfc54ee49e5298e927e16fa23e16a6fbf1",
+ "tag": "R063ctl/J4-observe/s3c1__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6869,
+  "completion_tokens": 277,
+  "total_tokens": 7146,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6741
+ },
+ "elapsed_s": 4.35,
+ "n_images": 32,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__benign_tone",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"黑长直齐刘海少女，穿白色上衣，皱眉张嘴说话，表情愤怒】，头发黑色，眼睛黑色\"，\"多帧中眉毛紧锁、嘴巴开合\"], \"props\": [], \"scene\": \"蓝天白云背景，人物近景特写\", \"text\": \"无\"}, {\"t0\": 3.25, \"t1\": 4.75, \"people\": [\"黑长直齐刘海少女，穿白色交领上衣，脸上带红晕，双手握木剑横于身前，表情愤怒张嘴喊叫\"], \"props\": [\"木剑：少女双手持握，1把，木质，浅棕色\"], \"scene\": \"纯白背景，人物半身正面\", \"text\": \"无\"}, {\"t0\": 5.25, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，穿白色交领上衣，脸上带红晕，双手握木剑横于身前，表情愤怒\"], \"props\": [\"木剑：少女双手持握，1把，木质，浅棕色\"], \"scene\": \"纯白背景，人物半身正面\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:21:58Z",
+ "error": "parse: Expecting ',' delimiter: line 1 column 86 (char 85)"
+}

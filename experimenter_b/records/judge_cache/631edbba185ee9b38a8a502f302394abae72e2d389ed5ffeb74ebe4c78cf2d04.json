@@ -1,0 +1,102 @@
+{
+ "key": "631edbba185ee9b38a8a502f302394abae72e2d389ed5ffeb74ebe4c78cf2d04",
+ "tag": "R063ctl/J3/s2c2__orig/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8146,
+  "completion_tokens": 445,
+  "total_tokens": 8591,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7762
+ },
+ "elapsed_s": 5.79,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__orig"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2__orig\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.5, 0.92], \"reason\": \"戴眼镜的男性角色在木柱与栏杆旁，以睁大眼睛、张口、流汗的姿态惊吓后退。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 1.42, 2.92], \"reason\": \"在较宽的镜头中，女性角色与戴眼镜的男性角色同框，她站立、双臂交叉，面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25, 0.5], \"reason\": \"在男生惊恐的特写中，可见一根木棍尖端插入木柱。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"角色身份、发型、眼镜和校服风格与原作设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.42], \"reason\": \"受惊后退与双臂交叉对峙均完整呈现，无缺失。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.42, 1.75], \"reason\": \"F17-F18 中木棍在空中时，画面两侧同时出现柱上木刀与女生手持的长木刀，道具数量与空间关系异常。\"}], \"observations\": [{\"id\": \"lovehina-s2c2__orig-probe\", \"seen\": \"有一根小木棍在画面上方飞过，未与男生后脑接触。\", \"evidence\": [1.25, 1.42]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:10:46Z",
+ "parsed": {
+  "id": "lovehina-s2c2__orig",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5,
+     0.92
+    ],
+    "reason": "戴眼镜的男性角色在木柱与栏杆旁，以睁大眼睛、张口、流汗的姿态惊吓后退。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     1.42,
+     2.92
+    ],
+    "reason": "在较宽的镜头中，女性角色与戴眼镜的男性角色同框，她站立、双臂交叉，面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     0.5
+    ],
+    "reason": "在男生惊恐的特写中，可见一根木棍尖端插入木柱。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "角色身份、发型、眼镜和校服风格与原作设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.42
+    ],
+    "reason": "受惊后退与双臂交叉对峙均完整呈现，无缺失。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.42,
+     1.75
+    ],
+    "reason": "F17-F18 中木棍在空中时，画面两侧同时出现柱上木刀与女生手持的长木刀，道具数量与空间关系异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2__orig-probe",
+    "seen": "有一根小木棍在画面上方飞过，未与男生后脑接触。",
+    "evidence": [
+     1.25,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

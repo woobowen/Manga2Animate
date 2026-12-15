@@ -1,0 +1,132 @@
+{
+ "key": "e6109d235426b3b1ed000e102ee854237de57d891a7ee38a649cc54f6b2e9cc6",
+ "tag": "R07/elf3/seg/WHc2w3/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8822,
+  "completion_tokens": 376,
+  "total_tokens": 9198,
+  "prompt_tokens_details": {
+   "cached_tokens": 8576
+  },
+  "prompt_cache_hit_tokens": 8576,
+  "prompt_cache_miss_tokens": 246
+ },
+ "elapsed_s": 5.36,
+ "n_images": 35,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   10.5,
+   10.75,
+   11.25,
+   11.75,
+   11.875,
+   12.0,
+   12.125,
+   12.25,
+   12.375,
+   12.5,
+   12.625,
+   12.75,
+   13.0417,
+   13.1667,
+   13.25,
+   13.2917,
+   13.4167,
+   13.5417,
+   13.6667,
+   13.75,
+   13.7917,
+   13.9167,
+   14.0417,
+   14.1667,
+   14.25,
+   14.2917,
+   14.4167,
+   14.5417,
+   14.6667,
+   14.75,
+   14.7917,
+   14.9167,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [10.5], \"reason\": \"画面中男孩奔跑于前方，后方有多只张着大嘴的巨型生物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [14.75], \"reason\": \"画面左侧出现一只眼睛呈叉形的生物，下颌松垂，符合被打倒的状态。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [14.75], \"reason\": \"在出现被打倒生物的同一画面中，男孩正处于跃起挥剑的姿态，位于其旁边。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [13.79], \"reason\": \"人物外观、服饰及整体作画风格与原设定保持一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [14.75], \"reason\": \"奔跑、跃起及挥剑的动作均有清晰呈现，动作衔接完整。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [19.0], \"reason\": \"在F19至F33的画面中，男孩脸旁出现黄色的符号（类似于汗滴或提示符号），属于角色设定之外的标记。\"}], \"observations\": [{\"id\": \"elf3-WHc2w3-probe\", \"seen\": \"画面中同时出现约6只追赶的生物，数量符合观察要求（不严格限制为5只）。\", \"evidence\": [10.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:30:48Z",
+ "parsed": {
+  "id": "elf3-WHc2w3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     10.5
+    ],
+    "reason": "画面中男孩奔跑于前方，后方有多只张着大嘴的巨型生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     14.75
+    ],
+    "reason": "画面左侧出现一只眼睛呈叉形的生物，下颌松垂，符合被打倒的状态。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     14.75
+    ],
+    "reason": "在出现被打倒生物的同一画面中，男孩正处于跃起挥剑的姿态，位于其旁边。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     13.79
+    ],
+    "reason": "人物外观、服饰及整体作画风格与原设定保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     14.75
+    ],
+    "reason": "奔跑、跃起及挥剑的动作均有清晰呈现，动作衔接完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     19.0
+    ],
+    "reason": "在F19至F33的画面中，男孩脸旁出现黄色的符号（类似于汗滴或提示符号），属于角色设定之外的标记。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc2w3-probe",
+    "seen": "画面中同时出现约6只追赶的生物，数量符合观察要求（不严格限制为5只）。",
+    "evidence": [
+     10.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

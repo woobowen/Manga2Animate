@@ -1,0 +1,152 @@
+{
+ "kind": "R07_freeze",
+ "written": "2026-12-12",
+ "base_commit": "c7ba34e",
+ "scope": "kick (W03) and elf3 (W04) are both independent validation stories. Nothing below changes after any of their videos is generated or reviewed; if it does, the story seen first becomes development data and the report says so.",
+ "generation": {
+  "per_story": {
+   "split": "3 positions x 3 candidates (5 s each)",
+   "whole": "2 candidates (15 s)"
+  },
+  "model": "doubao-seedance-2-0-mini-260615, 720p, 16:9, reference mode, audio on, no seed (same request form as D01/W02)",
+  "estimate_cny_per_story": 37.4877,
+  "round_cap_cny": 75.2,
+  "project_cap_cny": 200,
+  "spent_before_cny": 39.9924,
+  "protocol": [
+   "make_pool_plan.py <story> <wave> --k 3 --whole 2; runner check; ledger reservation before every submit",
+   "wave c1 of every position and whole c1 first; inspect frames, audio and parameters; then c2, then c3 and whole c2",
+   "never resubmit a SUBMITTED / SUBMIT_UNCERTAIN job: reconcile the task id first; download + SHA-256 check; keep every original",
+   "check free disk space (>= 2 GB) before each wave"
+  ]
+ },
+ "main_method": {
+  "name": "VRLV (visual-ranked lazy verification)",
+  "module": "m2a_b/lazyverify.py",
+  "objective": "max sum_i V(c_i) over qualified paths; review verdicts gate only",
+  "segment_gate": "J3 prompt, P2 frames, facts v3, samples s1-s3: no strict-majority FAIL on a required fact, not pending, q >= 0.5; a required fact without majority -> P3 frames + e1/e2 (J3) -> still unresolved = PENDING (blocked, reported)",
+  "seam_gate": "J1-seam prompt, 0.75 s tail/head at 8 fps, samples s1-s3: not pending (valid samples > half), e >= 0.5",
+  "prefilter": "candidate with DINOv2 order gap < 0 excluded before any review (recorded, not interpreted as a story violation)",
+  "tie_rule": "equal V sums -> smallest within-position index tuple (generation order)",
+  "order": "candidates of the current best path first, then its seams whose two ends passed",
+  "run_order": "live, before any other review of the story (records/R07/<story>/lazy_live.json); comparison evidence is collected afterwards and shares the cache",
+  "no_solution": "PENDING_REVIEW if a path exists when only confirmed FAIL units are blocked, else NO_QUALIFIED"
+ },
+ "vision": {
+  "config": "C2: dinov2-small-q, aspect-preserving short side 224, colour, 4 fps, >= 2 frames per panel, patch Chamfer similarity, ordered alignment",
+  "model_sha256": "7cfc69bd1874d20b9dbecdab057f21aeac7b90c2f560bd0fb66af86c78024f62",
+  "references": "lossless storyboard crops (plans/segment_inputs.json, SHA-256 checked)",
+  "indistinguishable_margin": 0.0088,
+  "indistinguishable_rule": "segment flagged when the leader's V margin < 2*sqrt(2)*0.0031 (phase jitter from the development story); a warning, not a confidence bound"
+ },
+ "review": {
+  "samples": "s1-s5 per unit for J3 segments, J2 segments and J1 seams; escalation e1/e2 when unresolved under either split",
+  "splits": {
+   "A": "select s1-s3 / held-out s4-s5 (main)",
+   "B": "select s3-s5 / held-out s1-s2 (sensitivity, shared samples)"
+  },
+  "whole": "J3 and J2 on three windows cut at the DINOv2 alignment of the whole clip to all 6 panels (boundaries between the segments' panel groups); J1 on the two internal seams; s1-s5",
+  "concurrency": 3
+ },
+ "comparators": [
+  "first (no review)",
+  "random over qualified paths (expected value)",
+  "independent: best J3 q per segment",
+  "greedy (J3 + J1)",
+  "J2+J1 global DP (k=3)",
+  "J3+J1 global DP (k=3)",
+  "DINO only (V argmax per segment, prefilter, 0 calls)",
+  "J3+DINO equal weight (per-position z, qualified graph)",
+  "J3+DINO seam DP",
+  "original lazy DP (J3, k=3)",
+  "UA-DP (J3)",
+  "VRLV-full (same objective, full review): must equal VRLV"
+ ],
+ "uadp": {
+  "z": 1.0,
+  "eps": 0.05,
+  "n_max": 3,
+  "sigma_node": 0.128,
+  "sigma_edge": 0.111,
+  "source": "development pool within-unit SD"
+ },
+ "adaptive": {
+  "policies": [
+   "fixed K=1/2/3",
+   "satisfice (cost baseline)",
+   "upper bound r_hat x b (b = 1, 2, 5)",
+   "EI (b = 1, 2, 5)",
+   "EI with b = 2 x development reliability"
+  ],
+  "r_hat": 0.0767,
+  "reliability_dev": 0.306,
+  "ei_q_samples": [
+   0.666667,
+   0.611111,
+   0.777778,
+   0.722222,
+   0.777778,
+   0.833333,
+   0.888889,
+   0.888889,
+   0.833333
+  ],
+  "ei_e_samples": [
+   0.777778,
+   0.777778,
+   0.833333,
+   0.944444,
+   0.861111,
+   0.805556,
+   0.722222,
+   0.777778,
+   0.833333,
+   0.833333,
+   0.833333,
+   0.833333,
+   0.888889,
+   0.777778,
+   0.888889,
+   0.888889,
+   0.833333,
+   0.722222
+  ],
+  "source": "Love Hina J3+J1 selection samples s1-s3 (development); never the holdout pool, its reliability, held-out samples or unrevealed candidates",
+  "decision_scores": "J3+J1 s1-s3 of revealed candidates only",
+  "evaluation": "held-out s4-s5 (J3 and J2)",
+  "main_selector_at_K": "VRLV on every subset of K revealed candidates per position (K = 1, 2, 3)"
+ },
+ "whole_vs_split": {
+  "whole_K2_rule": "a whole clip qualifies when its 3 windows pass the J3 gate and its 2 internal seams pass the J1 gate; among qualified clips the larger 6-panel ordered V wins; tie -> c1",
+  "budgets_cny": {
+   "whole_K1": 7.4727,
+   "whole_K2": 14.9454,
+   "split_K1": 7.5141,
+   "split_K2": 15.0282,
+   "split_K3": 22.5423
+  }
+ },
+ "exploratory": {
+  "J4": "observe-then-compare, u1-u3",
+  "L1": "R06.3 original: top-2 weak-share windows, union box, 1 sample",
+  "L1b": "revised before the holdouts: one window per panel run, largest connected weak region, persistent contradictions asked; 1 sample; development result: no improvement (records/R063/local_b_rows.json)",
+  "spec": "plans/spec_items.json: deterministic material check (NOT_APPLICABLE on kick and elf3: 0 material items) and text-only LLM spec check",
+  "rule": "diagnostics only: they never change the main selection or its cost"
+ },
+ "constructed_controls": "zero-API visual controls (orig, 3 benign, reverse, missing_action, local_glitch, freeze) on every new candidate with the R06.4 rules",
+ "evaluation": {
+  "model_references": [
+   "J3 held-out",
+   "J2 held-out"
+  ],
+  "not_independent": "DINOv2 V cannot validate methods that rank by V",
+  "human": "anonymous questionnaire per story (ratings left blank)",
+  "data_kinds": [
+   "measured",
+   "simulated/replayed",
+   "constructed",
+   "model reference",
+   "human (blank)"
+  ]
+ }
+}

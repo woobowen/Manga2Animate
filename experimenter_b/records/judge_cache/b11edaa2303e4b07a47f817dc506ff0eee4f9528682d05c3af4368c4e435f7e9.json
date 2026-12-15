@@ -1,0 +1,123 @@
+{
+ "key": "b11edaa2303e4b07a47f817dc506ff0eee4f9528682d05c3af4368c4e435f7e9",
+ "tag": "R07/kick/seg/s2c1/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6901,
+  "completion_tokens": 349,
+  "total_tokens": 7250,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6773
+ },
+ "elapsed_s": 5.24,
+ "n_images": 29,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.25,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c1\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.25], \"reason\": \"帧 F01-F09 可见女孩面部近景，双眼圆睁、嘴巴张开，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [2.38, 5.0], \"reason\": \"帧 F10-F26 为一只眼睛的大特写，瞳孔圆睁，表现有人察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.5], \"reason\": \"黑发双马尾女孩与分镜稿的浅色上衣、挎包设定一致，画风风格统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 2.38], \"reason\": \"近景惊恐表情后接眼部特写，完成分镜格要求的两个镜头。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"无肢体/面部崩坏，无物体凭空出现或消失，画面无文字或字幕。\"}], \"observations\": [{\"id\": \"kick-s2c1-probe\", \"seen\": \"仅画面，无音轨；未出现赶来的人。\", \"evidence\": [0.0, 5.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:54:18Z",
+ "parsed": {
+  "id": "kick-s2c1",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.25
+    ],
+    "reason": "帧 F01-F09 可见女孩面部近景，双眼圆睁、嘴巴张开，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.38,
+     5.0
+    ],
+    "reason": "帧 F10-F26 为一只眼睛的大特写，瞳孔圆睁，表现有人察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.5
+    ],
+    "reason": "黑发双马尾女孩与分镜稿的浅色上衣、挎包设定一致，画风风格统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "近景惊恐表情后接眼部特写，完成分镜格要求的两个镜头。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "无肢体/面部崩坏，无物体凭空出现或消失，画面无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c1-probe",
+    "seen": "仅画面，无音轨；未出现赶来的人。",
+    "evidence": [
+     0.0,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

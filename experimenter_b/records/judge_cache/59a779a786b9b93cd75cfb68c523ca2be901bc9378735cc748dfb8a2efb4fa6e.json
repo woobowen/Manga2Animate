@@ -1,0 +1,138 @@
+{
+ "key": "59a779a786b9b93cd75cfb68c523ca2be901bc9378735cc748dfb8a2efb4fa6e",
+ "tag": "R07/kick/seg/s3c3/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10701,
+  "completion_tokens": 349,
+  "total_tokens": 11050,
+  "prompt_tokens_details": {
+   "cached_tokens": 10496
+  },
+  "prompt_cache_hit_tokens": 10496,
+  "prompt_cache_miss_tokens": 205
+ },
+ "elapsed_s": 8.0,
+ "n_images": 47,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0417,
+   2.0833,
+   2.1667,
+   2.2083,
+   2.25,
+   2.2917,
+   2.3333,
+   2.4167,
+   2.4583,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.25,
+   3.75,
+   4.0833,
+   4.2083,
+   4.25,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   4.9583,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [2.42], \"reason\": \"穿西装打领带的浅色头发男生抬腿高踢，动作清晰可见。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.54], \"reason\": \"他的脚与巨大圆柱形物体接触，碰撞处出现裂痕。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.42], \"reason\": \"人物身份、西装领带和发型与设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.42, 2.54], \"reason\": \"从蓄力到高踢、接触物体、产生裂痕的连续动作完整。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.54], \"reason\": \"对白和漫画式拟声字幕出现在画面中，如'///'、'ドッ'，与成片字幕要求不符。\"}], \"observations\": [{\"id\": \"kick-s3c3-probe\", \"seen\": \"先有脚步落地特写；约2.42秒开始接近，约2.54秒可见接触并出现裂痕，后续无物体偏转或女孩脱险画面。\", \"evidence\": [0.12, 2.42, 2.54]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:51:51Z",
+ "parsed": {
+  "id": "kick-s3c3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     2.42
+    ],
+    "reason": "穿西装打领带的浅色头发男生抬腿高踢，动作清晰可见。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.54
+    ],
+    "reason": "他的脚与巨大圆柱形物体接触，碰撞处出现裂痕。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.42
+    ],
+    "reason": "人物身份、西装领带和发型与设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.42,
+     2.54
+    ],
+    "reason": "从蓄力到高踢、接触物体、产生裂痕的连续动作完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.54
+    ],
+    "reason": "对白和漫画式拟声字幕出现在画面中，如'///'、'ドッ'，与成片字幕要求不符。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c3-probe",
+    "seen": "先有脚步落地特写；约2.42秒开始接近，约2.54秒可见接触并出现裂痕，后续无物体偏转或女孩脱险画面。",
+    "evidence": [
+     0.12,
+     2.42,
+     2.54
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "key": "ec9f38da1f8110a598694879a26379e5897cb44f9624c23fa08b775724fc0315",
+ "tag": "R07/elf3/seam/s1c2->s2c2/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5258,
+  "completion_tokens": 495,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 39.52,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s1c2->s2c2\",\n  \"before\": {\n    \"people\": \"银发尖耳女性（淡紫披风、紫白内衬），坐姿；棕色兽形生物（围巾），站立舞蹈\",\n    \"objects\": \"无关键物品；兽形生物状态为活跃/愉悦\",\n    \"scene\": \"沙土地、棕榈树前景，背景为明亮天空\"\n  },\n  \"after\": {\n    \"people\": \"银发尖耳女性（紫白条纹袖口），可见右手抬起\",\n    \"objects\": \"无\",\n    \"scene\": \"高曝光/白闪背景，带放射线特效，远处剪影逐渐显现\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"0.5\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"后段可见的袖口颜色（紫白条纹）与前段女性所穿衣物相符，但后段帧未完整展示人物面部及全身，无法完全确认是同一角色，且招呼反应与前段人物关系因缺少面部特征而显得不连贯。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"0\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段女性双指做出指示动作，兽形生物在舞蹈；后段突然变为一只手伸向高曝光背景，与前段的动作状态完全无法衔接，且前段的兽形生物消失。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"0.5\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"切镜类型为人物切换且允许切换视点和景别，后段的高曝光剪影可能为前段角色的主观视角的反打，但因剪影特征与前一格不符，存在跳变感。\"\n    }\n  ],\n  \"review_needed\": true\n}",
+ "time_utc": "2026-12-13T04:47:08Z",
+ "parsed": {
+  "id": "elf3-s1c2->s2c2",
+  "before": {
+   "people": "银发尖耳女性（淡紫披风、紫白内衬），坐姿；棕色兽形生物（围巾），站立舞蹈",
+   "objects": "无关键物品；兽形生物状态为活跃/愉悦",
+   "scene": "沙土地、棕榈树前景，背景为明亮天空"
+  },
+  "after": {
+   "people": "银发尖耳女性（紫白条纹袖口），可见右手抬起",
+   "objects": "无",
+   "scene": "高曝光/白闪背景，带放射线特效，远处剪影逐渐显现"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "后段可见的袖口颜色（紫白条纹）与前段女性所穿衣物相符，但后段帧未完整展示人物面部及全身，无法完全确认是同一角色，且招呼反应与前段人物关系因缺少面部特征而显得不连贯。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女性双指做出指示动作，兽形生物在舞蹈；后段突然变为一只手伸向高曝光背景，与前段的动作状态完全无法衔接，且前段的兽形生物消失。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为人物切换且允许切换视点和景别，后段的高曝光剪影可能为前段角色的主观视角的反打，但因剪影特征与前一格不符，存在跳变感。"
+   }
+  ],
+  "review_needed": true
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "key": "8558d50c406917e980ee5ae75148ecddc21b8822fbe8c853bd8115a8890e5c1c",
+ "tag": "R05b/seg/s1c2/P2/J3/t5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6828,
+  "completion_tokens": 538,
+  "total_tokens": 7366,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656
+  },
+  "prompt_cache_hit_tokens": 6656,
+  "prompt_cache_miss_tokens": 172
+ },
+ "elapsed_s": 7.26,
+ "n_images": 28,
+ "prompt_variant": "J3",
+ "sample_id": "t5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "t5",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0417,
+   2.1667,
+   2.25,
+   2.2917,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.875,
+   2.9167,
+   3.0,
+   3.0417,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-s1c2\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S1-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 1.25],\n      \"reason\": \"F01和F04均显示齐刘海黑发女生眼睛的近景，眼神警觉。\"\n    },\n    {\n      \"id\": \"lovehina-S1-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.67, 3.0, 3.5],\n      \"reason\": \"F12到F22显示女生双手握木刀，摆出前冲/挥砍的动作，而不是站着不动。\"\n    },\n    {\n      \"id\": \"lovehina-S1-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 1.25],\n      \"reason\": \"F01和F04显示眼镜男生躲在木栏杆后面，露出头部。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 2.67],\n      \"reason\": \"人物身份、发型服饰（齐刘海黑发女生、眼镜男生）与画风基本符合角色设定。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"0.5\",\n      \"evidence\": [2.67, 4.0],\n      \"reason\": \"动作起始和过程存在（摆出挥砍姿势），但到视频结束（F26）挥砍动作仍未完成，没有看到结果。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [2.75, 4.0],\n      \"reason\": \"在F13-F26中，女生手持的木刀并非单一木刀，出现了木刀柄与金属刀刃并存、且刀刃指向空中的问题；刀刃凭空出现在握柄之外，疑似由木刀变化为金属刀。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-s1c2-probe\",\n      \"seen\": \"在F12-F26中看到深色刀袋悬空出现，随后一直悬停在画面右侧，直到视频结束都没有落下的过程。\",\n      \"evidence\": [2.67, 4.0]\n    }\n  ],\n  \"review_needed\": true\n}",
+ "time_utc": "2026-12-12T14:10:41Z",
+ "parsed": {
+  "id": "lovehina-s1c2",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25
+    ],
+    "reason": "F01和F04均显示齐刘海黑发女生眼睛的近景，眼神警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.67,
+     3.0,
+     3.5
+    ],
+    "reason": "F12到F22显示女生双手握木刀，摆出前冲/挥砍的动作，而不是站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25
+    ],
+    "reason": "F01和F04显示眼镜男生躲在木栏杆后面，露出头部。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.67
+    ],
+    "reason": "人物身份、发型服饰（齐刘海黑发女生、眼镜男生）与画风基本符合角色设定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.67,
+     4.0
+    ],
+    "reason": "动作起始和过程存在（摆出挥砍姿势），但到视频结束（F26）挥砍动作仍未完成，没有看到结果。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.75,
+     4.0
+    ],
+    "reason": "在F13-F26中，女生手持的木刀并非单一木刀，出现了木刀柄与金属刀刃并存、且刀刃指向空中的问题；刀刃凭空出现在握柄之外，疑似由木刀变化为金属刀。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c2-probe",
+    "seen": "在F12-F26中看到深色刀袋悬空出现，随后一直悬停在画面右侧，直到视频结束都没有落下的过程。",
+    "evidence": [
+     2.67,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

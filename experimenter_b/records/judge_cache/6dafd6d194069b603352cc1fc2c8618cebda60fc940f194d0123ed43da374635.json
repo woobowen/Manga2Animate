@@ -1,0 +1,131 @@
+{
+ "key": "6dafd6d194069b603352cc1fc2c8618cebda60fc940f194d0123ed43da374635",
+ "tag": "R07/kick/seg/WHc2w1/P2/J3/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7838,
+  "completion_tokens": 386,
+  "total_tokens": 8224,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 7582
+ },
+ "elapsed_s": 5.46,
+ "n_images": 33,
+ "prompt_variant": "J3",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "whole",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.25,
+   3.75,
+   4.25,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.2083,
+   5.25,
+   5.3333,
+   5.4583,
+   5.75,
+   6.25,
+   6.4583
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [6.46], \"reason\": \"F30 画面中双马尾女孩抬头向上看，眼睛向上方注视。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 6.46], \"reason\": \"F10 至 F30 画面中可见一个大型圆柱形物体从上方朝女孩方向落下。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.5, 6.46], \"reason\": \"双马尾女孩及周围人物身份、发型、服饰与设定一致，画风无明显异常。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [6.46], \"reason\": \"女孩抬头向上看的动作完整出现。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [5.08, 5.21, 5.25, 5.33, 5.46, 5.75, 6.25, 6.46], \"reason\": \"F23 至 F29 画面左下出现带白边的眼部特写嵌图，F30 画面出现文字或线条特效，局部画面完整性受影响。\"}], \"observations\": [{\"id\": \"kick-WHc2w1-probe\", \"seen\": \"F01 至 F09 小圆柱体在空中翻滚；F10 后大型圆柱形物体出现在画面上方，与女孩视线形成向下关系。\", \"evidence\": [0.0, 2.5]}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:22:58Z",
+ "parsed": {
+  "id": "kick-WHc2w1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     6.46
+    ],
+    "reason": "F30 画面中双马尾女孩抬头向上看，眼睛向上方注视。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     6.46
+    ],
+    "reason": "F10 至 F30 画面中可见一个大型圆柱形物体从上方朝女孩方向落下。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.5,
+     6.46
+    ],
+    "reason": "双马尾女孩及周围人物身份、发型、服饰与设定一致，画风无明显异常。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     6.46
+    ],
+    "reason": "女孩抬头向上看的动作完整出现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     5.08,
+     5.21,
+     5.25,
+     5.33,
+     5.46,
+     5.75,
+     6.25,
+     6.46
+    ],
+    "reason": "F23 至 F29 画面左下出现带白边的眼部特写嵌图，F30 画面出现文字或线条特效，局部画面完整性受影响。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc2w1-probe",
+    "seen": "F01 至 F09 小圆柱体在空中翻滚；F10 后大型圆柱形物体出现在画面上方，与女孩视线形成向下关系。",
+    "evidence": [
+     0.0,
+     2.5
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

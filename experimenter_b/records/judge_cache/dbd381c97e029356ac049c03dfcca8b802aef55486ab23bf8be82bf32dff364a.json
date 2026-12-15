@@ -1,0 +1,103 @@
+{
+ "key": "dbd381c97e029356ac049c03dfcca8b802aef55486ab23bf8be82bf32dff364a",
+ "tag": "R04/base/seam/s2c1->s3c1/J1-seam/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 475,
+  "total_tokens": 4665,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4190
+ },
+ "elapsed_s": 7.08,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1->s3c1\", \"before\": {\"people\": \"前景男生：黑色短发、戴眼镜、穿白色衬衫；远景女生：黑色长直发齐刘海、穿白色上衣与深色百褶裙、怀抱木刀\", \"objects\": \"木刀（女生持有，竖抱状态）、木制围栏/栏杆（男生倚靠）\", \"scene\": \"白天室外，木制建筑廊下，蓝天白云背景\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海、穿白色上衣（仅见衣领处，与前景服饰一致）\", \"objects\": \"无（近景特写未完全展现手持物）\", \"scene\": \"白天室外，蓝天白云背景，背景被淡化\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 3.38, 4.0], \"evidence_after\": [0.0, 0.25, 0.75], \"reason\": \"前段远景女生与后段近景女生均为黑色长直发齐刘海、白色上衣，人物身份及服饰特征完全一致，符合特写切镜的延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.5, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双手交叉抱胸，木刀竖立在身前；后段近景为说话表情，无法明确看到抱胸动作与竖立的木刀，且后段因特写角度未展现物品，存在可察觉但不严重的视差。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为“对峙转特写”，前段以仰视/平视全景展示对峙关系，后段切至女生面部特写，空间逻辑合理，背景淡化属于允许的变化。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:45:05Z",
+ "parsed": {
+  "id": "lovehina-s2c1->s3c1",
+  "before": {
+   "people": "前景男生：黑色短发、戴眼镜、穿白色衬衫；远景女生：黑色长直发齐刘海、穿白色上衣与深色百褶裙、怀抱木刀",
+   "objects": "木刀（女生持有，竖抱状态）、木制围栏/栏杆（男生倚靠）",
+   "scene": "白天室外，木制建筑廊下，蓝天白云背景"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海、穿白色上衣（仅见衣领处，与前景服饰一致）",
+   "objects": "无（近景特写未完全展现手持物）",
+   "scene": "白天室外，蓝天白云背景，背景被淡化"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     3.38,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.25,
+     0.75
+    ],
+    "reason": "前段远景女生与后段近景女生均为黑色长直发齐刘海、白色上衣，人物身份及服饰特征完全一致，符合特写切镜的延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.5,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双手交叉抱胸，木刀竖立在身前；后段近景为说话表情，无法明确看到抱胸动作与竖立的木刀，且后段因特写角度未展现物品，存在可察觉但不严重的视差。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为“对峙转特写”，前段以仰视/平视全景展示对峙关系，后段切至女生面部特写，空间逻辑合理，背景淡化属于允许的变化。"
+   }
+  ],
+  "review_needed": false
+ }
+}

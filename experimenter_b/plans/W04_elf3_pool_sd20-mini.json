@@ -1,0 +1,337 @@
+{
+  "kind": "frozen_run_plan",
+  "wave_id": "W04",
+  "story": "elf3",
+  "cards": [
+    "D01",
+    "D05"
+  ],
+  "wave_cap_cny": 37.59,
+  "wave_cap_note": "11 jobs, seedance-2.0-mini 720p observed-billing estimate 37.4877 + 0.1",
+  "ledger_dir": "experimenter_b/ledger",
+  "output_dir": "private_data/runs/W04",
+  "records_dir": "experimenter_b/records/runs/W04",
+  "budget": {
+    "currency": "CNY",
+    "max_total_amount": 300,
+    "operations": {
+      "video": {
+        "max_amount": 200,
+        "max_concurrent": 3
+      }
+    }
+  },
+  "facts_version": 3,
+  "segment_inputs_sha256": "4504acc2c1a395ecfbd46696bc5cc812a63545e3a283d708dce7bb5a7fe5370d",
+  "deviations_from_D01": [
+    "split jobs: one segment storyboard (its panels, original labels) instead of the full storyboard",
+    "split jobs: script restricted to the segment's clips; characters and template unchanged",
+    "split jobs: duration per segment from story_facts (sum 15 s)"
+  ],
+  "execution_protocol": [
+    "wave 1: submit c1 of every position (concurrency <= 3); wait; download; media check; booked cost",
+    "inspect wave 1 frames for input or decoding problems before spending more; stop if any",
+    "wave 2: c2 of every position; wave 3: c3 of every position",
+    "never resubmit a SUBMITTED/SUBMIT_UNCERTAIN job; reconcile first; failures are kept and booked",
+    "a moderation-rejected task (not charged) may be resubmitted once under the same logical job"
+  ],
+  "jobs": [
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W04/elf3/split/seg1/c1",
+      "position": 1,
+      "candidate": 1,
+      "generation_order": 1,
+      "prompt_file": "experimenter_b/plans/inputs/elf3_seg1_prompt.txt",
+      "images": [
+        "private_data/inputs/elf3/seg1_panels1-2.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "elf3 storyboard panels [1, 2]"
+      ],
+      "expected_input_hash": "61eac747e1544be4044bb0f759a0a4356be1c21d8194d9576668adde580faa1f"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W04/elf3/split/seg2/c1",
+      "position": 2,
+      "candidate": 1,
+      "generation_order": 1,
+      "prompt_file": "experimenter_b/plans/inputs/elf3_seg2_prompt.txt",
+      "images": [
+        "private_data/inputs/elf3/seg2_panels3-4.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "elf3 storyboard panels [3, 4]"
+      ],
+      "expected_input_hash": "e87e619a3e9bdec801df59dbc3f8e29472c7a42ebb285161fe42ede034165a4b"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W04/elf3/split/seg3/c1",
+      "position": 3,
+      "candidate": 1,
+      "generation_order": 1,
+      "prompt_file": "experimenter_b/plans/inputs/elf3_seg3_prompt.txt",
+      "images": [
+        "private_data/inputs/elf3/seg3_panels5-6.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "elf3 storyboard panels [5, 6]"
+      ],
+      "expected_input_hash": "56cd8d68bc52d6b43feaa6dfb65dc9c4b746d9d95f7a9f1f69b97048bc00a521"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W04/elf3/split/seg1/c2",
+      "position": 1,
+      "candidate": 2,
+      "generation_order": 2,
+      "prompt_file": "experimenter_b/plans/inputs/elf3_seg1_prompt.txt",
+      "images": [
+        "private_data/inputs/elf3/seg1_panels1-2.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "elf3 storyboard panels [1, 2]"
+      ],
+      "expected_input_hash": "61eac747e1544be4044bb0f759a0a4356be1c21d8194d9576668adde580faa1f"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W04/elf3/split/seg2/c2",
+      "position": 2,
+      "candidate": 2,
+      "generation_order": 2,
+      "prompt_file": "experimenter_b/plans/inputs/elf3_seg2_prompt.txt",
+      "images": [
+        "private_data/inputs/elf3/seg2_panels3-4.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "elf3 storyboard panels [3, 4]"
+      ],
+      "expected_input_hash": "e87e619a3e9bdec801df59dbc3f8e29472c7a42ebb285161fe42ede034165a4b"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W04/elf3/split/seg3/c2",
+      "position": 3,
+      "candidate": 2,
+      "generation_order": 2,
+      "prompt_file": "experimenter_b/plans/inputs/elf3_seg3_prompt.txt",
+      "images": [
+        "private_data/inputs/elf3/seg3_panels5-6.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "elf3 storyboard panels [5, 6]"
+      ],
+      "expected_input_hash": "56cd8d68bc52d6b43feaa6dfb65dc9c4b746d9d95f7a9f1f69b97048bc00a521"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W04/elf3/split/seg1/c3",
+      "position": 1,
+      "candidate": 3,
+      "generation_order": 3,
+      "prompt_file": "experimenter_b/plans/inputs/elf3_seg1_prompt.txt",
+      "images": [
+        "private_data/inputs/elf3/seg1_panels1-2.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "elf3 storyboard panels [1, 2]"
+      ],
+      "expected_input_hash": "61eac747e1544be4044bb0f759a0a4356be1c21d8194d9576668adde580faa1f"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W04/elf3/split/seg2/c3",
+      "position": 2,
+      "candidate": 3,
+      "generation_order": 3,
+      "prompt_file": "experimenter_b/plans/inputs/elf3_seg2_prompt.txt",
+      "images": [
+        "private_data/inputs/elf3/seg2_panels3-4.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "elf3 storyboard panels [3, 4]"
+      ],
+      "expected_input_hash": "e87e619a3e9bdec801df59dbc3f8e29472c7a42ebb285161fe42ede034165a4b"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D05",
+      "group": "split3__seedance-2.0-mini",
+      "logical_job_id": "W04/elf3/split/seg3/c3",
+      "position": 3,
+      "candidate": 3,
+      "generation_order": 3,
+      "prompt_file": "experimenter_b/plans/inputs/elf3_seg3_prompt.txt",
+      "images": [
+        "private_data/inputs/elf3/seg3_panels5-6.png"
+      ],
+      "duration": 5,
+      "source_panels": [
+        "elf3 storyboard panels [5, 6]"
+      ],
+      "expected_input_hash": "56cd8d68bc52d6b43feaa6dfb65dc9c4b746d9d95f7a9f1f69b97048bc00a521"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D01",
+      "group": "whole__seedance-2.0-mini",
+      "logical_job_id": "W04/elf3/whole/c1",
+      "position": 0,
+      "candidate": 1,
+      "generation_order": 1,
+      "prompt_file": "experimenter_b/plans/inputs/elf3_whole_prompt.txt",
+      "images": [
+        "private_data/m2a_eval/elf3/ours_gemini/storyboard.png"
+      ],
+      "duration": 15,
+      "source_panels": [
+        "elf3 storyboard panels 1-6"
+      ],
+      "expected_input_hash": "a7e0e04d260d42fb79a37c567bb5d5f3f7af0a09d5df122a7623a01d866c5001"
+    },
+    {
+      "model": "doubao-seedance-2-0-mini-260615",
+      "mode": "reference",
+      "resolution": "720p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "watermark": false,
+      "return_last_frame": false,
+      "generation_setting": "SINGLE_OUTPUT",
+      "evaluation_node": "EVAL-S",
+      "conditioned_on": [],
+      "card": "D01",
+      "group": "whole__seedance-2.0-mini",
+      "logical_job_id": "W04/elf3/whole/c2",
+      "position": 0,
+      "candidate": 2,
+      "generation_order": 2,
+      "prompt_file": "experimenter_b/plans/inputs/elf3_whole_prompt.txt",
+      "images": [
+        "private_data/m2a_eval/elf3/ours_gemini/storyboard.png"
+      ],
+      "duration": 15,
+      "source_panels": [
+        "elf3 storyboard panels 1-6"
+      ],
+      "expected_input_hash": "a7e0e04d260d42fb79a37c567bb5d5f3f7af0a09d5df122a7623a01d866c5001"
+    }
+  ]
+}

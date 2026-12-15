@@ -1,0 +1,104 @@
+{
+ "key": "beeee2acda1f5abf87895f74d1516bc2deb2bc5b8c01cac4142fcaecd6e9fd0b",
+ "tag": "R04/base/seam/s1c1->s2c2/J1-seam/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "total_tokens": 4732,
+  "completion_tokens": 513,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 52.6,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1->s2c2\", \"before\": {\"people\": \"黑发齐刘海长发的女生，穿白色短袖上衣、深灰百褶裙，双手持木刀，处于挥刀动作中\", \"objects\": \"木刀（女生持有）、深蓝色单肩包（悬挂/掉落中）、速度线背景\", \"scene\": \"以速度线为背景的动作空间\"}, \"after\": {\"people\": \"黑发短发的男生，戴圆框眼镜，穿浅色短袖衬衫，双手扒在木柱/木栏边缘，面露受惊表情\", \"objects\": \"木柱/木栏（男生扒住）、斜向飞来的木刀（已脱离人手，插在木柱旁）\", \"scene\": \"木制走廊/栏杆处，有速度线背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为女生，后段为男生，属于动作接反应的反打切换，人物不同是允许的；但女生服饰细节（白上衣、深色裙）与男生（浅色衬衫）完全切换，且后段女生不再同框，需要依赖切镜逻辑来确认，有可察觉但不严重的问题。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生持木刀挥砍，后段木刀已脱手插在木柱旁，男生受惊扒在木栏上，动作结果（木刀飞出、男生受惊）与前后段衔接自然，物品状态连贯。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为速度线背景的动作镜头，后段切至木柱特写并带速度线，符合允许的“速度线转到木柱特写”，空间转场合理，人物不同框是允许的变化。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:41:46Z",
+ "parsed": {
+  "id": "lovehina-s1c1->s2c2",
+  "before": {
+   "people": "黑发齐刘海长发的女生，穿白色短袖上衣、深灰百褶裙，双手持木刀，处于挥刀动作中",
+   "objects": "木刀（女生持有）、深蓝色单肩包（悬挂/掉落中）、速度线背景",
+   "scene": "以速度线为背景的动作空间"
+  },
+  "after": {
+   "people": "黑发短发的男生，戴圆框眼镜，穿浅色短袖衬衫，双手扒在木柱/木栏边缘，面露受惊表情",
+   "objects": "木柱/木栏（男生扒住）、斜向飞来的木刀（已脱离人手，插在木柱旁）",
+   "scene": "木制走廊/栏杆处，有速度线背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为女生，后段为男生，属于动作接反应的反打切换，人物不同是允许的；但女生服饰细节（白上衣、深色裙）与男生（浅色衬衫）完全切换，且后段女生不再同框，需要依赖切镜逻辑来确认，有可察觉但不严重的问题。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生持木刀挥砍，后段木刀已脱手插在木柱旁，男生受惊扒在木栏上，动作结果（木刀飞出、男生受惊）与前后段衔接自然，物品状态连贯。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为速度线背景的动作镜头，后段切至木柱特写并带速度线，符合允许的“速度线转到木柱特写”，空间转场合理，人物不同框是允许的变化。"
+   }
+  ],
+  "review_needed": false
+ }
+}

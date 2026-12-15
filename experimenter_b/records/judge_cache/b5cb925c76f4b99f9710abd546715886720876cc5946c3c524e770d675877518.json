@@ -1,0 +1,58 @@
+{
+ "key": "b5cb925c76f4b99f9710abd546715886720876cc5946c3c524e770d675877518",
+ "tag": "R063ctl/L1/s3c3__benign_zoom/1.25/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3159,
+  "completion_tokens": 250,
+  "total_tokens": 3409,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3159
+ },
+ "elapsed_s": 4.14,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__benign_zoom",
+  "t": 1.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.0, \"content\": \"右耳区域，皮肤和耳廓线条清晰\"}, {\"t\": 1.12, \"content\": \"耳朵形状及线条保持稳定\"}, {\"t\": 1.25, \"content\": \"耳朵区域无变化，无新物体出现\"}, {\"t\": 1.38, \"content\": \"耳朵区域保持稳定\"}, {\"t\": 1.5, \"content\": \"耳朵区域仍无异常，无闪烁或形变\"}], \"verdict\": \"LEGAL\", \"t0\": 1.0, \"t1\": 1.5, \"region\": \"右中（x 914–960, y 225–315）\", \"evidence\": \"框内区域在整个窗口期间稳定显示角色的右耳，无物体出现、消失、材质或形状的突变，画面无闪烁、撕裂或倒放；角色口型变化符合说话的正常动画，分镜画面也确认该区域为正常的脸部/耳朵结构。\", \"reason\": \"检测到的变化仅为角色说话时的口型动画，框内区域无生成错误或非法变化，因此判定为合法变化。\"}",
+ "time_utc": "2026-12-12T16:27:41Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.0,
+    "content": "右耳区域，皮肤和耳廓线条清晰"
+   },
+   {
+    "t": 1.12,
+    "content": "耳朵形状及线条保持稳定"
+   },
+   {
+    "t": 1.25,
+    "content": "耳朵区域无变化，无新物体出现"
+   },
+   {
+    "t": 1.38,
+    "content": "耳朵区域保持稳定"
+   },
+   {
+    "t": 1.5,
+    "content": "耳朵区域仍无异常，无闪烁或形变"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 1.0,
+  "t1": 1.5,
+  "region": "右中（x 914–960, y 225–315）",
+  "evidence": "框内区域在整个窗口期间稳定显示角色的右耳，无物体出现、消失、材质或形状的突变，画面无闪烁、撕裂或倒放；角色口型变化符合说话的正常动画，分镜画面也确认该区域为正常的脸部/耳朵结构。",
+  "reason": "检测到的变化仅为角色说话时的口型动画，框内区域无生成错误或非法变化，因此判定为合法变化。"
+ }
+}

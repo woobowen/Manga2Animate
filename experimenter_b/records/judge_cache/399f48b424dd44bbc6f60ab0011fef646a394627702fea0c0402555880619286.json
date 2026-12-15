@@ -1,0 +1,58 @@
+{
+ "key": "399f48b424dd44bbc6f60ab0011fef646a394627702fea0c0402555880619286",
+ "tag": "R07dev/L1b/s2c3/0.25/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2830,
+  "total_tokens": 3083,
+  "completion_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2237
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 13.41,
+ "n_images": 11,
+ "prompt_variant": "L1b",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "t": 0.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.12, \"content\": \"框内为木质柱子表面，隐约可见黑色木片/木屑痕迹\"}, {\"t\": 0.25, \"content\": \"框内出现一块深色木片或木条，斜向置于柱子表面\"}, {\"t\": 0.38, \"content\": \"深色木片/木条位置和形状有轻微移动\"}, {\"t\": 0.5, \"content\": \"木片消失，框内仅可见木质柱子表面\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.0, \"t1\": 0.5, \"region\": \"左上区域，像素框 x 137–228，y 90–135\", \"evidence\": \"该区域位于木质柱子背景，框内仅出现木屑/小木块等背景细节，且随打斗动作有短时位置变化，未见多出角色道具或与分镜设定矛盾的内容\", \"reason\": \"框内物体为打斗产生的木屑或背景细节，属于合法的背景细节和运动变化，不构成持续矛盾或短时错误\"}",
+ "time_utc": "2026-12-13T03:19:57Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.12,
+    "content": "框内为木质柱子表面，隐约可见黑色木片/木屑痕迹"
+   },
+   {
+    "t": 0.25,
+    "content": "框内出现一块深色木片或木条，斜向置于柱子表面"
+   },
+   {
+    "t": 0.38,
+    "content": "深色木片/木条位置和形状有轻微移动"
+   },
+   {
+    "t": 0.5,
+    "content": "木片消失，框内仅可见木质柱子表面"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.0,
+  "t1": 0.5,
+  "region": "左上区域，像素框 x 137–228，y 90–135",
+  "evidence": "该区域位于木质柱子背景，框内仅出现木屑/小木块等背景细节，且随打斗动作有短时位置变化，未见多出角色道具或与分镜设定矛盾的内容",
+  "reason": "框内物体为打斗产生的木屑或背景细节，属于合法的背景细节和运动变化，不构成持续矛盾或短时错误"
+ }
+}

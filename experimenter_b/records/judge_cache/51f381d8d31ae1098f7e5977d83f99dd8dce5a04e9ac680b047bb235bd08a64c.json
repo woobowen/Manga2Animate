@@ -1,0 +1,101 @@
+{
+ "key": "51f381d8d31ae1098f7e5977d83f99dd8dce5a04e9ac680b047bb235bd08a64c",
+ "tag": "R05b/seam/s1c3->s2c3/S2/t4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4321,
+  "completion_tokens": 433,
+  "total_tokens": 4754,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096
+  },
+  "prompt_cache_hit_tokens": 4096,
+  "prompt_cache_miss_tokens": 225
+ },
+ "elapsed_s": 5.94,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "t4",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3->s2c3\", \"before\": {\"people\": \"黑发齐刘海长发的女生，穿白色短袖上衣和深色百褶裙\", \"objects\": \"女生右手握着一把木刀，右侧有一个深色带背带的包\", \"scene\": \"室内或走廊，背景有速度线\"}, \"after\": {\"people\": \"黑发戴圆框眼镜的男生，穿浅色衬衫\", \"objects\": \"木柱上插着一把木刀（或碎片），男生双手抓着木栏杆\", \"scene\": \"木制走廊，旁边有木柱，背景有速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为动作接反应，前段为女生，后段为男生，不同人物同屏不适用人物延续检查。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生挥舞木刀形成动作，后段木刀插在木柱上、男生受惊反应，动作因果关系可接上；但木刀在前段手中、后段已插在柱上，中间缺失飞行轨迹，且有包等物品状态变化，存在可察觉但不严重的问题。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"动作接反应允许切换至受惊对象，前段女生挥刀与后段男生在走廊木柱旁受惊，空间逻辑可解释为同一场景的不同视角。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:13:08Z",
+ "parsed": {
+  "id": "lovehina-s1c3->s2c3",
+  "before": {
+   "people": "黑发齐刘海长发的女生，穿白色短袖上衣和深色百褶裙",
+   "objects": "女生右手握着一把木刀，右侧有一个深色带背带的包",
+   "scene": "室内或走廊，背景有速度线"
+  },
+  "after": {
+   "people": "黑发戴圆框眼镜的男生，穿浅色衬衫",
+   "objects": "木柱上插着一把木刀（或碎片），男生双手抓着木栏杆",
+   "scene": "木制走廊，旁边有木柱，背景有速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作接反应，前段为女生，后段为男生，不同人物同屏不适用人物延续检查。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生挥舞木刀形成动作，后段木刀插在木柱上、男生受惊反应，动作因果关系可接上；但木刀在前段手中、后段已插在柱上，中间缺失飞行轨迹，且有包等物品状态变化，存在可察觉但不严重的问题。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "动作接反应允许切换至受惊对象，前段女生挥刀与后段男生在走廊木柱旁受惊，空间逻辑可解释为同一场景的不同视角。"
+   }
+  ],
+  "review_needed": false
+ }
+}

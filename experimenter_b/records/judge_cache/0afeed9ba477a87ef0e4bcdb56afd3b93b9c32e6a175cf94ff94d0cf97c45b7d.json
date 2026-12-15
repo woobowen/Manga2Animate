@@ -1,0 +1,58 @@
+{
+ "key": "0afeed9ba477a87ef0e4bcdb56afd3b93b9c32e6a175cf94ff94d0cf97c45b7d",
+ "tag": "R063ctl/L1/s1c1__benign_zoom/1.75/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3082,
+  "completion_tokens": 252,
+  "total_tokens": 3334,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3082
+ },
+ "elapsed_s": 4.83,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__benign_zoom",
+  "t": 1.75
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.5, \"content\": \"框内为木质栏杆与远处绿叶背景，无遮挡物\"}, {\"t\": 1.62, \"content\": \"框内景物随镜头平缓平移，栏杆与树叶边缘保持连续\"}, {\"t\": 1.75, \"content\": \"框内背景继续移动，未见异常色块或断裂\"}, {\"t\": 1.88, \"content\": \"仅有细微位移，景物形状、纹理均保持稳定\"}, {\"t\": 2.0, \"content\": \"框内仍是正常背景，没有物体凭空出现或消失\"}], \"verdict\": \"LEGAL\", \"t0\": 1.5, \"t1\": 2.0, \"region\": \"中心约在中心，像素框 x 685–822, y 270–630\", \"evidence\": \"框内及周围画面仅是动画中常见的镜头缓推（zoom），前后帧之间的差异仅为轻微的视差位移；无物体突变、无撕裂或闪烁，与分镜格 Panel 1 的背景设计一致。\", \"reason\": \"该窗口内的变化属于正常的镜头运动，并非生成错误。\"}",
+ "time_utc": "2026-12-12T16:25:47Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.5,
+    "content": "框内为木质栏杆与远处绿叶背景，无遮挡物"
+   },
+   {
+    "t": 1.62,
+    "content": "框内景物随镜头平缓平移，栏杆与树叶边缘保持连续"
+   },
+   {
+    "t": 1.75,
+    "content": "框内背景继续移动，未见异常色块或断裂"
+   },
+   {
+    "t": 1.88,
+    "content": "仅有细微位移，景物形状、纹理均保持稳定"
+   },
+   {
+    "t": 2.0,
+    "content": "框内仍是正常背景，没有物体凭空出现或消失"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 1.5,
+  "t1": 2.0,
+  "region": "中心约在中心，像素框 x 685–822, y 270–630",
+  "evidence": "框内及周围画面仅是动画中常见的镜头缓推（zoom），前后帧之间的差异仅为轻微的视差位移；无物体突变、无撕裂或闪烁，与分镜格 Panel 1 的背景设计一致。",
+  "reason": "该窗口内的变化属于正常的镜头运动，并非生成错误。"
+ }
+}

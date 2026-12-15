@@ -1,0 +1,102 @@
+{
+ "key": "c03e292b8cd5384981b253f8a952e71a025aed5b64cf7b28ea5f3f1ff421cb90",
+ "tag": "R07/elf3/seam/s1c2->s2c1/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 399,
+  "total_tokens": 5162,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 5.75,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c2->s2c1\", \"before\": {\"people\": \"银发紫瞳精灵少女（紫披风、浅灰内搭），棕褐色幼兽（戴橙色三角巾）\", \"objects\": \"无特殊物品\", \"scene\": \"沙地，有棕榈叶，为白天户外\"}, \"after\": {\"people\": \"画面下方为浅发色角色的手（紫披风袖口），远处为一戴帽矮小剪影与圆球状剪影\", \"objects\": \"无特殊物品\", \"scene\": \"岩石边缘，背景为放射状光线特效（天空或崖边）\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为精灵少女及幼兽，后段为另一人物的手及远处剪影，人物和服饰均发生切换与变化，无法对应。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段精灵少女微笑指向前方、幼兽欢快舞动，后段为手伸出及远景剪影，动作状态完全无延续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为沙地，后段为岩石边缘，且剪辑类型为人物切换但缺乏前段精灵少女的视点，空间关联弱。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:15:01Z",
+ "parsed": {
+  "id": "elf3-s1c2->s2c1",
+  "before": {
+   "people": "银发紫瞳精灵少女（紫披风、浅灰内搭），棕褐色幼兽（戴橙色三角巾）",
+   "objects": "无特殊物品",
+   "scene": "沙地，有棕榈叶，为白天户外"
+  },
+  "after": {
+   "people": "画面下方为浅发色角色的手（紫披风袖口），远处为一戴帽矮小剪影与圆球状剪影",
+   "objects": "无特殊物品",
+   "scene": "岩石边缘，背景为放射状光线特效（天空或崖边）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为精灵少女及幼兽，后段为另一人物的手及远处剪影，人物和服饰均发生切换与变化，无法对应。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段精灵少女微笑指向前方、幼兽欢快舞动，后段为手伸出及远景剪影，动作状态完全无延续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为沙地，后段为岩石边缘，且剪辑类型为人物切换但缺乏前段精灵少女的视点，空间关联弱。"
+   }
+  ],
+  "review_needed": false
+ }
+}

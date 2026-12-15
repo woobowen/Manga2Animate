@@ -1,0 +1,45 @@
+{
+ "key": "8ae940c956982a99b4c111309c748dfb03d569e1520c27d53500147f4c412732",
+ "tag": "R07/elf3/SPEC/s3c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 521,
+  "completion_tokens": 154,
+  "total_tokens": 675,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 393
+ },
+ "elapsed_s": 2.11,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 1 (boy) 的发型：short, layered two-tone dark blue/black hair with prominent light streaks（允许 streak 较小）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"strike shot 中恰好有两个主要主体：右侧一个人物角色，左侧一个大型怪物头部（允许左右镜像）\", \"status\": \"CONSISTENT\", \"quote\": \"背景为白色放射状速度线，左侧有一只张着大嘴的灰绿色奇幻兽\", \"t0\": 2.5, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:46:01Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 1 (boy) 的发型：short, layered two-tone dark blue/black hair with prominent light streaks（允许 streak 较小）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "strike shot 中恰好有两个主要主体：右侧一个人物角色，左侧一个大型怪物头部（允许左右镜像）",
+    "status": "CONSISTENT",
+    "quote": "背景为白色放射状速度线，左侧有一只张着大嘴的灰绿色奇幻兽",
+    "t0": 2.5,
+    "t1": 5.0
+   }
+  ]
+ }
+}

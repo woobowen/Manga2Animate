@@ -1,0 +1,59 @@
+{
+ "key": "211612608a29236b6769968d0cc7fabf852f73779788e405a124fe0b3330e644",
+ "tag": "R07/elf3/SPEC/s2c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 545,
+  "completion_tokens": 218,
+  "total_tokens": 763,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 417
+ },
+ "elapsed_s": 2.05,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"恰好一滴汗水从她的脸颊滑落\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"长直银白色头发，整齐刘海和较长鬓发\", \"status\": \"CONSISTENT\", \"quote\": \"银白长发、尖耳的精灵少女，齐刘海，紫色眼睛\", \"t0\": 1.29, \"t1\": 5.0}, {\"spec\": \"白皙皮肤、紫色眼睛\", \"status\": \"CONSISTENT\", \"quote\": \"银白长发、尖耳的精灵少女，齐刘海，紫色眼睛\", \"t0\": 1.29, \"t1\": 5.0}, {\"spec\": \"明显的尖精灵耳\", \"status\": \"CONSISTENT\", \"quote\": \"银白长发、尖耳的精灵少女\", \"t0\": 1.29, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:50Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "恰好一滴汗水从她的脸颊滑落",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "长直银白色头发，整齐刘海和较长鬓发",
+    "status": "CONSISTENT",
+    "quote": "银白长发、尖耳的精灵少女，齐刘海，紫色眼睛",
+    "t0": 1.29,
+    "t1": 5.0
+   },
+   {
+    "spec": "白皙皮肤、紫色眼睛",
+    "status": "CONSISTENT",
+    "quote": "银白长发、尖耳的精灵少女，齐刘海，紫色眼睛",
+    "t0": 1.29,
+    "t1": 5.0
+   },
+   {
+    "spec": "明显的尖精灵耳",
+    "status": "CONSISTENT",
+    "quote": "银白长发、尖耳的精灵少女",
+    "t0": 1.29,
+    "t1": 5.0
+   }
+  ]
+ }
+}

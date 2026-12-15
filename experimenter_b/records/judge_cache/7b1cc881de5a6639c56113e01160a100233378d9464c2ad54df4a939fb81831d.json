@@ -1,0 +1,131 @@
+{
+ "key": "7b1cc881de5a6639c56113e01160a100233378d9464c2ad54df4a939fb81831d",
+ "tag": "R07/elf3/seg/s2c3/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9003,
+  "total_tokens": 9322,
+  "completion_tokens": 319,
+  "prompt_tokens_details": {
+   "cached_tokens": 8960,
+   "image_tokens": 7781
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 19.73,
+ "n_images": 36,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.4167,
+   0.5417,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.25,
+   2.75,
+   3.25,
+   3.75,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.5417,
+   4.6667,
+   4.75,
+   4.7917,
+   4.9167,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"画面中可见一只张开五指的手掌举起，呈挥手招呼状。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.42], \"reason\": \"尖耳女孩近景睁大双眼、张嘴，脸颊有汗滴，呈惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.42], \"reason\": \"尖耳银发紫瞳女孩形象与角色设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.42], \"reason\": \"挥手招呼与惊愕反应均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.54, 0.92], \"reason\": \"远处剪影旁有模糊黑影凭空出现又消失，交代不清。\"}], \"observations\": [{\"id\": \"elf3-s2c3-probe\", \"seen\": \"远处山丘上可见带角/斗篷状的小黑影，即喊话者剪影。\", \"evidence\": [0.0, 1.17]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:42:19Z",
+ "parsed": {
+  "id": "elf3-s2c3",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "画面中可见一只张开五指的手掌举起，呈挥手招呼状。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.42
+    ],
+    "reason": "尖耳女孩近景睁大双眼、张嘴，脸颊有汗滴，呈惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.42
+    ],
+    "reason": "尖耳银发紫瞳女孩形象与角色设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.42
+    ],
+    "reason": "挥手招呼与惊愕反应均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.54,
+     0.92
+    ],
+    "reason": "远处剪影旁有模糊黑影凭空出现又消失，交代不清。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c3-probe",
+    "seen": "远处山丘上可见带角/斗篷状的小黑影，即喊话者剪影。",
+    "evidence": [
+     0.0,
+     1.17
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

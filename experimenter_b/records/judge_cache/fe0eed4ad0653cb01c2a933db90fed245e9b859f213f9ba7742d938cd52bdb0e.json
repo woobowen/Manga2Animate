@@ -1,0 +1,138 @@
+{
+ "key": "fe0eed4ad0653cb01c2a933db90fed245e9b859f213f9ba7742d938cd52bdb0e",
+ "tag": "R07/lovehina/seg/D01c1w3/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9248,
+  "total_tokens": 9632,
+  "completion_tokens": 384,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 7940
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.8,
+ "n_images": 40,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "whole",
+  "frame_times": [
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.75,
+   9.25,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.75,
+   9.8333,
+   9.9583,
+   10.0833,
+   10.2083,
+   10.25,
+   10.2917,
+   10.3333,
+   10.4167,
+   10.5417,
+   10.6667,
+   10.75,
+   10.7917,
+   10.9167,
+   11.0417,
+   11.1667,
+   11.25,
+   11.2917,
+   11.75,
+   12.25,
+   12.75,
+   13.25,
+   13.75,
+   14.25,
+   14.75,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [7.62, 10.08], \"reason\": \"齐刘海黑长发女生，表情严肃，嘴张开呈现说话动作（如7.62秒、10.08秒帧）。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.17, 15.0], \"reason\": \"最后一个镜头中她双手在胸前横握一根木色长形道具（木刀），从11.17秒持续到15.0秒。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [7.5, 15.0], \"reason\": \"人物身份、齐刘海黑长发、白色上衣与画风与角色设定一致，无面部或肢体崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [11.17, 15.0], \"reason\": \"说话动作和最后双手横握木刀的动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [7.5, 15.0], \"reason\": \"未发现道具凭空出现消失、肢体手指异常或画面文字字幕；物品仅木刀一件，无第二把刀。\"}], \"observations\": [{\"id\": \"lovehina-D01c1w3-probe\", \"seen\": \"画面中未出现“実力”文字框；人物脸颊有轻微泛红（脸红）。\", \"evidence\": [10.79, 11.17]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T03:26:09Z",
+ "parsed": {
+  "id": "lovehina-D01c1w3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     7.62,
+     10.08
+    ],
+    "reason": "齐刘海黑长发女生，表情严肃，嘴张开呈现说话动作（如7.62秒、10.08秒帧）。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.17,
+     15.0
+    ],
+    "reason": "最后一个镜头中她双手在胸前横握一根木色长形道具（木刀），从11.17秒持续到15.0秒。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     7.5,
+     15.0
+    ],
+    "reason": "人物身份、齐刘海黑长发、白色上衣与画风与角色设定一致，无面部或肢体崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     11.17,
+     15.0
+    ],
+    "reason": "说话动作和最后双手横握木刀的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     7.5,
+     15.0
+    ],
+    "reason": "未发现道具凭空出现消失、肢体手指异常或画面文字字幕；物品仅木刀一件，无第二把刀。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c1w3-probe",
+    "seen": "画面中未出现“実力”文字框；人物脸颊有轻微泛红（脸红）。",
+    "evidence": [
+     10.79,
+     11.17
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

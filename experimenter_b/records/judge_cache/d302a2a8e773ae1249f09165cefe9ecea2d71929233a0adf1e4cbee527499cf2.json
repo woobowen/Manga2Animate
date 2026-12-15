@@ -1,0 +1,102 @@
+{
+ "key": "d302a2a8e773ae1249f09165cefe9ecea2d71929233a0adf1e4cbee527499cf2",
+ "tag": "R07/elf3/seam/s1c1->s2c1/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 394,
+  "total_tokens": 5157,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 6.1,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c1->s2c1\", \"before\": {\"people\": \"银发紫瞳精灵少女，身穿紫色露背长裙；一只棕色小型魔兽（类似袋鼠）\", \"objects\": \"无特殊物品，魔兽在跳舞\", \"scene\": \"白天，沙滩，左侧有棕榈树\"}, \"after\": {\"people\": \"画面前景为一只伸出的手，身穿紫色袖子；远处悬崖上有两个人影（一大一小，疑似前段人物）\", \"objects\": \"无\", \"scene\": \"悬崖边，背景有放射状速度线，光线强烈\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前景手部的紫色袖子与前段精灵少女的服饰颜色一致，暗示为同一视角的延续，符合人物切换的允许变化。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段少女正在指点魔兽，后段突然变为伸手惊呼的特写，动作从悠闲转为紧张，缺乏自然过渡，但符合漫画分镜的戏剧性切换。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段在沙滩，后段远景为悬崖，虽场景有变但符合人物切换的允许变化，且通过手部特写建立了空间关联。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:14:02Z",
+ "parsed": {
+  "id": "elf3-s1c1->s2c1",
+  "before": {
+   "people": "银发紫瞳精灵少女，身穿紫色露背长裙；一只棕色小型魔兽（类似袋鼠）",
+   "objects": "无特殊物品，魔兽在跳舞",
+   "scene": "白天，沙滩，左侧有棕榈树"
+  },
+  "after": {
+   "people": "画面前景为一只伸出的手，身穿紫色袖子；远处悬崖上有两个人影（一大一小，疑似前段人物）",
+   "objects": "无",
+   "scene": "悬崖边，背景有放射状速度线，光线强烈"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前景手部的紫色袖子与前段精灵少女的服饰颜色一致，暗示为同一视角的延续，符合人物切换的允许变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段少女正在指点魔兽，后段突然变为伸手惊呼的特写，动作从悠闲转为紧张，缺乏自然过渡，但符合漫画分镜的戏剧性切换。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段在沙滩，后段远景为悬崖，虽场景有变但符合人物切换的允许变化，且通过手部特写建立了空间关联。"
+   }
+  ],
+  "review_needed": false
+ }
+}

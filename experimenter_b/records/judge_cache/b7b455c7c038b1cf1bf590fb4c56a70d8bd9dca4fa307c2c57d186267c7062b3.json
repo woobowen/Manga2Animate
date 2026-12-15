@@ -1,0 +1,62 @@
+{
+ "key": "b7b455c7c038b1cf1bf590fb4c56a70d8bd9dca4fa307c2c57d186267c7062b3",
+ "tag": "R07dev/L1b/s2c3/1.25/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3222,
+  "total_tokens": 3518,
+  "completion_tokens": 296,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2606
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 14.29,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "t": 1.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.0, \"content\": \"木柱右侧，主角黑发后脑勺，无棍子穿过\"}, {\"t\": 1.12, \"content\": \"第一根木棍从左上斜插入，穿过头部位置（画面左上角），木柱右侧局部\"}, {\"t\": 1.25, \"content\": \"第一根木棍仍在，头部左侧附近还有汗滴\"}, {\"t\": 1.38, \"content\": \"木柱右侧出现第二根木棍（水平向右伸出），第一根木棍仍在\"}, {\"t\": 1.5, \"content\": \"木柱右侧只有第二根木棍的局部（画面右上）\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 1.0, \"t1\": 1.5, \"region\": \"中心偏右，像素框 x 868–1280，y 0–495\", \"evidence\": \"分镜格Panel 4中，女主角正在挥动两根木棍；视频画面是不同机位/景别，所以木棍在画面中的位置和进出是动态的，不算是凭空出现。\", \"reason\": \"框内木棍的变化与分镜Panel 4（女主角挥动两根木棍）的情节一致；这是机位切换造成的动态画面差异，不是错误。\"}",
+ "time_utc": "2026-12-13T03:20:09Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.0,
+    "content": "木柱右侧，主角黑发后脑勺，无棍子穿过"
+   },
+   {
+    "t": 1.12,
+    "content": "第一根木棍从左上斜插入，穿过头部位置（画面左上角），木柱右侧局部"
+   },
+   {
+    "t": 1.25,
+    "content": "第一根木棍仍在，头部左侧附近还有汗滴"
+   },
+   {
+    "t": 1.38,
+    "content": "木柱右侧出现第二根木棍（水平向右伸出），第一根木棍仍在"
+   },
+   {
+    "t": 1.5,
+    "content": "木柱右侧只有第二根木棍的局部（画面右上）"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 1.0,
+  "t1": 1.5,
+  "region": "中心偏右，像素框 x 868–1280，y 0–495",
+  "evidence": "分镜格Panel 4中，女主角正在挥动两根木棍；视频画面是不同机位/景别，所以木棍在画面中的位置和进出是动态的，不算是凭空出现。",
+  "reason": "框内木棍的变化与分镜Panel 4（女主角挥动两根木棍）的情节一致；这是机位切换造成的动态画面差异，不是错误。"
+ }
+}

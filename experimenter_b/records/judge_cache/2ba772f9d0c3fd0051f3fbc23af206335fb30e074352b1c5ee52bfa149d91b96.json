@@ -1,0 +1,28 @@
+{
+ "key": "2ba772f9d0c3fd0051f3fbc23af206335fb30e074352b1c5ee52bfa149d91b96",
+ "tag": "R07/elf3/J4-observe/s2c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7884,
+  "completion_tokens": 208,
+  "total_tokens": 8092,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 7756
+ },
+ "elapsed_s": 4.72,
+ "n_images": 37,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.46, \"people\": [\"白发精灵耳女性：闭眼皱眉，表情痛苦；随后睁眼张嘴，表情震惊，头部略微抬起\"], \"props\": [], \"scene\": \"画面右侧为一只戴着紫色袖口、白色皮肤的人手，向前伸出，背景为放射状的刺眼白光；镜头切到白发精灵女性面部的特写，背景为白色\"], \"text\": \"无\"}, {\"t0\": 1.58, \"t1\": 5.0, \"people\": [\"白发精灵耳女性：紫瞳，眉眼低垂，张着嘴，表情从闭眼皱眉痛苦转变为睁大眼张嘴震惊，右侧脸颊有汗珠，左侧耳垂戴金色耳钉，下方有红色挂坠\"], \"props\": [], \"scene\": \"白发精灵女性面部特写，背景为纯白色\"], \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:41:07Z",
+ "error": "parse: Expecting ',' delimiter: line 1 column 172 (char 171)"
+}

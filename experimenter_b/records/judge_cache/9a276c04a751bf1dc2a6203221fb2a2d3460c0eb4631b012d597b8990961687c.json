@@ -1,0 +1,115 @@
+{
+ "key": "9a276c04a751bf1dc2a6203221fb2a2d3460c0eb4631b012d597b8990961687c",
+ "tag": "R063ctl/J4/s2c1__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9394,
+  "total_tokens": 9949,
+  "completion_tokens": 555,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 7015
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.34,
+ "n_images": 35,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__missing_action",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1__missing_action\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.25, 0.38, 0.5], \"reason\": \"戴眼镜的男生在木柱旁的画面中张嘴、冒汗、表情惊恐，呈现退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"FAIL\", \"evidence\": [0.25, 4.0], \"reason\": \"整段视频始终只有少年一人，没有任何宽景镜头显示女生与他同处一个画面。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.25, 0.75], \"reason\": \"少年惊恐特写的左侧可见木刀的刀尖插入木柱。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": 0.5, \"evidence\": [0.25, 4.0], \"reason\": \"眼镜少年的身份、发型、服饰与画风基本一致，但本段应有的女生完全缺失。\"}, {\"name\": \"动作完成\", \"score\": 0.5, \"evidence\": [0.25, 4.0], \"reason\": \"只有少年受惊的反应镜头，分镜4中女生抱臂俯视的对峙镜头没有发生。\"}, {\"name\": \"画面完整性\", \"score\": 0.5, \"evidence\": [0.0, 4.0], \"reason\": \"视频只在木刀插柱特写与少年静止的惊恐表情之间反复切换，手部和表情几乎完全静止，缺少正常的动作连贯性，显得重复。\"}], \"observations\": [{\"id\": \"lovehina-s2c1__missing_action-probe\", \"seen\": \"视频中没有出现小木棍打到男生后脑的动作，也没有出现后脑被击中的画面；只有木刀插在木柱上的特写。\", \"evidence\": [0.0, 0.75, 3.75]}], \"review_needed\": true, \"defects\": [{\"t0\": 0.12, \"t1\": 4.0, \"region\": \"画面中央\", \"evidence\": \"少年的表情、嘴型和手部位置在多个连续帧中几乎完全静止，只有细微的汗滴和背景速度线变化，缺少正常的动作连贯性。\", \"severity\": \"中\", \"uncertain\": \"这种静止可能是视频生成或插帧导致的重复帧。\"}]}",
+ "time_utc": "2026-12-12T16:20:01Z",
+ "parsed": {
+  "id": "lovehina-s2c1__missing_action",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.25,
+     0.38,
+     0.5
+    ],
+    "reason": "戴眼镜的男生在木柱旁的画面中张嘴、冒汗、表情惊恐，呈现退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "FAIL",
+    "evidence": [
+     0.25,
+     4.0
+    ],
+    "reason": "整段视频始终只有少年一人，没有任何宽景镜头显示女生与他同处一个画面。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.25,
+     0.75
+    ],
+    "reason": "少年惊恐特写的左侧可见木刀的刀尖插入木柱。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": 0.5,
+    "evidence": [
+     0.25,
+     4.0
+    ],
+    "reason": "眼镜少年的身份、发型、服饰与画风基本一致，但本段应有的女生完全缺失。"
+   },
+   {
+    "name": "动作完成",
+    "score": 0.5,
+    "evidence": [
+     0.25,
+     4.0
+    ],
+    "reason": "只有少年受惊的反应镜头，分镜4中女生抱臂俯视的对峙镜头没有发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": 0.5,
+    "evidence": [
+     0.0,
+     4.0
+    ],
+    "reason": "视频只在木刀插柱特写与少年静止的惊恐表情之间反复切换，手部和表情几乎完全静止，缺少正常的动作连贯性，显得重复。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1__missing_action-probe",
+    "seen": "视频中没有出现小木棍打到男生后脑的动作，也没有出现后脑被击中的画面；只有木刀插在木柱上的特写。",
+    "evidence": [
+     0.0,
+     0.75,
+     3.75
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 0.12,
+    "t1": 4.0,
+    "region": "画面中央",
+    "evidence": "少年的表情、嘴型和手部位置在多个连续帧中几乎完全静止，只有细微的汗滴和背景速度线变化，缺少正常的动作连贯性。",
+    "severity": "中",
+    "uncertain": "这种静止可能是视频生成或插帧导致的重复帧。"
+   }
+  ]
+ }
+}

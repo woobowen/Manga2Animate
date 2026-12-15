@@ -1,0 +1,144 @@
+{
+ "key": "97c7a9c24a9741ee897e2960afd0c1ed10b7529a302906fd3d421f0bfcd7f5bf",
+ "tag": "R07/kick/seg/WHc1w1/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10071,
+  "total_tokens": 10468,
+  "completion_tokens": 397,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 8788
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.75,
+ "n_images": 44,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.5,
+   5.625,
+   5.75,
+   5.875,
+   5.9583
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [5.96], \"reason\": \"在5.96秒处，女孩抬起头，睁大眼睛向上看。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [1.75, 2.25, 3.75, 5.62], \"reason\": \"一个带有裂纹的大型圆柱体物体出现在画面右上方，并在女孩附近向下压来。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.75, 2.75, 5.96], \"reason\": \"双马尾女孩、两名穿西装的男子和艺术风格均与漫画设计一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.25, 1.75, 5.96], \"reason\": \"罐状物翻滚，圆柱体下压，女孩在结尾抬头看。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.12, 5.5], \"reason\": \"右后方的男子从2.12秒起从画面中消失，他的领带从约5.5秒起无支撑地漂浮在背景中。\"}], \"observations\": [{\"id\": \"kick-WHc1w1-probe\", \"seen\": \"在0.25秒至1.75秒的白色背景镜头中，罐状物在空中翻滚；1.75秒起切换到显示圆柱体向下压来的广角镜头，与罐状物并非同一物体。\", \"evidence\": [0.25, 1.75]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:20:25Z",
+ "parsed": {
+  "id": "kick-WHc1w1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     5.96
+    ],
+    "reason": "在5.96秒处，女孩抬起头，睁大眼睛向上看。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     2.25,
+     3.75,
+     5.62
+    ],
+    "reason": "一个带有裂纹的大型圆柱体物体出现在画面右上方，并在女孩附近向下压来。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.75,
+     5.96
+    ],
+    "reason": "双马尾女孩、两名穿西装的男子和艺术风格均与漫画设计一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.25,
+     1.75,
+     5.96
+    ],
+    "reason": "罐状物翻滚，圆柱体下压，女孩在结尾抬头看。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.12,
+     5.5
+    ],
+    "reason": "右后方的男子从2.12秒起从画面中消失，他的领带从约5.5秒起无支撑地漂浮在背景中。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w1-probe",
+    "seen": "在0.25秒至1.75秒的白色背景镜头中，罐状物在空中翻滚；1.75秒起切换到显示圆柱体向下压来的广角镜头，与罐状物并非同一物体。",
+    "evidence": [
+     0.25,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

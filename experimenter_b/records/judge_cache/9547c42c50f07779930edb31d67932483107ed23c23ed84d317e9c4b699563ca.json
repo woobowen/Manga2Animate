@@ -1,0 +1,61 @@
+{
+ "key": "9547c42c50f07779930edb31d67932483107ed23c23ed84d317e9c4b699563ca",
+ "tag": "R063/L1/s1c1/2.25/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3109,
+  "total_tokens": 3401,
+  "completion_tokens": 292,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2595
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 33.7,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "t": 2.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.0, \"content\": \"戴眼镜的少年从后方栏杆后方探头，双手抓住栏杆；框内可见其面部与上半身。\"}, {\"t\": 2.12, \"content\": \"少年姿势微变，表情更显惊讶，仍握栏杆。\"}, {\"t\": 2.25, \"content\": \"姿势保持不变，背景与栏杆也稳定。\"}, {\"t\": 2.38, \"content\": \"表情略变，仍握栏杆，无异常。\"}, {\"t\": 2.5, \"content\": \"场景硬切到另一画面：框内变为黑色长发女子抬起手臂、左侧为白色速度线与头发，不再有少年或阳台栏杆。\"}], \"verdict\": \"LEGAL\", \"t0\": 2.0, \"t1\": 2.5, \"region\": \"右中（x 685–1097, y 270–630）\", \"evidence\": \"t=2.50s 发生画面硬切/镜头切换，从阳台栏杆旁受惊少年切换到女子挥动的手臂与速度线背景；分镜格 Panel 1 对应前段镜头，Panel 2 对应切换后镜头。\", \"reason\": \"窗口内为正常的动画镜头切换，而非物体凭空出现、消失或材质突变，符合分镜格内容。\"}",
+ "time_utc": "2026-12-12T16:06:22Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.0,
+    "content": "戴眼镜的少年从后方栏杆后方探头，双手抓住栏杆；框内可见其面部与上半身。"
+   },
+   {
+    "t": 2.12,
+    "content": "少年姿势微变，表情更显惊讶，仍握栏杆。"
+   },
+   {
+    "t": 2.25,
+    "content": "姿势保持不变，背景与栏杆也稳定。"
+   },
+   {
+    "t": 2.38,
+    "content": "表情略变，仍握栏杆，无异常。"
+   },
+   {
+    "t": 2.5,
+    "content": "场景硬切到另一画面：框内变为黑色长发女子抬起手臂、左侧为白色速度线与头发，不再有少年或阳台栏杆。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 2.0,
+  "t1": 2.5,
+  "region": "右中（x 685–1097, y 270–630）",
+  "evidence": "t=2.50s 发生画面硬切/镜头切换，从阳台栏杆旁受惊少年切换到女子挥动的手臂与速度线背景；分镜格 Panel 1 对应前段镜头，Panel 2 对应切换后镜头。",
+  "reason": "窗口内为正常的动画镜头切换，而非物体凭空出现、消失或材质突变，符合分镜格内容。"
+ }
+}

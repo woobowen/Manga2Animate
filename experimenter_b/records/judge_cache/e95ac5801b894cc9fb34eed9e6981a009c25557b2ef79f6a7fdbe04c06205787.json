@@ -1,0 +1,54 @@
+{
+ "key": "e95ac5801b894cc9fb34eed9e6981a009c25557b2ef79f6a7fdbe04c06205787",
+ "tag": "R063/SPEC/s1c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 515,
+  "total_tokens": 712,
+  "completion_tokens": 197,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 57.67,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 1: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"男性：黑色短发，戴圆眼镜，白色短袖衬衫、深色裤，位于右侧走廊，表情惊讶、紧张，双手扶栏杆\", \"t0\": 0.0, \"t1\": 2.5}, {\"spec\": \"clip 2: one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：女性，1把，木质，棕色\", \"t0\": 2.5, \"t1\": 4.0}, {\"spec\": \"clip 2: one dark scabbard bag\", \"status\": \"NOT_OBSERVED\", \"quote\": \"书包：右下，1个，深色，带肩带\", \"t0\": 2.5, \"t1\": 4.0}]}",
+ "time_utc": "2026-12-12T16:12:45Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 1: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "男性：黑色短发，戴圆眼镜，白色短袖衬衫、深色裤，位于右侧走廊，表情惊讶、紧张，双手扶栏杆",
+    "t0": 0.0,
+    "t1": 2.5
+   },
+   {
+    "spec": "clip 2: one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "木刀：女性，1把，木质，棕色",
+    "t0": 2.5,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 2: one dark scabbard bag",
+    "status": "NOT_OBSERVED",
+    "quote": "书包：右下，1个，深色，带肩带",
+    "t0": 2.5,
+    "t1": 4.0
+   }
+  ]
+ }
+}

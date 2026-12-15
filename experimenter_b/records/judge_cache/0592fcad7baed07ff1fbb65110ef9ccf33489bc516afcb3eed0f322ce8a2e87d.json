@@ -1,0 +1,61 @@
+{
+ "key": "0592fcad7baed07ff1fbb65110ef9ccf33489bc516afcb3eed0f322ce8a2e87d",
+ "tag": "R063/SPEC/s1c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 542,
+  "total_tokens": 787,
+  "completion_tokens": 245,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.05,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 1: one pair of glasses (一副眼镜)\", \"status\": \"CONSISTENT\", \"quote\": \"远景男子：黑色短发，戴圆框眼镜\", \"t0\": 0.0, \"t1\": 2.5}, {\"spec\": \"clip 2: one wooden sword (一把木刀)\", \"status\": \"CONTRADICT\", \"quote\": \"木刀：女子右手，木制，棕色\", \"t0\": 2.5, \"t1\": 4.0}, {\"spec\": \"clip 2: one wooden sword (一把木刀)\", \"status\": \"CONTRADICT\", \"quote\": \"木刀：女子左手，木制，棕色\", \"t0\": 2.5, \"t1\": 4.0}, {\"spec\": \"clip 2: one dark scabbard bag (一个深色刀鞘包)\", \"status\": \"CONSISTENT\", \"quote\": \"深色长包：在女子右下角，黑色\", \"t0\": 2.5, \"t1\": 4.0}]}",
+ "time_utc": "2026-12-12T16:13:05Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 1: one pair of glasses (一副眼镜)",
+    "status": "CONSISTENT",
+    "quote": "远景男子：黑色短发，戴圆框眼镜",
+    "t0": 0.0,
+    "t1": 2.5
+   },
+   {
+    "spec": "clip 2: one wooden sword (一把木刀)",
+    "status": "CONTRADICT",
+    "quote": "木刀：女子右手，木制，棕色",
+    "t0": 2.5,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 2: one wooden sword (一把木刀)",
+    "status": "CONTRADICT",
+    "quote": "木刀：女子左手，木制，棕色",
+    "t0": 2.5,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 2: one dark scabbard bag (一个深色刀鞘包)",
+    "status": "CONSISTENT",
+    "quote": "深色长包：在女子右下角，黑色",
+    "t0": 2.5,
+    "t1": 4.0
+   }
+  ]
+ }
+}

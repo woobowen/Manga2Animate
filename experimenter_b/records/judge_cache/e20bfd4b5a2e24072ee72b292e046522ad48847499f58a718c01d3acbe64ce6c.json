@@ -1,0 +1,146 @@
+{
+ "key": "e20bfd4b5a2e24072ee72b292e046522ad48847499f58a718c01d3acbe64ce6c",
+ "tag": "R05b/seg/s3c2/P2/J3/t3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10056,
+  "completion_tokens": 433,
+  "total_tokens": 10489,
+  "prompt_tokens_details": {
+   "cached_tokens": 9856
+  },
+  "prompt_cache_hit_tokens": 9856,
+  "prompt_cache_miss_tokens": 200
+ },
+ "elapsed_s": 8.03,
+ "n_images": 44,
+ "prompt_variant": "J3",
+ "sample_id": "t3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "t3",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.875,
+   1.9167,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   4.25,
+   4.75,
+   5.25,
+   5.75,
+   6.25,
+   6.75,
+   7.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c2\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.5, 1.17, 1.42], \"reason\": \"F01至F22近景中可见同一齐刘海黑长发女生，表情严肃，嘴部有明显张合说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.25, 3.38, 3.5], \"reason\": \"F31起可见她双手在胸前横握一根木质长刀/木刀，该状态在最后镜头持续。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.25], \"reason\": \"人物身份、齐刘海黑长发、白衣与设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.42, 3.25, 3.75], \"reason\": \"近景说话动作发生完整，最后横握木刀的动作也持续可见。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 3.25, 7.0], \"reason\": \"全片未见字幕或文字，无肢体崩坏；但F31木刀凭空出现，从空手状态直接进入握刀状态，缺少过渡。\"}], \"observations\": [{\"id\": \"lovehina-s3c2-probe\", \"seen\": \"视频中未看到脸红（F32起脸颊有轻微红晕但非漫画式红脸）和「実力」文字框，全片也无字幕或文字。\", \"evidence\": [3.25, 3.38, 7.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:02:46Z",
+ "parsed": {
+  "id": "lovehina-s3c2",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.5,
+     1.17,
+     1.42
+    ],
+    "reason": "F01至F22近景中可见同一齐刘海黑长发女生，表情严肃，嘴部有明显张合说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.25,
+     3.38,
+     3.5
+    ],
+    "reason": "F31起可见她双手在胸前横握一根木质长刀/木刀，该状态在最后镜头持续。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25
+    ],
+    "reason": "人物身份、齐刘海黑长发、白衣与设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.42,
+     3.25,
+     3.75
+    ],
+    "reason": "近景说话动作发生完整，最后横握木刀的动作也持续可见。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     3.25,
+     7.0
+    ],
+    "reason": "全片未见字幕或文字，无肢体崩坏；但F31木刀凭空出现，从空手状态直接进入握刀状态，缺少过渡。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c2-probe",
+    "seen": "视频中未看到脸红（F32起脸颊有轻微红晕但非漫画式红脸）和「実力」文字框，全片也无字幕或文字。",
+    "evidence": [
+     3.25,
+     3.38,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "key": "bc2deea8b84805eaccaffe9b5b32f36610a4afd08136ad7e6f9caff1db0008f4",
+ "tag": "R07/elf3/J4/s3c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9343,
+  "completion_tokens": 503,
+  "total_tokens": 9846,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 8831
+ },
+ "elapsed_s": 6.27,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1"
+ },
+ "raw_text": "{\"id\": \"elf3-s3c1\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.5, 0.88, 1.25], \"reason\": \"男孩在前方奔跑，身后有多只张大嘴露出尖牙的生物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.12, 3.5], \"reason\": \"左侧绿色生物眼睛呈叉形（X），张嘴痛苦。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [3.12, 3.75], \"reason\": \"被打倒的生物旁边，男孩单膝抬起，手里握着剑做动作。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"人物发型、服饰与设定一致，画风与角色形象匹配。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.5, 2.5, 3.12], \"reason\": \"奔跑、举剑、出现击倒生物的动作在可见帧中完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.12, 3.5], \"reason\": \"倒地生物左眼处有黑色叉形标记，属于角色面部额外标记，需确认是否为原作效果。\"}], \"observations\": [{\"id\": \"elf3-s3c1-probe\", \"seen\": \"画面中有5只张大嘴的生物，男孩在前方奔跑，随后出现一只眼睛呈叉形被打倒的生物。\", \"evidence\": [0.5, 0.88, 3.12]}], \"review_needed\": false, \"defects\": [{\"t0\": 3.12, \"t1\": 5.0, \"region\": \"左侧生物面部左眼\", \"evidence\": \"生物左眼处出现黑色叉形标记，属于额外线条/标记，非角色设定。\", \"severity\": \"轻\", \"uncertain\": \"该叉形标记为漫画表现打倒的常见符号，但按检查项b可能视为多余线条。\"}]}",
+ "time_utc": "2026-12-13T05:42:34Z",
+ "parsed": {
+  "id": "elf3-s3c1",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.5,
+     0.88,
+     1.25
+    ],
+    "reason": "男孩在前方奔跑，身后有多只张大嘴露出尖牙的生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.5
+    ],
+    "reason": "左侧绿色生物眼睛呈叉形（X），张嘴痛苦。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.75
+    ],
+    "reason": "被打倒的生物旁边，男孩单膝抬起，手里握着剑做动作。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "人物发型、服饰与设定一致，画风与角色形象匹配。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.5,
+     2.5,
+     3.12
+    ],
+    "reason": "奔跑、举剑、出现击倒生物的动作在可见帧中完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.12,
+     3.5
+    ],
+    "reason": "倒地生物左眼处有黑色叉形标记，属于角色面部额外标记，需确认是否为原作效果。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c1-probe",
+    "seen": "画面中有5只张大嘴的生物，男孩在前方奔跑，随后出现一只眼睛呈叉形被打倒的生物。",
+    "evidence": [
+     0.5,
+     0.88,
+     3.12
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 3.12,
+    "t1": 5.0,
+    "region": "左侧生物面部左眼",
+    "evidence": "生物左眼处出现黑色叉形标记，属于额外线条/标记，非角色设定。",
+    "severity": "轻",
+    "uncertain": "该叉形标记为漫画表现打倒的常见符号，但按检查项b可能视为多余线条。"
+   }
+  ]
+ }
+}

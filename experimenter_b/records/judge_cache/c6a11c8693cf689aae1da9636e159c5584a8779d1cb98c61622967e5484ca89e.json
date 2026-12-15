@@ -1,0 +1,93 @@
+{
+ "key": "c6a11c8693cf689aae1da9636e159c5584a8779d1cb98c61622967e5484ca89e",
+ "tag": "R07/kick/J4/s2c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9047,
+  "completion_tokens": 397,
+  "total_tokens": 9444,
+  "prompt_tokens_details": {
+   "cached_tokens": 640
+  },
+  "prompt_cache_hit_tokens": 640,
+  "prompt_cache_miss_tokens": 8407
+ },
+ "elapsed_s": 6.24,
+ "n_images": 37,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\n  \"id\": \"kick-s2c3\",\n  \"facts\": [\n    {\n      \"id\": \"kick-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.00, 0.75, 2.62],\n      \"reason\": \"女孩正面近景中眼睛睁大、嘴巴张开，表现惊恐。\"\n    },\n    {\n      \"id\": \"kick-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.75, 3.00, 4.92],\n      \"reason\": \"出现眼睛睁大的极近特写，侧脸可见汗滴。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.00, 2.75],\n      \"reason\": \"黑发双马尾、灰绿色高领上衣与角色设定一致，画风稳定。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.00, 2.75],\n      \"reason\": \"惊恐表情与睁眼特写均完整呈现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [0.00, 2.75],\n      \"reason\": \"未发现肢体崩坏、道具突变、悬浮或文字字幕等异常。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"kick-s2c3-probe\",\n      \"seen\": \"视频帧中未出现画外喊声或赶来的人，图像审核不涉及音轨。\",\n      \"evidence\": [0.00, 5.00]\n    }\n  ],\n  \"review_needed\": false,\n  \"defects\": []\n}",
+ "time_utc": "2026-12-13T05:34:42Z",
+ "parsed": {
+  "id": "kick-s2c3",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.75,
+     2.62
+    ],
+    "reason": "女孩正面近景中眼睛睁大、嘴巴张开，表现惊恐。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.0,
+     4.92
+    ],
+    "reason": "出现眼睛睁大的极近特写，侧脸可见汗滴。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "黑发双马尾、灰绿色高领上衣与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "惊恐表情与睁眼特写均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "未发现肢体崩坏、道具突变、悬浮或文字字幕等异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c3-probe",
+    "seen": "视频帧中未出现画外喊声或赶来的人，图像审核不涉及音轨。",
+    "evidence": [
+     0.0,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "key": "7987fdd333b0067cb04d02e1f67e888b43326398227023d99cf7c609a6e3810d",
+ "tag": "R07/kick/seam/WHc1w1->WHc1w2/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4441,
+  "completion_tokens": 356,
+  "total_tokens": 4797,
+  "prompt_tokens_details": {
+   "cached_tokens": 4224
+  },
+  "prompt_cache_hit_tokens": 4224,
+  "prompt_cache_miss_tokens": 217
+ },
+ "elapsed_s": 9.4,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w1->WHc1w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s4",
+  "step": "whole",
+  "frame_times": [
+   5.2083,
+   5.3333,
+   5.4583,
+   5.5833,
+   5.7083,
+   5.8333,
+   5.9583,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w1->WHc1w2\", \"before\": {\"people\": \"双马尾女孩，浅米色拉链立领上衣，深色裙子，深色及膝袜\", \"objects\": \"巨大带裂纹空心圆柱体，瓷砖地面，墙面裂纹\", \"scene\": \"室内瓷砖走廊\"}, \"after\": {\"people\": \"双马尾女孩，浅米色拉链立领上衣，深色裙子，深色及膝袜\", \"objects\": \"无（圆柱体按允许暂时出画）\", \"scene\": \"室内瓷砖走廊\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [5.96], \"evidence_after\": [6.0], \"reason\": \"两侧均为同一双马尾女孩，浅米色拉链上衣、深色裙子及面部特征完全一致，衔接自然。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [5.96], \"evidence_after\": [6.0], \"reason\": \"前段结尾女孩张嘴惊恐表情，后段开头延续同一惊恐表情，切至面部属允许变化，圆柱体暂时出画符合允许条件，动作情绪连续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [5.96], \"evidence_after\": [6.0], \"reason\": \"前段结尾为女孩面部特写，后段开头为同角度面部特写，属于动作延续切镜，背景瓷砖墙一致，空间逻辑无冲突。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:22:10Z",
+ "parsed": {
+  "id": "kick-WHc1w1->WHc1w2",
+  "before": {
+   "people": "双马尾女孩，浅米色拉链立领上衣，深色裙子，深色及膝袜",
+   "objects": "巨大带裂纹空心圆柱体，瓷砖地面，墙面裂纹",
+   "scene": "室内瓷砖走廊"
+  },
+  "after": {
+   "people": "双马尾女孩，浅米色拉链立领上衣，深色裙子，深色及膝袜",
+   "objects": "无（圆柱体按允许暂时出画）",
+   "scene": "室内瓷砖走廊"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     5.96
+    ],
+    "evidence_after": [
+     6.0
+    ],
+    "reason": "两侧均为同一双马尾女孩，浅米色拉链上衣、深色裙子及面部特征完全一致，衔接自然。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     5.96
+    ],
+    "evidence_after": [
+     6.0
+    ],
+    "reason": "前段结尾女孩张嘴惊恐表情，后段开头延续同一惊恐表情，切至面部属允许变化，圆柱体暂时出画符合允许条件，动作情绪连续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     5.96
+    ],
+    "evidence_after": [
+     6.0
+    ],
+    "reason": "前段结尾为女孩面部特写，后段开头为同角度面部特写，属于动作延续切镜，背景瓷砖墙一致，空间逻辑无冲突。"
+   }
+  ],
+  "review_needed": false
+ }
+}

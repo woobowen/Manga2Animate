@@ -1,0 +1,99 @@
+{
+ "key": "7faaed61686716d4c770c7e728a10e3794da8dc06c0592e7f7ac4029134443a0",
+ "tag": "R07/elf3/seam/s1c2->s2c1/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5196,
+  "completion_tokens": 433,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 37.1,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c2->s2c1\", \"before\": {\"people\": \"银发紫瞳精灵（长发、紫黑色披风、灰紫色内衬）坐姿；小型褐色兽人（围巾）站立挥舞双臂\", \"objects\": \"兽人周围的音符特效\", \"scene\": \"沙地，背景有棕榈叶\"}, \"after\": {\"people\": \"一只手（紫黑色袖口、灰紫内衬）伸出；远处两个模糊剪影（一高一矮）坐于崖边\", \"objects\": \"无\", \"scene\": \"蓝光放射状背景与灰蓝色岩石崖边\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段为西尔芙与兽人，后段仅露出带有相同紫黑色与灰紫内衬服饰的局部手臂，从袖口特征可推测为西尔芙，但画面切至手部特写且人物主体未直接出现，有可察觉的视点跳跃。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [5.0], \"evidence_after\": [0.0], \"reason\": \"前段西尔芙正指向兽人互动，后段变为手掌张开伸向崖边剪影，动作状态发生突转，缺乏直接衔接的中间帧，略有跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段在沙地棕榈叶背景，后段跃至岩石崖边并伴随强光放射背景，空间环境明显切换；因切镜类型允许切换人物视点和景别，但两段空间位置未给出明确连贯关系。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:15:00Z",
+ "parsed": {
+  "id": "elf3-s1c2->s2c1",
+  "before": {
+   "people": "银发紫瞳精灵（长发、紫黑色披风、灰紫色内衬）坐姿；小型褐色兽人（围巾）站立挥舞双臂",
+   "objects": "兽人周围的音符特效",
+   "scene": "沙地，背景有棕榈叶"
+  },
+  "after": {
+   "people": "一只手（紫黑色袖口、灰紫内衬）伸出；远处两个模糊剪影（一高一矮）坐于崖边",
+   "objects": "无",
+   "scene": "蓝光放射状背景与灰蓝色岩石崖边"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为西尔芙与兽人，后段仅露出带有相同紫黑色与灰紫内衬服饰的局部手臂，从袖口特征可推测为西尔芙，但画面切至手部特写且人物主体未直接出现，有可察觉的视点跳跃。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段西尔芙正指向兽人互动，后段变为手掌张开伸向崖边剪影，动作状态发生突转，缺乏直接衔接的中间帧，略有跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段在沙地棕榈叶背景，后段跃至岩石崖边并伴随强光放射背景，空间环境明显切换；因切镜类型允许切换人物视点和景别，但两段空间位置未给出明确连贯关系。"
+   }
+  ],
+  "review_needed": false
+ }
+}

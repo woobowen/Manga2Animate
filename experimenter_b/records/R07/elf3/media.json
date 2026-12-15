@@ -1,0 +1,158 @@
+{
+ "archived": {
+  "W04/elf3/split/seg1/c1": {
+   "file": "media/W04/W04_elf3_split_seg1_c1__a1.mp4",
+   "sha256": "5804786bdfcf611bb45f540375ce07f646f54ff4733d40b858094b8d3c4428f3",
+   "cost": 2.5047
+  },
+  "W04/elf3/split/seg1/c2": {
+   "file": "media/W04/W04_elf3_split_seg1_c2__a1.mp4",
+   "sha256": "844eff6c2294213714f038872294a43c74aba395c6fe82ad8c0f202102302d8a",
+   "cost": 2.5047
+  },
+  "W04/elf3/split/seg1/c3": {
+   "file": "media/W04/W04_elf3_split_seg1_c3__a1.mp4",
+   "sha256": "938d6f88fd5dbc3e70987eec001f0a282885f3da2dc356b8b9a839874bbf1519",
+   "cost": 2.5047
+  },
+  "W04/elf3/split/seg2/c1": {
+   "file": "media/W04/W04_elf3_split_seg2_c1__a1.mp4",
+   "sha256": "e48a0cc8f5079c36af736e196fbffcade58de2c6e34d6437a21b09ea160f2906",
+   "cost": 2.5047
+  },
+  "W04/elf3/split/seg2/c2": {
+   "file": "media/W04/W04_elf3_split_seg2_c2__a1.mp4",
+   "sha256": "6bb459ba6259ab727aa26b6681875ea989a0f60502c4409bf79b63f4c5fc9dde",
+   "cost": 2.5047
+  },
+  "W04/elf3/split/seg2/c3": {
+   "file": "media/W04/W04_elf3_split_seg2_c3__a2.mp4",
+   "sha256": "19dc66b16898b3646f6c11de668b457f53dee8e54364712dac1208f1c3776fa6",
+   "cost": 2.5047
+  },
+  "W04/elf3/split/seg3/c1": {
+   "file": "media/W04/W04_elf3_split_seg3_c1__a1.mp4",
+   "sha256": "451c684ab3c3f61dd2d088da364a47fe8006a3684084da1d4a48fa2288d4842d",
+   "cost": 2.5047
+  },
+  "W04/elf3/split/seg3/c2": {
+   "file": "media/W04/W04_elf3_split_seg3_c2__a1.mp4",
+   "sha256": "10b71c114845499a06ee8604b49b64cd33e7a2f020cfabb7de69deacea596a60",
+   "cost": 2.5047
+  },
+  "W04/elf3/split/seg3/c3": {
+   "file": "media/W04/W04_elf3_split_seg3_c3__a1.mp4",
+   "sha256": "8df1b067e8a0fb8fad48951f3d90adc1080a5a86e027df7b487af7b85f205b63",
+   "cost": 2.5047
+  },
+  "W04/elf3/whole/c1": {
+   "file": "media/W04/W04_elf3_whole_c1__a1.mp4",
+   "sha256": "02a5db92fde05a1e5581f8d1e8d92b890ddf5ccb8e49e437483a0d723d5ff0cc",
+   "cost": 7.4727
+  },
+  "W04/elf3/whole/c2": {
+   "file": "media/W04/W04_elf3_whole_c2__a1.mp4",
+   "sha256": "fa2cb3ddcaef1c3ca363f4325a432f6f93eba65ada3db256f423f97bdb84b08a",
+   "cost": 7.4727
+  }
+ },
+ "spliced": {
+  "111": {
+   "methods": [
+    "first"
+   ],
+   "file": "media/W04/compare/path_111__s1c1_s2c1_s3c1.mp4",
+   "sha256": "300910f362a27e1f3627c8d42e2a24675946182d68b2454384629de65ced8433",
+   "frames": 363,
+   "seam_frames": [
+    121,
+    242
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    5.78,
+    16.8
+   ]
+  },
+  "221": {
+   "methods": [
+    "J2+J1 DP",
+    "J3+J1 DP"
+   ],
+   "file": "media/W04/compare/path_221__s1c2_s2c2_s3c1.mp4",
+   "sha256": "e3d542735e9940b016ec7a6079db424d6c9cf2ce873363e87ab2be0f75bc798f",
+   "frames": 363,
+   "seam_frames": [
+    121,
+    242
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    13.59,
+    13.21
+   ]
+  },
+  "233": {
+   "methods": [
+    "DINO only"
+   ],
+   "file": "media/W04/compare/path_233__s1c2_s2c3_s3c3.mp4",
+   "sha256": "1bea733ac0c7ba07b3e665e317b909b9dcaf0d5d17b4f1fd297e9d2e57e50e11",
+   "frames": 363,
+   "seam_frames": [
+    121,
+    242
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    2.19,
+    -1.07
+   ]
+  },
+  "222": {
+   "methods": [
+    "J3+DINO equal"
+   ],
+   "file": "media/W04/compare/path_222__s1c2_s2c2_s3c2.mp4",
+   "sha256": "9e70c3c9f72f0ecbf16e0f6c6cf9632a97794e3532db0881224c7ee6601a68da",
+   "frames": 363,
+   "seam_frames": [
+    121,
+    242
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    13.59,
+    15.49
+   ]
+  },
+  "223": {
+   "methods": [
+    "VRLV (main)"
+   ],
+   "file": "media/W04/compare/path_223__s1c2_s2c2_s3c3.mp4",
+   "sha256": "aa563a44bcb550c3d66d279ab61c2ff6e89e96e9e3c00c88ab2ce23fe40adfbc",
+   "frames": 363,
+   "seam_frames": [
+    121,
+    242
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    13.59,
+    11.05
+   ]
+  }
+ },
+ "whole_pick": "WHc2",
+ "questionnaire": {
+  "videos": [
+   "elf3_Q1",
+   "elf3_Q2",
+   "elf3_Q3",
+   "elf3_Q4"
+  ],
+  "key_file": "private_data/questionnaire/W04/KEY_do_not_share.json",
+  "key_sha256": "c052d0028f99c2b0b219ed6c77003a8e7927222cf8037b2ef5ca9ded8029b7c8"
+ }
+}

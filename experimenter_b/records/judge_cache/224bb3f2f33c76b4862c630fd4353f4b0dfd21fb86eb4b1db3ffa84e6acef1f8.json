@@ -1,0 +1,58 @@
+{
+ "key": "224bb3f2f33c76b4862c630fd4353f4b0dfd21fb86eb4b1db3ffa84e6acef1f8",
+ "tag": "R063ctl/J4-observe/s3c3__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8493,
+  "total_tokens": 8646,
+  "completion_tokens": 153,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7680
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.39,
+ "n_images": 40,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__freeze",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.88, \"people\": [\"黑长直齐刘海女性，穿白色上衣，表情愤怒，张嘴说话，头部略微转动\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 4.0, \"t1\": 7.0, \"people\": [\"黑长直齐刘海女性，穿白色交领上衣，双手握木刀，表情愤怒，张嘴，脸颊泛红\"], \"props\": [\"女性双手：1把木刀，木质，棕色\"], \"scene\": \"纯白背景\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:24:45Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.88,
+    "people": [
+     "黑长直齐刘海女性，穿白色上衣，表情愤怒，张嘴说话，头部略微转动"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 4.0,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海女性，穿白色交领上衣，双手握木刀，表情愤怒，张嘴，脸颊泛红"
+    ],
+    "props": [
+     "女性双手：1把木刀，木质，棕色"
+    ],
+    "scene": "纯白背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "key": "0607b667eb270c898cb407c4775a6c8177e55893ddebca9a8ad6d340724310ab",
+ "tag": "R07/lovehina/seg/D01c2w1/P2/J3/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6629,
+  "total_tokens": 7077,
+  "completion_tokens": 448,
+  "prompt_tokens_details": {
+   "cached_tokens": 6400,
+   "image_tokens": 5468
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.77,
+ "n_images": 27,
+ "prompt_variant": "J3",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c2w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "whole",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4583,
+   3.5833,
+   3.7083,
+   3.75,
+   3.7917
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c2w1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.62], \"reason\": \"F01至F15为齐刘海黑发女生眼部及脸部近景，眉眼压低呈警觉、怀疑神态。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.96, 3.21, 3.79], \"reason\": \"F16起女生手持木刀、抬臂前冲挥出，不是站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25], \"reason\": \"画面左侧栏杆后可见戴眼镜黑发男生露出头来。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.96], \"reason\": \"齐刘海黑发女生与眼镜男生身份、发型服饰及画风均与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.96, 3.79], \"reason\": \"挥刀前冲动作有发生，但截图仅呈现蓄力挥出瞬间，未见完整劈落结果。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.08, 3.79], \"reason\": \"F16-F25女生手中木刀长度与握持形态前后有跳变，疑似部分帧被裁切或道具形变。\"}], \"observations\": [{\"id\": \"lovehina-D01c2w1-probe\", \"seen\": \"F16起画面右侧出现深色刀袋从空中下落，F21后逐渐移出画面下缘。\", \"evidence\": [2.96, 3.21, 3.46]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T03:27:05Z",
+ "parsed": {
+  "id": "lovehina-D01c2w1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.62
+    ],
+    "reason": "F01至F15为齐刘海黑发女生眼部及脸部近景，眉眼压低呈警觉、怀疑神态。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.96,
+     3.21,
+     3.79
+    ],
+    "reason": "F16起女生手持木刀、抬臂前冲挥出，不是站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25
+    ],
+    "reason": "画面左侧栏杆后可见戴眼镜黑发男生露出头来。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.96
+    ],
+    "reason": "齐刘海黑发女生与眼镜男生身份、发型服饰及画风均与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.96,
+     3.79
+    ],
+    "reason": "挥刀前冲动作有发生，但截图仅呈现蓄力挥出瞬间，未见完整劈落结果。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.08,
+     3.79
+    ],
+    "reason": "F16-F25女生手中木刀长度与握持形态前后有跳变，疑似部分帧被裁切或道具形变。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c2w1-probe",
+    "seen": "F16起画面右侧出现深色刀袋从空中下落，F21后逐渐移出画面下缘。",
+    "evidence": [
+     2.96,
+     3.21,
+     3.46
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

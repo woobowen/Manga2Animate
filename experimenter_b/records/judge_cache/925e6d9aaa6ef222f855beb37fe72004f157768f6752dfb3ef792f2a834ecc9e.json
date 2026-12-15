@@ -1,0 +1,115 @@
+{
+ "key": "925e6d9aaa6ef222f855beb37fe72004f157768f6752dfb3ef792f2a834ecc9e",
+ "tag": "R07/elf3/seam/s1c3->s2c2/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 531,
+  "total_tokens": 5294,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 6.33,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c3->s2c2\", \"before\": {\"people\": \"银发紫瞳精灵女性，身穿紫色露肩长裙（A01-A07）；棕色小兽（宠物/同伴），站立（A01-A07）\", \"objects\": \"无特殊物品\", \"scene\": \"白底背景，有棕榈叶和音符特效（A01-A07）\"}, \"after\": {\"people\": \"银发紫瞳精灵女性（B01-B07仅见手部及紫色袖口，对应A段服饰）；远处两个黑色剪影（飞鸟/生物）\", \"objects\": \"无特殊物品\", \"scene\": \"白色放射状集中线背景（B01-B07）\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段确认精灵女性身穿紫色服装，后段B01-B07仅露出带紫色条纹袖口的手部，服饰颜色可延续，但缺乏面部或更多特征证实为同一人\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为女性与宠物互动指点的动作，后段突然变为伸手并伴随远处异物飞来，动作逻辑存在跳跃，可能属于情景切换但缺乏平滑过渡\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为带棕榈树的明亮背景，后段为强烈的放射线特效背景，且切镜类型为人对切换（视点转移），空间关系无法直接连贯，存在明显的场景氛围突变\"}, {\"name\": \"招呼及反应与前段人物关系是否相符？\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段无任何招呼或反应动作，仅有精灵女性指点宠物；后段亦无明确呼应，分镜内容无法体现此特定问题\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:16:15Z",
+ "parsed": {
+  "id": "elf3-s1c3->s2c2",
+  "before": {
+   "people": "银发紫瞳精灵女性，身穿紫色露肩长裙（A01-A07）；棕色小兽（宠物/同伴），站立（A01-A07）",
+   "objects": "无特殊物品",
+   "scene": "白底背景，有棕榈叶和音符特效（A01-A07）"
+  },
+  "after": {
+   "people": "银发紫瞳精灵女性（B01-B07仅见手部及紫色袖口，对应A段服饰）；远处两个黑色剪影（飞鸟/生物）",
+   "objects": "无特殊物品",
+   "scene": "白色放射状集中线背景（B01-B07）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段确认精灵女性身穿紫色服装，后段B01-B07仅露出带紫色条纹袖口的手部，服饰颜色可延续，但缺乏面部或更多特征证实为同一人"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为女性与宠物互动指点的动作，后段突然变为伸手并伴随远处异物飞来，动作逻辑存在跳跃，可能属于情景切换但缺乏平滑过渡"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为带棕榈树的明亮背景，后段为强烈的放射线特效背景，且切镜类型为人对切换（视点转移），空间关系无法直接连贯，存在明显的场景氛围突变"
+   },
+   {
+    "name": "招呼及反应与前段人物关系是否相符？",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段无任何招呼或反应动作，仅有精灵女性指点宠物；后段亦无明确呼应，分镜内容无法体现此特定问题"
+   }
+  ],
+  "review_needed": true
+ }
+}

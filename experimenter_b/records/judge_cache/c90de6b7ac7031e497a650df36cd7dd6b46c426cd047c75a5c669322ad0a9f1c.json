@@ -1,0 +1,47 @@
+{
+ "key": "c90de6b7ac7031e497a650df36cd7dd6b46c426cd047c75a5c669322ad0a9f1c",
+ "tag": "R063ctl/J4-observe/s1c3__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4636,
+  "completion_tokens": 189,
+  "total_tokens": 4825,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 4508
+ },
+ "elapsed_s": 4.0,
+ "n_images": 21,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__missing_action",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 4.0, \"people\": [\"前景左侧：黑色长直发齐刘海，肤色较深，粗平眉，表情严肃，眼睛看向右侧，几乎静止\", \"背景右侧：黑色短发，戴圆框眼镜，穿白色短袖上衣，深色裤，双手搭在木栏杆上，表情紧张、惊讶，嘴张开或闭；身体微微前倾，动作幅度小\"], \"props\": [\"木栏杆：背景人物前方，木质，浅棕色，横向多根\", \"木结构廊柱：背景，木质，浅棕色，可见多根竖直木柱与横梁\"], \"scene\": \"日间，带木栏杆和木柱的室外走廊或走廊式民居，背景可见绿色植被与浅蓝天空\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:18:38Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 4.0,
+    "people": [
+     "前景左侧：黑色长直发齐刘海，肤色较深，粗平眉，表情严肃，眼睛看向右侧，几乎静止",
+     "背景右侧：黑色短发，戴圆框眼镜，穿白色短袖上衣，深色裤，双手搭在木栏杆上，表情紧张、惊讶，嘴张开或闭；身体微微前倾，动作幅度小"
+    ],
+    "props": [
+     "木栏杆：背景人物前方，木质，浅棕色，横向多根",
+     "木结构廊柱：背景，木质，浅棕色，可见多根竖直木柱与横梁"
+    ],
+    "scene": "日间，带木栏杆和木柱的室外走廊或走廊式民居，背景可见绿色植被与浅蓝天空",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "key": "82696a013b1e27c41094ce19475d2d637abbba9b8d39e84abcff6ff4dc4589d1",
+ "tag": "R07/elf3/seam/s2c2->s3c2/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 454,
+  "total_tokens": 5221,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4767
+ },
+ "elapsed_s": 10.15,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2->s3c2\", \"before\": {\"people\": \"精灵女性，长银发，紫色眼睛，戴红色耳坠，深色上衣配白色领口（仅头颈部可见）\", \"objects\": \"无\", \"scene\": \"浅色背景，紧贴脸部的特写，可见额头汗珠与脸颊阴影\"}, \"after\": {\"people\": \"黑发男性冒险者，蓝色上衣配白色腰带/背带、深色长裤、棕色腰带与剑鞘，右手持剑；多只绿色与一只红褐色的小恐龙状怪物\", \"objects\": \"单手剑、剑鞘、腰带\", \"scene\": \"户外沙地，背后有巨大的云状尘土，蓝天\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为银发精灵女性面部特写，后段全为黑发男性与怪物，人物与服饰完全不同，发生彻底切换。\"}, {\"name\": \"动作和物品状态\", \"score\": \"UNKNOWN\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为面部表情的微动，未展示动作与携带物；后段为奔跑、持剑挥舞，在单一画幅内无直接对比对象，无法判断状态连续性。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"符合‘反应转揭示’的切镜类型，由人物的惊讶反应切至其后揭示的追逐场面，逻辑合理；但帧1直接切至完整追逐全景，未保留前段的空间或视线指引，在无更明确中间镜头时，空间跳跃稍显突兀。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:18:01Z",
+ "parsed": {
+  "id": "elf3-s2c2->s3c2",
+  "before": {
+   "people": "精灵女性，长银发，紫色眼睛，戴红色耳坠，深色上衣配白色领口（仅头颈部可见）",
+   "objects": "无",
+   "scene": "浅色背景，紧贴脸部的特写，可见额头汗珠与脸颊阴影"
+  },
+  "after": {
+   "people": "黑发男性冒险者，蓝色上衣配白色腰带/背带、深色长裤、棕色腰带与剑鞘，右手持剑；多只绿色与一只红褐色的小恐龙状怪物",
+   "objects": "单手剑、剑鞘、腰带",
+   "scene": "户外沙地，背后有巨大的云状尘土，蓝天"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为银发精灵女性面部特写，后段全为黑发男性与怪物，人物与服饰完全不同，发生彻底切换。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为面部表情的微动，未展示动作与携带物；后段为奔跑、持剑挥舞，在单一画幅内无直接对比对象，无法判断状态连续性。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "符合‘反应转揭示’的切镜类型，由人物的惊讶反应切至其后揭示的追逐场面，逻辑合理；但帧1直接切至完整追逐全景，未保留前段的空间或视线指引，在无更明确中间镜头时，空间跳跃稍显突兀。"
+   }
+  ],
+  "review_needed": false
+ }
+}

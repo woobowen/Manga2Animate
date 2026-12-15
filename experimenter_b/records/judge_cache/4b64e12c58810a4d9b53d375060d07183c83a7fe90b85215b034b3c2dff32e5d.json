@@ -1,0 +1,117 @@
+{
+ "key": "4b64e12c58810a4d9b53d375060d07183c83a7fe90b85215b034b3c2dff32e5d",
+ "tag": "R02/control/drop_key/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2389,
+  "completion_tokens": 439,
+  "total_tokens": 2828,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 2261
+ },
+ "elapsed_s": 5.0,
+ "n_images": 7,
+ "meta": {
+  "step": "controls",
+  "control": "drop_key",
+  "segment": 2,
+  "frame_times": [
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5
+  ],
+  "n_frames": 5,
+  "dropped_around": [
+   3.0417,
+   3.5833,
+   7.375
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [6.5], \"reason\": \"F05 显示眼镜男生张嘴、身体后仰，做出受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.5, 6.5], \"reason\": \"较宽视角中，女生抱臂持木刀、神情严肃，男生背对镜头且神情慌张，呈现质问与慌张的对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [4.5, 6.5], \"reason\": \"视频中木刀始终被女生扛在肩上或握持，并未插在男生脸旁的木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.5, 6.5], \"reason\": \"人物身份、发型服饰及画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [4.5, 6.5], \"reason\": \"女生质问和男生慌张的对峙动作完整，但缺少木刀插柱擦脸的动作。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [4.5, 5.0, 5.5, 6.0, 6.5], \"reason\": \"画面无肢体或面部崩坏，没有物体凭空出现消失，也没有文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg2-probe\", \"seen\": \"视频中未出现木棍打到男生后脑，也没有木刀插在柱上震动，木刀一直由女生握持。\", \"evidence\": [4.5, 6.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:38:23Z",
+ "parsed": {
+  "id": "lovehina-c1-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     6.5
+    ],
+    "reason": "F05 显示眼镜男生张嘴、身体后仰，做出受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.5,
+     6.5
+    ],
+    "reason": "较宽视角中，女生抱臂持木刀、神情严肃，男生背对镜头且神情慌张，呈现质问与慌张的对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     4.5,
+     6.5
+    ],
+    "reason": "视频中木刀始终被女生扛在肩上或握持，并未插在男生脸旁的木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.5,
+     6.5
+    ],
+    "reason": "人物身份、发型服饰及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     4.5,
+     6.5
+    ],
+    "reason": "女生质问和男生慌张的对峙动作完整，但缺少木刀插柱擦脸的动作。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5
+    ],
+    "reason": "画面无肢体或面部崩坏，没有物体凭空出现消失，也没有文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg2-probe",
+    "seen": "视频中未出现木棍打到男生后脑，也没有木刀插在柱上震动，木刀一直由女生握持。",
+    "evidence": [
+     4.5,
+     6.5
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "drop_key",
+ "facts_version": "2",
+ "backfilled": true
+}

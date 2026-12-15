@@ -1,0 +1,45 @@
+{
+ "key": "b8ca2876cd4b0f90e3e2218f611c1a5c84131efc83bb41133b6f60771d4ec9b2",
+ "tag": "R07/elf3/SPEC/s3c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 573,
+  "completion_tokens": 154,
+  "total_tokens": 727,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 445
+ },
+ "elapsed_s": 2.05,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 1 (boy) 发型：短、分层、双色深蓝/黑，带明显浅色挑染（允许挑染较小）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"strike shot 中恰好两个主要主体可见：右侧一个人类角色，左侧一个巨大怪物头（允许左右镜像）\", \"status\": \"CONSISTENT\", \"quote\": \"画面左侧有巨嘴的绿色恐龙型怪兽，张着嘴，有尖牙\", \"t0\": 2.5, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:59Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 1 (boy) 发型：短、分层、双色深蓝/黑，带明显浅色挑染（允许挑染较小）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "strike shot 中恰好两个主要主体可见：右侧一个人类角色，左侧一个巨大怪物头（允许左右镜像）",
+    "status": "CONSISTENT",
+    "quote": "画面左侧有巨嘴的绿色恐龙型怪兽，张着嘴，有尖牙",
+    "t0": 2.5,
+    "t1": 5.0
+   }
+  ]
+ }
+}

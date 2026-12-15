@@ -1,0 +1,128 @@
+{
+ "key": "0e6b03fea6273d8dfb0a67f12eb52a7c366c45c275f32a16b4cfa48af9046bb0",
+ "tag": "R07/kick/seg/WHc1w3/P2/J3/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8066,
+  "total_tokens": 8445,
+  "completion_tokens": 379,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6868
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 30.5,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "whole",
+  "frame_times": [
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.5,
+   11.5833,
+   11.7083,
+   11.8333,
+   11.9583,
+   12.0,
+   12.0833,
+   12.2083,
+   12.3333,
+   12.4583,
+   12.5,
+   13.0,
+   13.0833,
+   13.2083,
+   13.3333,
+   13.4583,
+   13.5,
+   13.5833,
+   13.7083,
+   13.8333,
+   13.9583,
+   14.0,
+   14.5,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [12.08], \"reason\": \"从 12.08s 起，画面中可见一名浅色头发、穿西装打领带的男生做了一个高踢腿动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [12.08], \"reason\": \"该男生的脚从 12.08s 起接触到巨大的圆柱形物体。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [12.08], \"reason\": \"人物身份和西装与设定一致，但领带的无支撑飘动方式显得不自然。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [10.25, 12.08], \"reason\": \"脚步重落和踢击动作都完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [12.08], \"reason\": \"圆柱物体从 12.08s 起出现并保持裂纹，没有破裂，但领带的飘动缺乏合理的受力支撑。\"}], \"observations\": [{\"id\": \"kick-WHc1w3-probe\", \"seen\": \"脚步从 10.25s 开始接近，到 10.38s 重落在地面；从 12.08s 起脚接触到圆柱物体，物体没有偏转，女孩一直背对镜头没有脱险动作。\", \"evidence\": [10.25, 10.38, 12.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:21:42Z",
+ "parsed": {
+  "id": "kick-WHc1w3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     12.08
+    ],
+    "reason": "从 12.08s 起，画面中可见一名浅色头发、穿西装打领带的男生做了一个高踢腿动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     12.08
+    ],
+    "reason": "该男生的脚从 12.08s 起接触到巨大的圆柱形物体。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     12.08
+    ],
+    "reason": "人物身份和西装与设定一致，但领带的无支撑飘动方式显得不自然。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     10.25,
+     12.08
+    ],
+    "reason": "脚步重落和踢击动作都完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     12.08
+    ],
+    "reason": "圆柱物体从 12.08s 起出现并保持裂纹，没有破裂，但领带的飘动缺乏合理的受力支撑。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w3-probe",
+    "seen": "脚步从 10.25s 开始接近，到 10.38s 重落在地面；从 12.08s 起脚接触到圆柱物体，物体没有偏转，女孩一直背对镜头没有脱险动作。",
+    "evidence": [
+     10.25,
+     10.38,
+     12.08
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

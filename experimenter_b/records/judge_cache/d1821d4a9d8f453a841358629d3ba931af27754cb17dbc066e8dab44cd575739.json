@@ -1,0 +1,117 @@
+{
+ "key": "d1821d4a9d8f453a841358629d3ba931af27754cb17dbc066e8dab44cd575739",
+ "tag": "R063ctl/J4/s1c1__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7905,
+  "completion_tokens": 576,
+  "total_tokens": 8481,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7393
+ },
+ "elapsed_s": 5.88,
+ "n_images": 31,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__benign_zoom",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1__benign_zoom\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.75, 2.38], \"reason\": \"开场有齐刘海黑发女子面部近景，眼神锐利警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 2.67, 3.0], \"reason\": \"女子高举木刀做出挥砍姿态，并非站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 2.38], \"reason\": \"栏杆后可见戴眼镜的短发男生探出头。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.67], \"reason\": \"女子齐刘海黑发与男生眼镜形象持续一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.5, 3.0, 4.0], \"reason\": \"高举木刀并向下挥出的起势很清楚，但视频停在挥砍过程中，未看到动作完全落下后的结果，无法判断是否完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.62, 3.0, 4.0], \"reason\": \"存在异常：女子左手在F13前后握住木刀，但F10-F12木刀尚未出现，同时深色刀袋持续位于右侧画面，画面出现无支撑悬浮、物体凭空出现等状况。\"}], \"observations\": [{\"id\": \"lovehina-s1c1__benign_zoom-probe\", \"seen\": \"画面右下可见深色刀袋，背带在白色背景前较为明显，F10起持续存在，未见明显掉落画面。\", \"evidence\": [2.5, 2.67, 3.0, 4.0]}], \"review_needed\": true, \"defects\": [{\"t0\": 2.5, \"t1\": 4.0, \"region\": \"女子左手与右侧深色刀袋\", \"evidence\": \"F10-F12女子左手空手高举，F13起左手握住木刀，F10-F29右侧持续可见深色刀袋，道具出现与悬空缺少交代。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:15:40Z",
+ "parsed": {
+  "id": "lovehina-s1c1__benign_zoom",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.75,
+     2.38
+    ],
+    "reason": "开场有齐刘海黑发女子面部近景，眼神锐利警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     2.67,
+     3.0
+    ],
+    "reason": "女子高举木刀做出挥砍姿态，并非站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.38
+    ],
+    "reason": "栏杆后可见戴眼镜的短发男生探出头。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.67
+    ],
+    "reason": "女子齐刘海黑发与男生眼镜形象持续一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     3.0,
+     4.0
+    ],
+    "reason": "高举木刀并向下挥出的起势很清楚，但视频停在挥砍过程中，未看到动作完全落下后的结果，无法判断是否完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.62,
+     3.0,
+     4.0
+    ],
+    "reason": "存在异常：女子左手在F13前后握住木刀，但F10-F12木刀尚未出现，同时深色刀袋持续位于右侧画面，画面出现无支撑悬浮、物体凭空出现等状况。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c1__benign_zoom-probe",
+    "seen": "画面右下可见深色刀袋，背带在白色背景前较为明显，F10起持续存在，未见明显掉落画面。",
+    "evidence": [
+     2.5,
+     2.67,
+     3.0,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "region": "女子左手与右侧深色刀袋",
+    "evidence": "F10-F12女子左手空手高举，F13起左手握住木刀，F10-F29右侧持续可见深色刀袋，道具出现与悬空缺少交代。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

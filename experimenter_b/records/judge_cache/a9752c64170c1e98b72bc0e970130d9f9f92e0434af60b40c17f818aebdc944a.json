@@ -1,0 +1,104 @@
+{
+ "key": "a9752c64170c1e98b72bc0e970130d9f9f92e0434af60b40c17f818aebdc944a",
+ "tag": "R02b/J1/repeat3/seam23/c2->c1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4188,
+  "completion_tokens": 472,
+  "total_tokens": 4660,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 220
+ },
+ "elapsed_s": 16.46,
+ "n_images": 17,
+ "meta": {
+  "kind": "seam",
+  "from_seg": 2,
+  "a": "c2",
+  "b": "c1",
+  "variant": "J1",
+  "rep": "repeat3",
+  "frame_times": [
+   7.1667,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.7917,
+   7.9167,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-seam23-c2-c1\", \"before\": {\"people\": \"短发戴眼镜的男生穿浅色衬衫；黑长直齐刘海的女生穿浅色上衣搭配深色百褶裙，抱臂站立，身后横着一根木刀\", \"objects\": \"木刀由女生携带，斜置于背后；木制梁柱和木架由男生扶着\", \"scene\": \"浅灰白色的室外或半室外空间，有木制结构\"}, \"after\": {\"people\": \"黑长直齐刘海的女生穿白色上衣，肩后背着木刀，正开口说话\", \"objects\": \"木刀由女生携带，斜置于左肩后\", \"scene\": \"晴朗的蓝天白云背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [7.17, 7.92], \"evidence_after\": [7.5, 8.25], \"reason\": \"前后两侧女生的发型均为黑长直齐刘海，上衣均为浅色/白色，木刀的位置也一致，身份和服饰自然延续；男生按允许可以不入镜。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [7.17, 7.92], \"evidence_after\": [7.5, 8.25], \"reason\": \"前段女生抱臂且木刀横在身后，后段女生开口说话且木刀移至肩后；切镜类型允许由对峙转特写，但木刀从背后横置变为肩后斜置，有可察觉但不严重的不连续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [7.17, 7.92], \"evidence_after\": [7.5, 8.25], \"reason\": \"前段为浅灰白背景，后段切换到蓝天白云背景，符合允许的淡去背景和换角度；但前段男子在前景形成对峙空间，后段直接切到女生大特写且男子消失，转场略显跳脱。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:48:22Z",
+ "parsed": {
+  "id": "lovehina-seam23-c2-c1",
+  "before": {
+   "people": "短发戴眼镜的男生穿浅色衬衫；黑长直齐刘海的女生穿浅色上衣搭配深色百褶裙，抱臂站立，身后横着一根木刀",
+   "objects": "木刀由女生携带，斜置于背后；木制梁柱和木架由男生扶着",
+   "scene": "浅灰白色的室外或半室外空间，有木制结构"
+  },
+  "after": {
+   "people": "黑长直齐刘海的女生穿白色上衣，肩后背着木刀，正开口说话",
+   "objects": "木刀由女生携带，斜置于左肩后",
+   "scene": "晴朗的蓝天白云背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前后两侧女生的发型均为黑长直齐刘海，上衣均为浅色/白色，木刀的位置也一致，身份和服饰自然延续；男生按允许可以不入镜。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前段女生抱臂且木刀横在身后，后段女生开口说话且木刀移至肩后；切镜类型允许由对峙转特写，但木刀从背后横置变为肩后斜置，有可察觉但不严重的不连续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前段为浅灰白背景，后段切换到蓝天白云背景，符合允许的淡去背景和换角度；但前段男子在前景形成对峙空间，后段直接切到女生大特写且男子消失，转场略显跳脱。"
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1-seam",
+ "sample_id": "repeat3",
+ "facts_version": "2",
+ "backfilled": true
+}

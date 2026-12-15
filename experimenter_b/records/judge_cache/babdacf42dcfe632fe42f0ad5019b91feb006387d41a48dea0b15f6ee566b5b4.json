@@ -1,0 +1,59 @@
+{
+ "key": "babdacf42dcfe632fe42f0ad5019b91feb006387d41a48dea0b15f6ee566b5b4",
+ "tag": "R063ctl/J4-observe/s1c1__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 5854,
+  "completion_tokens": 240,
+  "total_tokens": 6094,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 5726
+ },
+ "elapsed_s": 4.22,
+ "n_images": 27,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__freeze",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.5, \"people\": [\"女性：黑色长直发齐刘海，穿白色上衣，表情严肃、目光锐利，看向画面右侧\", \"男性：黑色短发，戴圆框眼镜，穿白色短袖衬衫和深色裤子，表情惊讶、张嘴，身体前倾靠在栏杆上\"], \"props\": [\"木制栏杆：男性身前，浅棕色\"], \"scene\": \"木质走廊或阳台，背景为绿色树丛和浅蓝色天空\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 4.0, \"people\": [\"女性：黑色长直发齐刘海，穿白色短袖上衣和深色百褶裙，表情愤怒、张嘴喊叫，右手高举、左手持木刀\"], \"props\": [\"木刀：女性左手，1把，木制，浅棕色\", \"深蓝色包：画面右下角，带黑色背带\"], \"scene\": \"白色背景，布满黑白垂直速度线\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:16:47Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.5,
+    "people": [
+     "女性：黑色长直发齐刘海，穿白色上衣，表情严肃、目光锐利，看向画面右侧",
+     "男性：黑色短发，戴圆框眼镜，穿白色短袖衬衫和深色裤子，表情惊讶、张嘴，身体前倾靠在栏杆上"
+    ],
+    "props": [
+     "木制栏杆：男性身前，浅棕色"
+    ],
+    "scene": "木质走廊或阳台，背景为绿色树丛和浅蓝色天空",
+    "text": "无"
+   },
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "people": [
+     "女性：黑色长直发齐刘海，穿白色短袖上衣和深色百褶裙，表情愤怒、张嘴喊叫，右手高举、左手持木刀"
+    ],
+    "props": [
+     "木刀：女性左手，1把，木制，浅棕色",
+     "深蓝色包：画面右下角，带黑色背带"
+    ],
+    "scene": "白色背景，布满黑白垂直速度线",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

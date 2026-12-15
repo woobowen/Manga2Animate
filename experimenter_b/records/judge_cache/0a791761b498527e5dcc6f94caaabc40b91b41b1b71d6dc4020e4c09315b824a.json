@@ -1,0 +1,28 @@
+{
+ "key": "0a791761b498527e5dcc6f94caaabc40b91b41b1b71d6dc4020e4c09315b824a",
+ "tag": "R07/kick/J4-observe/s2c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 5651,
+  "completion_tokens": 154,
+  "total_tokens": 5805,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 5523
+ },
+ "elapsed_s": 3.78,
+ "n_images": 26,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.38, \"people\": [\"黑发双马尾少女，穿米色拉链立领上衣，睁大眼睛张嘴，表情震惊\"], \"props\": [], \"scene\": \"灰白放射状集中线背景，周围有多个深灰色矩形色块\"], \"text\": \"无\"}, {\"t0\": 2.38, \"t1\": 5.0, \"people\": [\"黑发少女（仅见右眼及部分侧脸），睁大右眼，表情惊恐\"], \"props\": [], \"scene\": \"灰白与黑色斜向速度线背景\"], \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:33:51Z",
+ "error": "parse: Expecting ',' delimiter: line 1 column 128 (char 127)"
+}

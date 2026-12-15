@@ -1,0 +1,105 @@
+{
+ "key": "4ba7075ed75ee8096af8da2ff1848afbd428734fdd7f053005c36b5201be0c40",
+ "tag": "R07/elf3/seam/s2c1->s3c3/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5130,
+  "completion_tokens": 363,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 30.62,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1->s3c3\", \"before\": {\"people\": \"精灵女性，银灰色长直发，紫色上衣，睁大眼睛、张嘴、流汗的惊讶表情\", \"objects\": \"无\", \"scene\": \"背景模糊，细节不清晰\"}, \"after\": {\"people\": \"黑发男性，蓝色服装，手持剑，正在奔跑\", \"objects\": \"剑，扬起的尘土，几只从尘土中出现的绿色怪物\", \"scene\": \"户外泥土地面，蓝天，大团尘土\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段显示的是银发精灵女性，后段显示的是黑发男性，人物和服饰完全改变，无法延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"反应镜头和揭示镜头描绘不同主体和动作（静态表情 vs 奔跑），没有共享物品或连续动作以评估连续性。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"作为反应转揭示，从精灵的惊讶面孔切到揭示她所看到的景象（黑发男性被怪物追逐），完全符合预期逻辑。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:17:38Z",
+ "parsed": {
+  "id": "elf3-s2c1->s3c3",
+  "before": {
+   "people": "精灵女性，银灰色长直发，紫色上衣，睁大眼睛、张嘴、流汗的惊讶表情",
+   "objects": "无",
+   "scene": "背景模糊，细节不清晰"
+  },
+  "after": {
+   "people": "黑发男性，蓝色服装，手持剑，正在奔跑",
+   "objects": "剑，扬起的尘土，几只从尘土中出现的绿色怪物",
+   "scene": "户外泥土地面，蓝天，大团尘土"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段显示的是银发精灵女性，后段显示的是黑发男性，人物和服饰完全改变，无法延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "反应镜头和揭示镜头描绘不同主体和动作（静态表情 vs 奔跑），没有共享物品或连续动作以评估连续性。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "作为反应转揭示，从精灵的惊讶面孔切到揭示她所看到的景象（黑发男性被怪物追逐），完全符合预期逻辑。"
+   }
+  ],
+  "review_needed": false
+ }
+}

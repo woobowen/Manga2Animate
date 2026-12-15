@@ -1,0 +1,54 @@
+{
+ "key": "229c0660b98a6aa482610c15feb51bc2b084e6931d0fc7b83a40c71c0881ff34",
+ "tag": "R063ctl/SPEC/s1c3__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 538,
+  "total_tokens": 718,
+  "completion_tokens": 180,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 7.85,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__local_glitch"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 1: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"右侧男孩：黑色短发，圆框眼镜\", \"t0\": 0.0, \"t1\": 2.38}, {\"spec\": \"clip 2: one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"女子：木刀一把（浅棕色木质），握于左手\", \"t0\": 2.5, \"t1\": 4.0}, {\"spec\": \"clip 2: one dark scabbard bag\", \"status\": \"NOT_OBSERVED\", \"quote\": \"空中：深灰色书包一个（带肩带），悬浮在画面右侧\", \"t0\": 2.5, \"t1\": 4.0}]}",
+ "time_utc": "2026-12-12T16:28:45Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 1: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "右侧男孩：黑色短发，圆框眼镜",
+    "t0": 0.0,
+    "t1": 2.38
+   },
+   {
+    "spec": "clip 2: one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "女子：木刀一把（浅棕色木质），握于左手",
+    "t0": 2.5,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 2: one dark scabbard bag",
+    "status": "NOT_OBSERVED",
+    "quote": "空中：深灰色书包一个（带肩带），悬浮在画面右侧",
+    "t0": 2.5,
+    "t1": 4.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "key": "3d20ab51c1a1e799626f68a6d9b98d89cfd1d23f67a64bcd625e63024117b95d",
+ "tag": "R063ctl/J4/s2c3__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8631,
+  "total_tokens": 9376,
+  "completion_tokens": 745,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6631
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 60.25,
+ "n_images": 33,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__local_glitch",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3__local_glitch\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.25, 0.38, 0.5, 0.62, 0.75], \"reason\": \"戴眼镜的男生趴在木栏后，眼睛睁大、张嘴、冒汗，露出惊恐表情。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PARTIAL\", \"evidence\": [0.92, 1.29, 1.42, 1.75, 2.25, 2.71, 3.25, 4.0], \"reason\": \"宽景中女生与戴眼镜男生同处一个画面，女生正对男生并抱臂，但男生只出现背影。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.38, 0.75], \"reason\": \"男生惊恐特写中，一根木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 0.92, 1.17, 2.25, 3.25], \"reason\": \"男生的发型、圆框眼镜和白衬衫，女生的齐刘海、白衣深蓝裙及木刀，都符合角色设定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.12, 0.25, 0.75, 0.92, 1.29, 2.71, 4.0], \"reason\": \"男生受惊退缩、女生的站立抱臂以及柱子上的木刀都完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.04, 1.25, 1.42, 1.75], \"reason\": \"大约 1.04 至 1.25 秒，女生头部被一块方形木牌状物遮住，看不到脸；右上方木柱旁另有横木出现又消失。\"}], \"observations\": [{\"id\": \"lovehina-s2c3__local_glitch-probe\", \"seen\": \"画面中没有小木棍碰到男生后脑；柱上的木刀保持插入，没有看到它打到男生。\", \"evidence\": [0.0, 0.12, 0.75, 0.92, 1.29, 2.71, 4.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 1.04, \"t1\": 1.25, \"region\": \"左上\", \"evidence\": \"女生头部被一块方形木牌状物遮挡，脸部不可见。\", \"severity\": \"中\", \"uncertain\": \"\"}, {\"t0\": 1.42, \"t1\": 1.75, \"region\": \"右中\", \"evidence\": \"画面右上方木柱旁出现一小段横木，随后消失。\", \"severity\": \"轻\", \"uncertain\": \"帧间隔较大，可能为遮挡或快速移动，需加密帧确认。\"}]}",
+ "time_utc": "2026-12-12T16:21:58Z",
+ "parsed": {
+  "id": "lovehina-s2c3__local_glitch",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25,
+     0.38,
+     0.5,
+     0.62,
+     0.75
+    ],
+    "reason": "戴眼镜的男生趴在木栏后，眼睛睁大、张嘴、冒汗，露出惊恐表情。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     0.92,
+     1.29,
+     1.42,
+     1.75,
+     2.25,
+     2.71,
+     3.25,
+     4.0
+    ],
+    "reason": "宽景中女生与戴眼镜男生同处一个画面，女生正对男生并抱臂，但男生只出现背影。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.38,
+     0.75
+    ],
+    "reason": "男生惊恐特写中，一根木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92,
+     1.17,
+     2.25,
+     3.25
+    ],
+    "reason": "男生的发型、圆框眼镜和白衬衫，女生的齐刘海、白衣深蓝裙及木刀，都符合角色设定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25,
+     0.75,
+     0.92,
+     1.29,
+     2.71,
+     4.0
+    ],
+    "reason": "男生受惊退缩、女生的站立抱臂以及柱子上的木刀都完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.04,
+     1.25,
+     1.42,
+     1.75
+    ],
+    "reason": "大约 1.04 至 1.25 秒，女生头部被一块方形木牌状物遮住，看不到脸；右上方木柱旁另有横木出现又消失。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3__local_glitch-probe",
+    "seen": "画面中没有小木棍碰到男生后脑；柱上的木刀保持插入，没有看到它打到男生。",
+    "evidence": [
+     0.0,
+     0.12,
+     0.75,
+     0.92,
+     1.29,
+     2.71,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 1.04,
+    "t1": 1.25,
+    "region": "左上",
+    "evidence": "女生头部被一块方形木牌状物遮挡，脸部不可见。",
+    "severity": "中",
+    "uncertain": ""
+   },
+   {
+    "t0": 1.42,
+    "t1": 1.75,
+    "region": "右中",
+    "evidence": "画面右上方木柱旁出现一小段横木，随后消失。",
+    "severity": "轻",
+    "uncertain": "帧间隔较大，可能为遮挡或快速移动，需加密帧确认。"
+   }
+  ]
+ }
+}

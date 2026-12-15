@@ -1,0 +1,127 @@
+{
+ "key": "9c68e7d107b1f5a0a6ef1c575f14c401a2cde5bd90735bd39b834d0d375f206e",
+ "tag": "R07/kick/seg/s3c1/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6844,
+  "total_tokens": 7266,
+  "completion_tokens": 422,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656,
+   "image_tokens": 5716
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.01,
+ "n_images": 28,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c1\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.75, 2.0], \"reason\": \"F12-F14显示一名浅色头发、穿西装打领带的男生抬腿并做出高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.0, 2.12], \"reason\": \"F14-F15显示他的鞋底接触大圆柱形物体表面，接触处出现裂纹和冲击线。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.75, 2.0, 3.75], \"reason\": \"踢击男生的浅色头发、西装、领带与分镜设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.75, 2.0, 2.25], \"reason\": \"视频完整呈现抬腿、高踢、接触并击裂圆柱体的过程。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.0, 3.75], \"reason\": \"F14起接触点附近持续出现日文拟声文字（如“ドン”），属于画面中出现文字，违反J3-d。\"}], \"observations\": [{\"id\": \"kick-s3c1-probe\", \"seen\": \"先看到脚步重重踩地（F01-F11，约0.00-1.62秒），再看到踢击男生接近、接触大圆柱体（F12起接近，F14约2.00秒接触），之后圆柱体开裂并持续静止，未出现偏转和女孩脱险。\", \"evidence\": [0.0, 2.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:21:53Z",
+ "parsed": {
+  "id": "kick-s3c1",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     2.0
+    ],
+    "reason": "F12-F14显示一名浅色头发、穿西装打领带的男生抬腿并做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0,
+     2.12
+    ],
+    "reason": "F14-F15显示他的鞋底接触大圆柱形物体表面，接触处出现裂纹和冲击线。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.0,
+     3.75
+    ],
+    "reason": "踢击男生的浅色头发、西装、领带与分镜设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.75,
+     2.0,
+     2.25
+    ],
+    "reason": "视频完整呈现抬腿、高踢、接触并击裂圆柱体的过程。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.0,
+     3.75
+    ],
+    "reason": "F14起接触点附近持续出现日文拟声文字（如“ドン”），属于画面中出现文字，违反J3-d。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c1-probe",
+    "seen": "先看到脚步重重踩地（F01-F11，约0.00-1.62秒），再看到踢击男生接近、接触大圆柱体（F12起接近，F14约2.00秒接触），之后圆柱体开裂并持续静止，未出现偏转和女孩脱险。",
+    "evidence": [
+     0.0,
+     2.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

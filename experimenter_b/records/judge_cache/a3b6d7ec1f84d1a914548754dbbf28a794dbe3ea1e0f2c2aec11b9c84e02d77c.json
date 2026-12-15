@@ -1,0 +1,115 @@
+{
+ "key": "a3b6d7ec1f84d1a914548754dbbf28a794dbe3ea1e0f2c2aec11b9c84e02d77c",
+ "tag": "R063ctl/J4/s2c2__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8733,
+  "total_tokens": 9279,
+  "completion_tokens": 546,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6823
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 15.47,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__freeze",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2__freeze\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.79], \"reason\": \"戴眼镜的男生在木制横梁旁双手抓住横梁，嘴巴张开、满头大汗地露出受惊表情。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 4.0], \"reason\": \"宽镜头中，黑发女生抱臂站立，面向背对镜头的男生，两人同处一个画面。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.79], \"reason\": \"男生惊恐特写中，画面左侧可见一根木刀的刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"人物身份、眼镜男的圆框眼镜、女生的黑长直与服装以及画风整体都跟角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.17, 2.54], \"reason\": \"男生受惊退缩、女生抱臂俯视的对峙动作完整发生，木棒在宽景中飞入后消失。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 2.42], \"reason\": \"宽镜头中，少年头顶上方凭空出现一根悬浮的木棒，随后又消失，构成轻微道具异常。\"}], \"observations\": [{\"id\": \"lovehina-s2c2__freeze-probe\", \"seen\": \"宽景中，空中的短木棒在男生后脑附近落下并消失，但没有出现明确击中的接触画面。\", \"evidence\": [1.17, 1.75, 2.42]}], \"review_needed\": false, \"defects\": [{\"t0\": 1.17, \"t1\": 2.42, \"region\": \"画面左上，少年头部上方\", \"evidence\": \"一根木色短棒在少年头顶上方悬浮，随后无支撑地消失，与少女肩上的长木棒不是同一件道具。\", \"severity\": \"轻\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:20:48Z",
+ "parsed": {
+  "id": "lovehina-s2c2__freeze",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.79
+    ],
+    "reason": "戴眼镜的男生在木制横梁旁双手抓住横梁，嘴巴张开、满头大汗地露出受惊表情。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     4.0
+    ],
+    "reason": "宽镜头中，黑发女生抱臂站立，面向背对镜头的男生，两人同处一个画面。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.79
+    ],
+    "reason": "男生惊恐特写中，画面左侧可见一根木刀的刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "人物身份、眼镜男的圆框眼镜、女生的黑长直与服装以及画风整体都跟角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.17,
+     2.54
+    ],
+    "reason": "男生受惊退缩、女生抱臂俯视的对峙动作完整发生，木棒在宽景中飞入后消失。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     2.42
+    ],
+    "reason": "宽镜头中，少年头顶上方凭空出现一根悬浮的木棒，随后又消失，构成轻微道具异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2__freeze-probe",
+    "seen": "宽景中，空中的短木棒在男生后脑附近落下并消失，但没有出现明确击中的接触画面。",
+    "evidence": [
+     1.17,
+     1.75,
+     2.42
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 1.17,
+    "t1": 2.42,
+    "region": "画面左上，少年头部上方",
+    "evidence": "一根木色短棒在少年头顶上方悬浮，随后无支撑地消失，与少女肩上的长木棒不是同一件道具。",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

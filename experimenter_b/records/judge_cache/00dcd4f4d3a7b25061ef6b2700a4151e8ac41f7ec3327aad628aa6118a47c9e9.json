@@ -1,0 +1,91 @@
+{
+ "key": "00dcd4f4d3a7b25061ef6b2700a4151e8ac41f7ec3327aad628aa6118a47c9e9",
+ "tag": "R07/kick/J4/s2c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7289,
+  "completion_tokens": 362,
+  "total_tokens": 7651,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 6777
+ },
+ "elapsed_s": 9.22,
+ "n_images": 29,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"id\": \"kick-s2c1\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.25], \"reason\": \"视频约 0.0-2.25 秒的女孩近景中，她眼睛睁大、嘴巴张开，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [2.38, 5.0], \"reason\": \"视频约 2.38 秒起切到眼睛大特写，可见瞳孔缩小的睁眼画面。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"黑发双马尾女孩的服饰、发型和画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"女孩从惊讶整脸近景到眼部大特写，表情变化完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"所抽帧未见肢体或面部崩坏、物体凭空出现消失、文字或字幕。\"}], \"observations\": [{\"id\": \"kick-s2c1-probe\", \"seen\": \"画面中未出现赶来的人，画外喊声需听音轨，图像审核记 NA。\", \"evidence\": [0.0, 5.0]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:34:19Z",
+ "parsed": {
+  "id": "kick-s2c1",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.25
+    ],
+    "reason": "视频约 0.0-2.25 秒的女孩近景中，她眼睛睁大、嘴巴张开，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.38,
+     5.0
+    ],
+    "reason": "视频约 2.38 秒起切到眼睛大特写，可见瞳孔缩小的睁眼画面。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "黑发双马尾女孩的服饰、发型和画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "女孩从惊讶整脸近景到眼部大特写，表情变化完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "所抽帧未见肢体或面部崩坏、物体凭空出现消失、文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c1-probe",
+    "seen": "画面中未出现赶来的人，画外喊声需听音轨，图像审核记 NA。",
+    "evidence": [
+     0.0,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

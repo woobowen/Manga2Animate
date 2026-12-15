@@ -1,0 +1,130 @@
+{
+ "key": "91b6662865afb83b6ece369b70e2e24866289fb1da1bab7abc381bb34edfdc13",
+ "tag": "R02c/v2.2/J2/c/c2/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6182,
+  "total_tokens": 6668,
+  "completion_tokens": 486,
+  "prompt_tokens_details": {
+   "cached_tokens": 6144,
+   "image_tokens": 5095
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 30.5,
+ "n_images": 25,
+ "meta": {
+  "video": "c2",
+  "rep": "c",
+  "frame_times": [
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.5833,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5833,
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.5833,
+   7.9167
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c2-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [3.96, 6.58], \"reason\": \"F02起眼镜男生倚靠木柱，双眼圆睁、咬紧牙关并冒汗，F10前后显示其在柱旁蜷缩躲避的姿态。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.71, 4.96], \"reason\": \"F08-F10的宽景中女生抱臂站立、神情严厉，男生背对画面低头且冒汗，构成明显的质问对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.21, 4.33], \"reason\": \"F03-F07的男生特写中，画面右侧可见白色刀尖插入木柱，周围有木屑飞溅。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.96, 4.71], \"reason\": \"眼镜男生的眼镜、白衬衫与女生的黑长直发、白上衣深色长裙均与原设定一致，画风无明显偏差。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.96, 4.21, 6.83], \"reason\": \"男生从惊恐退缩到慌张举手，女生抱臂质问动作完整，关键动作均有连续帧呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [4.08, 6.71], \"reason\": \"各帧中人物肢体、面部及木刀形态完整，无崩坏、凭空消失或画面文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-c2-seg2-probe\", \"seen\": \"原分镜第4格中的小木棍砸向后脑并接触的动作在视频帧中未出现，宽景中木刀仍插在木柱上震动。\", \"evidence\": [4.21, 6.71]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:51:27Z",
+ "parsed": {
+  "id": "lovehina-c2-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     3.96,
+     6.58
+    ],
+    "reason": "F02起眼镜男生倚靠木柱，双眼圆睁、咬紧牙关并冒汗，F10前后显示其在柱旁蜷缩躲避的姿态。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.71,
+     4.96
+    ],
+    "reason": "F08-F10的宽景中女生抱臂站立、神情严厉，男生背对画面低头且冒汗，构成明显的质问对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.21,
+     4.33
+    ],
+    "reason": "F03-F07的男生特写中，画面右侧可见白色刀尖插入木柱，周围有木屑飞溅。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.96,
+     4.71
+    ],
+    "reason": "眼镜男生的眼镜、白衬衫与女生的黑长直发、白上衣深色长裙均与原设定一致，画风无明显偏差。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.96,
+     4.21,
+     6.83
+    ],
+    "reason": "男生从惊恐退缩到慌张举手，女生抱臂质问动作完整，关键动作均有连续帧呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     4.08,
+     6.71
+    ],
+    "reason": "各帧中人物肢体、面部及木刀形态完整，无崩坏、凭空消失或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg2-probe",
+    "seen": "原分镜第4格中的小木棍砸向后脑并接触的动作在视频帧中未出现，宽景中木刀仍插在木柱上震动。",
+    "evidence": [
+     4.21,
+     6.71
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "c",
+ "facts_version": "2.2",
+ "backfilled": true
+}

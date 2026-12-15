@@ -1,0 +1,114 @@
+{
+ "key": "485404683709b540bca2a61e6e406630b5dea6510e71ecb1608c94bcce603b1a",
+ "tag": "R063/J4/s1c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7640,
+  "total_tokens": 8160,
+  "completion_tokens": 520,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5852
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 33.93,
+ "n_images": 29,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25], \"reason\": \"开场0-0.25秒有齐刘海黑发女生眼睛的近景，目光锐利警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PARTIAL\", \"evidence\": [2.5, 2.75], \"reason\": \"2.5秒起女生举起木刀做出挥击预备动作，但至4秒仍未看到完整的挥出或前冲动作。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25], \"reason\": \"画面右侧可见戴眼镜的男生躲在木栏杆后露出头部。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.75], \"reason\": \"人物身份、发型服饰及画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.5, 4.0], \"reason\": \"女生已举刀做出攻击姿态，但未见完整的挥出或前冲动作。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.75, 3.75], \"reason\": \"多处帧中女生右手握木刀挥舞时，左手/腰侧同时出现另一把木刀，且木刀与深色包的位置关系异常。\"}], \"observations\": [{\"id\": \"lovehina-s1c1-probe\", \"seen\": \"深色刀袋/包从2.5秒起出现在画面右下角，有向下移动的迹象，但未见完全落地。\", \"evidence\": [2.5, 2.62, 2.75]}], \"review_needed\": true, \"defects\": [{\"t0\": 2.75, \"t1\": 3.75, \"region\": \"人物右手与腰侧\", \"evidence\": \"女生右手挥动木刀时，腰侧/下方同时出现另一把木刀，或木刀与手部位置关系错乱。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T15:59:59Z",
+ "parsed": {
+  "id": "lovehina-s1c1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25
+    ],
+    "reason": "开场0-0.25秒有齐刘海黑发女生眼睛的近景，目光锐利警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     2.5,
+     2.75
+    ],
+    "reason": "2.5秒起女生举起木刀做出挥击预备动作，但至4秒仍未看到完整的挥出或前冲动作。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25
+    ],
+    "reason": "画面右侧可见戴眼镜的男生躲在木栏杆后露出头部。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "人物身份、发型服饰及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "女生已举刀做出攻击姿态，但未见完整的挥出或前冲动作。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.75,
+     3.75
+    ],
+    "reason": "多处帧中女生右手握木刀挥舞时，左手/腰侧同时出现另一把木刀，且木刀与深色包的位置关系异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c1-probe",
+    "seen": "深色刀袋/包从2.5秒起出现在画面右下角，有向下移动的迹象，但未见完全落地。",
+    "evidence": [
+     2.5,
+     2.62,
+     2.75
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 2.75,
+    "t1": 3.75,
+    "region": "人物右手与腰侧",
+    "evidence": "女生右手挥动木刀时，腰侧/下方同时出现另一把木刀，或木刀与手部位置关系错乱。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

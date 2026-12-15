@@ -1,0 +1,144 @@
+{
+ "key": "ecb3c8fececdeed6d9b707fb0c54107c212c387d00a94f8b2a80e5ffc2a7b81d",
+ "tag": "R07/kick/seg/s1c2/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9333,
+  "total_tokens": 9733,
+  "completion_tokens": 400,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8212
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 32.65,
+ "n_images": 41,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   0.9167,
+   1.0,
+   1.0417,
+   1.125,
+   1.1667,
+   1.25,
+   1.2917,
+   1.375,
+   1.4167,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.25,
+   2.75,
+   3.25,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c2\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [1.75, 1.92, 2.25, 2.75], \"reason\": \"双马尾女孩在广角帧中头部上仰、视线朝向画面上方。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.25, 2.75, 3.25, 3.75], \"reason\": \"画面右上方可见大型圆柱形物体向女孩方向倾斜压近。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [1.75, 3.75], \"reason\": \"双马尾女孩和画风基本一致，但倒塌圆柱的形态与分镜中类似罐状物的比例存在偏差。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [1.75, 4.29], \"reason\": \"抬头和物体压近已呈现，但女孩惊慌张嘴的反应未明确表现，且结尾停留在眼部特写。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.67, 4.42], \"reason\": \"未见肢体崩坏，但第17-30帧中圆柱边缘与天花板、地面关系略显生硬，像贴合遮挡。\"}], \"observations\": [{\"id\": \"kick-s1c2-probe\", \"seen\": \"前段特写中小圆柱体在空中翻滚，随后切到女孩抬头与大圆柱体压近的广角画面。\", \"evidence\": [0.0, 0.5, 1.0, 1.75]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:53:14Z",
+ "parsed": {
+  "id": "kick-s1c2",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     1.92,
+     2.25,
+     2.75
+    ],
+    "reason": "双马尾女孩在广角帧中头部上仰、视线朝向画面上方。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.25,
+     2.75,
+     3.25,
+     3.75
+    ],
+    "reason": "画面右上方可见大型圆柱形物体向女孩方向倾斜压近。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.75,
+     3.75
+    ],
+    "reason": "双马尾女孩和画风基本一致，但倒塌圆柱的形态与分镜中类似罐状物的比例存在偏差。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.75,
+     4.29
+    ],
+    "reason": "抬头和物体压近已呈现，但女孩惊慌张嘴的反应未明确表现，且结尾停留在眼部特写。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.67,
+     4.42
+    ],
+    "reason": "未见肢体崩坏，但第17-30帧中圆柱边缘与天花板、地面关系略显生硬，像贴合遮挡。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c2-probe",
+    "seen": "前段特写中小圆柱体在空中翻滚，随后切到女孩抬头与大圆柱体压近的广角画面。",
+    "evidence": [
+     0.0,
+     0.5,
+     1.0,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

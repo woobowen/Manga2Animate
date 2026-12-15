@@ -1,0 +1,136 @@
+{
+ "key": "d41111026b2d391530059fb58265ff1600b32fe6439cf20855af01f4db681291",
+ "tag": "R04/base/seg/s1c3/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7109,
+  "total_tokens": 7527,
+  "completion_tokens": 418,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6044
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 49.95,
+ "n_images": 30,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s3",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.75,
+   3.8333,
+   3.9583,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.38], \"reason\": \"开场即为齐刘海黑发女生眼睛的近景，眼神警觉锐利。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 2.88], \"reason\": \"女生手持木刀，身体前倾、高举手臂作挥出状，而非静止站立。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 2.38], \"reason\": \"画面右侧可见戴眼镜的男生躲在栏杆后露出头来。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.5], \"reason\": \"黑发齐刘海女生与眼镜男生身份、发型、服饰及画风均与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.5, 4.0], \"reason\": \"从近景切至女生持木刀前冲挥出的动作，起手和过程完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.75, 3.08], \"reason\": \"女生上举的左手手指有轻微变形，但无文字字幕或物体凭空消失等明显错误。\"}], \"observations\": [{\"id\": \"lovehina-s1c3-probe\", \"seen\": \"深色刀袋在画面右侧从上方落下，密集帧中可见其持续下落，未看到完全落地之后的去向。\", \"evidence\": [2.5, 4.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:37:28Z",
+ "parsed": {
+  "id": "lovehina-s1c3",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "开场即为齐刘海黑发女生眼睛的近景，眼神警觉锐利。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     2.88
+    ],
+    "reason": "女生手持木刀，身体前倾、高举手臂作挥出状，而非静止站立。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "画面右侧可见戴眼镜的男生躲在栏杆后露出头来。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.5
+    ],
+    "reason": "黑发齐刘海女生与眼镜男生身份、发型、服饰及画风均与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "从近景切至女生持木刀前冲挥出的动作，起手和过程完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.75,
+     3.08
+    ],
+    "reason": "女生上举的左手手指有轻微变形，但无文字字幕或物体凭空消失等明显错误。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c3-probe",
+    "seen": "深色刀袋在画面右侧从上方落下，密集帧中可见其持续下落，未看到完全落地之后的去向。",
+    "evidence": [
+     2.5,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

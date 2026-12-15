@@ -1,0 +1,45 @@
+{
+ "key": "2caead1fc9956e60ea18b3b7858da8128a1f088cdaec46e400bfffd3515d728d",
+ "tag": "R07/kick/SPEC/s2c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 472,
+  "completion_tokens": 168,
+  "total_tokens": 640,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 344
+ },
+ "elapsed_s": 2.04,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"画面中央恰好可见一个角色（背景人物可以模糊或缺失）\", \"status\": \"CONSISTENT\", \"quote\": \"黑色双马尾、黑色刘海、深色皮肤、浅褐色高领拉链外套、睁大眼睛张嘴、抬头震惊表情\", \"t0\": 0.0, \"t1\": 2.75}, {\"spec\": \"角色1（女孩）：黑色头发，梳成长双马尾（允许：极度特写可能看不到双马尾）\", \"status\": \"CONSISTENT\", \"quote\": \"黑色双马尾、黑色刘海、深色皮肤、浅褐色高领拉链外套、睁大眼睛张嘴、抬头震惊表情\", \"t0\": 0.0, \"t1\": 2.75}]}",
+ "time_utc": "2026-12-13T05:39:35Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "画面中央恰好可见一个角色（背景人物可以模糊或缺失）",
+    "status": "CONSISTENT",
+    "quote": "黑色双马尾、黑色刘海、深色皮肤、浅褐色高领拉链外套、睁大眼睛张嘴、抬头震惊表情",
+    "t0": 0.0,
+    "t1": 2.75
+   },
+   {
+    "spec": "角色1（女孩）：黑色头发，梳成长双马尾（允许：极度特写可能看不到双马尾）",
+    "status": "CONSISTENT",
+    "quote": "黑色双马尾、黑色刘海、深色皮肤、浅褐色高领拉链外套、睁大眼睛张嘴、抬头震惊表情",
+    "t0": 0.0,
+    "t1": 2.75
+   }
+  ]
+ }
+}

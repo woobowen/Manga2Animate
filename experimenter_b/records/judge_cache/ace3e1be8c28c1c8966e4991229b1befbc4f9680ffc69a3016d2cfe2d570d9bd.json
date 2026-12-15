@@ -1,0 +1,129 @@
+{
+ "key": "ace3e1be8c28c1c8966e4991229b1befbc4f9680ffc69a3016d2cfe2d570d9bd",
+ "tag": "R07/kick/seg/s1c3/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9333,
+  "total_tokens": 9667,
+  "completion_tokens": 334,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8212
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 34.4,
+ "n_images": 41,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.0,
+   1.125,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.25,
+   2.75,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.7083,
+   3.75,
+   3.8333,
+   3.875,
+   3.9583,
+   4.0,
+   4.0833,
+   4.125,
+   4.2083,
+   4.25,
+   4.3333,
+   4.375,
+   4.4583,
+   4.5,
+   4.5833,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c3\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [4.12], \"reason\": \"女孩的脸朝上，眼睛向上看。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [3.75], \"reason\": \"一个表面有裂纹的大型圆柱体从上方落下，位于女孩旁边。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [1.5], \"reason\": \"女孩的服装和双马尾与设定一致，但她的面部特征在近景中显得更圆润；画风大体匹配。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [3.71], \"reason\": \"罐子翻滚和圆柱体下落可见，但女孩的抬头动作被表现为从平视到向上看的连续眼神变化，没有清晰显示完整的抬头动作。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.38], \"reason\": \"在几个罐子镜头中，画框边缘可见一条淡淡的曲线，可能是残留的UI或画面痕迹。\"}], \"observations\": [{\"id\": \"kick-s1c3-probe\", \"seen\": \"小型罐状物体在真空中翻滚，伴随碎片和风线；其相对位置与女孩分开显示，随后切到女孩抬头。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:54:00Z",
+ "parsed": {
+  "id": "kick-s1c3",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     4.12
+    ],
+    "reason": "女孩的脸朝上，眼睛向上看。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     3.75
+    ],
+    "reason": "一个表面有裂纹的大型圆柱体从上方落下，位于女孩旁边。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.5
+    ],
+    "reason": "女孩的服装和双马尾与设定一致，但她的面部特征在近景中显得更圆润；画风大体匹配。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     3.71
+    ],
+    "reason": "罐子翻滚和圆柱体下落可见，但女孩的抬头动作被表现为从平视到向上看的连续眼神变化，没有清晰显示完整的抬头动作。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.38
+    ],
+    "reason": "在几个罐子镜头中，画框边缘可见一条淡淡的曲线，可能是残留的UI或画面痕迹。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c3-probe",
+    "seen": "小型罐状物体在真空中翻滚，伴随碎片和风线；其相对位置与女孩分开显示，随后切到女孩抬头。"
+   }
+  ],
+  "review_needed": false
+ }
+}

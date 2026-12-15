@@ -1,0 +1,66 @@
+{
+ "key": "8da4937f3845e250c8d114adb5af423d223ad62dc0934f4de8ca1403bc826e1e",
+ "tag": "R063ctl/J4-observe/s2c3__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6666,
+  "completion_tokens": 293,
+  "total_tokens": 6959,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6538
+ },
+ "elapsed_s": 4.96,
+ "n_images": 31,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__benign_tone",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.79, \"people\": [\"男性：黑色短发，戴圆框眼镜，身穿白色翻领衬衫，表情由闭眼咬牙变为睁大眼睛张嘴惊恐，双手扒在木栏杆上\"], \"props\": [\"木棍：1根，木质，浅棕色，从画面左侧伸向木柱\"], \"scene\": \"木柱与木栏杆前，背景有速度线\", \"text\": \"无\"}, {\"t0\": 0.92, \"t1\": 4.0, \"people\": [\"女性：黑色长直发，身穿白色上衣和深蓝色百褶裙，双臂交叉，表情平静\", \"男性：黑色短发，戴眼镜，身穿白色衬衫，背对镜头，后颈有汗滴\"], \"props\": [\"木棍：1根，木质，浅棕色，被女性扛在右肩\"], \"scene\": \"户外木制走廊，蓝天白云，右侧有木柱\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 0.92, \"t1\": 1.17, \"region\": \"右上\", \"what\": \"F12-F13中，木柱右侧有一根短木棍垂直悬挂或悬浮，与F14起变为斜向长木棍的状态不一致\", \"confidence\": \"中\"}]}",
+ "time_utc": "2026-12-12T16:20:47Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 0.79,
+    "people": [
+     "男性：黑色短发，戴圆框眼镜，身穿白色翻领衬衫，表情由闭眼咬牙变为睁大眼睛张嘴惊恐，双手扒在木栏杆上"
+    ],
+    "props": [
+     "木棍：1根，木质，浅棕色，从画面左侧伸向木柱"
+    ],
+    "scene": "木柱与木栏杆前，背景有速度线",
+    "text": "无"
+   },
+   {
+    "t0": 0.92,
+    "t1": 4.0,
+    "people": [
+     "女性：黑色长直发，身穿白色上衣和深蓝色百褶裙，双臂交叉，表情平静",
+     "男性：黑色短发，戴眼镜，身穿白色衬衫，背对镜头，后颈有汗滴"
+    ],
+    "props": [
+     "木棍：1根，木质，浅棕色，被女性扛在右肩"
+    ],
+    "scene": "户外木制走廊，蓝天白云，右侧有木柱",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 0.92,
+    "t1": 1.17,
+    "region": "右上",
+    "what": "F12-F13中，木柱右侧有一根短木棍垂直悬挂或悬浮，与F14起变为斜向长木棍的状态不一致",
+    "confidence": "中"
+   }
+  ]
+ }
+}

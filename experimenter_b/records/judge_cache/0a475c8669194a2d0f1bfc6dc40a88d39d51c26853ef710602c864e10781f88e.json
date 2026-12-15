@@ -1,0 +1,66 @@
+{
+ "key": "0a475c8669194a2d0f1bfc6dc40a88d39d51c26853ef710602c864e10781f88e",
+ "tag": "R063/J4-observe/s2c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6869,
+  "completion_tokens": 265,
+  "total_tokens": 7134,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6741
+ },
+ "elapsed_s": 4.59,
+ "n_images": 32,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.79, \"people\": [\"男孩：黑色短发、戴圆形眼镜、穿浅色衬衫，表情惊恐、张嘴呼喊，双手扒在木框上\"], \"props\": [\"木棒：男孩前方，1根，木质，棕色\"], \"scene\": \"室内木质门框或木柱旁\", \"text\": \"无\"}, {\"t0\": 0.92, \"t1\": 4.0, \"people\": [\"男孩：黑色短发、戴圆形眼镜、穿浅色衬衫，背对镜头，双手扒在木框上\", \"女孩：黑色长直发、齐刘海、穿白色短袖衬衫和深蓝色百褶裙，表情严肃、双臂交叉，抬头看向男孩\"], \"props\": [\"木棒：女孩右肩后方，1根，木质，棕色\"], \"scene\": \"户外，蓝天白云，左侧有木质门框\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 1.17, \"t1\": 1.75, \"region\": \"左上\", \"what\": \"画面左上出现一根木棒，在空中移动，之后消失\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:01:28Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 0.79,
+    "people": [
+     "男孩：黑色短发、戴圆形眼镜、穿浅色衬衫，表情惊恐、张嘴呼喊，双手扒在木框上"
+    ],
+    "props": [
+     "木棒：男孩前方，1根，木质，棕色"
+    ],
+    "scene": "室内木质门框或木柱旁",
+    "text": "无"
+   },
+   {
+    "t0": 0.92,
+    "t1": 4.0,
+    "people": [
+     "男孩：黑色短发、戴圆形眼镜、穿浅色衬衫，背对镜头，双手扒在木框上",
+     "女孩：黑色长直发、齐刘海、穿白色短袖衬衫和深蓝色百褶裙，表情严肃、双臂交叉，抬头看向男孩"
+    ],
+    "props": [
+     "木棒：女孩右肩后方，1根，木质，棕色"
+    ],
+    "scene": "户外，蓝天白云，左侧有木质门框",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 1.17,
+    "t1": 1.75,
+    "region": "左上",
+    "what": "画面左上出现一根木棒，在空中移动，之后消失",
+    "confidence": "高"
+   }
+  ]
+ }
+}

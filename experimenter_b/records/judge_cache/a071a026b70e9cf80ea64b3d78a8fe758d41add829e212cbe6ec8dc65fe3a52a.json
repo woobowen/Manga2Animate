@@ -1,0 +1,47 @@
+{
+ "key": "a071a026b70e9cf80ea64b3d78a8fe758d41add829e212cbe6ec8dc65fe3a52a",
+ "tag": "R063ctl/SPEC/s3c2__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 493,
+  "total_tokens": 604,
+  "completion_tokens": 111,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 2.4,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__reverse"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"一把木刀（wooden sword），数量为一\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：本人，1把，木，棕色\", \"t0\": 0.0, \"t1\": 3.79}, {\"spec\": \"一个小文本框（one small text box）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"无\", \"t0\": 0.0, \"t1\": 3.79}]}",
+ "time_utc": "2026-12-12T16:29:17Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "一把木刀（wooden sword），数量为一",
+    "status": "CONSISTENT",
+    "quote": "木刀：本人，1把，木，棕色",
+    "t0": 0.0,
+    "t1": 3.79
+   },
+   {
+    "spec": "一个小文本框（one small text box）",
+    "status": "NOT_OBSERVED",
+    "quote": "无",
+    "t0": 0.0,
+    "t1": 3.79
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "key": "211daaee22469883f5958759c025a2b5348af33c50e4ecfc98df52c1b81b18ba",
+ "tag": "R07dev/L1b/s2c2/0.75/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3157,
+  "total_tokens": 3440,
+  "completion_tokens": 283,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2541
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 14.61,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "t": 0.75
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.50, \"content\": \"框内为男性角色右侧脸颊，肤色，可见一颗白色汗珠\"}, {\"t\": 0.62, \"content\": \"白色汗珠形状略有拉长，仍位于脸颊上\"}, {\"t\": 0.75, \"content\": \"白色汗珠持续存在，形状微小变化\"}, {\"t\": 0.88, \"content\": \"白色汗珠仍位于脸颊上，位置固定\"}, {\"t\": 1.00, \"content\": \"镜头切换，框内区域变为女性角色深色裙子的腰部，汗珠消失\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.5, \"t1\": 0.88, \"region\": \"中心约在右中，像素框 x 960–1005，y 405–450\", \"evidence\": \"0.50s–0.88s框内为男性角色脸颊上的白色汗珠，分镜Panel 3中男性角色脸颊也有汗珠；1.00s处发生正常镜头切换，汗珠随之消失。\", \"reason\": \"框内白色汗珠属于角色正常表情/生理细节，与分镜一致，且镜头切换导致其消失属于合法差异，非错误。\"}",
+ "time_utc": "2026-12-13T03:19:38Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.5,
+    "content": "框内为男性角色右侧脸颊，肤色，可见一颗白色汗珠"
+   },
+   {
+    "t": 0.62,
+    "content": "白色汗珠形状略有拉长，仍位于脸颊上"
+   },
+   {
+    "t": 0.75,
+    "content": "白色汗珠持续存在，形状微小变化"
+   },
+   {
+    "t": 0.88,
+    "content": "白色汗珠仍位于脸颊上，位置固定"
+   },
+   {
+    "t": 1.0,
+    "content": "镜头切换，框内区域变为女性角色深色裙子的腰部，汗珠消失"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.5,
+  "t1": 0.88,
+  "region": "中心约在右中，像素框 x 960–1005，y 405–450",
+  "evidence": "0.50s–0.88s框内为男性角色脸颊上的白色汗珠，分镜Panel 3中男性角色脸颊也有汗珠；1.00s处发生正常镜头切换，汗珠随之消失。",
+  "reason": "框内白色汗珠属于角色正常表情/生理细节，与分镜一致，且镜头切换导致其消失属于合法差异，非错误。"
+ }
+}

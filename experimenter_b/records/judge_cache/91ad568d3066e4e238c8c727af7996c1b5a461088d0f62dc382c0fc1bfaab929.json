@@ -1,0 +1,139 @@
+{
+ "key": "91ad568d3066e4e238c8c727af7996c1b5a461088d0f62dc382c0fc1bfaab929",
+ "tag": "R07/lovehina/seg/D01c1w2/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7131,
+  "total_tokens": 7583,
+  "completion_tokens": 452,
+  "prompt_tokens_details": {
+   "cached_tokens": 6912,
+   "image_tokens": 5863
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 26.56,
+ "n_images": 29,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [2.75, 3.08, 3.12], \"reason\": \"眼镜男生在木柱/栏杆旁，面露惊恐、双眼圆睁、张口、冒冷汗并退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.58, 4.0, 5.0], \"reason\": \"宽景中女生与眼镜男生同处一个画面，女生站立、双臂交叉，面向男生。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [3.08, 3.33, 3.58], \"reason\": \"男生惊恐特写里可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [3.58, 7.46], \"reason\": \"人物身份与画风基本一致，但女生手臂与手中长棍的结构在宽景中显得僵硬、有粘连感。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.58, 5.0], \"reason\": \"男生的受惊反应与女生抱臂对峙均连贯发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.58, 7.46], \"reason\": \"宽景中女生手臂与长棍交叉处有结构粘连；无明显文字或道具凭空出现。\"}], \"observations\": [{\"id\": \"lovehina-D01c1w2-probe\", \"seen\": \"宽景中女生手里另有一根长棍/木刀，未见小木棍打到男生后脑；柱上木刀在特写中可见。\", \"evidence\": [3.08, 3.58]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T03:26:08Z",
+ "parsed": {
+  "id": "lovehina-D01c1w2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.08,
+     3.12
+    ],
+    "reason": "眼镜男生在木柱/栏杆旁，面露惊恐、双眼圆睁、张口、冒冷汗并退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.58,
+     4.0,
+     5.0
+    ],
+    "reason": "宽景中女生与眼镜男生同处一个画面，女生站立、双臂交叉，面向男生。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     3.08,
+     3.33,
+     3.58
+    ],
+    "reason": "男生惊恐特写里可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     3.58,
+     7.46
+    ],
+    "reason": "人物身份与画风基本一致，但女生手臂与手中长棍的结构在宽景中显得僵硬、有粘连感。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.58,
+     5.0
+    ],
+    "reason": "男生的受惊反应与女生抱臂对峙均连贯发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.58,
+     7.46
+    ],
+    "reason": "宽景中女生手臂与长棍交叉处有结构粘连；无明显文字或道具凭空出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c1w2-probe",
+    "seen": "宽景中女生手里另有一根长棍/木刀，未见小木棍打到男生后脑；柱上木刀在特写中可见。",
+    "evidence": [
+     3.08,
+     3.58
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

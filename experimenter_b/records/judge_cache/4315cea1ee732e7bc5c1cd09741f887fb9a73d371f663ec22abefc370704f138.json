@@ -1,0 +1,96 @@
+{
+ "key": "4315cea1ee732e7bc5c1cd09741f887fb9a73d371f663ec22abefc370704f138",
+ "tag": "R07/elf3/seam/s1c3->s2c1/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 339,
+  "total_tokens": 5102,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 6.09,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c3->s2c1\", \"before\": {\"people\": \"银发长耳精灵（紫色露背长裙），棕色圆鸟（无衣物）\", \"objects\": \"无特殊物品，地面有音符特效\", \"scene\": \"沙地，左侧有棕榈叶\"}, \"after\": {\"people\": \"银发长耳精灵（仅见手部，紫色袖口），远处剪影（帽子状和圆球状）\", \"objects\": \"无\", \"scene\": \"蓝色天空背景，悬崖边缘\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段为银发精灵和棕色鸟，后段仅出现紫色袖口的手部，远处剪影与前段人物特征不符（与漫画逻辑略有出入）\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段精灵在指引、鸟在跳舞，后段突然变为伸手特写和远处剪影，动作完全断裂\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [5.0], \"evidence_after\": [0.75], \"reason\": \"前段为沙地棕榈树旁，后段为悬崖边缘，空间背景突变且缺乏过渡\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:15:53Z",
+ "parsed": {
+  "id": "elf3-s1c3->s2c1",
+  "before": {
+   "people": "银发长耳精灵（紫色露背长裙），棕色圆鸟（无衣物）",
+   "objects": "无特殊物品，地面有音符特效",
+   "scene": "沙地，左侧有棕榈叶"
+  },
+  "after": {
+   "people": "银发长耳精灵（仅见手部，紫色袖口），远处剪影（帽子状和圆球状）",
+   "objects": "无",
+   "scene": "蓝色天空背景，悬崖边缘"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为银发精灵和棕色鸟，后段仅出现紫色袖口的手部，远处剪影与前段人物特征不符（与漫画逻辑略有出入）"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段精灵在指引、鸟在跳舞，后段突然变为伸手特写和远处剪影，动作完全断裂"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.75
+    ],
+    "reason": "前段为沙地棕榈树旁，后段为悬崖边缘，空间背景突变且缺乏过渡"
+   }
+  ],
+  "review_needed": true
+ }
+}

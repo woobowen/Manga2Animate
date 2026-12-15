@@ -1,0 +1,68 @@
+{
+ "key": "fd8b2631ce65d732b4c62371395a35d494fb0fb35d2bf88a2e7337bbc48af3ef",
+ "tag": "R063ctl/J4-observe/s2c3__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6666,
+  "completion_tokens": 294,
+  "total_tokens": 6960,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6538
+ },
+ "elapsed_s": 4.75,
+ "n_images": 31,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__benign_crf32",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.92, \"people\": [\"戴眼镜的黑发少年，穿白色衬衫，表情从闭眼咬牙变为睁大眼睛张嘴喊叫，双手放在木栏上\"], \"props\": [\"少年：无\", \"木棍：1根，木质，浅棕色，从左侧伸入\"], \"scene\": \"木制建筑内部，有木柱和栏杆，背景有速度线\", \"text\": \"无\"}, {\"t0\": 1.04, \"t1\": 4.0, \"people\": [\"黑发齐刘海少女，穿白色上衣和深色百褶裙，双手抱胸站立，表情微笑\", \"戴眼镜的黑发少年，背对镜头，白衬衫，头发竖起，侧脸有汗滴\"], \"props\": [\"少女：1根木质浅棕色棍棒，搭在肩上\", \"少年：无\"], \"scene\": \"户外木制走廊，背景为蓝天白云，右侧有木柱和横木\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 1.04, \"t1\": 1.29, \"region\": \"右中\", \"what\": \"少女后颈处有长条形物体从木柱后伸出，到F14时该物体从画面中消失\", \"confidence\": \"中\"}]}",
+ "time_utc": "2026-12-12T16:20:36Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 0.92,
+    "people": [
+     "戴眼镜的黑发少年，穿白色衬衫，表情从闭眼咬牙变为睁大眼睛张嘴喊叫，双手放在木栏上"
+    ],
+    "props": [
+     "少年：无",
+     "木棍：1根，木质，浅棕色，从左侧伸入"
+    ],
+    "scene": "木制建筑内部，有木柱和栏杆，背景有速度线",
+    "text": "无"
+   },
+   {
+    "t0": 1.04,
+    "t1": 4.0,
+    "people": [
+     "黑发齐刘海少女，穿白色上衣和深色百褶裙，双手抱胸站立，表情微笑",
+     "戴眼镜的黑发少年，背对镜头，白衬衫，头发竖起，侧脸有汗滴"
+    ],
+    "props": [
+     "少女：1根木质浅棕色棍棒，搭在肩上",
+     "少年：无"
+    ],
+    "scene": "户外木制走廊，背景为蓝天白云，右侧有木柱和横木",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 1.04,
+    "t1": 1.29,
+    "region": "右中",
+    "what": "少女后颈处有长条形物体从木柱后伸出，到F14时该物体从画面中消失",
+    "confidence": "中"
+   }
+  ]
+ }
+}

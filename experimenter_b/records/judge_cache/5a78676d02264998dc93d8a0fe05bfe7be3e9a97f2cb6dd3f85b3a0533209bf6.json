@@ -1,0 +1,105 @@
+{
+ "key": "5a78676d02264998dc93d8a0fe05bfe7be3e9a97f2cb6dd3f85b3a0533209bf6",
+ "tag": "R07/elf3/seam/s2c2->s3c3/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5120,
+  "completion_tokens": 353,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.93,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2->s3c3\", \"before\": {\"people\": \"精灵少女（银色长发、精灵耳、紫色耳坠）\", \"objects\": \"无\", \"scene\": \"无明确背景，近景面部特写\"}, \"after\": {\"people\": \"黑发少年（蓝色上衣、黑色长裤、持有长剑）\", \"objects\": \"长剑（少年持有）, 烟雾及飞行的多只似鸡生物\", \"scene\": \"尘土飞扬的旷野\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [0.0, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧为不同人物，不适用于延续性判断。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [0.0, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为角色静止惊讶反应，后段为奔跑动态场景，不存在同一动作或物品状态的延续。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [0.0, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为反应转揭示。前段结尾为精灵少女惊讶表情，后段开头立即扩大景别揭示黑发少年被怪物追逐的场面，完全符合‘惊讶之后揭示追逐场面’的预期。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:47:19Z",
+ "parsed": {
+  "id": "elf3-s2c2->s3c3",
+  "before": {
+   "people": "精灵少女（银色长发、精灵耳、紫色耳坠）",
+   "objects": "无",
+   "scene": "无明确背景，近景面部特写"
+  },
+  "after": {
+   "people": "黑发少年（蓝色上衣、黑色长裤、持有长剑）",
+   "objects": "长剑（少年持有）, 烟雾及飞行的多只似鸡生物",
+   "scene": "尘土飞扬的旷野"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     0.0,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧为不同人物，不适用于延续性判断。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     0.0,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为角色静止惊讶反应，后段为奔跑动态场景，不存在同一动作或物品状态的延续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     0.0,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为反应转揭示。前段结尾为精灵少女惊讶表情，后段开头立即扩大景别揭示黑发少年被怪物追逐的场面，完全符合‘惊讶之后揭示追逐场面’的预期。"
+   }
+  ],
+  "review_needed": false
+ }
+}

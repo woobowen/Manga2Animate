@@ -1,0 +1,137 @@
+{
+ "key": "6c80c70089b49a63f725e3377ed35ca7e36866184f19795151c3ccf28fa585cb",
+ "tag": "R04/base/seg/s2c1/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7611,
+  "completion_tokens": 460,
+  "total_tokens": 8071,
+  "prompt_tokens_details": {
+   "cached_tokens": 7424
+  },
+  "prompt_cache_hit_tokens": 7424,
+  "prompt_cache_miss_tokens": 187
+ },
+ "elapsed_s": 7.01,
+ "n_images": 32,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.1667,
+   0.25,
+   0.2917,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.75,
+   2.25,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.62], \"reason\": \"F02–F10 中戴眼镜的男生扒着木栏，瞪眼张嘴、满头大汗，表现出受惊退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.75, 1.25], \"reason\": \"F12–F24 的宽景中，女生抱臂站在男生对面，两人同处一个画面。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.12, 0.17], \"reason\": \"F02–F05 中男生惊恐特写时，左侧木柱上可见木刀刀尖插入。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [0.62, 0.75], \"reason\": \"F10 眼镜男生面部比例明显失真，与前后帧及角色设定不一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.12, 4.0], \"reason\": \"木刀插柱、男生受惊、女生抱臂对峙的动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.79, 0.92], \"reason\": \"F13–F14 木刀从画面左侧凭空伸入男生脑后，无连贯的接触或插入过程。\"}], \"observations\": [{\"id\": \"lovehina-s2c1-probe\", \"seen\": \"F13–F14 一根木棍状物体从画面左侧伸到男生后脑附近，未清楚显示击打接触；随后 F15 男生头发竖起。\", \"evidence\": [0.79, 0.92, 1.04]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:37:40Z",
+ "parsed": {
+  "id": "lovehina-s2c1",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.62
+    ],
+    "reason": "F02–F10 中戴眼镜的男生扒着木栏，瞪眼张嘴、满头大汗，表现出受惊退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     1.25
+    ],
+    "reason": "F12–F24 的宽景中，女生抱臂站在男生对面，两人同处一个画面。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.17
+    ],
+    "reason": "F02–F05 中男生惊恐特写时，左侧木柱上可见木刀刀尖插入。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     0.62,
+     0.75
+    ],
+    "reason": "F10 眼镜男生面部比例明显失真，与前后帧及角色设定不一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.12,
+     4.0
+    ],
+    "reason": "木刀插柱、男生受惊、女生抱臂对峙的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.79,
+     0.92
+    ],
+    "reason": "F13–F14 木刀从画面左侧凭空伸入男生脑后，无连贯的接触或插入过程。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1-probe",
+    "seen": "F13–F14 一根木棍状物体从画面左侧伸到男生后脑附近，未清楚显示击打接触；随后 F15 男生头发竖起。",
+    "evidence": [
+     0.79,
+     0.92,
+     1.04
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

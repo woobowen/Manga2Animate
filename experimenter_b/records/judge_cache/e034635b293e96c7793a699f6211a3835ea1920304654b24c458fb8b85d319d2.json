@@ -1,0 +1,137 @@
+{
+ "key": "e034635b293e96c7793a699f6211a3835ea1920304654b24c458fb8b85d319d2",
+ "tag": "R02d/v3/J2/b/paper/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6705,
+  "total_tokens": 7146,
+  "completion_tokens": 441,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5660
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 29.8,
+ "n_images": 28,
+ "meta": {
+  "video": "paper",
+  "segment": 1,
+  "rep": "b",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.75,
+   3.8333
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.5], \"reason\": \"开场近景清晰展示齐刘海黑发女生的眼睛，目光紧锁、警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [3.0, 3.12, 3.71], \"reason\": \"女生从3.0秒起挥举木刀前冲发力，并非静止站立。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 2.5], \"reason\": \"画面右侧栏杆后可见戴圆眼镜的男生探出头部。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.0], \"reason\": \"黑发齐刘海女生与眼镜男生的人物特征、画风均与原设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.0, 3.12, 3.71], \"reason\": \"女生从举刀、前冲至挥砍的动作过程连贯完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.0, 3.5], \"reason\": \"人物肢体与面部无明显崩坏，但右侧深色刀袋在挥动过程中拉伸变形，且出现文字（帧底字幕/水印）。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg1-probe\", \"seen\": \"深色刀袋在画面右侧下垂，未见明显落向地板的动作，后续帧中仍悬浮于空中。\", \"evidence\": [3.0, 3.33, 3.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:54:19Z",
+ "parsed": {
+  "id": "lovehina-paper-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5
+    ],
+    "reason": "开场近景清晰展示齐刘海黑发女生的眼睛，目光紧锁、警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     3.0,
+     3.12,
+     3.71
+    ],
+    "reason": "女生从3.0秒起挥举木刀前冲发力，并非静止站立。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.5
+    ],
+    "reason": "画面右侧栏杆后可见戴圆眼镜的男生探出头部。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.0
+    ],
+    "reason": "黑发齐刘海女生与眼镜男生的人物特征、画风均与原设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.0,
+     3.12,
+     3.71
+    ],
+    "reason": "女生从举刀、前冲至挥砍的动作过程连贯完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.0,
+     3.5
+    ],
+    "reason": "人物肢体与面部无明显崩坏，但右侧深色刀袋在挥动过程中拉伸变形，且出现文字（帧底字幕/水印）。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg1-probe",
+    "seen": "深色刀袋在画面右侧下垂，未见明显落向地板的动作，后续帧中仍悬浮于空中。",
+    "evidence": [
+     3.0,
+     3.33,
+     3.5
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "b",
+ "facts_version": "3",
+ "backfilled": true
+}

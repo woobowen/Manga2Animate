@@ -1,0 +1,148 @@
+{
+ "key": "203f53ffeac03d41481fbe6809344b15c4bac170cf99be486bf35e24821cdfd4",
+ "tag": "R07/lovehina/seg/D01c2w2/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6319,
+  "total_tokens": 6900,
+  "completion_tokens": 581,
+  "prompt_tokens_details": {
+   "cached_tokens": 6144,
+   "image_tokens": 5095
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.5,
+ "n_images": 25,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.5833,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5833,
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.5833,
+   7.9167
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c2w2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.08, 4.21, 4.33], \"reason\": \"F03-F05 中，眼镜男生贴着木柱，睁大眼睛、张大嘴，表情非常惊恐，展现出受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.71, 4.83, 6.08], \"reason\": \"从 F08 开始到 F22 的较宽镜头中，女生双手抱臂站在男生对面，面向他，男生也处在同一画面内。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.08, 4.21, 4.33], \"reason\": \"在男生惊恐的特写中，一根木刀般的长形物插进他脸旁的木柱，并伴有木屑飞溅。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.08, 4.71, 7.92], \"reason\": \"眼镜男生与女生的发型、服饰和面部特征在整段视频中保持一致，画风接近动画设定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.08, 4.71, 7.92], \"reason\": \"男生的受惊特写、同框对峙以及女生的抱臂姿态都按本段应有的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [4.96, 5.08, 5.58, 6.08, 6.21, 6.33, 6.46, 6.58, 6.71, 6.83, 6.96, 7.08, 7.58], \"reason\": \"从 F10 到 F22 中，男生脸旁那根从木柱里伸出的木刀与女生手中拿着的长木刀同时存在，并且位置悬浮、没有接触支撑，存在道具重复和凭空出现的问题。\"}], \"observations\": [{\"id\": \"lovehina-D01c2w2-probe\", \"seen\": \"没有看到小木棍直接打到男生后脑，只看到木刀插进木柱，以及男生脸旁悬浮着另一根木刀。\", \"evidence\": [4.08, 4.71]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T03:27:37Z",
+ "parsed": {
+  "id": "lovehina-D01c2w2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.08,
+     4.21,
+     4.33
+    ],
+    "reason": "F03-F05 中，眼镜男生贴着木柱，睁大眼睛、张大嘴，表情非常惊恐，展现出受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.71,
+     4.83,
+     6.08
+    ],
+    "reason": "从 F08 开始到 F22 的较宽镜头中，女生双手抱臂站在男生对面，面向他，男生也处在同一画面内。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.08,
+     4.21,
+     4.33
+    ],
+    "reason": "在男生惊恐的特写中，一根木刀般的长形物插进他脸旁的木柱，并伴有木屑飞溅。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.08,
+     4.71,
+     7.92
+    ],
+    "reason": "眼镜男生与女生的发型、服饰和面部特征在整段视频中保持一致，画风接近动画设定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.08,
+     4.71,
+     7.92
+    ],
+    "reason": "男生的受惊特写、同框对峙以及女生的抱臂姿态都按本段应有的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.96,
+     5.08,
+     5.58,
+     6.08,
+     6.21,
+     6.33,
+     6.46,
+     6.58,
+     6.71,
+     6.83,
+     6.96,
+     7.08,
+     7.58
+    ],
+    "reason": "从 F10 到 F22 中，男生脸旁那根从木柱里伸出的木刀与女生手中拿着的长木刀同时存在，并且位置悬浮、没有接触支撑，存在道具重复和凭空出现的问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c2w2-probe",
+    "seen": "没有看到小木棍直接打到男生后脑，只看到木刀插进木柱，以及男生脸旁悬浮着另一根木刀。",
+    "evidence": [
+     4.08,
+     4.71
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

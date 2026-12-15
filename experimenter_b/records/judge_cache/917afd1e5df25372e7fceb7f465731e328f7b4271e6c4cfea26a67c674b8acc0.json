@@ -1,0 +1,46 @@
+{
+ "key": "917afd1e5df25372e7fceb7f465731e328f7b4271e6c4cfea26a67c674b8acc0",
+ "tag": "R07/elf3/L1b/s3c2/0.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1960,
+  "total_tokens": 2118,
+  "completion_tokens": 158,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 1408
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 21.32,
+ "n_images": 7,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "t": 0.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.0, \"content\": \"右上角框内几乎为纯蓝色天空，无物体或人物，前后帧保持稳定。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.0, \"t1\": 0.25, \"region\": \"右上角（x 1051–1097，y 0–45）\", \"evidence\": \"框内仅见蓝天背景，既无角色也无道具；分镜格中天空区域也对应蓝色背景，前后帧无异常变化。\", \"reason\": \"标记区域为纯天空背景，属于构图/背景细节的正常差异，未出现凭空物体或持续矛盾。\"}",
+ "time_utc": "2026-12-13T05:45:17Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.0,
+    "content": "右上角框内几乎为纯蓝色天空，无物体或人物，前后帧保持稳定。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.0,
+  "t1": 0.25,
+  "region": "右上角（x 1051–1097，y 0–45）",
+  "evidence": "框内仅见蓝天背景，既无角色也无道具；分镜格中天空区域也对应蓝色背景，前后帧无异常变化。",
+  "reason": "标记区域为纯天空背景，属于构图/背景细节的正常差异，未出现凭空物体或持续矛盾。"
+ }
+}

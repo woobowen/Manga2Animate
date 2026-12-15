@@ -1,0 +1,107 @@
+{
+ "key": "e080de68f8709c292bfe305a22ef93c2bbdc7a962cdf0a559eda371296ad17e3",
+ "tag": "R02b/J1/repeat2/seam23/c1->c2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4188,
+  "total_tokens": 4633,
+  "completion_tokens": 445,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.18,
+ "n_images": 17,
+ "meta": {
+  "kind": "seam",
+  "from_seg": 2,
+  "a": "c1",
+  "b": "c2",
+  "variant": "J1",
+  "rep": "repeat2",
+  "frame_times": [
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.2083,
+   7.3333,
+   7.4583,
+   7.9583,
+   8.0833,
+   8.2083,
+   8.3333,
+   8.4583,
+   8.5833,
+   8.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-seam23-c1-c2\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣，深蓝/黑色百褶裙，双臂交叉站立；男生：黑色短发，戴眼镜，白色衬衫，背对镜头，双手扶木栏，表情惊恐。\", \"objects\": \"木刀（女生肩后/手持，归属女生）；木栏/木梁（男生附近，归属场景）。\", \"scene\": \"户外木制走廊/庭院，蓝天白云，光线明亮。\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣（近景仅见领口），表情严肃，嘴部微张。\", \"objects\": \"木刀（女生肩侧/手持，归属女生）。\", \"scene\": \"背景为淡去/灰白色，符合特写换背景。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [6.71, 7.46], \"evidence_after\": [7.96, 8.71], \"reason\": \"两侧女生均为黑色长直发齐刘海、白色上衣，身份与服饰一致；男生未入镜属于允许变化。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [6.71, 7.46], \"evidence_after\": [7.96, 8.71], \"reason\": \"前段女生双臂交叉且木刀置于肩后，后段特写仅见肩侧木刀，交叉手臂不可见，状态有轻微不连续但无直接矛盾。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [6.71, 7.46], \"evidence_after\": [7.96, 8.71], \"reason\": \"由对峙中景切至女生特写，属于对峙转特写，背景淡去为允许变化，空间逻辑成立。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:48:09Z",
+ "parsed": {
+  "id": "lovehina-seam23-c1-c2",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，白色上衣，深蓝/黑色百褶裙，双臂交叉站立；男生：黑色短发，戴眼镜，白色衬衫，背对镜头，双手扶木栏，表情惊恐。",
+   "objects": "木刀（女生肩后/手持，归属女生）；木栏/木梁（男生附近，归属场景）。",
+   "scene": "户外木制走廊/庭院，蓝天白云，光线明亮。"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，白色上衣（近景仅见领口），表情严肃，嘴部微张。",
+   "objects": "木刀（女生肩侧/手持，归属女生）。",
+   "scene": "背景为淡去/灰白色，符合特写换背景。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "两侧女生均为黑色长直发齐刘海、白色上衣，身份与服饰一致；男生未入镜属于允许变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "前段女生双臂交叉且木刀置于肩后，后段特写仅见肩侧木刀，交叉手臂不可见，状态有轻微不连续但无直接矛盾。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     6.71,
+     7.46
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "由对峙中景切至女生特写，属于对峙转特写，背景淡去为允许变化，空间逻辑成立。"
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1-seam",
+ "sample_id": "repeat2",
+ "facts_version": "2",
+ "backfilled": true
+}

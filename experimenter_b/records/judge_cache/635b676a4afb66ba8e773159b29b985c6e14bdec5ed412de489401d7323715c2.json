@@ -1,0 +1,111 @@
+{
+ "key": "635b676a4afb66ba8e773159b29b985c6e14bdec5ed412de489401d7323715c2",
+ "tag": "R063/J4/s1c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7384,
+  "total_tokens": 7906,
+  "completion_tokens": 522,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 5660
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.95,
+ "n_images": 28,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"开场帧显示齐刘海黑发女生的脸部近景，皱眉斜视，目光警觉怀疑。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PARTIAL\", \"evidence\": [2.67, 3.25], \"reason\": \"女生双手举刀过肩摆出挥刀架势并喊叫，但视频中未见明显前冲或挥出动作，仅呈现起始姿态。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"画面右侧可见戴圆框眼镜、黑发白衬衫的男生躲在木栏杆后露出上半身。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.67], \"reason\": \"女生齐刘海黑长直、男生眼镜白衬衫，画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.67, 4.0], \"reason\": \"女生举刀过肩的架势完整，但未看到前冲或挥出的过程与结果，动作偏静态。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.67, 4.0], \"reason\": \"深色刀袋背带悬空、包体无支撑漂浮在右侧，伴随速度线，属于物体无支撑悬浮问题。\"}], \"observations\": [{\"id\": \"lovehina-s1c2-probe\", \"seen\": \"深色长条刀袋在2.67秒至4.0秒间悬浮于画面右侧，背带甩动，无持有人，且未见落下着地的过程。\", \"evidence\": [2.67, 4.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.67, \"t1\": 4.0, \"region\": \"右中\", \"evidence\": \"深色长条包无持有人悬浮，背带悬空甩动，包体在空中漂浮。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T15:58:49Z",
+ "parsed": {
+  "id": "lovehina-s1c2",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "开场帧显示齐刘海黑发女生的脸部近景，皱眉斜视，目光警觉怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     2.67,
+     3.25
+    ],
+    "reason": "女生双手举刀过肩摆出挥刀架势并喊叫，但视频中未见明显前冲或挥出动作，仅呈现起始姿态。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "画面右侧可见戴圆框眼镜、黑发白衬衫的男生躲在木栏杆后露出上半身。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.67
+    ],
+    "reason": "女生齐刘海黑长直、男生眼镜白衬衫，画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.67,
+     4.0
+    ],
+    "reason": "女生举刀过肩的架势完整，但未看到前冲或挥出的过程与结果，动作偏静态。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.67,
+     4.0
+    ],
+    "reason": "深色刀袋背带悬空、包体无支撑漂浮在右侧，伴随速度线，属于物体无支撑悬浮问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c2-probe",
+    "seen": "深色长条刀袋在2.67秒至4.0秒间悬浮于画面右侧，背带甩动，无持有人，且未见落下着地的过程。",
+    "evidence": [
+     2.67,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.67,
+    "t1": 4.0,
+    "region": "右中",
+    "evidence": "深色长条包无持有人悬浮，背带悬空甩动，包体在空中漂浮。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

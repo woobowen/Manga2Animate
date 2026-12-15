@@ -1,0 +1,59 @@
+{
+ "key": "912681f30f1d71a3c3bca419f2d82ed84a0b5bad8f88df22f837f025ce7e8ce8",
+ "tag": "R07/kick/SPEC/s1c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 666,
+  "completion_tokens": 342,
+  "total_tokens": 1008,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 666
+ },
+ "elapsed_s": 2.54,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"第一镜头：画面中央恰好一个主要物体（旋转圆柱体），周围有弧形运动线和小块碎片；允许碎片；音效文字可缺席\", \"status\": \"CONSISTENT\", \"quote\": \"白色背景，一个灰色圆柱体在旋转，周围有线条和碎片\", \"t0\": 0.0, \"t1\": 1.75}, {\"spec\": \"房间内恰好三个人：中间一名女孩、左侧一名男子、右侧一名男子（若摄影裁掉人物则 NOT_OBSERVED，不算冲突）\", \"status\": \"CONSISTENT\", \"quote\": \"男性：棕色短发，深色西装、白衬衫、蓝领带，愤怒，奔跑；男性：棕色短发，深色西装、白衬衫、蓝领带，抱头蹲下；女孩：黑色双马尾，米色外套、深色裙子，站立\", \"t0\": 1.88, \"t1\": 3.75}, {\"spec\": \"下落物体：一个巨大的、开裂的圆柱形物体从右上方下落，周围有下落碎片（方向可镜像）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"角色1（女孩）：黑色长发双马尾（头发可部分被遮挡）\", \"status\": \"CONSISTENT\", \"quote\": \"女孩：黑色双马尾，米色外套、深色裙子，站立\", \"t0\": 1.88, \"t1\": 3.75}]}",
+ "time_utc": "2026-12-13T05:39:18Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "第一镜头：画面中央恰好一个主要物体（旋转圆柱体），周围有弧形运动线和小块碎片；允许碎片；音效文字可缺席",
+    "status": "CONSISTENT",
+    "quote": "白色背景，一个灰色圆柱体在旋转，周围有线条和碎片",
+    "t0": 0.0,
+    "t1": 1.75
+   },
+   {
+    "spec": "房间内恰好三个人：中间一名女孩、左侧一名男子、右侧一名男子（若摄影裁掉人物则 NOT_OBSERVED，不算冲突）",
+    "status": "CONSISTENT",
+    "quote": "男性：棕色短发，深色西装、白衬衫、蓝领带，愤怒，奔跑；男性：棕色短发，深色西装、白衬衫、蓝领带，抱头蹲下；女孩：黑色双马尾，米色外套、深色裙子，站立",
+    "t0": 1.88,
+    "t1": 3.75
+   },
+   {
+    "spec": "下落物体：一个巨大的、开裂的圆柱形物体从右上方下落，周围有下落碎片（方向可镜像）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "角色1（女孩）：黑色长发双马尾（头发可部分被遮挡）",
+    "status": "CONSISTENT",
+    "quote": "女孩：黑色双马尾，米色外套、深色裙子，站立",
+    "t0": 1.88,
+    "t1": 3.75
+   }
+  ]
+ }
+}

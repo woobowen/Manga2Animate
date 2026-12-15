@@ -1,0 +1,69 @@
+{
+ "key": "9ce36f8f6fbfd4a33dcea539a3a722c19250966ff77847defb757e3d085c3be7",
+ "tag": "R063/J4-observe/s1c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6057,
+  "total_tokens": 6348,
+  "completion_tokens": 291,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5376
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 19.28,
+ "n_images": 28,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.5, \"people\": [\"左侧：黑色长直发齐刘海，表情严肃皱眉，侧脸特写，静止；右侧：黑色短发戴圆框眼镜，穿白色短袖，趴在栏杆上，嘴张开，额头有汗滴，表情惊慌\"], \"props\": [\"右侧人物：无可见道具\"], \"scene\": \"日式木制走廊/缘侧，外面是蓝天和绿色山丘\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 4.0, \"people\": [\"黑色长直发齐刘海，穿白色短袖上衣和深色百褶裙，表情愤怒张嘴，双手持木刀作挥砍姿势\"], \"props\": [\"黑色长发人物：1把木色木刀，握在右手中\", \"黑色长发人物：1个深蓝/黑色带背带的包，悬浮在右侧空中\"], \"scene\": \"白色背景，带有密集的黑色速度线特效\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.5, \"t1\": 4.0, \"region\": \"右中\", \"what\": \"深蓝色包在没有被手持的情况下悬浮在空中，且位置随帧轻微变化\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:01:05Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.5,
+    "people": [
+     "左侧：黑色长直发齐刘海，表情严肃皱眉，侧脸特写，静止；右侧：黑色短发戴圆框眼镜，穿白色短袖，趴在栏杆上，嘴张开，额头有汗滴，表情惊慌"
+    ],
+    "props": [
+     "右侧人物：无可见道具"
+    ],
+    "scene": "日式木制走廊/缘侧，外面是蓝天和绿色山丘",
+    "text": "无"
+   },
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "people": [
+     "黑色长直发齐刘海，穿白色短袖上衣和深色百褶裙，表情愤怒张嘴，双手持木刀作挥砍姿势"
+    ],
+    "props": [
+     "黑色长发人物：1把木色木刀，握在右手中",
+     "黑色长发人物：1个深蓝/黑色带背带的包，悬浮在右侧空中"
+    ],
+    "scene": "白色背景，带有密集的黑色速度线特效",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "region": "右中",
+    "what": "深蓝色包在没有被手持的情况下悬浮在空中，且位置随帧轻微变化",
+    "confidence": "高"
+   }
+  ]
+ }
+}

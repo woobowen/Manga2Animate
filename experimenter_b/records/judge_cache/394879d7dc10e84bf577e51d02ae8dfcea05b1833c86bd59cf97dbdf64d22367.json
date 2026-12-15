@@ -1,0 +1,140 @@
+{
+ "key": "394879d7dc10e84bf577e51d02ae8dfcea05b1833c86bd59cf97dbdf64d22367",
+ "tag": "R07/elf3/seg/s3c1/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8615,
+  "completion_tokens": 551,
+  "total_tokens": 9166,
+  "prompt_tokens_details": {
+   "cached_tokens": 8448
+  },
+  "prompt_cache_hit_tokens": 8448,
+  "prompt_cache_miss_tokens": 167
+ },
+ "elapsed_s": 6.78,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s3c1\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.50, 2.50],\n      \"reason\": \"从 F04 到 F19 可见男孩在前方奔跑，身后有数只张大嘴的生物追赶。\"\n    },\n    {\n      \"id\": \"elf3-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [3.12],\n      \"reason\": \"F25 及之后画面中，左侧出现一只眼睛为叉形的生物。\"\n    },\n    {\n      \"id\": \"elf3-S3-F3\",\n      \"status\": \"PARTIAL\",\n      \"evidence\": [2.62, 3.12],\n      \"reason\": \"F21-F23 男孩挥剑跃起，F25 起男孩在被打倒的生物旁边，但挥剑动作与生物同框未直接衔接，中间为黑屏闪光（F24）。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"0.5\",\n      \"evidence\": [0.00, 1.00, 3.12],\n      \"reason\": \"男孩画风基本符合设定，但 F01-F19 中男孩腰间除手中长剑外，还多出一把未拔出的刀/剑鞘，与分镜中只有一把剑不符。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [1.00, 2.62, 3.12],\n      \"reason\": \"男孩奔跑逃跑、挥剑跃起以及生物被打倒的结果均有呈现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [0.00, 2.62, 3.12],\n      \"reason\": \"F01-F19 男孩腰间出现多余的道具（第二把刀/剑鞘），F21-F23 挥剑时宝剑形状与握持方式局部崩坏。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-s3c1-probe\",\n      \"seen\": \"F04-F19 可见 4 只张着嘴的追赶生物（3 只绿色，1 只棕色）。\",\n      \"evidence\": [0.50, 1.50]\n    }\n  ],\n  \"review_needed\": true\n}",
+ "time_utc": "2026-12-13T05:09:21Z",
+ "parsed": {
+  "id": "elf3-s3c1",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.5,
+     2.5
+    ],
+    "reason": "从 F04 到 F19 可见男孩在前方奔跑，身后有数只张大嘴的生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12
+    ],
+    "reason": "F25 及之后画面中，左侧出现一只眼睛为叉形的生物。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PARTIAL",
+    "evidence": [
+     2.62,
+     3.12
+    ],
+    "reason": "F21-F23 男孩挥剑跃起，F25 起男孩在被打倒的生物旁边，但挥剑动作与生物同框未直接衔接，中间为黑屏闪光（F24）。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     1.0,
+     3.12
+    ],
+    "reason": "男孩画风基本符合设定，但 F01-F19 中男孩腰间除手中长剑外，还多出一把未拔出的刀/剑鞘，与分镜中只有一把剑不符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.0,
+     2.62,
+     3.12
+    ],
+    "reason": "男孩奔跑逃跑、挥剑跃起以及生物被打倒的结果均有呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     2.62,
+     3.12
+    ],
+    "reason": "F01-F19 男孩腰间出现多余的道具（第二把刀/剑鞘），F21-F23 挥剑时宝剑形状与握持方式局部崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c1-probe",
+    "seen": "F04-F19 可见 4 只张着嘴的追赶生物（3 只绿色，1 只棕色）。",
+    "evidence": [
+     0.5,
+     1.5
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

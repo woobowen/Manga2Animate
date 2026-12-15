@@ -1,0 +1,136 @@
+{
+ "key": "45e870c52a4f9d07e9ecfe395a0c7d17f816595f1ab4d58dec9a28a99217b124",
+ "tag": "R07/kick/seg/s1c1/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8443,
+  "total_tokens": 8871,
+  "completion_tokens": 428,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 7252
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.63,
+ "n_images": 36,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [4.12, 4.5], \"reason\": \"双马尾女孩的瞳孔向上看，显示她的视线朝上。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [1.88, 3.0], \"reason\": \"画格右上方可见一个大型带裂纹的圆柱体，向站在地板上的女孩方向倾斜落下。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 4.5], \"reason\": \"角色与设定一致：双马尾女孩穿连帽衫，且两位穿西装的成年男子均在出现期间保持相同外观。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [1.88, 4.25], \"reason\": \"展示了女孩抬头且圆柱体下落，但缺少从圆柱体靠近到可能发生接触的清晰连续性，因此完整的落下动作无法完全确认。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [4.12, 5.0], \"reason\": \"特写镜头（4.12–5.0 秒）可见眼泪和画面边缘，但眼睛/面部保持完整；然而从全景（约 1.88–4.0 秒）切到极近特写的过渡有些突兀，削弱了整体画面连续性。\"}], \"observations\": [{\"id\": \"kick-s1c1-probe\", \"seen\": \"第 1 格中的小圆柱形物体在空中翻滚；随后几个画格中，大型圆柱形物体向女孩上方落下。\", \"evidence\": [0.0, 0.75, 1.25, 1.88, 2.12]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:48:30Z",
+ "parsed": {
+  "id": "kick-s1c1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     4.12,
+     4.5
+    ],
+    "reason": "双马尾女孩的瞳孔向上看，显示她的视线朝上。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     1.88,
+     3.0
+    ],
+    "reason": "画格右上方可见一个大型带裂纹的圆柱体，向站在地板上的女孩方向倾斜落下。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.5
+    ],
+    "reason": "角色与设定一致：双马尾女孩穿连帽衫，且两位穿西装的成年男子均在出现期间保持相同外观。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.88,
+     4.25
+    ],
+    "reason": "展示了女孩抬头且圆柱体下落，但缺少从圆柱体靠近到可能发生接触的清晰连续性，因此完整的落下动作无法完全确认。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.12,
+     5.0
+    ],
+    "reason": "特写镜头（4.12–5.0 秒）可见眼泪和画面边缘，但眼睛/面部保持完整；然而从全景（约 1.88–4.0 秒）切到极近特写的过渡有些突兀，削弱了整体画面连续性。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c1-probe",
+    "seen": "第 1 格中的小圆柱形物体在空中翻滚；随后几个画格中，大型圆柱形物体向女孩上方落下。",
+    "evidence": [
+     0.0,
+     0.75,
+     1.25,
+     1.88,
+     2.12
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

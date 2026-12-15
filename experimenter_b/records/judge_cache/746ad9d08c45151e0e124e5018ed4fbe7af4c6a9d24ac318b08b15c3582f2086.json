@@ -1,0 +1,63 @@
+{
+ "key": "746ad9d08c45151e0e124e5018ed4fbe7af4c6a9d24ac318b08b15c3582f2086",
+ "tag": "R063/J4-observe/s3c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8493,
+  "completion_tokens": 187,
+  "total_tokens": 8680,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 8365
+ },
+ "elapsed_s": 4.66,
+ "n_images": 40,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.88, \"people\": [\"黑长直齐刘海女性，白色上衣，表情愤怒，张嘴说话，头部微动\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 3.0, \"t1\": 7.0, \"people\": [\"黑长直齐刘海女性，白色交领上衣，表情愤怒，双手持木刀于身前\"], \"props\": [\"女性手中：木刀1把，木质，棕色\"], \"scene\": \"白色背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 4.79, \"t1\": 7.0, \"region\": \"中心\", \"what\": \"人物脸颊出现粉红色块\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:03:56Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.88,
+    "people": [
+     "黑长直齐刘海女性，白色上衣，表情愤怒，张嘴说话，头部微动"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.0,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海女性，白色交领上衣，表情愤怒，双手持木刀于身前"
+    ],
+    "props": [
+     "女性手中：木刀1把，木质，棕色"
+    ],
+    "scene": "白色背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 4.79,
+    "t1": 7.0,
+    "region": "中心",
+    "what": "人物脸颊出现粉红色块",
+    "confidence": "高"
+   }
+  ]
+ }
+}

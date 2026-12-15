@@ -1,0 +1,135 @@
+{
+ "key": "00e9e82c7366bd094c092ea916dbf680a424ba56dedff0da2306b7751353e594",
+ "tag": "R07/kick/seg/WHc1w2/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8451,
+  "completion_tokens": 378,
+  "total_tokens": 8829,
+  "prompt_tokens_details": {
+   "cached_tokens": 8317
+  },
+  "prompt_cache_hit_tokens": 8317,
+  "prompt_cache_miss_tokens": 134
+ },
+ "elapsed_s": 5.99,
+ "n_images": 36,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   6.0,
+   6.25,
+   6.75,
+   7.25,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.0833,
+   8.125,
+   8.2083,
+   8.25,
+   8.3333,
+   8.375,
+   8.4583,
+   8.5,
+   8.5833,
+   8.7083,
+   8.75,
+   8.8333,
+   8.9583,
+   9.0833,
+   9.2083,
+   9.25,
+   9.3333,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.75,
+   9.8333,
+   9.9583,
+   10.2083
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [6.0, 6.75, 7.25], \"reason\": \"画面中女孩双眼睁大、嘴巴张开的近景清晰可见，表现出惊恐神情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [8.0, 8.25, 8.5], \"reason\": \"出现一只眼睛睁大的面部局部特写，表现出察觉到险情的紧张感。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [6.0, 8.0], \"reason\": \"女孩扎双马尾、穿浅色外套，与角色设定一致；画风无明显偏差。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [6.0, 8.0, 10.21], \"reason\": \"从惊恐近景到察觉特写，最后到脚部落地，动作衔接完整且自然。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [6.0, 8.0, 10.21], \"reason\": \"逐帧检查未发现人物崩坏、道具突变、肢体异常或画面文字。\"}], \"observations\": [{\"id\": \"kick-WHc1w2-probe\", \"seen\": \"图像中未见画外喊声对应的赶路人，仅呈现女孩近景、眼部特写及脚部特写。\", \"evidence\": [6.0, 8.0, 10.21]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:20:55Z",
+ "parsed": {
+  "id": "kick-WHc1w2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     6.0,
+     6.75,
+     7.25
+    ],
+    "reason": "画面中女孩双眼睁大、嘴巴张开的近景清晰可见，表现出惊恐神情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     8.0,
+     8.25,
+     8.5
+    ],
+    "reason": "出现一只眼睛睁大的面部局部特写，表现出察觉到险情的紧张感。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     6.0,
+     8.0
+    ],
+    "reason": "女孩扎双马尾、穿浅色外套，与角色设定一致；画风无明显偏差。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     6.0,
+     8.0,
+     10.21
+    ],
+    "reason": "从惊恐近景到察觉特写，最后到脚部落地，动作衔接完整且自然。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     6.0,
+     8.0,
+     10.21
+    ],
+    "reason": "逐帧检查未发现人物崩坏、道具突变、肢体异常或画面文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w2-probe",
+    "seen": "图像中未见画外喊声对应的赶路人，仅呈现女孩近景、眼部特写及脚部特写。",
+    "evidence": [
+     6.0,
+     8.0,
+     10.21
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

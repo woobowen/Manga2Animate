@@ -1,0 +1,144 @@
+{
+ "key": "6f7013d985733ac0f8fa1198a33144be838d2326dbfa5e93c9a33c169b37e6b7",
+ "tag": "R07/elf3/seg/s3c2/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7881,
+  "total_tokens": 8302,
+  "completion_tokens": 421,
+  "prompt_tokens_details": {
+   "cached_tokens": 7680,
+   "image_tokens": 6821
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 16.69,
+ "n_images": 31,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0833,
+   2.2083,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s3c2\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.25, 0.5, 1.58], \"reason\": \"F03 至 F19 中，男孩在前方奔跑，身后有多只张大嘴的生物在追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.96, 3.08, 4.25], \"reason\": \"F23 至 F29 中，左侧生物的眼睛变为叉形，呈被打倒的状态。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [2.83, 3.08, 3.25], \"reason\": \"F22 至 F25 中，男孩在倒下的生物旁边挥剑并跃起。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.71, 3.08], \"reason\": \"男孩的发型、服饰和画风与原始角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.25, 2.25, 3.08], \"reason\": \"奔跑、挥剑和生物被打倒的动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 2.71, 4.75], \"reason\": \"画面未出现肢体崩坏、物体凭空消失或文字字幕。\"}], \"observations\": [{\"id\": \"elf3-s3c2-probe\", \"seen\": \"追赶的生物数量约为 6 只，画面保留了可见的追赶结果。\", \"evidence\": [0.5, 1.58]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:13:32Z",
+ "parsed": {
+  "id": "elf3-s3c2",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.25,
+     0.5,
+     1.58
+    ],
+    "reason": "F03 至 F19 中，男孩在前方奔跑，身后有多只张大嘴的生物在追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.96,
+     3.08,
+     4.25
+    ],
+    "reason": "F23 至 F29 中，左侧生物的眼睛变为叉形，呈被打倒的状态。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     2.83,
+     3.08,
+     3.25
+    ],
+    "reason": "F22 至 F25 中，男孩在倒下的生物旁边挥剑并跃起。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.71,
+     3.08
+    ],
+    "reason": "男孩的发型、服饰和画风与原始角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.25,
+     2.25,
+     3.08
+    ],
+    "reason": "奔跑、挥剑和生物被打倒的动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.71,
+     4.75
+    ],
+    "reason": "画面未出现肢体崩坏、物体凭空消失或文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c2-probe",
+    "seen": "追赶的生物数量约为 6 只，画面保留了可见的追赶结果。",
+    "evidence": [
+     0.5,
+     1.58
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

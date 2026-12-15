@@ -1,0 +1,218 @@
+{
+ "select s1+s2+s3 / heldout s4+s5": {
+  "random_path_S_ref": 76.48,
+  "best_path_S_ref": 85.0,
+  "worst_path_S_ref": 68.33,
+  "sd_path_S_ref": 5.09,
+  "orders": 6,
+  "strategies": {
+   "first（不评审）": {
+    "calls": 0,
+    "tokens": 0,
+    "rounds": 0,
+    "wall_s_sim": 0.0,
+    "S_heldout": 73.33,
+    "gain_vs_random_S": -3.15,
+    "same_path_as_full_k3": 0.0,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 1
+   },
+   "full_k1": {
+    "calls": 27,
+    "tokens": 163802,
+    "rounds": 1,
+    "wall_s_sim": 219.7,
+    "S_heldout": 74.3,
+    "gain_vs_random_S": -2.18,
+    "same_path_as_full_k3": 0.0,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 3
+   },
+   "full_k2": {
+    "calls": 54,
+    "tokens": 327604,
+    "rounds": 1,
+    "wall_s_sim": 415.4,
+    "S_heldout": 72.78,
+    "gain_vs_random_S": -3.7,
+    "same_path_as_full_k3": 0.0,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 3
+   },
+   "full_k3（主实验）": {
+    "calls": 79,
+    "tokens": 481838,
+    "rounds": 1,
+    "wall_s_sim": 598.7,
+    "S_heldout": 68.33,
+    "gain_vs_random_S": -8.15,
+    "same_path_as_full_k3": 1.0,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 1
+   },
+   "lazy_k1（原按需DP）": {
+    "calls": 17.17,
+    "tokens": 116212,
+    "rounds": 6.67,
+    "wall_s_sim": 230.8,
+    "S_heldout": 74.3,
+    "gain_vs_random_S": -2.18,
+    "same_path_as_full_k3": 0.0,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 3
+   },
+   "lazy_k3（原按需DP）": {
+    "calls": 79,
+    "tokens": 481838,
+    "rounds": 10,
+    "wall_s_sim": 716.0,
+    "S_heldout": 68.33,
+    "gain_vs_random_S": -8.15,
+    "same_path_as_full_k3": 1.0,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 1
+   },
+   "uadp z1 ε0.05": {
+    "calls": 35.33,
+    "tokens": 230342,
+    "rounds": 12.5,
+    "wall_s_sim": 406.3,
+    "S_heldout": 72.78,
+    "gain_vs_random_S": -3.7,
+    "same_path_as_full_k3": 0.333,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 3
+   },
+   "uadp z1 ε0.3": {
+    "calls": 35.33,
+    "tokens": 230342,
+    "rounds": 12.5,
+    "wall_s_sim": 406.3,
+    "S_heldout": 72.78,
+    "gain_vs_random_S": -3.7,
+    "same_path_as_full_k3": 0.333,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 3
+   },
+   "uadp z0.5 ε0.3": {
+    "calls": 25.5,
+    "tokens": 158752,
+    "rounds": 8.5,
+    "wall_s_sim": 307.1,
+    "S_heldout": 73.33,
+    "gain_vs_random_S": -3.15,
+    "same_path_as_full_k3": 0.0,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 3
+   }
+  }
+ },
+ "select s3+s4+s5 / heldout s1+s2": {
+  "random_path_S_ref": 79.35,
+  "best_path_S_ref": 85.0,
+  "worst_path_S_ref": 70.0,
+  "sd_path_S_ref": 3.98,
+  "orders": 6,
+  "strategies": {
+   "first（不评审）": {
+    "calls": 0,
+    "tokens": 0,
+    "rounds": 0,
+    "wall_s_sim": 0.0,
+    "S_heldout": 78.33,
+    "gain_vs_random_S": -1.02,
+    "same_path_as_full_k3": 0.0,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 1
+   },
+   "full_k1": {
+    "calls": 27,
+    "tokens": 163724,
+    "rounds": 1,
+    "wall_s_sim": 158.5,
+    "S_heldout": 80.55,
+    "gain_vs_random_S": 1.2,
+    "same_path_as_full_k3": 0.333,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 3
+   },
+   "full_k2": {
+    "calls": 54,
+    "tokens": 327447,
+    "rounds": 1,
+    "wall_s_sim": 306.0,
+    "S_heldout": 80.0,
+    "gain_vs_random_S": 0.65,
+    "same_path_as_full_k3": 0.667,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 2
+   },
+   "full_k3（主实验）": {
+    "calls": 80,
+    "tokens": 486344,
+    "rounds": 1,
+    "wall_s_sim": 448.2,
+    "S_heldout": 80.0,
+    "gain_vs_random_S": 0.65,
+    "same_path_as_full_k3": 1.0,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 1
+   },
+   "lazy_k1（原按需DP）": {
+    "calls": 17.67,
+    "tokens": 118613,
+    "rounds": 6.67,
+    "wall_s_sim": 158.0,
+    "S_heldout": 80.55,
+    "gain_vs_random_S": 1.2,
+    "same_path_as_full_k3": 0.333,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 3
+   },
+   "lazy_k3（原按需DP）": {
+    "calls": 80,
+    "tokens": 486344,
+    "rounds": 10,
+    "wall_s_sim": 570.8,
+    "S_heldout": 80.0,
+    "gain_vs_random_S": 0.65,
+    "same_path_as_full_k3": 1.0,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 1
+   },
+   "uadp z1 ε0.05": {
+    "calls": 43,
+    "tokens": 269574,
+    "rounds": 15.17,
+    "wall_s_sim": 319.3,
+    "S_heldout": 80.28,
+    "gain_vs_random_S": 0.93,
+    "same_path_as_full_k3": 0.5,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 3
+   },
+   "uadp z1 ε0.3": {
+    "calls": 43,
+    "tokens": 269574,
+    "rounds": 15.17,
+    "wall_s_sim": 319.3,
+    "S_heldout": 80.28,
+    "gain_vs_random_S": 0.93,
+    "same_path_as_full_k3": 0.5,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 3
+   },
+   "uadp z0.5 ε0.3": {
+    "calls": 28,
+    "tokens": 170086,
+    "rounds": 9.33,
+    "wall_s_sim": 222.6,
+    "S_heldout": 80.28,
+    "gain_vs_random_S": 0.93,
+    "same_path_as_full_k3": 0.333,
+    "same_path_as_heldout_best": 0.0,
+    "distinct_paths": 4
+   }
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "key": "cb99a2130e5bffa7fdd68719dc5aa11506f4628d81bbb7dc7437f24283b4043b",
+ "tag": "R07/kick/seg/s3c2/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7937,
+  "completion_tokens": 387,
+  "total_tokens": 8324,
+  "prompt_tokens_details": {
+   "cached_tokens": 7803
+  },
+  "prompt_cache_hit_tokens": 7803,
+  "prompt_cache_miss_tokens": 134
+ },
+ "elapsed_s": 5.2,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.2083,
+   1.25,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0833,
+   2.25,
+   2.75,
+   3.25,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c2\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.75, 1.96], \"reason\": \"浅棕色的头发、身着西装并打着领带的男生，在踢击过程中做出高踢腿动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [1.96, 4.38], \"reason\": \"该男生的脚接触到圆柱形物体，该物体表面出现裂纹，随后从踢击点发生偏转。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.75, 1.96], \"reason\": \"角色的身份、衣着和整体画风与设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.83, 4.38], \"reason\": \"高踢腿的起势、接触和后续都完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.96, 4.38], \"reason\": \"第 4.5 秒及之后，圆柱形物体在画面中显得突然缺失或被不自然地裁剪。\"}], \"observations\": [{\"id\": \"kick-s3c2-probe\", \"seen\": \"接近动作在脚落地特写结束后开始，约 1.71 秒；在约 1.96 秒时发生接触。圆柱形物体随后出现裂纹并向左偏转，女孩在画面中保持可见；没有画出她脱险的过程。\", \"evidence\": [1.71, 1.96, 4.38]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:56:17Z",
+ "parsed": {
+  "id": "kick-s3c2",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     1.96
+    ],
+    "reason": "浅棕色的头发、身着西装并打着领带的男生，在踢击过程中做出高踢腿动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     1.96,
+     4.38
+    ],
+    "reason": "该男生的脚接触到圆柱形物体，该物体表面出现裂纹，随后从踢击点发生偏转。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.75,
+     1.96
+    ],
+    "reason": "角色的身份、衣着和整体画风与设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.83,
+     4.38
+    ],
+    "reason": "高踢腿的起势、接触和后续都完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.96,
+     4.38
+    ],
+    "reason": "第 4.5 秒及之后，圆柱形物体在画面中显得突然缺失或被不自然地裁剪。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c2-probe",
+    "seen": "接近动作在脚落地特写结束后开始，约 1.71 秒；在约 1.96 秒时发生接触。圆柱形物体随后出现裂纹并向左偏转，女孩在画面中保持可见；没有画出她脱险的过程。",
+    "evidence": [
+     1.71,
+     1.96,
+     4.38
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

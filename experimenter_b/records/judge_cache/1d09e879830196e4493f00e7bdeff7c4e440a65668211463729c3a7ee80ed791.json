@@ -1,0 +1,100 @@
+{
+ "key": "1d09e879830196e4493f00e7bdeff7c4e440a65668211463729c3a7ee80ed791",
+ "tag": "R07/elf3/seam/s1c2->s2c3/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5272,
+  "completion_tokens": 509,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.83,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s1c2->s2c3\",\n  \"before\": {\n    \"people\": \"银发紫瞳精灵耳女性（穿着紫色露肩长袍/披风）；小型棕色兽人（系棕色披风）\",\n    \"objects\": \"无特定归属物，兽人周围有音符特效\",\n    \"scene\": \"户外沙地，背景有棕榈叶\"\n  },\n  \"after\": {\n    \"people\": \"肤色手掌（穿着紫色袖口，判定为前段精灵女性的手）；画面中心有黑帽斗篷剪影人物以及一团黑色烟雾状物体\",\n    \"objects\": \"黑色烟雾状物体\",\n    \"scene\": \"高对比度放射线背景（通常用于表现惊讶或动作突发）\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": 1,\n      \"evidence_before\": [4.25],\n      \"evidence_after\": [0.0],\n      \"reason\": \"后段画面右下角的手穿着紫色带有深色纹路的袖口，与前段精灵女性所穿的紫色服饰特征完全一致，符合允许的切换人物视点（从过肩/远景切换到第一人称特写）规则，延伸自然。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": 1,\n      \"evidence_before\": [4.25],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段结尾精灵女性正伸出双手（食指指向右侧），后段开头画面变为她的第一人称视点，举起左手朝向正前方，手部姿势延展合理，动作衔接顺畅。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": 0.5,\n      \"evidence_before\": [4.25],\n      \"evidence_after\": [0.0],\n      \"reason\": \"虽然切镜类型允许切换人物视点，但前段精灵女性注视的方向（右侧，兽人）与后段第一人称视线所注视的方向（前方，黑帽剪影）在空间方向上存在较为明显的跳变，背景也从明亮的户外沙地突变为放射线特效背景，有可察觉但不严重的问题，符合漫画中夸张的反应表现。\"\n    }\n  ],\n  \"review_needed\": true\n}",
+ "time_utc": "2026-12-13T05:15:42Z",
+ "parsed": {
+  "id": "elf3-s1c2->s2c3",
+  "before": {
+   "people": "银发紫瞳精灵耳女性（穿着紫色露肩长袍/披风）；小型棕色兽人（系棕色披风）",
+   "objects": "无特定归属物，兽人周围有音符特效",
+   "scene": "户外沙地，背景有棕榈叶"
+  },
+  "after": {
+   "people": "肤色手掌（穿着紫色袖口，判定为前段精灵女性的手）；画面中心有黑帽斗篷剪影人物以及一团黑色烟雾状物体",
+   "objects": "黑色烟雾状物体",
+   "scene": "高对比度放射线背景（通常用于表现惊讶或动作突发）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 1,
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "后段画面右下角的手穿着紫色带有深色纹路的袖口，与前段精灵女性所穿的紫色服饰特征完全一致，符合允许的切换人物视点（从过肩/远景切换到第一人称特写）规则，延伸自然。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 1,
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾精灵女性正伸出双手（食指指向右侧），后段开头画面变为她的第一人称视点，举起左手朝向正前方，手部姿势延展合理，动作衔接顺畅。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 0.5,
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "虽然切镜类型允许切换人物视点，但前段精灵女性注视的方向（右侧，兽人）与后段第一人称视线所注视的方向（前方，黑帽剪影）在空间方向上存在较为明显的跳变，背景也从明亮的户外沙地突变为放射线特效背景，有可察觉但不严重的问题，符合漫画中夸张的反应表现。"
+   }
+  ],
+  "review_needed": true
+ }
+}

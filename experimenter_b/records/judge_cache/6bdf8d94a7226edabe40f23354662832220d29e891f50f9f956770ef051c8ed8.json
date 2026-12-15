@@ -1,0 +1,124 @@
+{
+ "key": "6bdf8d94a7226edabe40f23354662832220d29e891f50f9f956770ef051c8ed8",
+ "tag": "R07/kick/seg/WHc1w3/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8066,
+  "completion_tokens": 380,
+  "total_tokens": 8446,
+  "prompt_tokens_details": {
+   "cached_tokens": 7932
+  },
+  "prompt_cache_hit_tokens": 7932,
+  "prompt_cache_miss_tokens": 134
+ },
+ "elapsed_s": 9.44,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.5,
+   11.5833,
+   11.7083,
+   11.8333,
+   11.9583,
+   12.0,
+   12.0833,
+   12.2083,
+   12.3333,
+   12.4583,
+   12.5,
+   13.0,
+   13.0833,
+   13.2083,
+   13.3333,
+   13.4583,
+   13.5,
+   13.5833,
+   13.7083,
+   13.8333,
+   13.9583,
+   14.0,
+   14.5,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [12.08], \"reason\": \"画面中出现一名浅色头发、穿西装打领带的男生，右腿高高踢出，做出高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [12.08], \"reason\": \"男生的脚接触到大圆柱形物体表面，物体表面出现裂纹，并非踢空。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [12.08], \"reason\": \"人物身份、发型服饰与角色设定一致，画风与分镜相符，未见明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [10.25, 12.08], \"reason\": \"脚步落地和踢击接触均有呈现，但踢击后物体偏转、女孩脱险等后续动作在对应帧中未完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [13.5], \"reason\": \"画面中出现了不属于角色设定的黑色线状标记（可能是速度线或特效线），且碎片在部分帧中呈现不自然的悬浮或消失状态。\"}], \"observations\": [{\"id\": \"kick-WHc1w3-probe\", \"seen\": \"第5格特写显示靴子重重落地并伴有碎片飞溅；接近大圆柱形物体的时间约为12.08秒，接触时间为12.08秒。\", \"evidence\": [10.25, 12.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:21:24Z",
+ "parsed": {
+  "id": "kick-WHc1w3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     12.08
+    ],
+    "reason": "画面中出现一名浅色头发、穿西装打领带的男生，右腿高高踢出，做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     12.08
+    ],
+    "reason": "男生的脚接触到大圆柱形物体表面，物体表面出现裂纹，并非踢空。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     12.08
+    ],
+    "reason": "人物身份、发型服饰与角色设定一致，画风与分镜相符，未见明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     10.25,
+     12.08
+    ],
+    "reason": "脚步落地和踢击接触均有呈现，但踢击后物体偏转、女孩脱险等后续动作在对应帧中未完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     13.5
+    ],
+    "reason": "画面中出现了不属于角色设定的黑色线状标记（可能是速度线或特效线），且碎片在部分帧中呈现不自然的悬浮或消失状态。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w3-probe",
+    "seen": "第5格特写显示靴子重重落地并伴有碎片飞溅；接近大圆柱形物体的时间约为12.08秒，接触时间为12.08秒。",
+    "evidence": [
+     10.25,
+     12.08
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

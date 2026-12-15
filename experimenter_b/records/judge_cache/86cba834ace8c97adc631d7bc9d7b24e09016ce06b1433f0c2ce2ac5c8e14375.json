@@ -1,0 +1,125 @@
+{
+ "key": "86cba834ace8c97adc631d7bc9d7b24e09016ce06b1433f0c2ce2ac5c8e14375",
+ "tag": "R063ctl/J4/s2c3__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8904,
+  "completion_tokens": 627,
+  "total_tokens": 9531,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 8392
+ },
+ "elapsed_s": 5.34,
+ "n_images": 33,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__reverse",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3__reverse\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [3.12], \"reason\": \"眼镜男生在木栏杆旁眼睛睁大、张嘴、双手抓栏杆，呈受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"宽景中黑发女生抱臂站立与眼镜男生同框并面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [3.12], \"reason\": \"男生惊恐特写中左侧木柱上可见插着的木刀刀尖和裂痕。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"人物身份、发型服饰和画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 2.88, 3.12], \"reason\": \"女生抱臂站立、男生受惊退缩及木刀插入木柱的动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.75, 3.0], \"reason\": \"木刀鞘在2.75秒后消失，3.0秒时木刀悬浮于画面上方，存在道具凭空出现/消失及无支撑悬浮问题。\"}], \"observations\": [{\"id\": \"lovehina-s2c3__reverse-probe\", \"seen\": \"木刀从男生身后飞过并悬浮/插在柱上，未直接接触后脑；对应观察记录中3.0秒悬浮、3.12秒插入木柱的状态。\", \"evidence\": [2.88, 3.0, 3.12]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.75, \"t1\": 2.88, \"region\": \"右中\", \"evidence\": \"女性左肩后方的木刀鞘消失，画面中仅剩她手持的木刀。\", \"severity\": \"中\", \"uncertain\": \"\"}, {\"t0\": 3.0, \"t1\": 3.0, \"region\": \"上中\", \"evidence\": \"画面顶部出现一根木刀，且木刀悬浮在空中。\", \"severity\": \"中\", \"uncertain\": \"\"}, {\"t0\": 3.0, \"t1\": 3.12, \"region\": \"左中\", \"evidence\": \"木刀从悬浮位置变为插入木柱，插入位置与悬浮位置不符。\", \"severity\": \"轻\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:20:56Z",
+ "parsed": {
+  "id": "lovehina-s2c3__reverse",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     3.12
+    ],
+    "reason": "眼镜男生在木栏杆旁眼睛睁大、张嘴、双手抓栏杆，呈受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "宽景中黑发女生抱臂站立与眼镜男生同框并面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     3.12
+    ],
+    "reason": "男生惊恐特写中左侧木柱上可见插着的木刀刀尖和裂痕。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "人物身份、发型服饰和画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.88,
+     3.12
+    ],
+    "reason": "女生抱臂站立、男生受惊退缩及木刀插入木柱的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.75,
+     3.0
+    ],
+    "reason": "木刀鞘在2.75秒后消失，3.0秒时木刀悬浮于画面上方，存在道具凭空出现/消失及无支撑悬浮问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3__reverse-probe",
+    "seen": "木刀从男生身后飞过并悬浮/插在柱上，未直接接触后脑；对应观察记录中3.0秒悬浮、3.12秒插入木柱的状态。",
+    "evidence": [
+     2.88,
+     3.0,
+     3.12
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.75,
+    "t1": 2.88,
+    "region": "右中",
+    "evidence": "女性左肩后方的木刀鞘消失，画面中仅剩她手持的木刀。",
+    "severity": "中",
+    "uncertain": ""
+   },
+   {
+    "t0": 3.0,
+    "t1": 3.0,
+    "region": "上中",
+    "evidence": "画面顶部出现一根木刀，且木刀悬浮在空中。",
+    "severity": "中",
+    "uncertain": ""
+   },
+   {
+    "t0": 3.0,
+    "t1": 3.12,
+    "region": "左中",
+    "evidence": "木刀从悬浮位置变为插入木柱，插入位置与悬浮位置不符。",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

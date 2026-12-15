@@ -1,0 +1,122 @@
+{
+ "key": "c45b49ff269886157e6f306295ffcdfcdfacac626de26b86ea24af22280725a3",
+ "tag": "R02b/J1/repeat2/c2/seg1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6361,
+  "completion_tokens": 354,
+  "total_tokens": 6715,
+  "prompt_tokens_details": {
+   "cached_tokens": 6144
+  },
+  "prompt_cache_hit_tokens": 6144,
+  "prompt_cache_miss_tokens": 217
+ },
+ "elapsed_s": 5.14,
+ "n_images": 27,
+ "meta": {
+  "kind": "segment",
+  "video": "c2",
+  "segment": 1,
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4583,
+   3.5833,
+   3.7083,
+   3.75,
+   3.7917
+  ],
+  "variant": "J1",
+  "rep": "repeat2"
+ },
+ "raw_text": "{\"id\": \"lovehina-c2-seg1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25], \"reason\": \"F01–F15 显示齐刘海女生警觉的目光和栏杆后的眼镜男生。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.96, 3.79], \"reason\": \"F16 起女生手持木刀前冲挥出，不是站着不动。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.96], \"reason\": \"人物身份、发型服饰和画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.96, 3.79], \"reason\": \"女生从静止到持刀前冲挥出的动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.46, 3.58], \"reason\": \"F21–F22 深色刀袋边缘消失，F23 起完全不见，但与分镜第2格有刀袋落下不符。\"}], \"observations\": [{\"id\": \"lovehina-c2-seg1-probe\", \"seen\": \"深色刀袋在 F16–F22 可见，随后 F23 起消失。\", \"evidence\": [2.96, 3.46]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:45:14Z",
+ "parsed": {
+  "id": "lovehina-c2-seg1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25
+    ],
+    "reason": "F01–F15 显示齐刘海女生警觉的目光和栏杆后的眼镜男生。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.96,
+     3.79
+    ],
+    "reason": "F16 起女生手持木刀前冲挥出，不是站着不动。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.96
+    ],
+    "reason": "人物身份、发型服饰和画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.96,
+     3.79
+    ],
+    "reason": "女生从静止到持刀前冲挥出的动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.46,
+     3.58
+    ],
+    "reason": "F21–F22 深色刀袋边缘消失，F23 起完全不见，但与分镜第2格有刀袋落下不符。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg1-probe",
+    "seen": "深色刀袋在 F16–F22 可见，随后 F23 起消失。",
+    "evidence": [
+     2.96,
+     3.46
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "repeat2",
+ "facts_version": "2",
+ "backfilled": true
+}

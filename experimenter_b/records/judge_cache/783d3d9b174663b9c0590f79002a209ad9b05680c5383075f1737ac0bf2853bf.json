@@ -1,0 +1,62 @@
+{
+ "key": "783d3d9b174663b9c0590f79002a209ad9b05680c5383075f1737ac0bf2853bf",
+ "tag": "R07dev/L1b/s3c3/2.25/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3186,
+  "total_tokens": 3447,
+  "completion_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2571
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.05,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "t": 2.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.0, \"content\": \"框内为角色左侧耳部，含耳朵轮廓与耳廓阴影，随头部转动有轻微位移\"}, {\"t\": 2.12, \"content\": \"耳部继续可见，轮廓略有变形，属转头动画\"}, {\"t\": 2.25, \"content\": \"耳部位置随面部角度变化轻微右移\"}, {\"t\": 2.38, \"content\": \"耳部仍在，轮廓稳定\"}, {\"t\": 2.5, \"content\": \"耳部仍在，无凭空出现或消失\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 2.0, \"t1\": 2.5, \"region\": \"右中，x 868–914，y 225–270\", \"evidence\": \"框内内容始终为角色耳朵及耳廓阴影，无新增道具或异常色块；分镜Panel 5为同角色同侧视角，耳部存在且无矛盾\", \"reason\": \"仅为头部转动伴随的耳部角度与阴影变化，属于动画正常运动与景别构图差异，未发现持续矛盾或短时错误\"}",
+ "time_utc": "2026-12-13T03:20:36Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.0,
+    "content": "框内为角色左侧耳部，含耳朵轮廓与耳廓阴影，随头部转动有轻微位移"
+   },
+   {
+    "t": 2.12,
+    "content": "耳部继续可见，轮廓略有变形，属转头动画"
+   },
+   {
+    "t": 2.25,
+    "content": "耳部位置随面部角度变化轻微右移"
+   },
+   {
+    "t": 2.38,
+    "content": "耳部仍在，轮廓稳定"
+   },
+   {
+    "t": 2.5,
+    "content": "耳部仍在，无凭空出现或消失"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 2.0,
+  "t1": 2.5,
+  "region": "右中，x 868–914，y 225–270",
+  "evidence": "框内内容始终为角色耳朵及耳廓阴影，无新增道具或异常色块；分镜Panel 5为同角色同侧视角，耳部存在且无矛盾",
+  "reason": "仅为头部转动伴随的耳部角度与阴影变化，属于动画正常运动与景别构图差异，未发现持续矛盾或短时错误"
+ }
+}

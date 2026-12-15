@@ -1,0 +1,59 @@
+{
+ "key": "3637ee0e5cd27d081055b5b3aac1cd3b8150420309b4cd84346aa701e643cbf4",
+ "tag": "R07/elf3/L1b/s3c1/0.50/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2843,
+  "completion_tokens": 247,
+  "total_tokens": 3090,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 2715
+ },
+ "elapsed_s": 4.54,
+ "n_images": 11,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "t": 0.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.25, \"content\": \"框内是背景中的尘土/云，浅米色，右侧有剑尖\"}, {\"t\": 0.38, \"content\": \"框内包含剑尖和浅米色尘土\"}, {\"t\": 0.5, \"content\": \"框内出现一只棕色怪兽的头顶和尖角\"}, {\"t\": 0.62, \"content\": \"框内棕色怪兽的尖角和头顶的一部分\"}, {\"t\": 0.75, \"content\": \"框内棕色怪兽的尖角和眼睛\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.25, \"t1\": 0.75, \"region\": \"中心约在右中 (1051-1097, 270-360)\", \"evidence\": \"该区域中的棕色怪兽头部与分镜格中的怪物轮廓一致，属于正常的背景填充与景深表现，并非凭空多出的道具或错误色块。\", \"reason\": \"这是背景怪兽的生理特征（尖角），在分镜格中也有对应怪物，属于合法差异。\"}",
+ "time_utc": "2026-12-13T05:44:55Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.25,
+    "content": "框内是背景中的尘土/云，浅米色，右侧有剑尖"
+   },
+   {
+    "t": 0.38,
+    "content": "框内包含剑尖和浅米色尘土"
+   },
+   {
+    "t": 0.5,
+    "content": "框内出现一只棕色怪兽的头顶和尖角"
+   },
+   {
+    "t": 0.62,
+    "content": "框内棕色怪兽的尖角和头顶的一部分"
+   },
+   {
+    "t": 0.75,
+    "content": "框内棕色怪兽的尖角和眼睛"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.25,
+  "t1": 0.75,
+  "region": "中心约在右中 (1051-1097, 270-360)",
+  "evidence": "该区域中的棕色怪兽头部与分镜格中的怪物轮廓一致，属于正常的背景填充与景深表现，并非凭空多出的道具或错误色块。",
+  "reason": "这是背景怪兽的生理特征（尖角），在分镜格中也有对应怪物，属于合法差异。"
+ }
+}

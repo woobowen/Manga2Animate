@@ -1,0 +1,50 @@
+{
+ "key": "78c208995ec6f5766038e5c9017083965d1fd93e164bcc93173dc5d23f0e5854",
+ "tag": "R063/L1/s1c2/4.00/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1873,
+  "completion_tokens": 251,
+  "total_tokens": 2124,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1873
+ },
+ "elapsed_s": 4.92,
+ "n_images": 7,
+ "prompt_variant": "L1",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "t": 4.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 3.75, \"content\": \"框内为角色持刀挥砍的右中区域，包含深色刀身、黑色包带和右侧深色包体，背景为速度线。\"}, {\"t\": 3.88, \"content\": \"框内内容与前一帧基本一致，刀身、包带和包体位置随动作有轻微位移，背景速度线连续。\"}, {\"t\": 4.00, \"content\": \"框内角色动作和道具位置继续自然变化，未见凭空出现或消失。\"}], \"verdict\": \"LEGAL\", \"t0\": 3.75, \"t1\": 4.25, \"region\": \"中心约在右中，像素框 x 502–1234，y 0–585\", \"evidence\": \"3.75s–4.00s 框内刀身、包带、包体连续运动，无闪烁、撕裂、形态突变或新增色块。\", \"reason\": \"该窗口内变化为角色挥刀动作和道具的正常运动，与分镜格 Panel 2 的动作一致，未发现生成错误。\"}",
+ "time_utc": "2026-12-12T16:06:26Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 3.75,
+    "content": "框内为角色持刀挥砍的右中区域，包含深色刀身、黑色包带和右侧深色包体，背景为速度线。"
+   },
+   {
+    "t": 3.88,
+    "content": "框内内容与前一帧基本一致，刀身、包带和包体位置随动作有轻微位移，背景速度线连续。"
+   },
+   {
+    "t": 4.0,
+    "content": "框内角色动作和道具位置继续自然变化，未见凭空出现或消失。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 3.75,
+  "t1": 4.25,
+  "region": "中心约在右中，像素框 x 502–1234，y 0–585",
+  "evidence": "3.75s–4.00s 框内刀身、包带、包体连续运动，无闪烁、撕裂、形态突变或新增色块。",
+  "reason": "该窗口内变化为角色挥刀动作和道具的正常运动，与分镜格 Panel 2 的动作一致，未发现生成错误。"
+ }
+}

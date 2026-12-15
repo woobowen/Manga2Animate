@@ -1,0 +1,108 @@
+{
+ "key": "8b3937846a03ab30bacd7ee07bd07737b022c7e341389384dad92d4bec29f17c",
+ "tag": "R07/kick/J4/s1c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10294,
+  "completion_tokens": 543,
+  "total_tokens": 10837,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 9782
+ },
+ "elapsed_s": 5.73,
+ "n_images": 41,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3"
+ },
+ "raw_text": "{\"id\": \"kick-s1c3\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [3.62, 3.71, 3.75, 4.0], \"reason\": \"女孩在 F20-F22 中明显向上看，随后眼睛特写中视线朝上。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [3.12, 4.75, 5.0], \"reason\": \"F15-F18 和 F36-F38 显示一个巨大的灰色金属圆柱体从右侧/上方悬在女孩上方并朝她落下。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.5, 3.62, 4.75], \"reason\": \"女孩匹配双马尾、米白色外套、深色裙子/长袜；西装男子和整体动漫风格与设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.62, 4.0, 4.75, 5.0], \"reason\": \"女孩抬头、眼睛睁大、反应，以及巨大圆柱体向场景中下降的过程，在整个段落中都能看到。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.62, 4.0], \"reason\": \"在眼睛特写 F30-F35 中，高光/瞳孔的细节在相邻帧之间发生跳动/移动，导致局部轻微不一致。\"}], \"observations\": [{\"id\": \"kick-s1c3-probe\", \"seen\": \"第 1 格的小圆柱体在白色空间背景中带着速度线和碎石翻滚；F08 切换到室内大厅，女孩向上看，巨大金属圆柱体从右上方朝她下降。\", \"evidence\": [0.0, 1.5, 3.62, 5.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 4.0, \"t1\": 4.62, \"region\": \"眼睛特写\", \"evidence\": \"在 F30-F35 中，眼睛虹膜和白色高光斑点在相邻帧之间发生跳动并改变位置。\", \"severity\": \"轻\", \"uncertain\": \"低置信度异常；高光移动可能由于镜头推进和压缩，但相邻帧中看起来不一致。\"}]}",
+ "time_utc": "2026-12-13T05:33:12Z",
+ "parsed": {
+  "id": "kick-s1c3",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     3.62,
+     3.71,
+     3.75,
+     4.0
+    ],
+    "reason": "女孩在 F20-F22 中明显向上看，随后眼睛特写中视线朝上。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     4.75,
+     5.0
+    ],
+    "reason": "F15-F18 和 F36-F38 显示一个巨大的灰色金属圆柱体从右侧/上方悬在女孩上方并朝她落下。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.5,
+     3.62,
+     4.75
+    ],
+    "reason": "女孩匹配双马尾、米白色外套、深色裙子/长袜；西装男子和整体动漫风格与设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.62,
+     4.0,
+     4.75,
+     5.0
+    ],
+    "reason": "女孩抬头、眼睛睁大、反应，以及巨大圆柱体向场景中下降的过程，在整个段落中都能看到。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.62,
+     4.0
+    ],
+    "reason": "在眼睛特写 F30-F35 中，高光/瞳孔的细节在相邻帧之间发生跳动/移动，导致局部轻微不一致。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c3-probe",
+    "seen": "第 1 格的小圆柱体在白色空间背景中带着速度线和碎石翻滚；F08 切换到室内大厅，女孩向上看，巨大金属圆柱体从右上方朝她下降。",
+    "evidence": [
+     0.0,
+     1.5,
+     3.62,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 4.0,
+    "t1": 4.62,
+    "region": "眼睛特写",
+    "evidence": "在 F30-F35 中，眼睛虹膜和白色高光斑点在相邻帧之间发生跳动并改变位置。",
+    "severity": "轻",
+    "uncertain": "低置信度异常；高光移动可能由于镜头推进和压缩，但相邻帧中看起来不一致。"
+   }
+  ]
+ }
+}

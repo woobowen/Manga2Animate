@@ -1,0 +1,114 @@
+{
+ "key": "2999aab8d7c35ba85e7543690af01116393364cf51bb67c06353557df5e3fe40",
+ "tag": "R02b/J2/drop_key/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2498,
+  "total_tokens": 2999,
+  "completion_tokens": 501,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 1639
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 34.98,
+ "n_images": 7,
+ "meta": {
+  "kind": "segment",
+  "video": "c1",
+  "segment": 2,
+  "variant": "J2",
+  "rep": "drop_key",
+  "frame_times": [
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.5, 6.5], \"reason\": \"F01-F05 中戴眼镜的男生在木栏杆旁流汗、缩肩，F05 张嘴惊讶，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.5, 6.5], \"reason\": \"F01-F05 宽视角下女生抱臂持木刀质问，男生背对镜头慌张流汗，对峙关系明确。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"UNKNOWN\", \"evidence\": [], \"reason\": \"视频帧中木刀始终在女生肩上或手中，未见木刀插在男生脸旁木柱上的画面；受惊与对峙镜头可能未覆盖此细节，需补充该段特写帧核实。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.5, 6.5], \"reason\": \"女生黑长直发、白上衣深色裙、持木刀，男生黑发眼镜白衬衫，画风与原作设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [4.5, 6.5], \"reason\": \"对峙与受惊动作有呈现，但木刀插柱擦脸而过的关键动作在视频中未明确出现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [4.5, 6.5], \"reason\": \"画面无肢体或面部崩坏，物体无凭空出现消失，无文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg2-probe\", \"seen\": \"视频中未见小木棍打到男生后脑，也未见木刀插在柱上震动；仅见女生持木刀抱臂质问，男生在栏杆旁受惊。\", \"evidence\": [4.5, 5.0, 5.5, 6.0, 6.5]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T12:45:09Z",
+ "parsed": {
+  "id": "lovehina-c1-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.5,
+     6.5
+    ],
+    "reason": "F01-F05 中戴眼镜的男生在木栏杆旁流汗、缩肩，F05 张嘴惊讶，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.5,
+     6.5
+    ],
+    "reason": "F01-F05 宽视角下女生抱臂持木刀质问，男生背对镜头慌张流汗，对峙关系明确。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "UNKNOWN",
+    "evidence": [],
+    "reason": "视频帧中木刀始终在女生肩上或手中，未见木刀插在男生脸旁木柱上的画面；受惊与对峙镜头可能未覆盖此细节，需补充该段特写帧核实。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.5,
+     6.5
+    ],
+    "reason": "女生黑长直发、白上衣深色裙、持木刀，男生黑发眼镜白衬衫，画风与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     4.5,
+     6.5
+    ],
+    "reason": "对峙与受惊动作有呈现，但木刀插柱擦脸而过的关键动作在视频中未明确出现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     4.5,
+     6.5
+    ],
+    "reason": "画面无肢体或面部崩坏，物体无凭空出现消失，无文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg2-probe",
+    "seen": "视频中未见小木棍打到男生后脑，也未见木刀插在柱上震动；仅见女生持木刀抱臂质问，男生在栏杆旁受惊。",
+    "evidence": [
+     4.5,
+     5.0,
+     5.5,
+     6.0,
+     6.5
+    ]
+   }
+  ],
+  "review_needed": true
+ },
+ "prompt_variant": "J2",
+ "sample_id": "drop_key",
+ "facts_version": "2",
+ "backfilled": true
+}

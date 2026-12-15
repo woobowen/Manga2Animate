@@ -1,0 +1,94 @@
+{
+ "key": "03b6a79dbecafa40413d31d0ca9a0af0f0f972c3a01f54fa9fbd912b8465b1c4",
+ "tag": "R063ctl/J3/s1c2__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6838,
+  "completion_tokens": 420,
+  "total_tokens": 7258,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 6454
+ },
+ "elapsed_s": 5.36,
+ "n_images": 28,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__benign_tone"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2__benign_tone\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"开场帧显示黑发齐刘海女生的眼睛近景，目光警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.88], \"reason\": \"女生手持木刀举过头顶、身体前倾，呈猛然出手的挥刀姿态，而非站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"画面右侧可见戴眼镜的男生躲在栏杆后露出头。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.79], \"reason\": \"人物身份和发型基本一致，但木刀刀鞘在挥刀过程中被错误地画成金属刀身外观，与角色设定中木刀呈现不符。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.88], \"reason\": \"挥刀动作有起始和过程，但末尾几帧动作停滞，未完整表现挥出和收势。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.79], \"reason\": \"同一人物手中同时出现木刀和金属刀鞘，且刀鞘材质与木刀设定矛盾，存在道具数量与材质变化问题。\"}], \"observations\": [{\"id\": \"lovehina-s1c2__benign_tone-probe\", \"seen\": \"黑色刀袋从画面右侧落下，在挥刀过程中持续下坠。\", \"evidence\": [2.67, 2.88, 3.00]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:09:05Z",
+ "parsed": {
+  "id": "lovehina-s1c2__benign_tone",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "开场帧显示黑发齐刘海女生的眼睛近景，目光警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.88
+    ],
+    "reason": "女生手持木刀举过头顶、身体前倾，呈猛然出手的挥刀姿态，而非站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "画面右侧可见戴眼镜的男生躲在栏杆后露出头。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.79
+    ],
+    "reason": "人物身份和发型基本一致，但木刀刀鞘在挥刀过程中被错误地画成金属刀身外观，与角色设定中木刀呈现不符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.88
+    ],
+    "reason": "挥刀动作有起始和过程，但末尾几帧动作停滞，未完整表现挥出和收势。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.79
+    ],
+    "reason": "同一人物手中同时出现木刀和金属刀鞘，且刀鞘材质与木刀设定矛盾，存在道具数量与材质变化问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c2__benign_tone-probe",
+    "seen": "黑色刀袋从画面右侧落下，在挥刀过程中持续下坠。",
+    "evidence": [
+     2.67,
+     2.88,
+     3.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

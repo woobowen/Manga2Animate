@@ -1,0 +1,105 @@
+{
+ "key": "b3dd93956b4792f551093656456bf800c2bc471cf188114748a08de8b734e694",
+ "tag": "R07/elf3/J4/s2c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9530,
+  "total_tokens": 10114,
+  "completion_tokens": 584,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 7781
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 28.62,
+ "n_images": 36,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s2c3\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 1.17],\n      \"reason\": \"画面右侧可见肤色偏白的手张开五指、手掌朝前伸出，在0.0秒至1.17秒期间持续保持招呼手势。\"\n    },\n    {\n      \"id\": \"elf3-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [1.42, 4.79],\n      \"reason\": \"尖耳银发女孩特写呈现双眼圆睁、张嘴及脸颊汗珠，构成惊愕表情。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [1.42, 4.79],\n      \"reason\": \"女孩的银白长发、尖耳、紫色眼睛及整体画风与原作设定一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 1.17, 1.42, 4.79],\n      \"reason\": \"挥手招呼手掌张开清晰可见，随后切至女孩惊愕特写，两段动作均完整呈现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [0.54, 0.92],\n      \"reason\": \"挥手背景中左侧剪影旁出现一团无支撑的模糊深色块（疑似脸部形状），从画面左侧向中心移动后消失，属于无支撑悬浮物体。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-s2c3-probe\",\n      \"seen\": \"远处白色高光背景中有一个戴宽檐帽、穿长外套的黑色剪影；画面右侧只有一只手及紫色袖口，喊话者未露脸。\",\n      \"evidence\": [0.0, 0.42]\n    }\n  ],\n  \"review_needed\": false,\n  \"defects\": [\n    {\n      \"t0\": 0.54,\n      \"t1\": 0.92,\n      \"region\": \"左中\",\n      \"evidence\": \"角色剪影旁出现一团模糊深色块，短暂形成类似脸部的形状后消失，无支撑且无对应实体。\",\n      \"severity\": \"中\",\n      \"uncertain\": \"该色块可能为运动模糊或特效，但帧内显示为无支撑悬浮，需确认是否为渲染异常。\"\n    }\n  ]\n}",
+ "time_utc": "2026-12-13T05:42:22Z",
+ "parsed": {
+  "id": "elf3-s2c3",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.17
+    ],
+    "reason": "画面右侧可见肤色偏白的手张开五指、手掌朝前伸出，在0.0秒至1.17秒期间持续保持招呼手势。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.42,
+     4.79
+    ],
+    "reason": "尖耳银发女孩特写呈现双眼圆睁、张嘴及脸颊汗珠，构成惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.42,
+     4.79
+    ],
+    "reason": "女孩的银白长发、尖耳、紫色眼睛及整体画风与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.17,
+     1.42,
+     4.79
+    ],
+    "reason": "挥手招呼手掌张开清晰可见，随后切至女孩惊愕特写，两段动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.54,
+     0.92
+    ],
+    "reason": "挥手背景中左侧剪影旁出现一团无支撑的模糊深色块（疑似脸部形状），从画面左侧向中心移动后消失，属于无支撑悬浮物体。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c3-probe",
+    "seen": "远处白色高光背景中有一个戴宽檐帽、穿长外套的黑色剪影；画面右侧只有一只手及紫色袖口，喊话者未露脸。",
+    "evidence": [
+     0.0,
+     0.42
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 0.54,
+    "t1": 0.92,
+    "region": "左中",
+    "evidence": "角色剪影旁出现一团模糊深色块，短暂形成类似脸部的形状后消失，无支撑且无对应实体。",
+    "severity": "中",
+    "uncertain": "该色块可能为运动模糊或特效，但帧内显示为无支撑悬浮，需确认是否为渲染异常。"
+   }
+  ]
+ }
+}

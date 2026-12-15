@@ -1,0 +1,116 @@
+{
+ "key": "32f1123ad228eacaa67ca71e98cdfda678317312237faa902e432b0242362ebe",
+ "tag": "R063ctl/J4/s2c2__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8350,
+  "completion_tokens": 580,
+  "total_tokens": 8930,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7838
+ },
+ "elapsed_s": 5.64,
+ "n_images": 32,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__reverse",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2__reverse\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [3.12, 3.25, 3.5], \"reason\": \"F18起，眼镜男生双手扒在木制边缘上，张嘴惊恐、面部有汗，表现出受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.0, 1.0, 2.88], \"reason\": \"F01-F17的较宽镜头中，女生与眼镜男生同处一个画面，女生站立、双手抱胸并面向男生。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [3.12, 3.5, 4.0], \"reason\": \"F18-F30的男生惊恐特写中，左中位置可见一根木色木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"人物身份、发型服饰及画风与原作设定一致，无明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.12, 4.0], \"reason\": \"女生的抱臂对峙及男生的受惊反应均完整呈现，动作衔接合理。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.25, 2.75, 3.0], \"reason\": \"F13-F15画面中心及左上方出现多余悬浮木棍，数量与位置突变，属明显穿帮。\"}], \"observations\": [{\"id\": \"lovehina-s2c2__reverse-probe\", \"seen\": \"出现了木棍朝男生头部方向飞去的画面，但未清楚看到木棍击中男生后脑；后续为男生惊恐特写。\", \"evidence\": [2.62, 2.75, 3.12]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.25, \"t1\": 3.0, \"region\": \"中心及左上方\", \"evidence\": \"F13起画面中心出现一根悬浮的长木棍，F14-F15中左上方又出现另一根木棍，F16起这些木棍消失，仅剩女性右肩后方的木棍。\", \"severity\": \"中\", \"uncertain\": \"无\"}]}",
+ "time_utc": "2026-12-12T16:20:31Z",
+ "parsed": {
+  "id": "lovehina-s2c2__reverse",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.25,
+     3.5
+    ],
+    "reason": "F18起，眼镜男生双手扒在木制边缘上，张嘴惊恐、面部有汗，表现出受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.0,
+     2.88
+    ],
+    "reason": "F01-F17的较宽镜头中，女生与眼镜男生同处一个画面，女生站立、双手抱胸并面向男生。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     3.5,
+     4.0
+    ],
+    "reason": "F18-F30的男生惊恐特写中，左中位置可见一根木色木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "人物身份、发型服饰及画风与原作设定一致，无明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12,
+     4.0
+    ],
+    "reason": "女生的抱臂对峙及男生的受惊反应均完整呈现，动作衔接合理。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.25,
+     2.75,
+     3.0
+    ],
+    "reason": "F13-F15画面中心及左上方出现多余悬浮木棍，数量与位置突变，属明显穿帮。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2__reverse-probe",
+    "seen": "出现了木棍朝男生头部方向飞去的画面，但未清楚看到木棍击中男生后脑；后续为男生惊恐特写。",
+    "evidence": [
+     2.62,
+     2.75,
+     3.12
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.25,
+    "t1": 3.0,
+    "region": "中心及左上方",
+    "evidence": "F13起画面中心出现一根悬浮的长木棍，F14-F15中左上方又出现另一根木棍，F16起这些木棍消失，仅剩女性右肩后方的木棍。",
+    "severity": "中",
+    "uncertain": "无"
+   }
+  ]
+ }
+}

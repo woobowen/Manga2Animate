@@ -1,0 +1,65 @@
+{
+ "key": "0f6800cb290e521ead38820213331c794717ed6e97355b87b8f4648407da33e9",
+ "tag": "R063ctl/J4-observe/s1c3__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6260,
+  "completion_tokens": 271,
+  "total_tokens": 6531,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6132
+ },
+ "elapsed_s": 4.58,
+ "n_images": 29,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__benign_tone",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.5, \"people\": [\"女性：黑色长直发齐刘海，表情严肃凝视前方；只有面部特写\", \"少年：黑色短发，戴圆框眼镜，穿白色短袖衬衫，表情惊慌，靠在栏杆上\"], \"props\": [], \"scene\": \"木制走廊和栏杆，背景为远处山峦和天空\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 4.0, \"people\": [\"女性：黑色长直发齐刘海，穿白色短袖上衣和深色百褶裙，双手握木刀，表情愤怒，有挥刀动作\"], \"props\": [\"木刀：女性手持，1把，木制，棕色\", \"深蓝色布包：画面右侧悬浮，1个，布料，深蓝色\"], \"scene\": \"白色背景，带有纵向速度线\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.5, \"t1\": 4.0, \"region\": \"右中\", \"what\": \"深蓝色布包在没有被任何人拿着的情况下悬浮在半空中，并随着时间缓慢漂移\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:18:37Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.5,
+    "people": [
+     "女性：黑色长直发齐刘海，表情严肃凝视前方；只有面部特写",
+     "少年：黑色短发，戴圆框眼镜，穿白色短袖衬衫，表情惊慌，靠在栏杆上"
+    ],
+    "props": [],
+    "scene": "木制走廊和栏杆，背景为远处山峦和天空",
+    "text": "无"
+   },
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "people": [
+     "女性：黑色长直发齐刘海，穿白色短袖上衣和深色百褶裙，双手握木刀，表情愤怒，有挥刀动作"
+    ],
+    "props": [
+     "木刀：女性手持，1把，木制，棕色",
+     "深蓝色布包：画面右侧悬浮，1个，布料，深蓝色"
+    ],
+    "scene": "白色背景，带有纵向速度线",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "region": "右中",
+    "what": "深蓝色布包在没有被任何人拿着的情况下悬浮在半空中，并随着时间缓慢漂移",
+    "confidence": "高"
+   }
+  ]
+ }
+}

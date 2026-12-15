@@ -1,0 +1,98 @@
+{
+ "key": "8633c59c5b562857c7eb2abe5aa2310f2bebee324173e79ac0fadb740693ee1a",
+ "tag": "R07/kick/seam/WHc2w1->WHc2w2/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4441,
+  "completion_tokens": 474,
+  "total_tokens": 4915,
+  "prompt_tokens_details": {
+   "cached_tokens": 4224
+  },
+  "prompt_cache_hit_tokens": 4224,
+  "prompt_cache_miss_tokens": 217
+ },
+ "elapsed_s": 11.18,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w1->WHc2w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   5.7083,
+   5.8333,
+   5.9583,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5,
+   6.625,
+   6.75,
+   6.875,
+   7.0,
+   7.125,
+   7.25
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w1->WHc2w2\", \"before\": {\"people\": \"双马尾黑发女孩（穿米白立领上衣、深色短裙、黑靴，表情惊恐）；画面左下角嵌入双眼特写（同女孩眼睛）；远处男子（西装）奔跑\", \"objects\": \"巨大金属圆柱体（开裂、正在下落）；碎屑飞散；地面瓷砖（带裂纹）\", \"scene\": \"室内瓷砖大厅，天花板破损\"}, \"after\": {\"people\": \"双马尾黑发女孩（穿米白立领上衣，表情惊恐、张嘴）；仅见面部及衣领\", \"objects\": \"无（背景为放射状速度线）\", \"scene\": \"单人面部特写，背景为白底速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [6.46], \"evidence_after\": [6.5], \"reason\": \"前段结尾A07为女孩面部特写，后段B01延续同一双马尾、米白立领上衣、惊恐表情，切镜即面部特写延续，无换装或断点。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [5.71, 6.33], \"evidence_after\": [6.5, 7.25], \"reason\": \"前段A01-A06圆柱体持续下落，A07切至面部特写，后段B01-B07保持面部惊恐；切镜类型为动作延续，允许物体暂时出画，险情通过表情反应延续，但观众无法直接看到圆柱体下落瞬间，属可察觉但可接受的问题。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [5.71], \"evidence_after\": [6.5], \"reason\": \"前段全景/嵌入眼特写，后段直接切至面部特写，属正常反打，允许切至面部及物体出画；表情惊恐与险情逻辑连贯，背景由场景切至速度线符合漫画风格。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:25:11Z",
+ "parsed": {
+  "id": "kick-WHc2w1->WHc2w2",
+  "before": {
+   "people": "双马尾黑发女孩（穿米白立领上衣、深色短裙、黑靴，表情惊恐）；画面左下角嵌入双眼特写（同女孩眼睛）；远处男子（西装）奔跑",
+   "objects": "巨大金属圆柱体（开裂、正在下落）；碎屑飞散；地面瓷砖（带裂纹）",
+   "scene": "室内瓷砖大厅，天花板破损"
+  },
+  "after": {
+   "people": "双马尾黑发女孩（穿米白立领上衣，表情惊恐、张嘴）；仅见面部及衣领",
+   "objects": "无（背景为放射状速度线）",
+   "scene": "单人面部特写，背景为白底速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     6.46
+    ],
+    "evidence_after": [
+     6.5
+    ],
+    "reason": "前段结尾A07为女孩面部特写，后段B01延续同一双马尾、米白立领上衣、惊恐表情，切镜即面部特写延续，无换装或断点。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     5.71,
+     6.33
+    ],
+    "evidence_after": [
+     6.5,
+     7.25
+    ],
+    "reason": "前段A01-A06圆柱体持续下落，A07切至面部特写，后段B01-B07保持面部惊恐；切镜类型为动作延续，允许物体暂时出画，险情通过表情反应延续，但观众无法直接看到圆柱体下落瞬间，属可察觉但可接受的问题。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     5.71
+    ],
+    "evidence_after": [
+     6.5
+    ],
+    "reason": "前段全景/嵌入眼特写，后段直接切至面部特写，属正常反打，允许切至面部及物体出画；表情惊恐与险情逻辑连贯，背景由场景切至速度线符合漫画风格。"
+   }
+  ],
+  "review_needed": false
+ }
+}

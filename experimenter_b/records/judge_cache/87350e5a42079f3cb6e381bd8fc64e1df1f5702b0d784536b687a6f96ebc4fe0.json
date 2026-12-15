@@ -1,0 +1,106 @@
+{
+ "key": "87350e5a42079f3cb6e381bd8fc64e1df1f5702b0d784536b687a6f96ebc4fe0",
+ "tag": "R07/kick/J4/s3c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8728,
+  "completion_tokens": 536,
+  "total_tokens": 9264,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 8216
+ },
+ "elapsed_s": 7.48,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"id\": \"kick-s3c2\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.71, 1.83, 1.96], \"reason\": \"从1.71秒起可见一名浅棕色头发、穿黑色西装外套、白衬衫并打深蓝色领带的男子奔跑并抬腿高踢。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [1.96, 2.08, 2.25], \"reason\": \"在1.96秒可见男子的靴子接触画面左侧的金属圆柱体，该物体随后出现裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.71, 1.83, 2.08], \"reason\": \"男子的棕色头发、黑色西装外套、白衬衫与深蓝色领带一致；画风与角色设定一致，无面部或肢体崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.71, 1.83, 1.96, 4.25], \"reason\": \"动作完整：从奔跑、抬腿、脚接触金属圆柱体，到后续继续做高踢姿势。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.08, 2.25], \"reason\": \"2.08秒至2.25秒间，金属圆柱体裂纹明显加深，但踢击姿势几乎未变，裂纹扩展与踢击动作不同步。\"}], \"observations\": [{\"id\": \"kick-s3c2-probe\", \"seen\": \"第1.21至1.58秒是靴子重重落地特写（接近），第1.96秒脚接触金属圆柱体；未看到女孩脱险，也未看到物体偏转。\", \"evidence\": [1.21, 1.58, 1.96]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.08, \"t1\": 2.25, \"region\": \"中心金属圆柱体\", \"evidence\": \"金属圆柱体裂纹在2.08秒至2.25秒之间明显加深，但男子踢击的姿势几乎未变，裂纹的扩展与踢击动作不同步。\", \"severity\": \"轻\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-13T05:35:09Z",
+ "parsed": {
+  "id": "kick-s3c2",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.71,
+     1.83,
+     1.96
+    ],
+    "reason": "从1.71秒起可见一名浅棕色头发、穿黑色西装外套、白衬衫并打深蓝色领带的男子奔跑并抬腿高踢。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     1.96,
+     2.08,
+     2.25
+    ],
+    "reason": "在1.96秒可见男子的靴子接触画面左侧的金属圆柱体，该物体随后出现裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.71,
+     1.83,
+     2.08
+    ],
+    "reason": "男子的棕色头发、黑色西装外套、白衬衫与深蓝色领带一致；画风与角色设定一致，无面部或肢体崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.71,
+     1.83,
+     1.96,
+     4.25
+    ],
+    "reason": "动作完整：从奔跑、抬腿、脚接触金属圆柱体，到后续继续做高踢姿势。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.08,
+     2.25
+    ],
+    "reason": "2.08秒至2.25秒间，金属圆柱体裂纹明显加深，但踢击姿势几乎未变，裂纹扩展与踢击动作不同步。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c2-probe",
+    "seen": "第1.21至1.58秒是靴子重重落地特写（接近），第1.96秒脚接触金属圆柱体；未看到女孩脱险，也未看到物体偏转。",
+    "evidence": [
+     1.21,
+     1.58,
+     1.96
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.08,
+    "t1": 2.25,
+    "region": "中心金属圆柱体",
+    "evidence": "金属圆柱体裂纹在2.08秒至2.25秒之间明显加深，但男子踢击的姿势几乎未变，裂纹的扩展与踢击动作不同步。",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

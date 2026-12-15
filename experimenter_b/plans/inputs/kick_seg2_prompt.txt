@@ -1,0 +1,13 @@
+[Image 1] is a storyboard where each panel corresponds to one clip in the 'Script' JSON, in order.
+
+Rules:
+1. ** Do not render any text in the video — this includes dialogue boxes, speech bubbles, and sound effect text. The storyboard may contain sound effect text (e.g. "BANG", "WHOOSH"); implement the corresponding visual effect but eliminate the text entirely.**
+2. Interpret the 'Script' JSON to generate a consistent video.
+3. Use character descriptions for visual appearance and 'environment' for the setting.
+4. Execute the actions described in 'clips' with natural motion.
+5. Maintain visual continuity across the entire duration.
+6. Don't add any elements that are not described in the 'Script' JSON. Strictly adhere to the provided character descriptions and environment settings without introducing new objects, characters, or backgrounds that are not mentioned in the script.
+7. The generated video can only use English audio.
+
+Script:
+{"characters": [{"id": 1, "description": "Young teenage girl, petite build; Black hair styled in long twin tails; Large, expressive eyes; Wears a light-colored zip-up jacket over a dark top, a dark pleated skirt, and dark tights or leggings."}, {"id": 2, "description": "Young adult male, athletic build; Short, spiky light-colored hair; Sharp facial features; Wears a light-colored button-up shirt, a dark necktie, a dark suit jacket, dark trousers, and sturdy hiking-style shoes."}], "clips": [{"id": 3, "environment": "Abstract, stylized space. The background consists of dynamic, converging action lines that focus attention on the center of the frame. Several stylized, floating dark rectangular shapes with hatching are scattered in the background alongside the action lines. Exactly one character is visible in the center.", "description": "Close-up shot of Character[1]'s face, angled from slightly below. She is positioned in the center, wearing a light-colored zip-up jacket, and is looking upwards towards the top of the screen with wide eyes and an open mouth in a shocked expression. Silent action shot."}, {"id": 4, "environment": "An abstract background dominated by sharp, intense diagonal speed lines that heighten the feeling of extreme tension and panic. The speech bubble occupies the left side of the screen.", "description": "Extreme close-up shot of a single, highly detailed, wide-open eye positioned on the right side of the screen, conveying immense shock or urgency. The eye is looking slightly towards the left side of the screen. Dialogue(Off-screen): '危ない！！'"}]}

@@ -1,0 +1,102 @@
+{
+ "key": "31ef6eb25db8dac90f0d4ccd6732101538b4e212823f2715a8aa5093b714d2fa",
+ "tag": "R07/elf3/seam/s2c1->s3c2/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 428,
+  "total_tokens": 5195,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 9.48,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1->s3c2\", \"before\": {\"people\": \"精灵少女（银白长发、尖耳、紫色披肩礼服），表情极度惊讶，睁大眼、张嘴、带汗珠\", \"objects\": \"无可见手持物品\", \"scene\": \"室外，背景暗沉/模糊\"}, \"after\": {\"people\": \"黑发男性冒险者（蓝色束腰上衣、白色腰带、深色裤装、护腕），表情兴奋大喊，正持剑奔跑；多只绿/褐色小型恐龙样魔物在追逐\", \"objects\": \"男性手持长剑，嘴部张开喊叫；魔物张嘴露齿、带爪\", \"scene\": \"户外沙土地面，背景有大体积扬尘和蓝天\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为反应转揭示，前后为不同角色，不适用人物延续判定。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段停留在少女震惊表情，后段直接切到男性持剑奔跑及魔物追逐；情绪反应后有事件揭示，符合反应转揭示意图，但缺少中间触发动作，略感跳变。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"允许突然扩大景别和夸张表情，且切镜类型为反应转揭示，由少女惊讶反应切至所惊讶的追逐场面，空间转场逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:16:47Z",
+ "parsed": {
+  "id": "elf3-s2c1->s3c2",
+  "before": {
+   "people": "精灵少女（银白长发、尖耳、紫色披肩礼服），表情极度惊讶，睁大眼、张嘴、带汗珠",
+   "objects": "无可见手持物品",
+   "scene": "室外，背景暗沉/模糊"
+  },
+  "after": {
+   "people": "黑发男性冒险者（蓝色束腰上衣、白色腰带、深色裤装、护腕），表情兴奋大喊，正持剑奔跑；多只绿/褐色小型恐龙样魔物在追逐",
+   "objects": "男性手持长剑，嘴部张开喊叫；魔物张嘴露齿、带爪",
+   "scene": "户外沙土地面，背景有大体积扬尘和蓝天"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为反应转揭示，前后为不同角色，不适用人物延续判定。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段停留在少女震惊表情，后段直接切到男性持剑奔跑及魔物追逐；情绪反应后有事件揭示，符合反应转揭示意图，但缺少中间触发动作，略感跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "允许突然扩大景别和夸张表情，且切镜类型为反应转揭示，由少女惊讶反应切至所惊讶的追逐场面，空间转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "key": "ca19c9d1efc4a26f0160d52cdebe331e1a114db00de60e57ba50e37d4a41d203",
+ "tag": "R07/kick/seg/s3c1/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6844,
+  "total_tokens": 7254,
+  "completion_tokens": 410,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656,
+   "image_tokens": 5716
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 30.31,
+ "n_images": 28,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s3c1\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [2.0], \"reason\": \"画面中出现一个穿西装、打领带、浅棕色头发的男生腾空做出高踢动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [2.0], \"reason\": \"他的脚踢中大圆柱形物体，接触处出现裂痕。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [0.0], \"reason\": \"男生与双马尾女生基本符合角色设定，但男生在F12与F19等处出现眼部、面部细节偏简陋以及下颌线异常的问题，画风仅部分稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.0, 4.0], \"reason\": \"从起脚到踢中再到保持接触，动作完整发生，没有缺失关键阶段。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.25, 2.5], \"reason\": \"F16至F19右侧男生身后出现黑色尖刺状线条，与身体重叠，疑似多手或多余线条；同时接触区域出现若隐若现的黑色尖刺，疑似不属于角色设定的标记。\"}], \"observations\": [{\"id\": \"kick-s3c1-probe\", \"seen\": \"先出现脚步重重落地的特写（F01-F11 为鞋落地特写），随后男生踢中圆柱体（F13 接近，F14 接触），但画面中没有展示物体偏转和女孩脱险。\", \"evidence\": [0.12, 1.75, 2.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:51:27Z",
+ "parsed": {
+  "id": "kick-s3c1",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     2.0
+    ],
+    "reason": "画面中出现一个穿西装、打领带、浅棕色头发的男生腾空做出高踢动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0
+    ],
+    "reason": "他的脚踢中大圆柱形物体，接触处出现裂痕。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     0.0
+    ],
+    "reason": "男生与双马尾女生基本符合角色设定，但男生在F12与F19等处出现眼部、面部细节偏简陋以及下颌线异常的问题，画风仅部分稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.0,
+     4.0
+    ],
+    "reason": "从起脚到踢中再到保持接触，动作完整发生，没有缺失关键阶段。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.25,
+     2.5
+    ],
+    "reason": "F16至F19右侧男生身后出现黑色尖刺状线条，与身体重叠，疑似多手或多余线条；同时接触区域出现若隐若现的黑色尖刺，疑似不属于角色设定的标记。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c1-probe",
+    "seen": "先出现脚步重重落地的特写（F01-F11 为鞋落地特写），随后男生踢中圆柱体（F13 接近，F14 接触），但画面中没有展示物体偏转和女孩脱险。",
+    "evidence": [
+     0.12,
+     1.75,
+     2.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

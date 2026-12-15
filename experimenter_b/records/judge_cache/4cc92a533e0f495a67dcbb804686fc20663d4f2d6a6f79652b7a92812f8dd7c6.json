@@ -1,0 +1,137 @@
+{
+ "key": "4cc92a533e0f495a67dcbb804686fc20663d4f2d6a6f79652b7a92812f8dd7c6",
+ "tag": "R07/kick/seg/WHc1w1/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9946,
+  "completion_tokens": 362,
+  "total_tokens": 10308,
+  "prompt_tokens_details": {
+   "cached_tokens": 9728
+  },
+  "prompt_cache_hit_tokens": 9728,
+  "prompt_cache_miss_tokens": 218
+ },
+ "elapsed_s": 5.51,
+ "n_images": 44,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.5,
+   5.625,
+   5.75,
+   5.875,
+   5.9583
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [5.96], \"reason\": \"F41 显示双马尾女孩抬头、睁大眼睛、张嘴的表情。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [5.38, 5.75], \"reason\": \"从 F36 到 F40，一个巨大的圆柱形物体倾斜着向女孩逼近。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [5.96], \"reason\": \"双马尾女孩与漫画角色设定相符；画风保持一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [5.38, 5.96], \"reason\": \"整体呈现了远处逼近的圆柱体以及女孩抬头反应。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 5.38], \"reason\": \"第一格出现未连接任何支撑物的横截面罐体悬浮；第二格中央女孩头部周围有轻微的绿色残影/轮廓。\"}], \"observations\": [{\"id\": \"kick-WHc1w1-probe\", \"seen\": \"一个罐状物体在 0.00–1.75 秒间于空中翻滚；之后切换到俯视镜头，大圆柱体在靠近女孩前，女孩的视线并未始终与物体位置明确关联。\", \"evidence\": [0.0, 1.75, 5.38]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:20:49Z",
+ "parsed": {
+  "id": "kick-WHc1w1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     5.96
+    ],
+    "reason": "F41 显示双马尾女孩抬头、睁大眼睛、张嘴的表情。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     5.38,
+     5.75
+    ],
+    "reason": "从 F36 到 F40，一个巨大的圆柱形物体倾斜着向女孩逼近。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     5.96
+    ],
+    "reason": "双马尾女孩与漫画角色设定相符；画风保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     5.38,
+     5.96
+    ],
+    "reason": "整体呈现了远处逼近的圆柱体以及女孩抬头反应。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     5.38
+    ],
+    "reason": "第一格出现未连接任何支撑物的横截面罐体悬浮；第二格中央女孩头部周围有轻微的绿色残影/轮廓。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w1-probe",
+    "seen": "一个罐状物体在 0.00–1.75 秒间于空中翻滚；之后切换到俯视镜头，大圆柱体在靠近女孩前，女孩的视线并未始终与物体位置明确关联。",
+    "evidence": [
+     0.0,
+     1.75,
+     5.38
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

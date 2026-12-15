@@ -1,0 +1,52 @@
+{
+ "key": "0eba9993c504c241dca84be06e539bd4b58063b91dca7abc72082d24e4cd4fdc",
+ "tag": "R063/SPEC/s1c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 502,
+  "completion_tokens": 165,
+  "total_tokens": 667,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 502
+ },
+ "elapsed_s": 17.88,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 1: one pair of glasses\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 2: one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"女性：1把木刀，腰间悬挂，棕色\", \"t0\": 2.5, \"t1\": 4.0}, {\"spec\": \"clip 2: one dark scabbard bag\", \"status\": \"CONSISTENT\", \"quote\": \"女性：1个深色包袋，右侧悬浮/下落\", \"t0\": 2.5, \"t1\": 4.0}]}",
+ "time_utc": "2026-12-12T16:11:47Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 1: one pair of glasses",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 2: one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "女性：1把木刀，腰间悬挂，棕色",
+    "t0": 2.5,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 2: one dark scabbard bag",
+    "status": "CONSISTENT",
+    "quote": "女性：1个深色包袋，右侧悬浮/下落",
+    "t0": 2.5,
+    "t1": 4.0
+   }
+  ]
+ }
+}

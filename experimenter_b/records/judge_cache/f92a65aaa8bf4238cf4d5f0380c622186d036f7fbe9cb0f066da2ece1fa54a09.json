@@ -1,0 +1,95 @@
+{
+ "key": "f92a65aaa8bf4238cf4d5f0380c622186d036f7fbe9cb0f066da2ece1fa54a09",
+ "tag": "R07/kick/J4/s3c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8894,
+  "total_tokens": 9336,
+  "completion_tokens": 442,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6868
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.84,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"id\": \"kick-s3c2\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.96, 2.25], \"reason\": \"画面显示一名浅色/棕色头发、穿黑西装白衬衫打领带的男子，在1.96秒至4.38秒期间保持高踢腿动作。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [1.96, 4.38], \"reason\": \"男子的脚在1.96秒至4.38秒期间接触画面左侧的银色金属大圆柱形物体，物体表面有裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.96, 4.38], \"reason\": \"男子外貌、西装领带服饰、双马尾女孩背影及整体画风均与角色设定及分镜一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.96, 4.5], \"reason\": \"视频完整展现了从助跑、高踢接触金属桶到金属桶被踢飞向左侧的全过程。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"画面未出现文字、无肢体或面部崩坏，道具前后一致，无凭空出现或消失的情况。\"}], \"observations\": [{\"id\": \"kick-s3c2-probe\", \"seen\": \"画面在0.0秒至1.58秒为工装靴踩地的特写，1.71秒至1.96秒为男子奔跑接近金属桶，1.96秒脚部接触金属桶。4.5秒后金属桶被踢飞向左侧，未见女孩脱险的后续。\", \"evidence\": [0.0, 1.96, 4.5]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:36:10Z",
+ "parsed": {
+  "id": "kick-s3c2",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.96,
+     2.25
+    ],
+    "reason": "画面显示一名浅色/棕色头发、穿黑西装白衬衫打领带的男子，在1.96秒至4.38秒期间保持高踢腿动作。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     1.96,
+     4.38
+    ],
+    "reason": "男子的脚在1.96秒至4.38秒期间接触画面左侧的银色金属大圆柱形物体，物体表面有裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.96,
+     4.38
+    ],
+    "reason": "男子外貌、西装领带服饰、双马尾女孩背影及整体画风均与角色设定及分镜一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.96,
+     4.5
+    ],
+    "reason": "视频完整展现了从助跑、高踢接触金属桶到金属桶被踢飞向左侧的全过程。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "画面未出现文字、无肢体或面部崩坏，道具前后一致，无凭空出现或消失的情况。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s3c2-probe",
+    "seen": "画面在0.0秒至1.58秒为工装靴踩地的特写，1.71秒至1.96秒为男子奔跑接近金属桶，1.96秒脚部接触金属桶。4.5秒后金属桶被踢飞向左侧，未见女孩脱险的后续。",
+    "evidence": [
+     0.0,
+     1.96,
+     4.5
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

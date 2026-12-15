@@ -1,0 +1,128 @@
+{
+ "key": "f6d7b3f027d3c0d022240ad5ba555056bfbe302627bbdc3ddba0e3d4732c3b33",
+ "tag": "R07/kick/seg/s2c1/P2/J2/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6901,
+  "total_tokens": 7250,
+  "completion_tokens": 349,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656,
+   "image_tokens": 5908
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 16.98,
+ "n_images": 29,
+ "prompt_variant": "J2",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.25,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c1\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 2.25], \"reason\": \"女孩面部近景中眼睛睁大、嘴张开，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [2.38, 3.25, 4.5], \"reason\": \"画面切到一只大眼睛的特写，表现察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [0.0, 1.75], \"reason\": \"双马尾女孩的身份与服饰一致，但本段面色偏暗灰、皮肤发灰，与设定图及原漫画的肤色/画风存在偏差。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 2.38], \"reason\": \"惊恐近景与眼部特写均完整出现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.75, 2.12, 4.12], \"reason\": \"未见肢体/面部崩坏、物体凭空出现消失或画面文字字幕。\"}], \"observations\": [{\"id\": \"kick-s2c1-probe\", \"seen\": \"画面未显示画外喊声相关内容，音轨信息无法从图像帧判断。\", \"evidence\": [0.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:54:25Z",
+ "parsed": {
+  "id": "kick-s2c1",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.25
+    ],
+    "reason": "女孩面部近景中眼睛睁大、嘴张开，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.38,
+     3.25,
+     4.5
+    ],
+    "reason": "画面切到一只大眼睛的特写，表现察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     1.75
+    ],
+    "reason": "双马尾女孩的身份与服饰一致，但本段面色偏暗灰、皮肤发灰，与设定图及原漫画的肤色/画风存在偏差。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "惊恐近景与眼部特写均完整出现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.75,
+     2.12,
+     4.12
+    ],
+    "reason": "未见肢体/面部崩坏、物体凭空出现消失或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c1-probe",
+    "seen": "画面未显示画外喊声相关内容，音轨信息无法从图像帧判断。",
+    "evidence": [
+     0.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

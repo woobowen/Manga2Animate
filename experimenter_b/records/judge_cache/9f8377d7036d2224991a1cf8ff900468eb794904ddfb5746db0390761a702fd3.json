@@ -1,0 +1,138 @@
+{
+ "key": "9f8377d7036d2224991a1cf8ff900468eb794904ddfb5746db0390761a702fd3",
+ "tag": "R04/base/seg/s2c1/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7611,
+  "total_tokens": 8055,
+  "completion_tokens": 444,
+  "prompt_tokens_details": {
+   "cached_tokens": 7424,
+   "image_tokens": 6439
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 42.08,
+ "n_images": 32,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.1667,
+   0.25,
+   0.2917,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.75,
+   2.25,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.5], \"reason\": \"F02–F10 中眼镜男生在木柱旁睁大眼、张嘴、冒汗，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.75, 2.5], \"reason\": \"F12–F30 宽景中女生站立抱臂面向眼镜男生，两人同处一个画面。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12], \"reason\": \"F01–F10 特写中可见木刀刀尖插在木柱上，男生在旁边惊恐。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 0.75], \"reason\": \"眼镜男生与长发女生发型、服饰与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.12, 0.75], \"reason\": \"受惊反应与女生抱臂对峙的动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.04, 1.75], \"reason\": \"F13–F18 男生后脑附近的小木刀出现位置与粗细变化，且在宽景中逐渐消失，存在物体不一致。\"}], \"observations\": [{\"id\": \"lovehina-s2c1-probe\", \"seen\": \"脚本中的小木棍未清楚打到男生后脑；F13–F18 可见一根木刀刀柄出现在男生后脑附近，之后消失。\", \"evidence\": [1.04, 1.75]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:38:21Z",
+ "parsed": {
+  "id": "lovehina-s2c1",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.5
+    ],
+    "reason": "F02–F10 中眼镜男生在木柱旁睁大眼、张嘴、冒汗，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     2.5
+    ],
+    "reason": "F12–F30 宽景中女生站立抱臂面向眼镜男生，两人同处一个画面。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12
+    ],
+    "reason": "F01–F10 特写中可见木刀刀尖插在木柱上，男生在旁边惊恐。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.75
+    ],
+    "reason": "眼镜男生与长发女生发型、服饰与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.75
+    ],
+    "reason": "受惊反应与女生抱臂对峙的动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.04,
+     1.75
+    ],
+    "reason": "F13–F18 男生后脑附近的小木刀出现位置与粗细变化，且在宽景中逐渐消失，存在物体不一致。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1-probe",
+    "seen": "脚本中的小木棍未清楚打到男生后脑；F13–F18 可见一根木刀刀柄出现在男生后脑附近，之后消失。",
+    "evidence": [
+     1.04,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

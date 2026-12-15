@@ -1,0 +1,70 @@
+{
+ "key": "6e61f0ca9d65ee9f4c96bf25f9effbb4b9ffb093aff322d11bf66cc393e8640f",
+ "tag": "R063/J4-observe/s3c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8899,
+  "total_tokens": 9158,
+  "completion_tokens": 259,
+  "prompt_tokens_details": {
+   "cached_tokens": 8704,
+   "image_tokens": 8064
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 12.2,
+ "n_images": 42,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.25, \"people\": [\"黑长直齐刘海少女，白色衬衫，表情从愤怒张嘴到皱眉闭嘴再到张嘴，头部朝向略有变化\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 3.25, \"t1\": 3.75, \"people\": [\"黑长直齐刘海少女，白色交领上衣，双手握木刀横于胸前，皱眉怒视，面颊泛红\"], \"props\": [\"木刀：少女双手持握，1把，木质，棕色，横于胸前\"], \"scene\": \"纯白背景\", \"text\": \"无\"}, {\"t0\": 3.75, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，白色交领上衣，双手握木刀横于胸前，张嘴怒吼，面颊泛红加重，后段闭嘴咬牙\"], \"props\": [\"木刀：少女双手持握，1把，木质，棕色，横于胸前\"], \"scene\": \"纯白背景\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:05:19Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.25,
+    "people": [
+     "黑长直齐刘海少女，白色衬衫，表情从愤怒张嘴到皱眉闭嘴再到张嘴，头部朝向略有变化"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.25,
+    "t1": 3.75,
+    "people": [
+     "黑长直齐刘海少女，白色交领上衣，双手握木刀横于胸前，皱眉怒视，面颊泛红"
+    ],
+    "props": [
+     "木刀：少女双手持握，1把，木质，棕色，横于胸前"
+    ],
+    "scene": "纯白背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.75,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海少女，白色交领上衣，双手握木刀横于胸前，张嘴怒吼，面颊泛红加重，后段闭嘴咬牙"
+    ],
+    "props": [
+     "木刀：少女双手持握，1把，木质，棕色，横于胸前"
+    ],
+    "scene": "纯白背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

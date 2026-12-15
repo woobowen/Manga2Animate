@@ -1,0 +1,124 @@
+{
+ "key": "c1cbd33f321021fd9c2219384ab4120098555ae55d3192e9af966abf9c17b263",
+ "tag": "R02/seam/12/c1->c2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4217,
+  "total_tokens": 4726,
+  "completion_tokens": 509,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.97,
+ "n_images": 17,
+ "meta": {
+  "step": "seams",
+  "from_seg": 1,
+  "a": "c1",
+  "b": "c2",
+  "same_video": false,
+  "frame_times": [
+   1.9583,
+   2.0833,
+   2.2083,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t001.958_n0047.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.083_n0050.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.208_n0053.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.333_n0056.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.458_n0059.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.583_n0062.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg1/S_tail_0.75s_8fps/t002.708_n0065.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t003.833_n0092.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t003.958_n0095.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.083_n0098.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.208_n0101.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.333_n0104.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.458_n0107.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_head_0.75s_8fps/t004.583_n0110.jpg"
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-seam12-c1-c2\", \"before\": {\"people\": \"左侧前景：黑发齐刘海长发女生（白上衣、深色袴裙）；右侧背景：黑发圆框眼镜男生（白衬衫）。\", \"objects\": \"男生扶着的木制栏杆；女生挥舞的木刀（竹刀）以及旋转飞出的深色提包。\", \"scene\": \"日式木制建筑的外廊，背景可见绿树与蓝天。\"}, \"after\": {\"people\": \"近景：黑发圆框眼镜男生（白衬衫）；中景：黑发齐刘海长发女生（白上衣、深色袴裙）。\", \"objects\": \"木制柱子；插在柱上的木刀（竹刀）；女生腋下夹着的木刀（竹刀）。\", \"scene\": \"日式木制建筑的外廊，背景为绿树与蓝天。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [1.96, 2.71], \"evidence_after\": [3.83, 4.58], \"reason\": \"两侧的女生均为黑发齐刘海长发、白上衣、深色袴裙；两侧的男生均为黑发、圆框眼镜、白衬衫，服饰与发型均无变化，衔接自然。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [2.46, 2.71], \"evidence_after\": [3.83, 4.08], \"reason\": \"前段女生正在用力挥刀（木刀），提包已经被甩出；后段 B01 显示刀身飞向镜头，B02-B07 显示男生躲在木柱后受惊，刀尖钉入木柱。挥刀动作与反应的动作状态连贯。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [1.96, 2.71], \"evidence_after\": [4.08, 4.58], \"reason\": \"前段末尾女生从前景向背景的男生方向挥出木刀，后段通过木柱的特写与男生 startled 的反应，完成了从动作到结果的转场，空间感合理，符合动作接反应的切镜逻辑。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:39:23Z",
+ "parsed": {
+  "id": "lovehina-seam12-c1-c2",
+  "before": {
+   "people": "左侧前景：黑发齐刘海长发女生（白上衣、深色袴裙）；右侧背景：黑发圆框眼镜男生（白衬衫）。",
+   "objects": "男生扶着的木制栏杆；女生挥舞的木刀（竹刀）以及旋转飞出的深色提包。",
+   "scene": "日式木制建筑的外廊，背景可见绿树与蓝天。"
+  },
+  "after": {
+   "people": "近景：黑发圆框眼镜男生（白衬衫）；中景：黑发齐刘海长发女生（白上衣、深色袴裙）。",
+   "objects": "木制柱子；插在柱上的木刀（竹刀）；女生腋下夹着的木刀（竹刀）。",
+   "scene": "日式木制建筑的外廊，背景为绿树与蓝天。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.71
+    ],
+    "evidence_after": [
+     3.83,
+     4.58
+    ],
+    "reason": "两侧的女生均为黑发齐刘海长发、白上衣、深色袴裙；两侧的男生均为黑发、圆框眼镜、白衬衫，服饰与发型均无变化，衔接自然。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     2.46,
+     2.71
+    ],
+    "evidence_after": [
+     3.83,
+     4.08
+    ],
+    "reason": "前段女生正在用力挥刀（木刀），提包已经被甩出；后段 B01 显示刀身飞向镜头，B02-B07 显示男生躲在木柱后受惊，刀尖钉入木柱。挥刀动作与反应的动作状态连贯。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     1.96,
+     2.71
+    ],
+    "evidence_after": [
+     4.08,
+     4.58
+    ],
+    "reason": "前段末尾女生从前景向背景的男生方向挥出木刀，后段通过木柱的特写与男生 startled 的反应，完成了从动作到结果的转场，空间感合理，符合动作接反应的切镜逻辑。"
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1-seam",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

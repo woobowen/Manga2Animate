@@ -1,0 +1,57 @@
+{
+ "key": "e65d8024a09ed6e5a8c4cd0d144b88cdf9f08c20e9fdb5a5201e5c18e61fa06c",
+ "tag": "R07/kick/J4-observe/s3c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6666,
+  "completion_tokens": 213,
+  "total_tokens": 6879,
+  "prompt_tokens_details": {
+   "cached_tokens": 6528
+  },
+  "prompt_cache_hit_tokens": 6528,
+  "prompt_cache_miss_tokens": 138
+ },
+ "elapsed_s": 7.81,
+ "n_images": 31,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.71, \"people\": [\"人物：棕褐色工装靴，深灰色裤脚，动作从抬起变为踩踏\"], \"props\": [\"工装靴：人物穿着，1只，皮革和橡胶材质，棕褐色\"], \"scene\": \"带有条纹的金属表面\", \"text\": \"无\"}, {\"t0\": 1.71, \"t1\": 5.0, \"people\": [\"人物：棕色短刺发，穿深灰色西装，内搭白衬衫，系深蓝色领带，咬牙切齿，表情愤怒，做高踢腿动作\", \"人物（背对，仅见头部和肩部）：黑色双马尾，穿浅色上衣\"], \"props\": [\"领带：人物系着，1条，布料，深蓝色\"], \"scene\": \"带有速度线的白色背景，左侧为巨大的灰色金属圆柱体\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:35:11Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 1.71,
+    "people": [
+     "人物：棕褐色工装靴，深灰色裤脚，动作从抬起变为踩踏"
+    ],
+    "props": [
+     "工装靴：人物穿着，1只，皮革和橡胶材质，棕褐色"
+    ],
+    "scene": "带有条纹的金属表面",
+    "text": "无"
+   },
+   {
+    "t0": 1.71,
+    "t1": 5.0,
+    "people": [
+     "人物：棕色短刺发，穿深灰色西装，内搭白衬衫，系深蓝色领带，咬牙切齿，表情愤怒，做高踢腿动作",
+     "人物（背对，仅见头部和肩部）：黑色双马尾，穿浅色上衣"
+    ],
+    "props": [
+     "领带：人物系着，1条，布料，深蓝色"
+    ],
+    "scene": "带有速度线的白色背景，左侧为巨大的灰色金属圆柱体",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

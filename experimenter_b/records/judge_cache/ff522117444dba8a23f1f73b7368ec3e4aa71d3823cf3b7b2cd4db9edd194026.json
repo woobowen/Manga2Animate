@@ -1,0 +1,56 @@
+{
+ "key": "ff522117444dba8a23f1f73b7368ec3e4aa71d3823cf3b7b2cd4db9edd194026",
+ "tag": "R07/elf3/J4-observe/s2c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7884,
+  "completion_tokens": 168,
+  "total_tokens": 8052,
+  "prompt_tokens_details": {
+   "cached_tokens": 7680
+  },
+  "prompt_cache_hit_tokens": 7680,
+  "prompt_cache_miss_tokens": 204
+ },
+ "elapsed_s": 4.65,
+ "n_images": 37,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.79, \"people\": [\"画面内没有完整的人物，只有一只伸出的右手，肤色，五指张开；背景远处有一个戴帽子的黑色剪影小人，帽顶冒出几个白色小点\"], \"props\": [\"无\"], \"scene\": \"灰色岩石地面，背景是放射状白色光芒和蓝色天空\", \"text\": \"无\"}, {\"t0\": 3.92, \"t1\": 5.0, \"people\": [\"银白色长发的女性精灵，紫色眼睛，大眼睛，精灵耳，表情惊讶，脸上有汗滴，微微张嘴\"], \"props\": [\"无\"], \"scene\": \"深色背景\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:41:06Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.79,
+    "people": [
+     "画面内没有完整的人物，只有一只伸出的右手，肤色，五指张开；背景远处有一个戴帽子的黑色剪影小人，帽顶冒出几个白色小点"
+    ],
+    "props": [
+     "无"
+    ],
+    "scene": "灰色岩石地面，背景是放射状白色光芒和蓝色天空",
+    "text": "无"
+   },
+   {
+    "t0": 3.92,
+    "t1": 5.0,
+    "people": [
+     "银白色长发的女性精灵，紫色眼睛，大眼睛，精灵耳，表情惊讶，脸上有汗滴，微微张嘴"
+    ],
+    "props": [
+     "无"
+    ],
+    "scene": "深色背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

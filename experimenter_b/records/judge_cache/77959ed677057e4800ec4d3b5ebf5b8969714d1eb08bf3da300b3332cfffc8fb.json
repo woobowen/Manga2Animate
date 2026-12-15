@@ -1,0 +1,47 @@
+{
+ "key": "77959ed677057e4800ec4d3b5ebf5b8969714d1eb08bf3da300b3332cfffc8fb",
+ "tag": "R05b/seam/s2c2->s3c3/S2/t2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "completion_tokens": 507,
+  "total_tokens": 4799,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096
+  },
+  "prompt_cache_hit_tokens": 4096,
+  "prompt_cache_miss_tokens": 196
+ },
+ "elapsed_s": 6.4,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t2",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2->s3c3\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，白色短袖上衣，深色长百褶裙，双臂交叉，表情严肃；男生：黑色短发，戴眼镜，白色上衣，半身背影/侧脸，额头冒汗，神情紧张。\", \"objects\": \"女生：木质长刀（竹刀/木刀），斜靠于肩后，由女生持有；男生：无持有物。\", \"scene\": \"户外，浅蓝色天空，左侧有木制建筑结构（门框/柱）。\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣（仅见领口部分），抬头，嘴张开（说话），表情严肃。\", \"objects\": \"无可见道具（木刀未入镜）。\", \"scene\": \"户外，浅蓝色天空，背景淡化。\", \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后两段均为同一女生，黑色长直发齐刘海、白色上衣一致；男生虽在特写中不入镜，符合允许的变化，身份与服饰均可延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双臂交叉、木刀斜靠肩后；后段切至近景时木刀未入镜，双臂交叉姿势也无法在特写中看到，因此无法直接验证木刀的持有和位置是否延续，存在可察觉的检查盲区。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为对峙转特写，允许换角度、男生不入镜和背景淡化；前段为男生视角或旁观视角的全身反打，后段切至女生近景，符合由对峙转特写的正常空间逻辑。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:08:13Z",
+ "error": "parse: unbalanced JSON object in reply"
+}

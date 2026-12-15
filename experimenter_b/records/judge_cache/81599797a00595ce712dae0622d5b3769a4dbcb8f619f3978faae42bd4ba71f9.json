@@ -1,0 +1,96 @@
+{
+ "key": "81599797a00595ce712dae0622d5b3769a4dbcb8f619f3978faae42bd4ba71f9",
+ "tag": "R07/elf3/seam/s1c3->s2c3/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "completion_tokens": 322,
+  "total_tokens": 5085,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4763
+ },
+ "elapsed_s": 7.23,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "step": "lazy",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c3->s2c3\", \"before\": {\"people\": \"银发紫瞳精灵女性（紫黑披风、白色内衬）；小型棕色兽人（背包）。\", \"objects\": \"无特殊物品。\", \"scene\": \"沙地，背景有棕榈树叶。\"}, \"after\": {\"people\": \"银发紫瞳精灵女性（仅见手部，紫黑袖子）；远景戴帽斗篷人物。\", \"objects\": \"无特殊物品。\", \"scene\": \"高对比度放射线背景。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"后段出现的手部袖口颜色与前段精灵女性服饰一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [5.0], \"evidence_after\": [0.75], \"reason\": \"前段精灵女性坐着且双手指向前方，后段突变为单手伸出，动作存在跳跃。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [5.0], \"evidence_after\": [0.0], \"reason\": \"前段为放松的沙地场景，后段突变为紧张的放射线特效场景，空间转场生硬。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T04:44:20Z",
+ "parsed": {
+  "id": "elf3-s1c3->s2c3",
+  "before": {
+   "people": "银发紫瞳精灵女性（紫黑披风、白色内衬）；小型棕色兽人（背包）。",
+   "objects": "无特殊物品。",
+   "scene": "沙地，背景有棕榈树叶。"
+  },
+  "after": {
+   "people": "银发紫瞳精灵女性（仅见手部，紫黑袖子）；远景戴帽斗篷人物。",
+   "objects": "无特殊物品。",
+   "scene": "高对比度放射线背景。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "后段出现的手部袖口颜色与前段精灵女性服饰一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.75
+    ],
+    "reason": "前段精灵女性坐着且双手指向前方，后段突变为单手伸出，动作存在跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为放松的沙地场景，后段突变为紧张的放射线特效场景，空间转场生硬。"
+   }
+  ],
+  "review_needed": true
+ }
+}

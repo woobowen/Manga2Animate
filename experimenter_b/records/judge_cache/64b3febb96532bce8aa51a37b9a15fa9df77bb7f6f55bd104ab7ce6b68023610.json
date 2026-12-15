@@ -1,0 +1,96 @@
+{
+ "key": "64b3febb96532bce8aa51a37b9a15fa9df77bb7f6f55bd104ab7ce6b68023610",
+ "tag": "R063/J4/s3c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10469,
+  "total_tokens": 10920,
+  "completion_tokens": 451,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 8708
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 38.43,
+ "n_images": 44,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c2\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 3.12], \"reason\": \"同一齐刘海黑长发女生从0.0秒到3.12秒持续出现，表情严肃，嘴部在0.0–0.62秒、0.88–1.25秒、1.42–2.88秒、3.0–3.12秒开合说话。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.25, 7.0], \"reason\": \"3.25秒至7.0秒的镜头中，她双手在胸前横握一根棕色木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.25], \"reason\": \"黑发齐刘海女生与分镜人物身份一致，发型、白色上衣和画风保持稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.25, 7.0], \"reason\": \"前半段嘴部开合说话，后半段双手横握木刀置于胸前，动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.25, 7.0], \"reason\": \"面部红晕持续出现但属于漫画原有表现；未见肢体崩坏、道具突变或文字字幕，按补充规则仅记观察项，完整性无硬伤。\"}], \"observations\": [{\"id\": \"lovehina-s3c2-probe\", \"seen\": \"3.25秒起角色面部出现红晕；全片未出现“実力”文字框或任何字幕，前半段为英文音频对应口型。\", \"evidence\": [3.25, 7.0]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-12T16:04:04Z",
+ "parsed": {
+  "id": "lovehina-s3c2",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "同一齐刘海黑长发女生从0.0秒到3.12秒持续出现，表情严肃，嘴部在0.0–0.62秒、0.88–1.25秒、1.42–2.88秒、3.0–3.12秒开合说话。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.25,
+     7.0
+    ],
+    "reason": "3.25秒至7.0秒的镜头中，她双手在胸前横握一根棕色木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25
+    ],
+    "reason": "黑发齐刘海女生与分镜人物身份一致，发型、白色上衣和画风保持稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25,
+     7.0
+    ],
+    "reason": "前半段嘴部开合说话，后半段双手横握木刀置于胸前，动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.25,
+     7.0
+    ],
+    "reason": "面部红晕持续出现但属于漫画原有表现；未见肢体崩坏、道具突变或文字字幕，按补充规则仅记观察项，完整性无硬伤。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c2-probe",
+    "seen": "3.25秒起角色面部出现红晕；全片未出现“実力”文字框或任何字幕，前半段为英文音频对应口型。",
+    "evidence": [
+     3.25,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "key": "c6757ba9355b8a11a811985ef24f3327950daf13cc1bcfd0004d54551fe7b8a3",
+ "tag": "R07/kick/seg/s1c2/P2/J2/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9333,
+  "total_tokens": 9712,
+  "completion_tokens": 379,
+  "prompt_tokens_details": {
+   "cached_tokens": 9216,
+   "image_tokens": 8212
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 33.41,
+ "n_images": 41,
+ "prompt_variant": "J2",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   0.9167,
+   1.0,
+   1.0417,
+   1.125,
+   1.1667,
+   1.25,
+   1.2917,
+   1.375,
+   1.4167,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.25,
+   2.75,
+   3.25,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c2\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PARTIAL\", \"evidence\": [3.92, 5.0], \"reason\": \"最后数帧为眼睛大特写，视线朝上，但未见完整头部与双马尾；此前中景（1.54–3.79s）中女孩抬头看上方。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [1.42, 3.79], \"reason\": \"画面右侧可见大型圆柱形物体悬在女孩上方并向下逼近；前景特写（0.0–1.38s）为圆柱体表面碎裂细节。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.54, 3.79, 4.25], \"reason\": \"双马尾女孩、西装人物及画风与设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [1.42, 3.92], \"reason\": \"抬头看与圆柱物下落有呈现，但镜头在动作过程中切走，未展示完整落势。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 2.25, 5.0], \"reason\": \"未见肢体崩坏、物体凭空出现消失或画面文字。\"}], \"observations\": [{\"id\": \"kick-s1c2-probe\", \"seen\": \"第1格小圆柱体在空中翻滚，与女孩视线无关。\", \"evidence\": [0.0, 0.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:53:21Z",
+ "parsed": {
+  "id": "kick-s1c2",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PARTIAL",
+    "evidence": [
+     3.92,
+     5.0
+    ],
+    "reason": "最后数帧为眼睛大特写，视线朝上，但未见完整头部与双马尾；此前中景（1.54–3.79s）中女孩抬头看上方。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     1.42,
+     3.79
+    ],
+    "reason": "画面右侧可见大型圆柱形物体悬在女孩上方并向下逼近；前景特写（0.0–1.38s）为圆柱体表面碎裂细节。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.54,
+     3.79,
+     4.25
+    ],
+    "reason": "双马尾女孩、西装人物及画风与设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.42,
+     3.92
+    ],
+    "reason": "抬头看与圆柱物下落有呈现，但镜头在动作过程中切走，未展示完整落势。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.25,
+     5.0
+    ],
+    "reason": "未见肢体崩坏、物体凭空出现消失或画面文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c2-probe",
+    "seen": "第1格小圆柱体在空中翻滚，与女孩视线无关。",
+    "evidence": [
+     0.0,
+     0.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "key": "b2a36fcecf55d6493b0bb65a95c9f0194fa48ba834add752c491ba49665a2836",
+ "tag": "R063/J4-observe/s1c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 5854,
+  "completion_tokens": 222,
+  "total_tokens": 6076,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 5854
+ },
+ "elapsed_s": 4.88,
+ "n_images": 27,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.5, \"people\": [\"女性：黑色长直发齐刘海，画面左侧特写，蹙眉斜视，表情不悦，静止\", \"男性：黑色短发，戴圆眼镜，白色短袖衬衫、深色裤，位于右侧走廊，表情惊讶、紧张，双手扶栏杆\"], \"props\": [], \"scene\": \"木制走廊与栏杆，背景为绿树与天空\", \"text\": \"无\"}, {\"t0\": 2.5, \"t1\": 4.0, \"people\": [\"女性：黑色长直发齐刘海，白色上衣、深色裙，表情愤怒，右手持木刀高举，身体前倾作挥刀状\", \"男性：仅可见右脚与深色裤腿，位于画面右下方\"], \"props\": [\"木刀：女性，1把，木质，棕色\", \"书包：右下，1个，深色，带肩带\"]}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T15:59:08Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.5,
+    "people": [
+     "女性：黑色长直发齐刘海，画面左侧特写，蹙眉斜视，表情不悦，静止",
+     "男性：黑色短发，戴圆眼镜，白色短袖衬衫、深色裤，位于右侧走廊，表情惊讶、紧张，双手扶栏杆"
+    ],
+    "props": [],
+    "scene": "木制走廊与栏杆，背景为绿树与天空",
+    "text": "无"
+   },
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "people": [
+     "女性：黑色长直发齐刘海，白色上衣、深色裙，表情愤怒，右手持木刀高举，身体前倾作挥刀状",
+     "男性：仅可见右脚与深色裤腿，位于画面右下方"
+    ],
+    "props": [
+     "木刀：女性，1把，木质，棕色",
+     "书包：右下，1个，深色，带肩带"
+    ]
+   }
+  ],
+  "anomalies": []
+ }
+}

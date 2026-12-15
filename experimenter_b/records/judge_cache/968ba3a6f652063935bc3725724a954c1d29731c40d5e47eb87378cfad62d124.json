@@ -1,0 +1,94 @@
+{
+ "key": "968ba3a6f652063935bc3725724a954c1d29731c40d5e47eb87378cfad62d124",
+ "tag": "R063ctl/J3/s3c1__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8038,
+  "total_tokens": 8455,
+  "completion_tokens": 417,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6788
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 35.87,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__benign_crf32"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1__benign_crf32\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25, 2.5], \"reason\": \"F01-F16 均为同一齐刘海黑长发女生的近景，表情严肃，多帧可见张嘴说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.38, 4.0, 7.0], \"reason\": \"F19-F32 显示她双手在胸前横向握着一根木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.25], \"reason\": \"人物齐刘海黑长发、白色上衣与角色设定一致，画风稳定统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.38], \"reason\": \"近景说话动作在 F01-F16 连续发生，末镜横向握木刀的动作在 F19-F32 完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.25], \"reason\": \"F17-F18 胸前手握木刀的位置出现边缘裁切，持握关系不自然；且分镜中的“実力”文字框未出现，按规则1要求不画文字也属于输出格式差异。\"}], \"observations\": [{\"id\": \"lovehina-s3c1__benign_crf32-probe\", \"seen\": \"视频中看到她双颊泛红，但没有出现“実力”文字框；全片未见字幕或对话框。\", \"evidence\": [3.25, 4.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:13:06Z",
+ "parsed": {
+  "id": "lovehina-s3c1__benign_crf32",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     2.5
+    ],
+    "reason": "F01-F16 均为同一齐刘海黑长发女生的近景，表情严肃，多帧可见张嘴说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.38,
+     4.0,
+     7.0
+    ],
+    "reason": "F19-F32 显示她双手在胸前横向握着一根木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25
+    ],
+    "reason": "人物齐刘海黑长发、白色上衣与角色设定一致，画风稳定统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.38
+    ],
+    "reason": "近景说话动作在 F01-F16 连续发生，末镜横向握木刀的动作在 F19-F32 完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.25
+    ],
+    "reason": "F17-F18 胸前手握木刀的位置出现边缘裁切，持握关系不自然；且分镜中的“実力”文字框未出现，按规则1要求不画文字也属于输出格式差异。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1__benign_crf32-probe",
+    "seen": "视频中看到她双颊泛红，但没有出现“実力”文字框；全片未见字幕或对话框。",
+    "evidence": [
+     3.25,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

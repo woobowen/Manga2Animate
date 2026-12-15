@@ -1,0 +1,353 @@
+{
+ "no_facts": {
+  "pool_id": "R02_lovehina_windows_3x3",
+  "pool_kind": "CONSTRUCTED_TEST_DATA_NOT_RESULT",
+  "objective": "sum(q) + lambda*sum(e) over adjacent positions; optimal only for this objective",
+  "lambda": 1.0,
+  "apply_fact_constraints": false,
+  "positions": 3,
+  "candidates_per_position": [
+   3,
+   3,
+   3
+  ],
+  "eligible_per_position": [
+   3,
+   3,
+   3
+  ],
+  "notes": [],
+  "strategies": {
+   "independent": {
+    "path": [
+     "s1_c1",
+     "s2_c1",
+     "s3_c1"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": [],
+    "review_units": {
+     "node_units": 9,
+     "edge_units": 0
+    },
+    "rank_among_legal": 1,
+    "gap_to_dp": 0.0,
+    "same_path_as_dp": true
+   },
+   "greedy": {
+    "path": [
+     "s1_c1",
+     "s2_c1",
+     "s3_c1"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": [],
+    "review_units": {
+     "node_units": 9,
+     "edge_units": 6
+    },
+    "rank_among_legal": 1,
+    "gap_to_dp": 0.0,
+    "same_path_as_dp": true
+   },
+   "dp": {
+    "path": [
+     "s1_c1",
+     "s2_c1",
+     "s3_c1"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": [],
+    "review_units": {
+     "node_units": 9,
+     "edge_units": 18
+    },
+    "rank_among_legal": 1
+   }
+  },
+  "status": "OK",
+  "combinations_total": 27,
+  "combinations_legal": 27,
+  "dp_matches_brute_force": true,
+  "top_paths": [
+   {
+    "path": [
+     "s1_c1",
+     "s2_c1",
+     "s3_c1"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": []
+   },
+   {
+    "path": [
+     "s1_c1",
+     "s2_c1",
+     "s3_paper"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": []
+   },
+   {
+    "path": [
+     "s1_c2",
+     "s2_c1",
+     "s3_c1"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": []
+   },
+   {
+    "path": [
+     "s1_c2",
+     "s2_c1",
+     "s3_paper"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": []
+   },
+   {
+    "path": [
+     "s1_paper",
+     "s2_c1",
+     "s3_c1"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": []
+   }
+  ]
+ },
+ "with_facts": {
+  "pool_id": "R02_lovehina_windows_3x3",
+  "pool_kind": "CONSTRUCTED_TEST_DATA_NOT_RESULT",
+  "objective": "sum(q) + lambda*sum(e) over adjacent positions; optimal only for this objective",
+  "lambda": 1.0,
+  "apply_fact_constraints": true,
+  "positions": 3,
+  "candidates_per_position": [
+   3,
+   3,
+   3
+  ],
+  "eligible_per_position": [
+   3,
+   3,
+   3
+  ],
+  "notes": [],
+  "strategies": {
+   "independent": {
+    "path": [
+     "s1_c1",
+     "s2_c1",
+     "s3_c1"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": [],
+    "review_units": {
+     "node_units": 9,
+     "edge_units": 0
+    },
+    "rank_among_legal": 1,
+    "gap_to_dp": 0.0,
+    "same_path_as_dp": true
+   },
+   "greedy": {
+    "path": [
+     "s1_c1",
+     "s2_c1",
+     "s3_c1"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": [],
+    "review_units": {
+     "node_units": 9,
+     "edge_units": 6
+    },
+    "rank_among_legal": 1,
+    "gap_to_dp": 0.0,
+    "same_path_as_dp": true
+   },
+   "dp": {
+    "path": [
+     "s1_c1",
+     "s2_c1",
+     "s3_c1"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": [],
+    "review_units": {
+     "node_units": 9,
+     "edge_units": 18
+    },
+    "rank_among_legal": 1
+   }
+  },
+  "status": "OK",
+  "combinations_total": 27,
+  "combinations_legal": 27,
+  "dp_matches_brute_force": true,
+  "top_paths": [
+   {
+    "path": [
+     "s1_c1",
+     "s2_c1",
+     "s3_c1"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": []
+   },
+   {
+    "path": [
+     "s1_c1",
+     "s2_c1",
+     "s3_paper"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": []
+   },
+   {
+    "path": [
+     "s1_c2",
+     "s2_c1",
+     "s3_c1"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": []
+   },
+   {
+    "path": [
+     "s1_c2",
+     "s2_c1",
+     "s3_paper"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": []
+   },
+   {
+    "path": [
+     "s1_paper",
+     "s2_c1",
+     "s3_c1"
+    ],
+    "legal": true,
+    "illegal_steps": [],
+    "objective": 4.6666,
+    "q_sum": 2.8333,
+    "e_sum": 1.8333,
+    "fact_fail_ids": []
+   }
+  ]
+ },
+ "lazy_replay": {
+  "independent": {
+   "path": [
+    "s1_c1",
+    "s2_c1",
+    "s3_c1"
+   ],
+   "search_us": 1.833,
+   "node_units": 9,
+   "edge_units": 0,
+   "legal": true,
+   "objective": 4.6666
+  },
+  "greedy": {
+   "path": [
+    "s1_c1",
+    "s2_c1",
+    "s3_c1"
+   ],
+   "search_us": 34.959,
+   "node_units": 9,
+   "edge_units": 6,
+   "legal": true,
+   "objective": 4.6666
+  },
+  "dp": {
+   "path": [
+    "s1_c1",
+    "s2_c1",
+    "s3_c1"
+   ],
+   "search_us": 9.416,
+   "node_units": 9,
+   "edge_units": 18,
+   "legal": true,
+   "objective": 4.6666
+  },
+  "lazy": {
+   "path": [
+    "s1_c1",
+    "s2_c1",
+    "s3_c1"
+   ],
+   "search_us": 43.167,
+   "node_units": 9,
+   "edge_units": 8,
+   "rounds": 6,
+   "legal": true,
+   "objective": 4.6666
+  }
+ }
+}

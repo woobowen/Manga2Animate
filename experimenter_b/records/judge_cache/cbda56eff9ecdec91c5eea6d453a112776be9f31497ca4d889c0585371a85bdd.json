@@ -1,0 +1,126 @@
+{
+ "key": "cbda56eff9ecdec91c5eea6d453a112776be9f31497ca4d889c0585371a85bdd",
+ "tag": "R07/kick/seg/s2c1/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6901,
+  "total_tokens": 7242,
+  "completion_tokens": 341,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656,
+   "image_tokens": 5908
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.86,
+ "n_images": 29,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.25,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c1\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.25], \"reason\": \"连续近景中女孩睁大双眼、张开嘴，呈现惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [2.38, 5.0], \"reason\": \"镜头切到单只睁大的眼睛特写，表现察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.38], \"reason\": \"双马尾女孩、浅色外套与单眼特写的画风均与角色设定及漫画分镜一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"从女孩惊恐近景到单眼特写的切换完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"未发现肢体或面部崩坏、物体凭空出现消失或画面文字字幕。\"}], \"observations\": [{\"id\": \"kick-s2c1-probe\", \"seen\": \"画面中仅见女孩惊恐表情与眼部特写，未出现赶来的人；喊声音轨无法通过图像判断。\", \"evidence\": [0.0, 5.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:54:23Z",
+ "parsed": {
+  "id": "kick-s2c1",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.25
+    ],
+    "reason": "连续近景中女孩睁大双眼、张开嘴，呈现惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.38,
+     5.0
+    ],
+    "reason": "镜头切到单只睁大的眼睛特写，表现察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "双马尾女孩、浅色外套与单眼特写的画风均与角色设定及漫画分镜一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "从女孩惊恐近景到单眼特写的切换完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "未发现肢体或面部崩坏、物体凭空出现消失或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c1-probe",
+    "seen": "画面中仅见女孩惊恐表情与眼部特写，未出现赶来的人；喊声音轨无法通过图像判断。",
+    "evidence": [
+     0.0,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

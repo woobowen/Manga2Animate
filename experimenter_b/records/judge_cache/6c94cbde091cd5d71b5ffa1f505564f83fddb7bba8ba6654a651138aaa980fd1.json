@@ -1,0 +1,101 @@
+{
+ "key": "6c94cbde091cd5d71b5ffa1f505564f83fddb7bba8ba6654a651138aaa980fd1",
+ "tag": "R04/base/seam/s1c3->s2c3/J1-seam/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "completion_tokens": 426,
+  "total_tokens": 4645,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 251
+ },
+ "elapsed_s": 5.71,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3->s2c3\", \"before\": {\"people\": \"黑发齐刘海长发的女生，穿白色短袖上衣和深灰色百褶裙\", \"objects\": \"女生右手握木刀（竹刀/木剑），身侧有深灰色单肩包\", \"scene\": \"走廊/屋檐下，背景为白色速度线\"}, \"after\": {\"people\": \"黑发戴圆框眼镜的男生，穿浅灰色衬衫\", \"objects\": \"木质栏杆/木柱，画外飞来的木刀\", \"scene\": \"木柱与栏杆旁，背景仍为白色速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜为动作接反应，前段女生和后段男生各自的服饰、发型在前后段各自片段内保持一致，且属于两个不同人物，没有跨人物的服饰问题。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [3.25, 3.5], \"evidence_after\": [0.0, 0.38], \"reason\": \"前段女生举木刀准备挥动，后段木刀插在木柱上且男生受惊，符合‘女生突然行动→男生受惊’的动作因果关系，木刀飞出的结果可接上前段挥动动作。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.25], \"reason\": \"动作接反应允许人物不同屏、速度线背景延续，后段切到木柱特写和男生反应符合转场逻辑，横向动作方向变化在合理范围内。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:44:59Z",
+ "parsed": {
+  "id": "lovehina-s1c3->s2c3",
+  "before": {
+   "people": "黑发齐刘海长发的女生，穿白色短袖上衣和深灰色百褶裙",
+   "objects": "女生右手握木刀（竹刀/木剑），身侧有深灰色单肩包",
+   "scene": "走廊/屋檐下，背景为白色速度线"
+  },
+  "after": {
+   "people": "黑发戴圆框眼镜的男生，穿浅灰色衬衫",
+   "objects": "木质栏杆/木柱，画外飞来的木刀",
+   "scene": "木柱与栏杆旁，背景仍为白色速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜为动作接反应，前段女生和后段男生各自的服饰、发型在前后段各自片段内保持一致，且属于两个不同人物，没有跨人物的服饰问题。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     3.5
+    ],
+    "evidence_after": [
+     0.0,
+     0.38
+    ],
+    "reason": "前段女生举木刀准备挥动，后段木刀插在木柱上且男生受惊，符合‘女生突然行动→男生受惊’的动作因果关系，木刀飞出的结果可接上前段挥动动作。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.25
+    ],
+    "reason": "动作接反应允许人物不同屏、速度线背景延续，后段切到木柱特写和男生反应符合转场逻辑，横向动作方向变化在合理范围内。"
+   }
+  ],
+  "review_needed": false
+ }
+}

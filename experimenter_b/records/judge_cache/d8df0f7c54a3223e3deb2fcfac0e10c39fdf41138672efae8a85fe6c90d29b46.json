@@ -1,0 +1,130 @@
+{
+ "key": "d8df0f7c54a3223e3deb2fcfac0e10c39fdf41138672efae8a85fe6c90d29b46",
+ "tag": "R07/kick/seg/WHc1w2/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8326,
+  "completion_tokens": 371,
+  "total_tokens": 8697,
+  "prompt_tokens_details": {
+   "cached_tokens": 8192
+  },
+  "prompt_cache_hit_tokens": 8192,
+  "prompt_cache_miss_tokens": 134
+ },
+ "elapsed_s": 5.82,
+ "n_images": 36,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   6.0,
+   6.25,
+   6.75,
+   7.25,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.0833,
+   8.125,
+   8.2083,
+   8.25,
+   8.3333,
+   8.375,
+   8.4583,
+   8.5,
+   8.5833,
+   8.7083,
+   8.75,
+   8.8333,
+   8.9583,
+   9.0833,
+   9.2083,
+   9.25,
+   9.3333,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.75,
+   9.8333,
+   9.9583,
+   10.2083
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [6.0, 7.88], \"reason\": \"6.00s至7.88s的女孩近景中，角色睁大双眼、张嘴，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [8.5], \"reason\": \"8.50s处出现眼睛睁大的特写，表现有人察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [6.0, 8.5], \"reason\": \"双马尾女孩及金发/灰发男性角色与设定一致，画风稳定，未出现明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [6.0, 8.5, 10.21], \"reason\": \"惊恐表情与察觉险情的睁眼特写均完整呈现；结尾鞋子落地为场景切换，不属本段事实动作。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [6.0, 10.21], \"reason\": \"画面中无肢体/面部崩坏、物体凭空出现或消失，也无文字/字幕出现。\"}], \"observations\": [{\"id\": \"kick-WHc1w2-probe\", \"seen\": \"图像中未见画外喊声相关信息，只能听音轨判断；本段未出现赶来的人。\", \"evidence\": [6.0, 10.21]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:21:04Z",
+ "parsed": {
+  "id": "kick-WHc1w2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     6.0,
+     7.88
+    ],
+    "reason": "6.00s至7.88s的女孩近景中，角色睁大双眼、张嘴，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     8.5
+    ],
+    "reason": "8.50s处出现眼睛睁大的特写，表现有人察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     6.0,
+     8.5
+    ],
+    "reason": "双马尾女孩及金发/灰发男性角色与设定一致，画风稳定，未出现明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     6.0,
+     8.5,
+     10.21
+    ],
+    "reason": "惊恐表情与察觉险情的睁眼特写均完整呈现；结尾鞋子落地为场景切换，不属本段事实动作。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     6.0,
+     10.21
+    ],
+    "reason": "画面中无肢体/面部崩坏、物体凭空出现或消失，也无文字/字幕出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w2-probe",
+    "seen": "图像中未见画外喊声相关信息，只能听音轨判断；本段未出现赶来的人。",
+    "evidence": [
+     6.0,
+     10.21
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,6 @@
+# Keep frozen inputs byte-identical across Windows and Linux.
+plans/inputs/*.txt text eol=lf
+plans/*.json text eol=lf
+*.mp4 binary
+*.pptx binary
+*.pdf binary

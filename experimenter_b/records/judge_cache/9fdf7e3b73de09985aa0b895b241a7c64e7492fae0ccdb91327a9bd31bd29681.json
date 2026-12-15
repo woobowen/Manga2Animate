@@ -1,0 +1,111 @@
+{
+ "key": "9fdf7e3b73de09985aa0b895b241a7c64e7492fae0ccdb91327a9bd31bd29681",
+ "tag": "R07/kick/J4/s2c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9149,
+  "completion_tokens": 473,
+  "total_tokens": 9622,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 8637
+ },
+ "elapsed_s": 6.04,
+ "n_images": 37,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"id\": \"kick-s2c3\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 2.25], \"reason\": \"女孩双马尾近景，眼睛睁大、嘴巴张开，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [2.75, 3.54, 4.67], \"reason\": \"出现侧脸眼睛大特写，眼睛睁大，表现察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.75], \"reason\": \"女孩黑色双马尾、深色皮肤、浅褐色高领拉链外套，画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 2.75, 4.92], \"reason\": \"惊恐表情与睁眼特写均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.88, 3.04], \"reason\": \"眼睛特写出现单帧闭眼又睁开，且面部汗滴反复出现消失，存在局部闪烁问题。\"}], \"observations\": [{\"id\": \"kick-s2c3-probe\", \"seen\": \"图像无文字或字幕；音轨内容无法通过图像审核确认。\", \"evidence\": [0.0, 4.92]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.88, \"t1\": 2.88, \"region\": \"右中\", \"evidence\": \"眼睛特写单帧闭眼，随后睁开，造成不自然的闪烁。\", \"severity\": \"轻\", \"uncertain\": \"\"}, {\"t0\": 2.75, \"t1\": 5.0, \"region\": \"右下\", \"evidence\": \"面颊汗滴反复出现又消失，存在局部闪烁。\", \"severity\": \"轻\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-13T05:34:36Z",
+ "parsed": {
+  "id": "kick-s2c3",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.25
+    ],
+    "reason": "女孩双马尾近景，眼睛睁大、嘴巴张开，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.54,
+     4.67
+    ],
+    "reason": "出现侧脸眼睛大特写，眼睛睁大，表现察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "女孩黑色双马尾、深色皮肤、浅褐色高领拉链外套，画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75,
+     4.92
+    ],
+    "reason": "惊恐表情与睁眼特写均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.88,
+     3.04
+    ],
+    "reason": "眼睛特写出现单帧闭眼又睁开，且面部汗滴反复出现消失，存在局部闪烁问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c3-probe",
+    "seen": "图像无文字或字幕；音轨内容无法通过图像审核确认。",
+    "evidence": [
+     0.0,
+     4.92
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.88,
+    "t1": 2.88,
+    "region": "右中",
+    "evidence": "眼睛特写单帧闭眼，随后睁开，造成不自然的闪烁。",
+    "severity": "轻",
+    "uncertain": ""
+   },
+   {
+    "t0": 2.75,
+    "t1": 5.0,
+    "region": "右下",
+    "evidence": "面颊汗滴反复出现又消失，存在局部闪烁。",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

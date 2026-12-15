@@ -1,0 +1,58 @@
+{
+ "key": "614d1f5da89aaf5c0c9ab9551665bf3f3a4a247c3eff3e25c2db3bbdc8cba4ad",
+ "tag": "R063ctl/J4-observe/s2c2__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8290,
+  "completion_tokens": 201,
+  "total_tokens": 8491,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 8162
+ },
+ "elapsed_s": 4.31,
+ "n_images": 39,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__missing_action",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.96, \"people\": [\"少年：黑色短发、戴圆框眼镜、穿白色带领衬衫、张嘴露齿、额头有汗珠、双手扒在木框边缘\"], \"props\": [\"木棍：未知持有人、1根、木质、棕色\"], \"scene\": \"木制结构物旁，背景为白色竖线\", \"text\": \"无\"}, {\"t0\": 3.96, \"t1\": 4.0, \"people\": [\"少女：黑色长发、齐刘海、穿白色短袖上衣和深色百褶裙、闭眼站立、双臂抱胸\", \"少年（背影）：黑色短发、戴眼镜、穿白色衬衫\"], \"props\": [\"木棍：少女背后、1根、木质、棕色\"], \"scene\": \"蓝天白云的户外\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:20:14Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.96,
+    "people": [
+     "少年：黑色短发、戴圆框眼镜、穿白色带领衬衫、张嘴露齿、额头有汗珠、双手扒在木框边缘"
+    ],
+    "props": [
+     "木棍：未知持有人、1根、木质、棕色"
+    ],
+    "scene": "木制结构物旁，背景为白色竖线",
+    "text": "无"
+   },
+   {
+    "t0": 3.96,
+    "t1": 4.0,
+    "people": [
+     "少女：黑色长发、齐刘海、穿白色短袖上衣和深色百褶裙、闭眼站立、双臂抱胸",
+     "少年（背影）：黑色短发、戴眼镜、穿白色衬衫"
+    ],
+    "props": [
+     "木棍：少女背后、1根、木质、棕色"
+    ],
+    "scene": "蓝天白云的户外",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

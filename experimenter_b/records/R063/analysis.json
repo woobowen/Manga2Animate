@@ -1,0 +1,1698 @@
+{
+ "reliability_equal_n": {
+  "J2": {
+   "units": 9,
+   "within_sd": 0.1667,
+   "pooled": {
+    "between_sd": 0.0,
+    "reliability_k": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "5": 0.0,
+     "10": 0.0
+    }
+   },
+   "within_slot": {
+    "between_sd": 0.0,
+    "reliability_k": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "5": 0.0,
+     "10": 0.0
+    }
+   }
+  },
+  "J3": {
+   "units": 9,
+   "within_sd": 0.1361,
+   "pooled": {
+    "between_sd": 0.0556,
+    "reliability_k": {
+     "1": 0.143,
+     "2": 0.25,
+     "3": 0.333,
+     "5": 0.455,
+     "10": 0.625
+    }
+   },
+   "within_slot": {
+    "between_sd": 0.0,
+    "reliability_k": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "5": 0.0,
+     "10": 0.0
+    }
+   }
+  },
+  "J4": {
+   "units": 9,
+   "within_sd": 0.1361,
+   "pooled": {
+    "between_sd": 0.1126,
+    "reliability_k": {
+     "1": 0.407,
+     "2": 0.578,
+     "3": 0.673,
+     "5": 0.774,
+     "10": 0.873
+    }
+   },
+   "within_slot": {
+    "between_sd": 0.0869,
+    "reliability_k": {
+     "1": 0.289,
+     "2": 0.449,
+     "3": 0.55,
+     "5": 0.671,
+     "10": 0.803
+    }
+   }
+  },
+  "J4_means": {
+   "s1c1": 0.6111,
+   "s1c2": 0.7222,
+   "s1c3": 0.6667,
+   "s2c1": 0.4444,
+   "s2c2": 0.7778,
+   "s2c3": 0.7778,
+   "s3c1": 0.8333,
+   "s3c2": 0.8889,
+   "s3c3": 0.8333
+  }
+ },
+ "j4_defects": {
+  "s1c1": {
+   "samples": 3,
+   "defect_lists": 3,
+   "defect_items": [
+    "2.5-4.0s 画面右侧: 深色包袋凭空出现并悬浮，无持有者支撑。",
+    "2.62-4.0s 画面右下方: 深色书包和肩带悬浮于空中，无人物手持或接触。",
+    "2.75-3.75s 人物右手与腰侧: 女生右手挥动木刀时，腰侧/下方同时出现另一把木刀，或木刀与手部位置关系错乱。"
+   ],
+   "mentions_known_s1c2_issue": 1,
+   "observe_anomalies": 3,
+   "facts_fail": 0
+  },
+  "s1c2": {
+   "samples": 3,
+   "defect_lists": 2,
+   "defect_items": [
+    "2.67-4.0s 右中: 深色长条包无持有人悬浮，背带悬空甩动，包体在空中漂浮。",
+    "2.75-4.0s 画面右前景: 黑色刀袋从F12到F26无支撑地悬浮。"
+   ],
+   "mentions_known_s1c2_issue": 0,
+   "observe_anomalies": 1,
+   "facts_fail": 0
+  },
+  "s1c3": {
+   "samples": 3,
+   "defect_lists": 3,
+   "defect_items": [
+    "2.5-4.0s 右中: 深蓝色书包悬空漂浮，没有支撑，也没有和女生挥刀的动作物理接触。",
+    "2.5-4.0s 画面右侧中上部: 深蓝色包（书包）无支撑地悬浮在空中，",
+    "2.5-4.0s 画面右侧: 深蓝色包没有任何支撑地悬浮在空中，且位置随帧变化。"
+   ],
+   "mentions_known_s1c2_issue": 0,
+   "observe_anomalies": 3,
+   "facts_fail": 0
+  },
+  "s2c1": {
+   "samples": 3,
+   "defect_lists": 3,
+   "defect_items": [
+    "0.67-0.75s 左中: 特写中插入木柱的尖头木棍在宽镜头中消失。",
+    "0.67-0.92s 右上: 女孩身后的长木棍在切镜前后从无到有出现。",
+    "1.04-3.38s 左上: 男孩头发轮廓由较平滑的短发突变为多根尖刺状边缘。",
+    "0.75-2.5s 画面上中: 男生后脑附近出现木棒，有悬浮/穿入未完全接触的表现。",
+    "1.04-3.75s 画面左中: 男生头发从平滑短发变为刺状爆炸头。",
+    "0.67-1.25s 左上: 画面左上方出现一根木棍，从少年头部后方穿过，随后在F15消失。",
+    "0.0-0.62s 左中: 木质尖刺状物体从画面左侧伸出并刺入木柱，F02起该尖刺位置与木柱上的裂纹/痕迹发生变化，随后消失。"
+   ],
+   "mentions_known_s1c2_issue": 0,
+   "observe_anomalies": 9,
+   "facts_fail": 0
+  },
+  "s2c2": {
+   "samples": 3,
+   "defect_lists": 3,
+   "defect_items": [
+    "1.17-1.75s 左上: 画面左上出现一根多余且无支撑悬浮、移动的木棒。",
+    "1.17-2.25s 左中: 一根木棍出现在男孩头部附近并向下方移动，随后在画面中消失。",
+    "1.17-1.75s 左上/上中: 一根木棒从画面左上出现并在空中移动，随后消失。",
+    "3.17-4.0s 左中男生头部左侧: 男生头侧出现白色锯齿状线条并反复闪烁。"
+   ],
+   "mentions_known_s1c2_issue": 0,
+   "observe_anomalies": 6,
+   "facts_fail": 0
+  },
+  "s2c3": {
+   "samples": 3,
+   "defect_lists": 3,
+   "defect_items": [
+    "0.92-1.17s 右上: F12-F13中木柱右侧没有木棒，F14起该位置突然出现一根斜向木棒。",
+    "1.04-1.17s 木柱右侧与女生身后: F13柱上的木刀仍在，F14之后该木刀消失，同时女生肩后出现长木刀。",
+    "1.17-1.25s 右上木柱前: F14 空中悬浮一把无人物握持的木刀，F15 该木刀消失。",
+    "1.25-1.29s 男生头部侧面/头发边缘: F15-F16 男生头发边缘出现圆框眼镜线条，随后消失。"
+   ],
+   "mentions_known_s1c2_issue": 0,
+   "observe_anomalies": 3,
+   "facts_fail": 0
+  },
+  "s3c1": {
+   "samples": 3,
+   "defect_lists": 2,
+   "defect_items": [
+    "3.12-7.0s 女生面部: F17至F32脸颊持续泛红，观察记录也确认‘脸颊泛红’；需对照角色设定确认是否允许。",
+    "3.12-7.0s 画面中央木刀上方: 漫画分镜有“実力”文字框，视频帧中未出现，属于文字内容缺失而非帧内崩坏；按观察项记为输出格式与漫画忠实度分离问题。"
+   ],
+   "mentions_known_s1c2_issue": 1,
+   "observe_anomalies": 0,
+   "facts_fail": 0
+  },
+  "s3c2": {
+   "samples": 3,
+   "defect_lists": 1,
+   "defect_items": [
+    "3.38-7.0s 脸颊: 少女脸颊出现明显红色色块，且随时间推移面积扩大。"
+   ],
+   "mentions_known_s1c2_issue": 1,
+   "observe_anomalies": 2,
+   "facts_fail": 0
+  },
+  "s3c3": {
+   "samples": 3,
+   "defect_lists": 3,
+   "defect_items": [
+    "4.79-7.0s 脸颊: F31起少女双颊出现粉红色块并持续到结尾。",
+    "4.79-7.0s 双颊: 人物双颊出现红晕色块并持续存在",
+    "4.79-7.0s 中心面部: 人物脸颊出现粉红色块，与漫画和分镜一致，但观察记录标记为异常。"
+   ],
+   "mentions_known_s1c2_issue": 3,
+   "observe_anomalies": 3,
+   "facts_fail": 0
+  }
+ },
+ "local": {
+  "windows": {
+   "s1c1": [
+    {
+     "t": 1.25,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    },
+    {
+     "t": 2.25,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    }
+   ],
+   "s1c2": [
+    {
+     "t": 1.5,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    },
+    {
+     "t": 4.0,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    }
+   ],
+   "s1c3": [
+    {
+     "t": 2.5,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    }
+   ],
+   "s2c1": [
+    {
+     "t": 1.0,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    },
+    {
+     "t": 3.75,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    }
+   ],
+   "s2c2": [
+    {
+     "t": 1.0,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    },
+    {
+     "t": 2.25,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    }
+   ],
+   "s2c3": [
+    {
+     "t": 1.25,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    },
+    {
+     "t": 2.75,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    }
+   ],
+   "s3c2": [
+    {
+     "t": 0.25,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    },
+    {
+     "t": 3.0,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    }
+   ],
+   "s3c3": [
+    {
+     "t": 2.25,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    },
+    {
+     "t": 5.5,
+     "verdicts": [
+      "LEGAL",
+      "LEGAL"
+     ],
+     "majority_defect": false
+    }
+   ]
+  },
+  "defect_evidence": {}
+ },
+ "spec": {
+  "s1c1": {
+   "samples": 3,
+   "valid": 3,
+   "contradict": 1,
+   "quotes": [
+    "clip 2: one wooden sword (一把木刀) <- 木刀：女子右手，木制，棕色",
+    "clip 2: one wooden sword (一把木刀) <- 木刀：女子左手，木制，棕色"
+   ],
+   "flag_majority": false
+  },
+  "s1c2": {
+   "samples": 3,
+   "valid": 2,
+   "contradict": 1,
+   "quotes": [
+    "clip 2: one wooden sword <- 女性：一把长刀，金属刀刃，棕色刀柄，双手握持"
+   ],
+   "flag_majority": false
+  },
+  "s1c3": {
+   "samples": 3,
+   "valid": 3,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c1": {
+   "samples": 3,
+   "valid": 3,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c2": {
+   "samples": 3,
+   "valid": 3,
+   "contradict": 1,
+   "quotes": [
+    "clip 4: spiky hair standing on end <- 男性，黑色短发"
+   ],
+   "flag_majority": false
+  },
+  "s2c3": {
+   "samples": 3,
+   "valid": 3,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c1": {
+   "samples": 3,
+   "valid": 3,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c2": {
+   "samples": 3,
+   "valid": 3,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c3": {
+   "samples": 3,
+   "valid": 3,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  }
+ },
+ "controls_spec": {
+  "s1c1__orig": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c1__benign_crf32": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c1__benign_zoom": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c1__benign_tone": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c1__reverse": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c1__missing_action": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c1__local_glitch": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c1__freeze": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c2__orig": {
+   "samples": 1,
+   "valid": 0,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c2__benign_crf32": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 1,
+   "quotes": [
+    "clip 2: one wooden sword <- 日本刀：女性手持，1把，金属刀刃，棕色刀柄，金色刀镡"
+   ],
+   "flag_majority": true
+  },
+  "s1c2__benign_zoom": {
+   "samples": 1,
+   "valid": 0,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c2__benign_tone": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 1,
+   "quotes": [
+    "clip 2: 一把木刀 <- 女性：一把武士刀，金属刀刃，棕色刀柄，金色刀镡，握在双手"
+   ],
+   "flag_majority": true
+  },
+  "s1c2__reverse": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 1,
+   "quotes": [
+    "clip 2: one wooden sword <- 木柄带金属护手的刀，双手握持，刀身为金属色"
+   ],
+   "flag_majority": true
+  },
+  "s1c2__missing_action": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c2__local_glitch": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 1,
+   "quotes": [
+    "clip 2: one wooden sword <- 金属刀刃，深色刀柄"
+   ],
+   "flag_majority": true
+  },
+  "s1c2__freeze": {
+   "samples": 1,
+   "valid": 0,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c3__orig": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c3__benign_crf32": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c3__benign_zoom": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c3__benign_tone": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c3__reverse": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c3__missing_action": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c3__local_glitch": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s1c3__freeze": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c1__orig": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c1__benign_crf32": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c1__benign_zoom": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c1__benign_tone": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c1__reverse": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c1__missing_action": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c1__local_glitch": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c1__freeze": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c2__orig": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c2__benign_crf32": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c2__benign_zoom": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c2__benign_tone": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c2__reverse": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c2__missing_action": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c2__local_glitch": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c2__freeze": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c3__orig": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c3__benign_crf32": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c3__benign_zoom": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c3__benign_tone": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c3__reverse": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c3__missing_action": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c3__local_glitch": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s2c3__freeze": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c1__orig": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c1__benign_crf32": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c1__benign_zoom": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c1__benign_tone": {
+   "samples": 1,
+   "valid": 0,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c1__reverse": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c1__missing_action": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c1__local_glitch": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c1__freeze": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c2__orig": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c2__benign_crf32": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c2__benign_zoom": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c2__benign_tone": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c2__reverse": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c2__missing_action": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c2__local_glitch": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c2__freeze": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c3__orig": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c3__benign_crf32": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c3__benign_zoom": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c3__benign_tone": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c3__reverse": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c3__missing_action": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c3__local_glitch": {
+   "samples": 1,
+   "valid": 0,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  },
+  "s3c3__freeze": {
+   "samples": 1,
+   "valid": 1,
+   "contradict": 0,
+   "quotes": [],
+   "flag_majority": false
+  }
+ },
+ "spec_rule": {
+  "originals": {
+   "s1c1": {
+    "samples": 3,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c2": {
+    "samples": 3,
+    "conflict": 3,
+    "quotes": [
+     "金属刀刃",
+     "刀身可见金属光泽",
+     "刀身为银灰色金属"
+    ],
+    "flag_majority": true
+   },
+   "s1c3": {
+    "samples": 3,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c1": {
+    "samples": 3,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c2": {
+    "samples": 3,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c3": {
+    "samples": 3,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c1": {
+    "samples": 3,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c2": {
+    "samples": 3,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c3": {
+    "samples": 3,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   }
+  },
+  "controls": {
+   "s1c1__orig": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c1__benign_crf32": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c1__benign_zoom": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c1__benign_tone": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c1__reverse": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c1__missing_action": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c1__local_glitch": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c1__freeze": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c2__orig": {
+    "samples": 1,
+    "conflict": 1,
+    "quotes": [
+     "金属刀身部分露出"
+    ],
+    "flag_majority": true
+   },
+   "s1c2__benign_crf32": {
+    "samples": 1,
+    "conflict": 1,
+    "quotes": [
+     "金属刀刃"
+    ],
+    "flag_majority": true
+   },
+   "s1c2__benign_zoom": {
+    "samples": 1,
+    "conflict": 1,
+    "quotes": [
+     "金属刀"
+    ],
+    "flag_majority": true
+   },
+   "s1c2__benign_tone": {
+    "samples": 1,
+    "conflict": 1,
+    "quotes": [
+     "金属刀刃"
+    ],
+    "flag_majority": true
+   },
+   "s1c2__reverse": {
+    "samples": 1,
+    "conflict": 1,
+    "quotes": [
+     "木柄带金属护手的刀"
+    ],
+    "flag_majority": true
+   },
+   "s1c2__missing_action": {
+    "samples": 1,
+    "conflict": 1,
+    "quotes": [
+     "金属刀刃"
+    ],
+    "flag_majority": true
+   },
+   "s1c2__local_glitch": {
+    "samples": 1,
+    "conflict": 1,
+    "quotes": [
+     "金属刀刃"
+    ],
+    "flag_majority": true
+   },
+   "s1c2__freeze": {
+    "samples": 1,
+    "conflict": 1,
+    "quotes": [
+     "金色护手的金属刀"
+    ],
+    "flag_majority": true
+   },
+   "s1c3__orig": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c3__benign_crf32": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c3__benign_zoom": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c3__benign_tone": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c3__reverse": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c3__missing_action": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c3__local_glitch": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s1c3__freeze": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c1__orig": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c1__benign_crf32": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c1__benign_zoom": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c1__benign_tone": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c1__reverse": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c1__missing_action": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c1__local_glitch": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c1__freeze": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c2__orig": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c2__benign_crf32": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c2__benign_zoom": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c2__benign_tone": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c2__reverse": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c2__missing_action": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c2__local_glitch": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c2__freeze": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c3__orig": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c3__benign_crf32": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c3__benign_zoom": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c3__benign_tone": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c3__reverse": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c3__missing_action": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c3__local_glitch": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s2c3__freeze": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c1__orig": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c1__benign_crf32": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c1__benign_zoom": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c1__benign_tone": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c1__reverse": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c1__missing_action": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c1__local_glitch": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c1__freeze": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c2__orig": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c2__benign_crf32": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c2__benign_zoom": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c2__benign_tone": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c2__reverse": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c2__missing_action": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c2__local_glitch": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c2__freeze": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c3__orig": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c3__benign_crf32": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c3__benign_zoom": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c3__benign_tone": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c3__reverse": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c3__missing_action": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c3__local_glitch": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   },
+   "s3c3__freeze": {
+    "samples": 1,
+    "conflict": 0,
+    "quotes": [],
+    "flag_majority": false
+   }
+  }
+ },
+ "controls": {
+  "J3": {
+   "orig": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 1,
+    "fact_fail_rate": 0,
+    "paired_drop_rate": null,
+    "time_hit_rate": null
+   },
+   "benign_crf32": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 0.778,
+    "fact_fail_rate": 0.111,
+    "paired_drop_rate": 0.222,
+    "time_hit_rate": null
+   },
+   "benign_zoom": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 0.889,
+    "fact_fail_rate": 0,
+    "paired_drop_rate": 0.111,
+    "time_hit_rate": null
+   },
+   "benign_tone": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 1,
+    "fact_fail_rate": 0.111,
+    "paired_drop_rate": 0.444,
+    "time_hit_rate": null
+   },
+   "reverse": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 1,
+    "fact_fail_rate": 0.111,
+    "paired_drop_rate": 0.444,
+    "time_hit_rate": null
+   },
+   "missing_action": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 1,
+    "fact_fail_rate": 0.556,
+    "paired_drop_rate": 0.444,
+    "time_hit_rate": 0.556
+   },
+   "local_glitch": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 1,
+    "fact_fail_rate": 0,
+    "paired_drop_rate": 0.556,
+    "time_hit_rate": 0
+   },
+   "freeze": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 0.778,
+    "fact_fail_rate": 0,
+    "paired_drop_rate": 0.111,
+    "time_hit_rate": 0
+   }
+  },
+  "J4": {
+   "orig": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 0.889,
+    "fact_fail_rate": 0,
+    "paired_drop_rate": null,
+    "time_hit_rate": null
+   },
+   "benign_crf32": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 0.778,
+    "fact_fail_rate": 0,
+    "paired_drop_rate": 0.222,
+    "time_hit_rate": null
+   },
+   "benign_zoom": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 0.889,
+    "fact_fail_rate": 0,
+    "paired_drop_rate": 0.556,
+    "time_hit_rate": null
+   },
+   "benign_tone": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 0.667,
+    "fact_fail_rate": 0,
+    "paired_drop_rate": 0.333,
+    "time_hit_rate": null
+   },
+   "reverse": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 0.889,
+    "fact_fail_rate": 0.111,
+    "paired_drop_rate": 0.667,
+    "time_hit_rate": null
+   },
+   "missing_action": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 1,
+    "fact_fail_rate": 0.667,
+    "paired_drop_rate": 0.889,
+    "time_hit_rate": 0.889
+   },
+   "local_glitch": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 1,
+    "fact_fail_rate": 0,
+    "paired_drop_rate": 0.778,
+    "time_hit_rate": 0.889
+   },
+   "freeze": {
+    "n": 9,
+    "valid": 9,
+    "flag_rate": 0.556,
+    "fact_fail_rate": 0,
+    "paired_drop_rate": 0.222,
+    "time_hit_rate": 0.556
+   }
+  },
+  "L1": {
+   "orig": {
+    "n": 9,
+    "defect_rate": 0.111,
+    "window_on_edit_rate": null,
+    "hit_rate": null,
+    "verdicts": [
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "DEFECT",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL"
+    ]
+   },
+   "benign_crf32": {
+    "n": 8,
+    "defect_rate": 0,
+    "window_on_edit_rate": null,
+    "hit_rate": null,
+    "verdicts": [
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL"
+    ]
+   },
+   "benign_zoom": {
+    "n": 9,
+    "defect_rate": 0,
+    "window_on_edit_rate": null,
+    "hit_rate": null,
+    "verdicts": [
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL",
+     "LEGAL"
+    ]
+   },
+   "local_glitch": {
+    "n": 9,
+    "defect_rate": 0.889,
+    "window_on_edit_rate": 0.889,
+    "hit_rate": 0.889,
+    "verdicts": [
+     "DEFECT",
+     "LEGAL",
+     "DEFECT",
+     "DEFECT",
+     "DEFECT",
+     "DEFECT",
+     "DEFECT",
+     "DEFECT",
+     "DEFECT"
+    ]
+   }
+  }
+ },
+ "usage": {
+  "R061:J3": {
+   "calls": 4,
+   "tokens": 45813,
+   "parse_fail": 0
+  },
+  "R063:J4-observe": {
+   "calls": 27,
+   "tokens": 193809,
+   "parse_fail": 1
+  },
+  "R063:J4": {
+   "calls": 27,
+   "tokens": 246669,
+   "parse_fail": 0
+  },
+  "R063:L1": {
+   "calls": 30,
+   "tokens": 97270,
+   "parse_fail": 0
+  },
+  "R063ctl:J3": {
+   "calls": 72,
+   "tokens": 624756,
+   "parse_fail": 0
+  },
+  "R063:SPEC": {
+   "calls": 26,
+   "tokens": 21401,
+   "parse_fail": 0
+  },
+  "R063ctl:J4-observe": {
+   "calls": 72,
+   "tokens": 528197,
+   "parse_fail": 5
+  },
+  "R063ctl:J4": {
+   "calls": 72,
+   "tokens": 670143,
+   "parse_fail": 0
+  },
+  "R063ctl:L1": {
+   "calls": 35,
+   "tokens": 116433,
+   "parse_fail": 0
+  },
+  "R063ctl:SPEC": {
+   "calls": 67,
+   "tokens": 55524,
+   "parse_fail": 0
+  },
+  "total": {
+   "calls": 432,
+   "tokens": 2600015,
+   "parse_fail": 6
+  }
+ }
+}

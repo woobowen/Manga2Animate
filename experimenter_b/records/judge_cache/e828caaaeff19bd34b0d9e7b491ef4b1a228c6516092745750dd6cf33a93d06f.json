@@ -1,0 +1,58 @@
+{
+ "key": "e828caaaeff19bd34b0d9e7b491ef4b1a228c6516092745750dd6cf33a93d06f",
+ "tag": "R063ctl/J4-observe/s3c2__orig/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8899,
+  "total_tokens": 9062,
+  "completion_tokens": 163,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 8064
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 37.41,
+ "n_images": 42,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__orig",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"黑长直齐刘海少女，穿白色衬衫，表情从愤怒张嘴到闭嘴皱眉再到张嘴，头部微微转动\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 3.25, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，穿白色交领上衣，双手握刀柄，表情从皱眉到张嘴喊叫，脸颊泛红\"], \"props\": [\"少女双手持一把木色刀鞘的木刀，木质，棕色\"], \"scene\": \"纯白背景\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:22:54Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.12,
+    "people": [
+     "黑长直齐刘海少女，穿白色衬衫，表情从愤怒张嘴到闭嘴皱眉再到张嘴，头部微微转动"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.25,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海少女，穿白色交领上衣，双手握刀柄，表情从皱眉到张嘴喊叫，脸颊泛红"
+    ],
+    "props": [
+     "少女双手持一把木色刀鞘的木刀，木质，棕色"
+    ],
+    "scene": "纯白背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

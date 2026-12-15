@@ -1,0 +1,105 @@
+{
+ "key": "82e9a710d9b99ed6d001c23164d929d7ae95d1f1f581ef159ac211fa5a85a69b",
+ "tag": "R07/kick/seam/s2c1->s3c1/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4458,
+  "total_tokens": 4982,
+  "completion_tokens": 524,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 21.45,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"kick-s2c1->s3c1\",\n  \"before\": {\n    \"people\": \"双马尾黑发女孩，肤色浅，穿米白高领外套，仅眼部特写，神情震惊、瞳孔缩小、额头有汗\",\n    \"objects\": \"无可见道具\",\n    \"scene\": \"漫画式速度线背景，无具体环境参照\"\n  },\n  \"after\": {\n    \"people\": \"男性腿部：穿深蓝牛仔裤、棕黄拼深棕高帮工装靴，正在跺地；无上半身入镜\",\n    \"objects\": \"工装靴触地并伴有尘土/冲击线\",\n    \"scene\": \"灰色网格地砖，其后方有浅灰墙板\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"0\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段全为双马尾女孩的眼部特写（米白高领），后段全为男性工装靴和牛仔裤腿，镜头内未出现任何可识别为同一人的服饰或发型特征，无法完成“同一人行动”的对应。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"0\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段为女孩震惊凝视的静态特写，未呈现任何踢击或移动动作；后段直接跳至工装靴重踩地面的动作，动作主体、方向及行为均不衔接，属于明显跳变。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"0.5\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"虽然允许换机位和反打改变左右方向，但从女孩特写的速度线背景硬切至带地砖和墙板的写实空间，且画面内无圆柱体或女孩出现，无法印证女孩与圆柱体的相对位置，空间参照完全断裂，只能算可察觉但不严重的问题。\"\n    }\n  ],\n  \"review_needed\": true\n}",
+ "time_utc": "2026-12-13T05:02:55Z",
+ "parsed": {
+  "id": "kick-s2c1->s3c1",
+  "before": {
+   "people": "双马尾黑发女孩，肤色浅，穿米白高领外套，仅眼部特写，神情震惊、瞳孔缩小、额头有汗",
+   "objects": "无可见道具",
+   "scene": "漫画式速度线背景，无具体环境参照"
+  },
+  "after": {
+   "people": "男性腿部：穿深蓝牛仔裤、棕黄拼深棕高帮工装靴，正在跺地；无上半身入镜",
+   "objects": "工装靴触地并伴有尘土/冲击线",
+   "scene": "灰色网格地砖，其后方有浅灰墙板"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段全为双马尾女孩的眼部特写（米白高领），后段全为男性工装靴和牛仔裤腿，镜头内未出现任何可识别为同一人的服饰或发型特征，无法完成“同一人行动”的对应。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为女孩震惊凝视的静态特写，未呈现任何踢击或移动动作；后段直接跳至工装靴重踩地面的动作，动作主体、方向及行为均不衔接，属于明显跳变。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "虽然允许换机位和反打改变左右方向，但从女孩特写的速度线背景硬切至带地砖和墙板的写实空间，且画面内无圆柱体或女孩出现，无法印证女孩与圆柱体的相对位置，空间参照完全断裂，只能算可察觉但不严重的问题。"
+   }
+  ],
+  "review_needed": true
+ }
+}

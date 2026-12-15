@@ -1,0 +1,138 @@
+{
+ "key": "257bf1e55b669954c343a548331a2c8323ff7f7db478d5f3831122dc665658d1",
+ "tag": "R07/elf3/seg/s3c2/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8006,
+  "total_tokens": 8427,
+  "completion_tokens": 421,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6821
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 29.05,
+ "n_images": 31,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0833,
+   2.2083,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s3c2\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.25, 2.25], \"reason\": \"F08-F16 显示男孩在前方奔跑，身后有多只张着嘴的生物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.08, 4.25], \"reason\": \"F24 等帧中，左侧生物的眼睛出现叉形标记，呈被击倒状态。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PARTIAL\", \"evidence\": [2.96, 3.25], \"reason\": \"F23-F25 中男孩在倒地的生物旁挥剑并跃起/保持跃动姿态。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"男孩的发型、服饰和画风与角色设定基本一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.71, 3.08], \"reason\": \"挥剑动作的起始与过程衔接较快；F21-F23 剑体存在局部跳变，未完整呈现挥击轨迹。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.83, 3.08], \"reason\": \"F23 起男孩手中的剑消失，至结尾也未出现，道具凭空消失；同时 F24 后倒地生物额外露出前肢爪部。\"}], \"observations\": [{\"id\": \"elf3-s3c2-probe\", \"seen\": \"画面中可见约 6 只生物追赶男孩。\", \"evidence\": [1.25, 2.25]}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:09:57Z",
+ "parsed": {
+  "id": "elf3-s3c2",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.25,
+     2.25
+    ],
+    "reason": "F08-F16 显示男孩在前方奔跑，身后有多只张着嘴的生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.08,
+     4.25
+    ],
+    "reason": "F24 等帧中，左侧生物的眼睛出现叉形标记，呈被击倒状态。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PARTIAL",
+    "evidence": [
+     2.96,
+     3.25
+    ],
+    "reason": "F23-F25 中男孩在倒地的生物旁挥剑并跃起/保持跃动姿态。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "男孩的发型、服饰和画风与角色设定基本一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.71,
+     3.08
+    ],
+    "reason": "挥剑动作的起始与过程衔接较快；F21-F23 剑体存在局部跳变，未完整呈现挥击轨迹。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.83,
+     3.08
+    ],
+    "reason": "F23 起男孩手中的剑消失，至结尾也未出现，道具凭空消失；同时 F24 后倒地生物额外露出前肢爪部。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c2-probe",
+    "seen": "画面中可见约 6 只生物追赶男孩。",
+    "evidence": [
+     1.25,
+     2.25
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

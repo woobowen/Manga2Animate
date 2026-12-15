@@ -1,0 +1,101 @@
+{
+ "key": "43914b54de4eaec8e967bceb35ce53ba0660b63e41849127e24af0cf48c3bd67",
+ "tag": "R063ctl/SPEC/s2c3__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 563,
+  "completion_tokens": 442,
+  "total_tokens": 1005,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 435
+ },
+ "elapsed_s": 3.86,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__benign_zoom"
+ },
+ "raw_text": "{\"items\":[{\"spec\":\"clip 3: 一根木柱\",\"status\":\"NOT_OBSERVED\",\"quote\":\"\",\"t0\":0.0,\"t1\":0.0},{\"spec\":\"clip 3: 一根水平木梁\",\"status\":\"CONSISTENT\",\"quote\":\"木刺：从左侧插入木板，木质，棕色\",\"t0\":0.0,\"t1\":0.79},{\"spec\":\"clip 3: 一把木剑的剑尖\",\"status\":\"NOT_OBSERVED\",\"quote\":\"\",\"t0\":0.0,\"t1\":0.0},{\"spec\":\"clip 3: 一副眼镜\",\"status\":\"CONSISTENT\",\"quote\":\"黑发，戴圆框眼镜，穿浅灰衬衫\",\"t0\":0.0,\"t1\":0.79},{\"spec\":\"clip 3: 惊恐表情，睁大圆点状眼睛和汗珠\",\"status\":\"CONSISTENT\",\"quote\":\"表情由闭眼咬牙变为惊恐张大嘴，汗珠滴落\",\"t0\":0.0,\"t1\":0.79},{\"spec\":\"clip 4: 一把木剑\",\"status\":\"CONSISTENT\",\"quote\":\"木刀：黑发女子背后，1把，木质，棕色\",\"t0\":0.92,\"t1\":4.0},{\"spec\":\"clip 4: 一根小棍\",\"status\":\"NOT_OBSERVED\",\"quote\":\"\",\"t0\":0.0,\"t1\":0.0},{\"spec\":\"clip 4: 一副眼镜\",\"status\":\"CONSISTENT\",\"quote\":\"黑发，戴眼镜，背对镜头，穿浅灰衬衫\",\"t0\":0.92,\"t1\":4.0},{\"spec\":\"clip 4: 刺猬头竖起\",\"status\":\"NOT_OBSERVED\",\"quote\":\"\",\"t0\":0.0,\"t1\":0.0},{\"spec\":\"clip 4: 一根小棍击中后脑勺\",\"status\":\"NOT_OBSERVED\",\"quote\":\"\",\"t0\":0.0,\"t1\":0.0}]}",
+ "time_utc": "2026-12-12T16:29:06Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: 一根木柱",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一根水平木梁",
+    "status": "CONSISTENT",
+    "quote": "木刺：从左侧插入木板，木质，棕色",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: 一把木剑的剑尖",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "黑发，戴圆框眼镜，穿浅灰衬衫",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: 惊恐表情，睁大圆点状眼睛和汗珠",
+    "status": "CONSISTENT",
+    "quote": "表情由闭眼咬牙变为惊恐张大嘴，汗珠滴落",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 4: 一把木剑",
+    "status": "CONSISTENT",
+    "quote": "木刀：黑发女子背后，1把，木质，棕色",
+    "t0": 0.92,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: 一根小棍",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "黑发，戴眼镜，背对镜头，穿浅灰衬衫",
+    "t0": 0.92,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: 刺猬头竖起",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一根小棍击中后脑勺",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

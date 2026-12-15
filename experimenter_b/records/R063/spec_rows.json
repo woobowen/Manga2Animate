@@ -1,0 +1,1545 @@
+{
+ "rule": "candidate flagged when a strict majority of its observation samples yield >= 1 CONTRADICT with a verbatim quote (fixed before running)",
+ "rows": [
+  {
+   "unit": "s1c1",
+   "sample": "u1",
+   "seg": 1,
+   "specs": [
+    "clip 1: one pair of glasses.",
+    "clip 2: Exact quantity: one wooden sword, one dark scabbard bag."
+   ],
+   "call": {
+    "key": "0eba9993c504c241dca84be06e539bd4b58063b91dca7abc72082d24e4cd4fdc",
+    "cached": false,
+    "elapsed_s": 17.88,
+    "usage": {
+     "prompt_tokens": 502,
+     "completion_tokens": 165,
+     "total_tokens": 667,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 502
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 1: one pair of glasses",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 2: one wooden sword",
+      "status": "CONSISTENT",
+      "quote": "女性：1把木刀，腰间悬挂，棕色"
+     },
+     {
+      "spec": "clip 2: one dark scabbard bag",
+      "status": "CONSISTENT",
+      "quote": "女性：1个深色包袋，右侧悬浮/下落"
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s1c1",
+   "sample": "u2",
+   "seg": 1,
+   "specs": [
+    "clip 1: one pair of glasses.",
+    "clip 2: Exact quantity: one wooden sword, one dark scabbard bag."
+   ],
+   "call": {
+    "key": "e95ac5801b894cc9fb34eed9e6981a009c25557b2ef79f6a7fdbe04c06205787",
+    "cached": false,
+    "elapsed_s": 57.67,
+    "usage": {
+     "prompt_tokens": 515,
+     "total_tokens": 712,
+     "completion_tokens": 197,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 1: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "男性：黑色短发，戴圆眼镜，白色短袖衬衫、深色裤，位于右侧走廊，表情惊讶、紧张，双手扶栏杆"
+     },
+     {
+      "spec": "clip 2: one wooden sword",
+      "status": "CONSISTENT",
+      "quote": "木刀：女性，1把，木质，棕色"
+     },
+     {
+      "spec": "clip 2: one dark scabbard bag",
+      "status": "NOT_OBSERVED",
+      "quote": "书包：右下，1个，深色，带肩带"
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s1c1",
+   "sample": "u3",
+   "seg": 1,
+   "specs": [
+    "clip 1: one pair of glasses.",
+    "clip 2: Exact quantity: one wooden sword, one dark scabbard bag."
+   ],
+   "call": {
+    "key": "0592fcad7baed07ff1fbb65110ef9ccf33489bc516afcb3eed0f322ce8a2e87d",
+    "cached": false,
+    "elapsed_s": 20.05,
+    "usage": {
+     "prompt_tokens": 542,
+     "total_tokens": 787,
+     "completion_tokens": 245,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 1: one pair of glasses (一副眼镜)",
+      "status": "CONSISTENT",
+      "quote": "远景男子：黑色短发，戴圆框眼镜"
+     },
+     {
+      "spec": "clip 2: one wooden sword (一把木刀)",
+      "status": "CONTRADICT",
+      "quote": "木刀：女子右手，木制，棕色"
+     },
+     {
+      "spec": "clip 2: one wooden sword (一把木刀)",
+      "status": "CONTRADICT",
+      "quote": "木刀：女子左手，木制，棕色"
+     },
+     {
+      "spec": "clip 2: one dark scabbard bag (一个深色刀鞘包)",
+      "status": "CONSISTENT",
+      "quote": "深色长包：在女子右下角，黑色"
+     }
+    ],
+    "contradict": [
+     {
+      "spec": "clip 2: one wooden sword (一把木刀)",
+      "status": "CONTRADICT",
+      "quote": "木刀：女子右手，木制，棕色"
+     },
+     {
+      "spec": "clip 2: one wooden sword (一把木刀)",
+      "status": "CONTRADICT",
+      "quote": "木刀：女子左手，木制，棕色"
+     }
+    ]
+   }
+  },
+  {
+   "unit": "s1c2",
+   "sample": "u1",
+   "seg": 1,
+   "specs": [
+    "clip 1: one pair of glasses.",
+    "clip 2: Exact quantity: one wooden sword, one dark scabbard bag."
+   ],
+   "call": {
+    "key": "00cdff7d9aac140f15fd4df19b0d3cc6c0c6c6afa705ae4d9b63081250d2bcbc",
+    "cached": false,
+    "elapsed_s": 2.32,
+    "usage": {
+     "prompt_tokens": 537,
+     "completion_tokens": 187,
+     "total_tokens": 724,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 537
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 1: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "右侧男性：黑色短发，戴圆框眼镜"
+     },
+     {
+      "spec": "clip 2: one wooden sword",
+      "status": "CONTRADICT",
+      "quote": "女性：一把长刀，金属刀刃，棕色刀柄，双手握持"
+     },
+     {
+      "spec": "clip 2: one dark scabbard bag",
+      "status": "CONSISTENT",
+      "quote": "一个深色长条包（似刀鞘包），背带甩动，悬浮在右侧"
+     }
+    ],
+    "contradict": [
+     {
+      "spec": "clip 2: one wooden sword",
+      "status": "CONTRADICT",
+      "quote": "女性：一把长刀，金属刀刃，棕色刀柄，双手握持"
+     }
+    ]
+   }
+  },
+  {
+   "unit": "s1c2",
+   "sample": "u2",
+   "seg": 1,
+   "specs": [
+    "clip 1: one pair of glasses.",
+    "clip 2: Exact quantity: one wooden sword, one dark scabbard bag."
+   ],
+   "call": null,
+   "summary": null,
+   "note": "no observation"
+  },
+  {
+   "unit": "s1c2",
+   "sample": "u3",
+   "seg": 1,
+   "specs": [
+    "clip 1: one pair of glasses.",
+    "clip 2: Exact quantity: one wooden sword, one dark scabbard bag."
+   ],
+   "call": {
+    "key": "d5a6e9d45ec7d7911555d49389eba6980e14f865127647fcfaefa104dc2a200c",
+    "cached": false,
+    "elapsed_s": 2.73,
+    "usage": {
+     "prompt_tokens": 677,
+     "completion_tokens": 182,
+     "total_tokens": 859,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 549
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 1: one pair of glasses",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 2: one wooden sword",
+      "status": "CONSISTENT",
+      "quote": "女性：双手握着一把刀，刀柄为深色木质，刀身为银灰色金属"
+     },
+     {
+      "spec": "clip 2: one dark scabbard bag",
+      "status": "CONSISTENT",
+      "quote": "刀鞘为深蓝色或黑色，带有背带，悬挂在右侧，刀鞘数量为1"
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s1c3",
+   "sample": "u1",
+   "seg": 1,
+   "specs": [
+    "clip 1: one pair of glasses.",
+    "clip 2: Exact quantity: one wooden sword, one dark scabbard bag."
+   ],
+   "call": {
+    "key": "8be61a79f1ad7bc8db12127a4ae7f38dc6420f9b3103fbf7c3208ff59b60033e",
+    "cached": false,
+    "elapsed_s": 1.93,
+    "usage": {
+     "prompt_tokens": 523,
+     "completion_tokens": 179,
+     "total_tokens": 702,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 395
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 1: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "黑色短发、戴圆眼镜的男孩"
+     },
+     {
+      "spec": "clip 2: Exact quantity: one wooden sword",
+      "status": "CONSISTENT",
+      "quote": "木刀：女性双手持有，木质，棕色"
+     },
+     {
+      "spec": "clip 2: one dark scabbard bag",
+      "status": "CONSISTENT",
+      "quote": "深蓝色/黑色书包：背带被手抓住或悬挂，深蓝色布袋"
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s1c3",
+   "sample": "u2",
+   "seg": 1,
+   "specs": [
+    "clip 1: one pair of glasses.",
+    "clip 2: Exact quantity: one wooden sword, one dark scabbard bag."
+   ],
+   "call": {
+    "key": "dc87c65b7d5309d949f8e1ae910ff2dc19964e8f1ac39b1f0372e436da02c105",
+    "cached": false,
+    "elapsed_s": 1.89,
+    "usage": {
+     "prompt_tokens": 513,
+     "completion_tokens": 173,
+     "total_tokens": 686,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 385
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 1: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "右侧男孩：黑色短发，戴圆框眼镜"
+     },
+     {
+      "spec": "clip 2: one wooden sword",
+      "status": "CONSISTENT",
+      "quote": "木刀：女子右手持，木制，棕色"
+     },
+     {
+      "spec": "clip 2: one dark scabbard bag",
+      "status": "CONSISTENT",
+      "quote": "深蓝色书包：悬挂在右侧空中，布制"
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s1c3",
+   "sample": "u3",
+   "seg": 1,
+   "specs": [
+    "clip 1: one pair of glasses.",
+    "clip 2: Exact quantity: one wooden sword, one dark scabbard bag."
+   ],
+   "call": {
+    "key": "8d0767d9a4fcfa5ab36b5314722d4c854e20e0c8163f276064ce45809260171f",
+    "cached": false,
+    "elapsed_s": 2.11,
+    "usage": {
+     "prompt_tokens": 531,
+     "completion_tokens": 178,
+     "total_tokens": 709,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 403
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 1: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "右侧：黑色短发戴圆框眼镜"
+     },
+     {
+      "spec": "clip 2: one wooden sword",
+      "status": "CONSISTENT",
+      "quote": "黑色长发人物：1把木色木刀"
+     },
+     {
+      "spec": "clip 2: one dark scabbard bag",
+      "status": "CONSISTENT",
+      "quote": "黑色长发人物：1个深蓝/黑色带背带的包，悬浮在右侧空中"
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s2c1",
+   "sample": "u1",
+   "seg": 2,
+   "specs": [
+    "clip 3: Exact quantity: one wooden pillar, one horizontal wooden ledge, the tip of one wooden sword.",
+    "clip 3: one pair of glasses and has a terrified expression with wide, dot-like eyes and sweat drops.",
+    "clip 4: Exact quantity: one wooden sword, one small stick.",
+    "clip 4: one pair of glasses, his spiky hair standing on end as one small stick hits the back of his head."
+   ],
+   "call": {
+    "key": "e3ee7d08aa5f8af272d22e8537913ca6c69a78d548de0185ac57797adbebf1f0",
+    "cached": false,
+    "elapsed_s": 13.49,
+    "usage": {
+     "prompt_tokens": 741,
+     "total_tokens": 1242,
+     "completion_tokens": 501,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 3: 一根木柱",
+      "status": "CONSISTENT",
+      "quote": "木色尖头木桩，插入木柱"
+     },
+     {
+      "spec": "clip 3: 一根水平木栏",
+      "status": "CONSISTENT",
+      "quote": "双手扶在木栏上"
+     },
+     {
+      "spec": "clip 3: 一把木剑的尖端",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: 一副眼镜",
+      "status": "CONSISTENT",
+      "quote": "戴圆框眼镜"
+     },
+     {
+      "spec": "clip 3: 惊恐表情、瞪大的圆点状眼睛和汗珠",
+      "status": "CONSISTENT",
+      "quote": "满脸汗、张嘴大喊"
+     },
+     {
+      "spec": "clip 4: 一把木剑",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: 一根小棍",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: 一副眼镜",
+      "status": "CONSISTENT",
+      "quote": "戴眼镜"
+     },
+     {
+      "spec": "clip 4: 刺猬状头发竖起",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: 一根小棍打在后脑勺上",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s2c1",
+   "sample": "u2",
+   "seg": 2,
+   "specs": [
+    "clip 3: Exact quantity: one wooden pillar, one horizontal wooden ledge, the tip of one wooden sword.",
+    "clip 3: one pair of glasses and has a terrified expression with wide, dot-like eyes and sweat drops.",
+    "clip 4: Exact quantity: one wooden sword, one small stick.",
+    "clip 4: one pair of glasses, his spiky hair standing on end as one small stick hits the back of his head."
+   ],
+   "call": {
+    "key": "027c6329d2b229b1e0cc21cf4c8f410d4e97077006f3645deac0d20fe6f34582",
+    "cached": false,
+    "elapsed_s": 2.39,
+    "usage": {
+     "prompt_tokens": 722,
+     "completion_tokens": 486,
+     "total_tokens": 1208,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 722
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 3: one wooden pillar",
+      "status": "CONSISTENT",
+      "quote": "木柱和木栏杆"
+     },
+     {
+      "spec": "clip 3: one horizontal wooden ledge",
+      "status": "CONSISTENT",
+      "quote": "木栏杆"
+     },
+     {
+      "spec": "clip 3: the tip of one wooden sword",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "圆框眼镜"
+     },
+     {
+      "spec": "clip 3: terrified expression with wide, dot-like eyes and sweat drops",
+      "status": "CONSISTENT",
+      "quote": "表情惊恐，额头有汗"
+     },
+     {
+      "spec": "clip 4: one wooden sword",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: one small stick",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "戴眼镜"
+     },
+     {
+      "spec": "clip 4: spiky hair standing on end",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: one small stick hits the back of his head",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s2c1",
+   "sample": "u3",
+   "seg": 2,
+   "specs": [
+    "clip 3: Exact quantity: one wooden pillar, one horizontal wooden ledge, the tip of one wooden sword.",
+    "clip 3: one pair of glasses and has a terrified expression with wide, dot-like eyes and sweat drops.",
+    "clip 4: Exact quantity: one wooden sword, one small stick.",
+    "clip 4: one pair of glasses, his spiky hair standing on end as one small stick hits the back of his head."
+   ],
+   "call": {
+    "key": "d3d5ab07c7b48ba63b865015ed7678bfe179af10e957646d997ed4cbd388047c",
+    "cached": false,
+    "elapsed_s": 2.92,
+    "usage": {
+     "prompt_tokens": 588,
+     "completion_tokens": 498,
+     "total_tokens": 1086,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 460
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 3：一根木柱",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3：一根水平木质横梁",
+      "status": "CONSISTENT",
+      "quote": "双手扶在木质横梁上"
+     },
+     {
+      "spec": "clip 3：一把木剑的剑尖",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3：一副眼镜",
+      "status": "CONSISTENT",
+      "quote": "戴圆框眼镜"
+     },
+     {
+      "spec": "clip 3：惊恐表情，睁大圆点状眼睛和汗珠",
+      "status": "CONSISTENT",
+      "quote": "流汗、张嘴表现惊恐"
+     },
+     {
+      "spec": "clip 4：一把木剑",
+      "status": "CONSISTENT",
+      "quote": "木刀：少女，1把，木质，棕色"
+     },
+     {
+      "spec": "clip 4：一根小棍",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4：一副眼镜",
+      "status": "CONSISTENT",
+      "quote": "戴圆框眼镜"
+     },
+     {
+      "spec": "clip 4：刺状头发竖起",
+      "status": "CONSISTENT",
+      "quote": "头发呈刺状"
+     },
+     {
+      "spec": "clip 4：一根小棍打在后脑勺",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s2c2",
+   "sample": "u1",
+   "seg": 2,
+   "specs": [
+    "clip 3: Exact quantity: one wooden pillar, one horizontal wooden ledge, the tip of one wooden sword.",
+    "clip 3: one pair of glasses and has a terrified expression with wide, dot-like eyes and sweat drops.",
+    "clip 4: Exact quantity: one wooden sword, one small stick.",
+    "clip 4: one pair of glasses, his spiky hair standing on end as one small stick hits the back of his head."
+   ],
+   "call": {
+    "key": "8feea1f49e46e0c967da1d02f7011c307515a1551a045fcf55f56abced1fad54",
+    "cached": false,
+    "elapsed_s": 18.49,
+    "usage": {
+     "prompt_tokens": 574,
+     "total_tokens": 1059,
+     "completion_tokens": 485,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 3: 一根木柱（one wooden pillar）",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: 一条水平木横档（one horizontal wooden ledge）",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: 一把木剑的剑尖（the tip of one wooden sword）",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: 一副眼镜（one pair of glasses）",
+      "status": "CONSISTENT",
+      "quote": "戴圆形眼镜"
+     },
+     {
+      "spec": "clip 3: 惊恐表情、睁大圆点状眼睛、有汗滴",
+      "status": "CONSISTENT",
+      "quote": "表情惊恐、张嘴呼喊"
+     },
+     {
+      "spec": "clip 4: 一把木剑（one wooden sword）",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: 一根小棍（one small stick）",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: 一副眼镜（one pair of glasses）",
+      "status": "CONSISTENT",
+      "quote": "戴圆形眼镜"
+     },
+     {
+      "spec": "clip 4: 刺猬头竖起，一根小棍打在后脑",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s2c2",
+   "sample": "u2",
+   "seg": 2,
+   "specs": [
+    "clip 3: Exact quantity: one wooden pillar, one horizontal wooden ledge, the tip of one wooden sword.",
+    "clip 3: one pair of glasses and has a terrified expression with wide, dot-like eyes and sweat drops.",
+    "clip 4: Exact quantity: one wooden sword, one small stick.",
+    "clip 4: one pair of glasses, his spiky hair standing on end as one small stick hits the back of his head."
+   ],
+   "call": {
+    "key": "870f696291d4df3a0fca970e2855fc1ccde774da6ea840449942dfc0c5cd11bd",
+    "cached": false,
+    "elapsed_s": 3.68,
+    "usage": {
+     "prompt_tokens": 593,
+     "completion_tokens": 486,
+     "total_tokens": 1079,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 465
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 3: one wooden pillar",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: one horizontal wooden ledge",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: the tip of one wooden sword",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "男孩：黑色短发，戴圆框眼镜"
+     },
+     {
+      "spec": "clip 3: terrified expression with wide, dot-like eyes and sweat drops",
+      "status": "CONSISTENT",
+      "quote": "表情惊恐，张嘴流汗"
+     },
+     {
+      "spec": "clip 4: one wooden sword",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: one small stick",
+      "status": "CONSISTENT",
+      "quote": "木棍：画面左中，1根，木制，棕色，悬浮/下落"
+     },
+     {
+      "spec": "clip 4: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "男孩：黑色短发，戴圆框眼镜"
+     },
+     {
+      "spec": "clip 4: spiky hair standing on end",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: one small stick hits the back of his head",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s2c2",
+   "sample": "u3",
+   "seg": 2,
+   "specs": [
+    "clip 3: Exact quantity: one wooden pillar, one horizontal wooden ledge, the tip of one wooden sword.",
+    "clip 3: one pair of glasses and has a terrified expression with wide, dot-like eyes and sweat drops.",
+    "clip 4: Exact quantity: one wooden sword, one small stick.",
+    "clip 4: one pair of glasses, his spiky hair standing on end as one small stick hits the back of his head."
+   ],
+   "call": {
+    "key": "feab81055a0d469db6b2af2bf9627b95ece900dc510ff13912d14ac1c9a866d7",
+    "cached": false,
+    "elapsed_s": 2.51,
+    "usage": {
+     "prompt_tokens": 592,
+     "completion_tokens": 495,
+     "total_tokens": 1087,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 464
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 3: exactly one wooden pillar",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: exactly one horizontal wooden ledge",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: the tip of exactly one wooden sword",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "男性，黑色短发，戴圆框眼镜"
+     },
+     {
+      "spec": "clip 3: terrified expression with wide, dot-like eyes and sweat drops",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: exactly one wooden sword",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: exactly one small stick",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "男性，黑色短发，戴圆框眼镜"
+     },
+     {
+      "spec": "clip 4: spiky hair standing on end",
+      "status": "CONTRADICT",
+      "quote": "男性，黑色短发"
+     },
+     {
+      "spec": "clip 4: one small stick hits the back of his head",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": [
+     {
+      "spec": "clip 4: spiky hair standing on end",
+      "status": "CONTRADICT",
+      "quote": "男性，黑色短发"
+     }
+    ]
+   }
+  },
+  {
+   "unit": "s2c3",
+   "sample": "u1",
+   "seg": 2,
+   "specs": [
+    "clip 3: Exact quantity: one wooden pillar, one horizontal wooden ledge, the tip of one wooden sword.",
+    "clip 3: one pair of glasses and has a terrified expression with wide, dot-like eyes and sweat drops.",
+    "clip 4: Exact quantity: one wooden sword, one small stick.",
+    "clip 4: one pair of glasses, his spiky hair standing on end as one small stick hits the back of his head."
+   ],
+   "call": {
+    "key": "5e28b9c2c3d56f3aec684eb2de2d2335571df5a518ddf3ed3d7d3152dd1de4e4",
+    "cached": false,
+    "elapsed_s": 2.89,
+    "usage": {
+     "prompt_tokens": 585,
+     "completion_tokens": 634,
+     "total_tokens": 1219,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 457
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 3: Exact quantity: one wooden pillar",
+      "status": "CONSISTENT",
+      "quote": "木柱与木梁旁，背景有速度线"
+     },
+     {
+      "spec": "clip 3: Exact quantity: one horizontal wooden ledge",
+      "status": "CONSISTENT",
+      "quote": "双手抓着下方木梁"
+     },
+     {
+      "spec": "clip 3: Exact quantity: the tip of one wooden sword",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "戴圆框眼镜"
+     },
+     {
+      "spec": "clip 3: terrified expression with wide, dot-like eyes",
+      "status": "CONSISTENT",
+      "quote": "表情从闭眼咬牙变成睁大眼张嘴惊恐"
+     },
+     {
+      "spec": "clip 3: sweat drops",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: Exact quantity: one wooden sword",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: Exact quantity: one small stick",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: one pair of glasses",
+      "status": "CONSISTENT",
+      "quote": "戴圆框眼镜"
+     },
+     {
+      "spec": "clip 4: his spiky hair standing on end",
+      "status": "CONSISTENT",
+      "quote": "头发竖起"
+     },
+     {
+      "spec": "clip 4: one small stick hits the back of his head",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s2c3",
+   "sample": "u2",
+   "seg": 2,
+   "specs": [
+    "clip 3: Exact quantity: one wooden pillar, one horizontal wooden ledge, the tip of one wooden sword.",
+    "clip 3: one pair of glasses and has a terrified expression with wide, dot-like eyes and sweat drops.",
+    "clip 4: Exact quantity: one wooden sword, one small stick.",
+    "clip 4: one pair of glasses, his spiky hair standing on end as one small stick hits the back of his head."
+   ],
+   "call": {
+    "key": "3745b6a6573ec9049fef59119efdd9bea091e4879b6cd05007437e98f7442f66",
+    "cached": false,
+    "elapsed_s": 2.76,
+    "usage": {
+     "prompt_tokens": 550,
+     "completion_tokens": 547,
+     "total_tokens": 1097,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 422
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 3: 一根木柱",
+      "status": "NOT_OBSERVED",
+      "quote": "木制走廊或建筑内，木柱和横木"
+     },
+     {
+      "spec": "clip 3: 一根水平木横木",
+      "status": "NOT_OBSERVED",
+      "quote": "木制走廊或建筑内，木柱和横木"
+     },
+     {
+      "spec": "clip 3: 一把木刀的刀尖",
+      "status": "NOT_OBSERVED",
+      "quote": "木刀：女性，1把，木制，棕色，扛在肩上"
+     },
+     {
+      "spec": "clip 3: 一副眼镜",
+      "status": "CONSISTENT",
+      "quote": "戴圆框眼镜"
+     },
+     {
+      "spec": "clip 3: 惊恐表情，圆点状睁大的眼睛和汗滴",
+      "status": "CONSISTENT",
+      "quote": "表情惊恐，闭眼或睁大眼，张嘴"
+     },
+     {
+      "spec": "clip 4: 一把木刀",
+      "status": "CONSISTENT",
+      "quote": "木刀：女性，1把，木制，棕色，扛在肩上"
+     },
+     {
+      "spec": "clip 4: 一根小棍",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: 一副眼镜",
+      "status": "CONSISTENT",
+      "quote": "戴眼镜"
+     },
+     {
+      "spec": "clip 4: 刺猬头竖起",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: 一根小棍击中后脑",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s2c3",
+   "sample": "u3",
+   "seg": 2,
+   "specs": [
+    "clip 3: Exact quantity: one wooden pillar, one horizontal wooden ledge, the tip of one wooden sword.",
+    "clip 3: one pair of glasses and has a terrified expression with wide, dot-like eyes and sweat drops.",
+    "clip 4: Exact quantity: one wooden sword, one small stick.",
+    "clip 4: one pair of glasses, his spiky hair standing on end as one small stick hits the back of his head."
+   ],
+   "call": {
+    "key": "4d511dc7f7fc2c6ef79cd09d6fa3c4397939d61f1d25b88ea59fd878cf7e56cb",
+    "cached": false,
+    "elapsed_s": 2.53,
+    "usage": {
+     "prompt_tokens": 613,
+     "completion_tokens": 595,
+     "total_tokens": 1208,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 485
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "clip 3: 一根木桩（one wooden pillar）",
+      "status": "CONSISTENT",
+      "quote": "木桩：男性前侧、1根、木质、棕色"
+     },
+     {
+      "spec": "clip 3: 一根水平木质横木（one horizontal wooden ledge）",
+      "status": "CONSISTENT",
+      "quote": "横木：男性前侧、1根、木质、棕色"
+     },
+     {
+      "spec": "clip 3: 一把木刀的刀尖（the tip of one wooden sword）",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 3: 一副眼镜（one pair of glasses）",
+      "status": "CONSISTENT",
+      "quote": "戴圆框眼镜"
+     },
+     {
+      "spec": "clip 3: 惊恐表情，睁大圆点状眼睛，有汗滴（terrified expression with wide, dot-like eyes and sweat drops）",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: 一把木刀（one wooden sword）",
+      "status": "CONSISTENT",
+      "quote": "木刀：女性右手握持、1把、木质、棕色"
+     },
+     {
+      "spec": "clip 4: 一根小棍（one small stick）",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: 一副眼镜（one pair of glasses）",
+      "status": "CONSISTENT",
+      "quote": "戴圆框眼镜"
+     },
+     {
+      "spec": "clip 4: 刺猬头竖起（spiky hair standing on end）",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     },
+     {
+      "spec": "clip 4: 一根小棍击中后脑（one small stick hits the back of his head）",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s3c1",
+   "sample": "u1",
+   "seg": 3,
+   "specs": [
+    "clip 6: Exact quantity: one wooden sword, one small text box."
+   ],
+   "call": {
+    "key": "83f16fb6b4fcc54b07ab3cb8ef5340ee3066089fa008a58441fb6c28d4784183",
+    "cached": false,
+    "elapsed_s": 4.74,
+    "usage": {
+     "prompt_tokens": 487,
+     "total_tokens": 586,
+     "completion_tokens": 99,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "一把木刀",
+      "status": "CONSISTENT",
+      "quote": "木刀：女性持握，1把，木，浅棕色"
+     },
+     {
+      "spec": "一个小文本框",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s3c1",
+   "sample": "u2",
+   "seg": 3,
+   "specs": [
+    "clip 6: Exact quantity: one wooden sword, one small text box."
+   ],
+   "call": {
+    "key": "2da4862ef7e1ec6e5ec4738cc3d43d0128260b43d883d9a0fc39fc0dc9a742b3",
+    "cached": false,
+    "elapsed_s": 1.65,
+    "usage": {
+     "prompt_tokens": 482,
+     "completion_tokens": 97,
+     "total_tokens": 579,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 482
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "一把木刀",
+      "status": "CONSISTENT",
+      "quote": "木刀：少女持有，1把，木制，棕色"
+     },
+     {
+      "spec": "一个小文本框",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s3c1",
+   "sample": "u3",
+   "seg": 3,
+   "specs": [
+    "clip 6: Exact quantity: one wooden sword, one small text box."
+   ],
+   "call": {
+    "key": "0d507c9f4c39422ce297d5f6dd1c88f418c98ea760cd4a39d94723f9e216abaa",
+    "cached": false,
+    "elapsed_s": 3.13,
+    "usage": {
+     "prompt_tokens": 443,
+     "total_tokens": 547,
+     "completion_tokens": 104,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "木刀：数量一把",
+      "status": "CONSISTENT",
+      "quote": "少女：1把木刀，木质，棕色，双手握持"
+     },
+     {
+      "spec": "小文本框：数量一个",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s3c2",
+   "sample": "u1",
+   "seg": 3,
+   "specs": [
+    "clip 6: Exact quantity: one wooden sword, one small text box."
+   ],
+   "call": {
+    "key": "b20babf3f3d8572a4a24c425b3c19fabc4f417622583bf43b10821677d0966e7",
+    "cached": false,
+    "elapsed_s": 1.59,
+    "usage": {
+     "prompt_tokens": 442,
+     "completion_tokens": 103,
+     "total_tokens": 545,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 442
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "one wooden sword",
+      "status": "CONSISTENT",
+      "quote": "木剑：持有人为黑发女子，1把，木质，棕色"
+     },
+     {
+      "spec": "one small text box",
+      "status": "NOT_OBSERVED",
+      "quote": "无"
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s3c2",
+   "sample": "u2",
+   "seg": 3,
+   "specs": [
+    "clip 6: Exact quantity: one wooden sword, one small text box."
+   ],
+   "call": {
+    "key": "df0a5a4be087fe88aad41d64241f458810723d3ffaf605b1c58349ca95ce1128",
+    "cached": false,
+    "elapsed_s": 3.51,
+    "usage": {
+     "prompt_tokens": 540,
+     "total_tokens": 647,
+     "completion_tokens": 107,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "one wooden sword",
+      "status": "CONSISTENT",
+      "quote": "木刀：少女双手持握，1把，木质，棕色，横于胸前"
+     },
+     {
+      "spec": "one small text box",
+      "status": "NOT_OBSERVED",
+      "quote": "无"
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s3c2",
+   "sample": "u3",
+   "seg": 3,
+   "specs": [
+    "clip 6: Exact quantity: one wooden sword, one small text box."
+   ],
+   "call": {
+    "key": "cf0986028853635974afdd50d65f2030f5be4c1bed640ddbae23817b575bdd60",
+    "cached": false,
+    "elapsed_s": 4.74,
+    "usage": {
+     "prompt_tokens": 444,
+     "total_tokens": 604,
+     "completion_tokens": 160,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "木刀：1把（数量）",
+      "status": "CONSISTENT",
+      "quote": "木刀：少女双手持，1把，木制，棕色"
+     },
+     {
+      "spec": "木刀：材质为木",
+      "status": "CONSISTENT",
+      "quote": "木刀：少女双手持，1把，木制，棕色"
+     },
+     {
+      "spec": "小文本框：1个",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s3c3",
+   "sample": "u1",
+   "seg": 3,
+   "specs": [
+    "clip 6: Exact quantity: one wooden sword, one small text box."
+   ],
+   "call": {
+    "key": "92c174b180980204a4147dbaee81000b72dd78426fbf24a4deb5c9ff76b3f984",
+    "cached": false,
+    "elapsed_s": 2.97,
+    "usage": {
+     "prompt_tokens": 509,
+     "total_tokens": 607,
+     "completion_tokens": 98,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "one wooden sword",
+      "status": "CONSISTENT",
+      "quote": "少女：1把木刀，木质，棕褐色"
+     },
+     {
+      "spec": "one small text box",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s3c3",
+   "sample": "u2",
+   "seg": 3,
+   "specs": [
+    "clip 6: Exact quantity: one wooden sword, one small text box."
+   ],
+   "call": {
+    "key": "49a5a652b1169e556ca6f6be9348350fbc1841b73f4e1fdcae305c099e18329a",
+    "cached": false,
+    "elapsed_s": 1.69,
+    "usage": {
+     "prompt_tokens": 518,
+     "completion_tokens": 104,
+     "total_tokens": 622,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 518
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "木质刀：数量为一把",
+      "status": "CONSISTENT",
+      "quote": "木刀：少女双手持握，1把，木质，棕色"
+     },
+     {
+      "spec": "小文本框：数量为一个",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  },
+  {
+   "unit": "s3c3",
+   "sample": "u3",
+   "seg": 3,
+   "specs": [
+    "clip 6: Exact quantity: one wooden sword, one small text box."
+   ],
+   "call": {
+    "key": "4cd9df7f234fe086dabc5226e7228dc56382d81c15ef3817d901ffefa56d3ce0",
+    "cached": false,
+    "elapsed_s": 5.81,
+    "usage": {
+     "prompt_tokens": 427,
+     "total_tokens": 533,
+     "completion_tokens": 106,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "items": [
+     {
+      "spec": "exact quantity: one wooden sword",
+      "status": "CONSISTENT",
+      "quote": "女性手中：木刀1把，木质，棕色"
+     },
+     {
+      "spec": "exact quantity: one small text box",
+      "status": "NOT_OBSERVED",
+      "quote": ""
+     }
+    ],
+    "contradict": []
+   }
+  }
+ ]
+}

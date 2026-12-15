@@ -1,0 +1,134 @@
+{
+ "key": "2ac5a20b7f3b113e2c649439f574240f583238f282425c1dfbaedc8c916640f7",
+ "tag": "R02c/v2.2/J2/a/paper/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7197,
+  "total_tokens": 7674,
+  "completion_tokens": 477,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6055
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.96,
+ "n_images": 30,
+ "meta": {
+  "video": "paper",
+  "rep": "a",
+  "frame_times": [
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75,
+   7.125,
+   7.625,
+   8.125,
+   8.625,
+   8.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.0, 4.5], \"reason\": \"戴眼镜的男生双手撑在木柱横栏上，双眼睁大、汗流不止、嘴角发抖，呈现明显的受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [5.0, 5.5], \"reason\": \"较宽视角中女生双手交叉抱臂、表情严厉，男生背对镜头满头大汗，形成质问与慌张的对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.0, 4.5], \"reason\": \"男生惊恐特写中，一根木棍（木刀）的尖端明显刺入左侧木柱并激起木屑。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.0, 5.0], \"reason\": \"眼镜男生的眼镜、白衬衫及女生的黑长直发型、白衣深色裙均与原作设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.0, 6.0], \"reason\": \"受惊退缩、木棍插柱、宽景对峙等关键动作与状态均已完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [6.12, 6.38], \"reason\": \"宽景中男生头顶突然出现多块悬浮断裂的木块，与柱上木刀仅一根的设定不符，存在物体凭空出现/断裂异常。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg2-probe\", \"seen\": \"未见小木棍打到男生后脑；可见木棍插在柱上，宽景中男生头顶上方悬浮着数块断裂的木块。\", \"evidence\": [4.0, 6.12]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:51:28Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.0,
+     4.5
+    ],
+    "reason": "戴眼镜的男生双手撑在木柱横栏上，双眼睁大、汗流不止、嘴角发抖，呈现明显的受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     5.0,
+     5.5
+    ],
+    "reason": "较宽视角中女生双手交叉抱臂、表情严厉，男生背对镜头满头大汗，形成质问与慌张的对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.0,
+     4.5
+    ],
+    "reason": "男生惊恐特写中，一根木棍（木刀）的尖端明显刺入左侧木柱并激起木屑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.0,
+     5.0
+    ],
+    "reason": "眼镜男生的眼镜、白衬衫及女生的黑长直发型、白衣深色裙均与原作设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.0,
+     6.0
+    ],
+    "reason": "受惊退缩、木棍插柱、宽景对峙等关键动作与状态均已完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     6.12,
+     6.38
+    ],
+    "reason": "宽景中男生头顶突然出现多块悬浮断裂的木块，与柱上木刀仅一根的设定不符，存在物体凭空出现/断裂异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "未见小木棍打到男生后脑；可见木棍插在柱上，宽景中男生头顶上方悬浮着数块断裂的木块。",
+    "evidence": [
+     4.0,
+     6.12
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "a",
+ "facts_version": "2.2",
+ "backfilled": true
+}

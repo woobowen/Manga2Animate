@@ -1,0 +1,135 @@
+{
+ "key": "115ac8ca0eed0a9df095d5b35af7bc09ecc68d99f29264200424818339d9c22b",
+ "tag": "R02c/J2/a/c2/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6174,
+  "completion_tokens": 519,
+  "total_tokens": 6693,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 5918
+ },
+ "elapsed_s": 6.09,
+ "n_images": 25,
+ "meta": {
+  "video": "c2",
+  "rep": "a",
+  "frame_times": [
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.5833,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5833,
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.5833,
+   7.9167
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c2-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.21, 4.46, 4.71], \"reason\": \"F03-F07 显示眼镜男生在木柱旁，表情惊恐、张嘴、身体紧贴木柱，呈受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.83, 5.08, 6.71, 7.08], \"reason\": \"F08 起转为较宽视角，F10-F11 可见女生抱臂面对男生，男生面向女生并举起手，呈质问与慌张的对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [4.21, 4.46, 4.58, 4.71], \"reason\": \"F03-F07 显示木刀尖端插在木柱上、刀身留在柱外，但并未插在男生脸部旁边，木刀与男生的脸之间有明显距离。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.21, 4.83, 7.92], \"reason\": \"角色身份、眼镜、黑发女生与服饰及整体画风与漫画设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.21, 5.08, 6.71], \"reason\": \"受惊反应、木刀插入柱子、转宽视角后的对峙动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [4.21, 4.83, 6.71], \"reason\": \"各帧肢体、面部完整，无物体凭空出现消失或画面文字。\"}], \"observations\": [{\"id\": \"lovehina-c2-seg2-probe\", \"seen\": \"F09-F11 显示一根小木棍从木柱上弹起，F10-F11 木棍靠近男生后脑区域，但未清楚看到接触；之后木棍消失。\", \"evidence\": [4.83, 4.96, 5.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:49:35Z",
+ "parsed": {
+  "id": "lovehina-c2-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.21,
+     4.46,
+     4.71
+    ],
+    "reason": "F03-F07 显示眼镜男生在木柱旁，表情惊恐、张嘴、身体紧贴木柱，呈受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.83,
+     5.08,
+     6.71,
+     7.08
+    ],
+    "reason": "F08 起转为较宽视角，F10-F11 可见女生抱臂面对男生，男生面向女生并举起手，呈质问与慌张的对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     4.21,
+     4.46,
+     4.58,
+     4.71
+    ],
+    "reason": "F03-F07 显示木刀尖端插在木柱上、刀身留在柱外，但并未插在男生脸部旁边，木刀与男生的脸之间有明显距离。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.21,
+     4.83,
+     7.92
+    ],
+    "reason": "角色身份、眼镜、黑发女生与服饰及整体画风与漫画设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.21,
+     5.08,
+     6.71
+    ],
+    "reason": "受惊反应、木刀插入柱子、转宽视角后的对峙动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     4.21,
+     4.83,
+     6.71
+    ],
+    "reason": "各帧肢体、面部完整，无物体凭空出现消失或画面文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg2-probe",
+    "seen": "F09-F11 显示一根小木棍从木柱上弹起，F10-F11 木棍靠近男生后脑区域，但未清楚看到接触；之后木棍消失。",
+    "evidence": [
+     4.83,
+     4.96,
+     5.08
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "a",
+ "facts_version": "2.1",
+ "backfilled": true
+}

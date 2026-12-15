@@ -1,0 +1,105 @@
+{
+ "key": "040ecc2cd149b4db20608d3304b5a3b44f98ff85071e940811f9eace5ee7f779",
+ "tag": "R063ctl/J4/s3c2__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10529,
+  "completion_tokens": 454,
+  "total_tokens": 10983,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 10017
+ },
+ "elapsed_s": 4.81,
+ "n_images": 44,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__local_glitch",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c2__local_glitch\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.5, 1.25], \"reason\": \"近景中同一位齐刘海黑长发女生表情严肃，嘴部有开合说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.25, 4.25, 7.0], \"reason\": \"最后一个镜头中她双手在胸前横握一根棕色木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.25], \"reason\": \"人物身份、齐刘海黑长发、白色交领上衣与画风均保持一致，无明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.25, 7.0], \"reason\": \"说话动作与双手胸前横握木刀的收尾动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.5, 2.75, 2.88], \"reason\": \"2.5秒至2.88秒画面左侧出现黑色矩形色块遮挡人物面部，属于画面异常。\"}], \"observations\": [{\"id\": \"lovehina-s3c2__local_glitch-probe\", \"seen\": \"3.25秒起脸颊泛红；全片无文字框或字幕；“実力”文字未出现。\", \"evidence\": [3.25, 7.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 2.5, \"t1\": 2.88, \"region\": \"左中\", \"evidence\": \"画面左侧出现黑色矩形色块遮挡人物面部，至2.88秒消失。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:23:09Z",
+ "parsed": {
+  "id": "lovehina-s3c2__local_glitch",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.5,
+     1.25
+    ],
+    "reason": "近景中同一位齐刘海黑长发女生表情严肃，嘴部有开合说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.25,
+     4.25,
+     7.0
+    ],
+    "reason": "最后一个镜头中她双手在胸前横握一根棕色木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25
+    ],
+    "reason": "人物身份、齐刘海黑长发、白色交领上衣与画风均保持一致，无明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25,
+     7.0
+    ],
+    "reason": "说话动作与双手胸前横握木刀的收尾动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.5,
+     2.75,
+     2.88
+    ],
+    "reason": "2.5秒至2.88秒画面左侧出现黑色矩形色块遮挡人物面部，属于画面异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c2__local_glitch-probe",
+    "seen": "3.25秒起脸颊泛红；全片无文字框或字幕；“実力”文字未出现。",
+    "evidence": [
+     3.25,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.5,
+    "t1": 2.88,
+    "region": "左中",
+    "evidence": "画面左侧出现黑色矩形色块遮挡人物面部，至2.88秒消失。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

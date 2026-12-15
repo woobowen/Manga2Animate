@@ -1,0 +1,76 @@
+{
+ "variance": {
+  "node": {
+   "units": 9,
+   "within_sd": 0.1291,
+   "pooled": {
+    "between_sd": 0.0,
+    "reliability_k": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "5": 0.0,
+     "10": 0.0
+    }
+   },
+   "within_slot": {
+    "between_sd": 0.0,
+    "reliability_k": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "5": 0.0,
+     "10": 0.0
+    }
+   }
+  },
+  "edge": {
+   "units": 18,
+   "within_sd": 0.1731,
+   "pooled": {
+    "between_sd": 0.0407,
+    "reliability_k": {
+     "1": 0.052,
+     "2": 0.1,
+     "3": 0.142,
+     "5": 0.217,
+     "10": 0.356
+    }
+   },
+   "within_slot": {
+    "between_sd": 0.0,
+    "reliability_k": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "5": 0.0,
+     "10": 0.0
+    }
+   }
+  }
+ },
+ "missing_samples": {
+  "s1c2->s2c2": [
+   "s3"
+  ],
+  "s2c2->s3c3": [
+   "s2"
+  ]
+ },
+ "two_disjoint_pools": {
+  "1": {
+   "both_qualified": 1.0,
+   "same_path": 0.027,
+   "position_agreement": 0.366,
+   "chance_same_path_uniform27": 0.037,
+   "chance_position_agreement": 0.333
+  },
+  "2": {
+   "both_qualified": 1.0,
+   "same_path": 0.01,
+   "position_agreement": 0.341,
+   "chance_same_path_uniform27": 0.037,
+   "chance_position_agreement": 0.333
+  }
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "key": "8b9a4c01b64a14f8d77d1ae1113ee4860a8e7e289247bbb5474e7634f5e5eb16",
+ "tag": "R063/J4/s2c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8778,
+  "completion_tokens": 631,
+  "total_tokens": 9409,
+  "prompt_tokens_details": {
+   "cached_tokens": 768
+  },
+  "prompt_cache_hit_tokens": 768,
+  "prompt_cache_miss_tokens": 8010
+ },
+ "elapsed_s": 5.79,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.54, 0.79], \"reason\": \"戴眼镜的男生在木柱旁双手扒着木板，张口、眼睛瞪大、面部流汗，表现出受惊退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 1.04, 1.25], \"reason\": \"宽景中男生背对镜头位于左前景，女生在右侧双手抱胸低头面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.54, 0.79], \"reason\": \"男生面部特写中，可见木刀（木棒）的刀尖插在左侧木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"人物身份、发型、眼镜和服饰与角色设定一致，画风与原作相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"男生受惊退缩以及女生抱胸俯视的动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 1.75, 3.17], \"reason\": \"男生背后上方凭空出现一根木棒并在空中移动后消失，疑似与身旁长木刀分离或为多余道具；男生头部左侧出现闪烁的白色线条。\"}], \"observations\": [{\"id\": \"lovehina-s2c2-probe\", \"seen\": \"视频中男生身旁木刀并未打到男生后脑；该木刀一直插在柱上，空中另有一根木棒出现并消失，未接触男生后脑。\", \"evidence\": [0.0, 1.17, 1.75]}], \"review_needed\": false, \"defects\": [{\"t0\": 1.17, \"t1\": 1.75, \"region\": \"左上/上中\", \"evidence\": \"一根木棒从画面左上出现并在空中移动，随后消失。\", \"severity\": \"中\", \"uncertain\": \"可能是原本插在柱上的木刀被抽出，但缺乏连贯动作，也可能为多余道具。\"}, {\"t0\": 3.17, \"t1\": 4.0, \"region\": \"左中男生头部左侧\", \"evidence\": \"男生头侧出现白色锯齿状线条并反复闪烁。\", \"severity\": \"轻\", \"uncertain\": \"属于装饰性表现手法或画面瑕疵。\"}]}",
+ "time_utc": "2026-12-12T16:02:00Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.54,
+     0.79
+    ],
+    "reason": "戴眼镜的男生在木柱旁双手扒着木板，张口、眼睛瞪大、面部流汗，表现出受惊退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     1.04,
+     1.25
+    ],
+    "reason": "宽景中男生背对镜头位于左前景，女生在右侧双手抱胸低头面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.54,
+     0.79
+    ],
+    "reason": "男生面部特写中，可见木刀（木棒）的刀尖插在左侧木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "人物身份、发型、眼镜和服饰与角色设定一致，画风与原作相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "男生受惊退缩以及女生抱胸俯视的动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.75,
+     3.17
+    ],
+    "reason": "男生背后上方凭空出现一根木棒并在空中移动后消失，疑似与身旁长木刀分离或为多余道具；男生头部左侧出现闪烁的白色线条。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "视频中男生身旁木刀并未打到男生后脑；该木刀一直插在柱上，空中另有一根木棒出现并消失，未接触男生后脑。",
+    "evidence": [
+     0.0,
+     1.17,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 1.17,
+    "t1": 1.75,
+    "region": "左上/上中",
+    "evidence": "一根木棒从画面左上出现并在空中移动，随后消失。",
+    "severity": "中",
+    "uncertain": "可能是原本插在柱上的木刀被抽出，但缺乏连贯动作，也可能为多余道具。"
+   },
+   {
+    "t0": 3.17,
+    "t1": 4.0,
+    "region": "左中男生头部左侧",
+    "evidence": "男生头侧出现白色锯齿状线条并反复闪烁。",
+    "severity": "轻",
+    "uncertain": "属于装饰性表现手法或画面瑕疵。"
+   }
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "key": "5efa424f42d9a336968c644fecd47f7fd4d01fab7aeeb0e72e0314df7d817bd3",
+ "tag": "R07/kick/L1/s3c2/0.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1882,
+  "total_tokens": 2107,
+  "completion_tokens": 225,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 1420
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.11,
+ "n_images": 7,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "t": 0.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.0, \"content\": \"画框右下区域仅见靴底局部和投下的模糊阴影，没有其他物体\"}, {\"t\": 0.12, \"content\": \"框内出现完整的靴子侧面及鞋身，背景为光滑反光地面，没有明显异物\"}, {\"t\": 0.25, \"content\": \"框内为靴子特写，鞋头及侧面有高光反光，结构完整，无凭空物体或肢体异常\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.0, \"t1\": 0.25, \"region\": \"右下角靴子及周围地面\", \"reason\": \"从脚掌特写过渡到整只靴子的分镜与漫画分镜格（Panel 5）中踢击前的构图一致，属于正常的分镜推进与特写切换，框内并未出现道具突变、角色色块异常、肢体错误或物体悬浮穿模等生成错误。\"}",
+ "time_utc": "2026-12-13T05:38:13Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.0,
+    "content": "画框右下区域仅见靴底局部和投下的模糊阴影，没有其他物体"
+   },
+   {
+    "t": 0.12,
+    "content": "框内出现完整的靴子侧面及鞋身，背景为光滑反光地面，没有明显异物"
+   },
+   {
+    "t": 0.25,
+    "content": "框内为靴子特写，鞋头及侧面有高光反光，结构完整，无凭空物体或肢体异常"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.0,
+  "t1": 0.25,
+  "region": "右下角靴子及周围地面",
+  "reason": "从脚掌特写过渡到整只靴子的分镜与漫画分镜格（Panel 5）中踢击前的构图一致，属于正常的分镜推进与特写切换，框内并未出现道具突变、角色色块异常、肢体错误或物体悬浮穿模等生成错误。"
+ }
+}

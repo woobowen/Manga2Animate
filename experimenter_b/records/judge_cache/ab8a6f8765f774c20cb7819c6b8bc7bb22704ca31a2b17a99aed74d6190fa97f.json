@@ -1,0 +1,52 @@
+{
+ "key": "ab8a6f8765f774c20cb7819c6b8bc7bb22704ca31a2b17a99aed74d6190fa97f",
+ "tag": "R07/elf3/SPEC/s3c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 664,
+  "completion_tokens": 224,
+  "total_tokens": 888,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 536
+ },
+ "elapsed_s": 2.12,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 1 (boy) has short, layered two-tone dark blue/black hair\", \"status\": \"NOT_OBSERVED\", \"quote\": \"少年：深蓝短发\", \"t0\": 0.0, \"t1\": 2.38}, {\"spec\": \"Character 1's hair has prominent light streaks (streak may be small)\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"In the strike shot, exactly two main subjects are visible: one human character on the right and one large monster head on the left (left/right may mirror)\", \"status\": \"CONSISTENT\", \"quote\": \"少年：深蓝短发，蓝色外套，闭眼微笑，单腿抬起作踢击状\\\", \\\"怪兽：绿色，长有尖牙，眼冒十字标记，张嘴\", \"t0\": 3.12, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:54Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 1 (boy) has short, layered two-tone dark blue/black hair",
+    "status": "NOT_OBSERVED",
+    "quote": "少年：深蓝短发",
+    "t0": 0.0,
+    "t1": 2.38
+   },
+   {
+    "spec": "Character 1's hair has prominent light streaks (streak may be small)",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "In the strike shot, exactly two main subjects are visible: one human character on the right and one large monster head on the left (left/right may mirror)",
+    "status": "CONSISTENT",
+    "quote": "少年：深蓝短发，蓝色外套，闭眼微笑，单腿抬起作踢击状\", \"怪兽：绿色，长有尖牙，眼冒十字标记，张嘴",
+    "t0": 3.12,
+    "t1": 5.0
+   }
+  ]
+ }
+}

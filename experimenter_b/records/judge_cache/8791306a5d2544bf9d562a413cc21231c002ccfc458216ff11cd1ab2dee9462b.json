@@ -1,0 +1,138 @@
+{
+ "key": "8791306a5d2544bf9d562a413cc21231c002ccfc458216ff11cd1ab2dee9462b",
+ "tag": "R07/kick/seg/WHc2w2/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9341,
+  "completion_tokens": 358,
+  "total_tokens": 9699,
+  "prompt_tokens_details": {
+   "cached_tokens": 9088
+  },
+  "prompt_cache_hit_tokens": 9088,
+  "prompt_cache_miss_tokens": 253
+ },
+ "elapsed_s": 5.13,
+ "n_images": 41,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   6.5,
+   6.75,
+   7.0833,
+   7.2083,
+   7.25,
+   7.3333,
+   7.4583,
+   7.5833,
+   7.7083,
+   7.75,
+   7.8333,
+   7.9167,
+   7.9583,
+   8.0417,
+   8.1667,
+   8.25,
+   8.2917,
+   8.4167,
+   8.5417,
+   8.6667,
+   8.7083,
+   8.75,
+   8.7917,
+   8.8333,
+   8.9167,
+   8.9583,
+   9.0833,
+   9.2083,
+   9.25,
+   9.3333,
+   9.4583,
+   9.5833,
+   9.625,
+   9.75,
+   9.875,
+   10.0,
+   10.125,
+   10.2083
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [6.5, 7.08, 8.04], \"reason\": \"双马尾女孩面对镜头，双眼睁大、张嘴，呈现出惊恐的表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [8.42, 9.33, 10.0], \"reason\": \"出现一只男性角色眼睛的特写，眼睛睁大、眉毛压低，表现出察觉险情的神情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [6.5, 8.42], \"reason\": \"女孩与男性角色的发型、服装和画风均与原作设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [6.5, 8.42, 10.21], \"reason\": \"女孩的惊恐表情和男性角色睁大眼睛的特写均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [6.5, 8.42], \"reason\": \"画面无肢体或面部崩坏，无物体凭空出现或消失，无文字字幕。\"}], \"observations\": [{\"id\": \"kick-WHc2w2-probe\", \"seen\": \"画面中未出现赶来的人，也未显示文字；喊声只能通过音轨确认，图像审核记为 NA。\", \"evidence\": [6.5, 10.21]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:23:54Z",
+ "parsed": {
+  "id": "kick-WHc2w2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     6.5,
+     7.08,
+     8.04
+    ],
+    "reason": "双马尾女孩面对镜头，双眼睁大、张嘴，呈现出惊恐的表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     8.42,
+     9.33,
+     10.0
+    ],
+    "reason": "出现一只男性角色眼睛的特写，眼睛睁大、眉毛压低，表现出察觉险情的神情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42
+    ],
+    "reason": "女孩与男性角色的发型、服装和画风均与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42,
+     10.21
+    ],
+    "reason": "女孩的惊恐表情和男性角色睁大眼睛的特写均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     6.5,
+     8.42
+    ],
+    "reason": "画面无肢体或面部崩坏，无物体凭空出现或消失，无文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc2w2-probe",
+    "seen": "画面中未出现赶来的人，也未显示文字；喊声只能通过音轨确认，图像审核记为 NA。",
+    "evidence": [
+     6.5,
+     10.21
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

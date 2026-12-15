@@ -1,0 +1,62 @@
+{
+ "key": "dae6809b5690710a099992f7bb5f049439bd6bd55b29c2196f426a49bcce4001",
+ "tag": "R07/kick/L1/s3c3/2.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3081,
+  "total_tokens": 3362,
+  "completion_tokens": 281,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2556
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 26.63,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "t": 2.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.75, \"content\": \"金发男子面部特写，咬牙前倾冲来，面部完整。\"}, {\"t\": 1.88, \"content\": \"面部特写持续，表情与前一帧一致，牙齿咬合。\"}, {\"t\": 2.0, \"content\": \"面部特写持续，嘴部微动，无异常色块。\"}, {\"t\": 2.12, \"content\": \"镜头切至中景，男子身体前倾冲刺，领带向后飘，画面无异常。\"}, {\"t\": 2.25, \"content\": \"男子跃起踢腿，左下方出现黑发双马尾女孩头部，为正常构图引入。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 1.75, \"t1\": 2.25, \"region\": \"中心至全画面\", \"evidence\": \"1.75s–2.12s为男子面部特写的正常表情变化，2.12s–2.25s为正常镜头切换至全身动作，领带飘动符合动作逻辑，女孩出现为合理构图。\", \"reason\": \"框内变化属于动画正常的镜头切换、表情变化与动作运动，无生成错误迹象。\"}",
+ "time_utc": "2026-12-13T05:38:24Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.75,
+    "content": "金发男子面部特写，咬牙前倾冲来，面部完整。"
+   },
+   {
+    "t": 1.88,
+    "content": "面部特写持续，表情与前一帧一致，牙齿咬合。"
+   },
+   {
+    "t": 2.0,
+    "content": "面部特写持续，嘴部微动，无异常色块。"
+   },
+   {
+    "t": 2.12,
+    "content": "镜头切至中景，男子身体前倾冲刺，领带向后飘，画面无异常。"
+   },
+   {
+    "t": 2.25,
+    "content": "男子跃起踢腿，左下方出现黑发双马尾女孩头部，为正常构图引入。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 1.75,
+  "t1": 2.25,
+  "region": "中心至全画面",
+  "evidence": "1.75s–2.12s为男子面部特写的正常表情变化，2.12s–2.25s为正常镜头切换至全身动作，领带飘动符合动作逻辑，女孩出现为合理构图。",
+  "reason": "框内变化属于动画正常的镜头切换、表情变化与动作运动，无生成错误迹象。"
+ }
+}

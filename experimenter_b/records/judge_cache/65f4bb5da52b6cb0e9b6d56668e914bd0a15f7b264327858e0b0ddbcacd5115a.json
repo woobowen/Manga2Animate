@@ -1,0 +1,52 @@
+{
+ "key": "65f4bb5da52b6cb0e9b6d56668e914bd0a15f7b264327858e0b0ddbcacd5115a",
+ "tag": "R063ctl/SPEC/s1c1__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 509,
+  "completion_tokens": 176,
+  "total_tokens": 685,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 509
+ },
+ "elapsed_s": 1.92,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__reverse"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 1: one pair of glasses\", \"status\": \"CONSISTENT\", \"quote\": \"黑发圆框眼镜少年\", \"t0\": 1.54, \"t1\": 4.0}, {\"spec\": \"clip 2: one wooden sword\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：少女左手持，1把，木质，棕色\", \"t0\": 0.0, \"t1\": 1.42}, {\"spec\": \"clip 2: one dark scabbard bag\", \"status\": \"CONSISTENT\", \"quote\": \"深色长包/袋：画面右侧，深蓝色，带提带\", \"t0\": 0.0, \"t1\": 1.42}]}",
+ "time_utc": "2026-12-12T16:28:17Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 1: one pair of glasses",
+    "status": "CONSISTENT",
+    "quote": "黑发圆框眼镜少年",
+    "t0": 1.54,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 2: one wooden sword",
+    "status": "CONSISTENT",
+    "quote": "木刀：少女左手持，1把，木质，棕色",
+    "t0": 0.0,
+    "t1": 1.42
+   },
+   {
+    "spec": "clip 2: one dark scabbard bag",
+    "status": "CONSISTENT",
+    "quote": "深色长包/袋：画面右侧，深蓝色，带提带",
+    "t0": 0.0,
+    "t1": 1.42
+   }
+  ]
+ }
+}

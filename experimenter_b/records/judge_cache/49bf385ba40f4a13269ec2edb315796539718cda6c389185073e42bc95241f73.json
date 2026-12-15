@@ -1,0 +1,58 @@
+{
+ "key": "49bf385ba40f4a13269ec2edb315796539718cda6c389185073e42bc95241f73",
+ "tag": "R07/elf3/J4-observe/s1c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6869,
+  "completion_tokens": 225,
+  "total_tokens": 7094,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656
+  },
+  "prompt_cache_hit_tokens": 6656,
+  "prompt_cache_miss_tokens": 213
+ },
+ "elapsed_s": 5.66,
+ "n_images": 32,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.58, \"people\": [\"男性角色：深蓝色短发带浅色挑染，穿带白色镶边的蓝色上衣、灰色铠甲，表情从微笑变为张嘴笑，头部微动\"], \"props\": [\"男性角色：左肩灰色铠甲带棕色皮带和十字形标记；右肩灰色肩带\"], \"scene\": \"白底人物特写\", \"text\": \"无\"}, {\"t0\": 2.58, \"t1\": 5.0, \"people\": [\"女性角色：银色长直发、精灵耳，穿紫色长袍，坐在地上，表情从张嘴笑变为抿嘴担忧，手指向右侧\", \"小型棕色兽：全身棕色毛发、尖耳、胸前浅色，张开双臂跳着舞\"], \"props\": [\"女性角色：无\", \"小型棕色兽：无\"], \"scene\": \"沙滩，左侧有棕榈树，背景为白色天空\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:39:54Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 2.58,
+    "people": [
+     "男性角色：深蓝色短发带浅色挑染，穿带白色镶边的蓝色上衣、灰色铠甲，表情从微笑变为张嘴笑，头部微动"
+    ],
+    "props": [
+     "男性角色：左肩灰色铠甲带棕色皮带和十字形标记；右肩灰色肩带"
+    ],
+    "scene": "白底人物特写",
+    "text": "无"
+   },
+   {
+    "t0": 2.58,
+    "t1": 5.0,
+    "people": [
+     "女性角色：银色长直发、精灵耳，穿紫色长袍，坐在地上，表情从张嘴笑变为抿嘴担忧，手指向右侧",
+     "小型棕色兽：全身棕色毛发、尖耳、胸前浅色，张开双臂跳着舞"
+    ],
+    "props": [
+     "女性角色：无",
+     "小型棕色兽：无"
+    ],
+    "scene": "沙滩，左侧有棕榈树，背景为白色天空",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

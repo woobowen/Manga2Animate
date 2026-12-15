@@ -1,0 +1,105 @@
+{
+ "key": "1f24e7838c2748d488aec14ac92282d8163f085da008a548b987a7a03c98ba22",
+ "tag": "R07/kick/seam/s1c3->s2c1/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4873,
+  "completion_tokens": 435,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.65,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c3->s2c1\", \"before\": {\"people\": \"双马尾深色头发的女孩，身穿浅米色拉链连帽外套、深色裙子，处于惊恐状态\", \"objects\": \"一根有裂纹的圆柱形物体，周围地面有裂纹\", \"scene\": \"室内铺有瓷砖的走廊或通道，天花板有裂纹\"}, \"after\": {\"people\": \"双马尾深色头发的女孩，身穿浅米色拉链连帽外套，表情惊恐，有闪回/氛围背景\", \"objects\": \"无（相机中无物体）\", \"scene\": \"抽象/情绪背景，带放射线和漂浮矩形，非写实环境\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 4.75], \"evidence_after\": [0.0, 0.12], \"reason\": \"两次画面均为同一女孩，双马尾、浅米色拉链外套、深色裙子、面部特征一致\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.75, 4.88], \"evidence_after\": [0.0, 0.25], \"reason\": \"前段可见圆柱体有裂纹且处于险情中；后段圆柱体完全出画，属于允许的“物体暂时出画”，但缺少对落物险情的直接视觉延续，故有轻微可察觉问题\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.75, 5.0], \"evidence_after\": [0.0, 0.5], \"reason\": \"前段为具象的室内空间，后段转为带放射线/内在情绪背景的抽象镜头；虽为允许的切至面部，但空间从具象到抽象的过渡缺乏明确过渡帧，存在轻微跳变\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:01:55Z",
+ "parsed": {
+  "id": "kick-s1c3->s2c1",
+  "before": {
+   "people": "双马尾深色头发的女孩，身穿浅米色拉链连帽外套、深色裙子，处于惊恐状态",
+   "objects": "一根有裂纹的圆柱形物体，周围地面有裂纹",
+   "scene": "室内铺有瓷砖的走廊或通道，天花板有裂纹"
+  },
+  "after": {
+   "people": "双马尾深色头发的女孩，身穿浅米色拉链连帽外套，表情惊恐，有闪回/氛围背景",
+   "objects": "无（相机中无物体）",
+   "scene": "抽象/情绪背景，带放射线和漂浮矩形，非写实环境"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     4.75
+    ],
+    "evidence_after": [
+     0.0,
+     0.12
+    ],
+    "reason": "两次画面均为同一女孩，双马尾、浅米色拉链外套、深色裙子、面部特征一致"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.75,
+     4.88
+    ],
+    "evidence_after": [
+     0.0,
+     0.25
+    ],
+    "reason": "前段可见圆柱体有裂纹且处于险情中；后段圆柱体完全出画，属于允许的“物体暂时出画”，但缺少对落物险情的直接视觉延续，故有轻微可察觉问题"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.75,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.5
+    ],
+    "reason": "前段为具象的室内空间，后段转为带放射线/内在情绪背景的抽象镜头；虽为允许的切至面部，但空间从具象到抽象的过渡缺乏明确过渡帧，存在轻微跳变"
+   }
+  ],
+  "review_needed": false
+ }
+}

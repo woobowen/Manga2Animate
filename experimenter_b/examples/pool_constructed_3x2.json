@@ -1,0 +1,30 @@
+{
+  "kind": "CONSTRUCTED_TEST_DATA_NOT_RESULT",
+  "pool_id": "constructed-3x2-handoff-7.1",
+  "note": "人工构造的打分，用于检查选片逻辑，不是任何真实视频的评价。对应手册7.1的例子：位置1的A画面更好但结束姿态接不上，B略逊却能顺接。",
+  "objective": {"lambda": 1.0},
+  "positions": [
+    {"position": 1, "candidates": [
+      {"id": "p1_A", "q": 0.90, "generation_order": 1, "story_segment": "panels 1-2"},
+      {"id": "p1_B", "q": 0.75, "generation_order": 2, "story_segment": "panels 1-2"}
+    ]},
+    {"position": 2, "candidates": [
+      {"id": "p2_A", "q": 0.70, "generation_order": 1, "story_segment": "panels 3-4"},
+      {"id": "p2_B", "q": 0.80, "generation_order": 2, "story_segment": "panels 3-4", "fact_fail": true}
+    ]},
+    {"position": 3, "candidates": [
+      {"id": "p3_A", "q": 0.85, "generation_order": 1, "story_segment": "panels 5-6"},
+      {"id": "p3_B", "q": 0.60, "generation_order": 2, "story_segment": "panels 5-6"}
+    ]}
+  ],
+  "edges": [
+    {"from": "p1_A", "to": "p2_A", "e": 0.20},
+    {"from": "p1_A", "to": "p2_B", "e": 0.30},
+    {"from": "p1_B", "to": "p2_A", "e": 0.90},
+    {"from": "p1_B", "to": "p2_B", "e": 0.85},
+    {"from": "p2_A", "to": "p3_A", "e": 0.80},
+    {"from": "p2_A", "to": "p3_B", "e": 0.50},
+    {"from": "p2_B", "to": "p3_A", "e": 0.40},
+    {"from": "p2_B", "to": "p3_B", "e": 0.70}
+  ]
+}

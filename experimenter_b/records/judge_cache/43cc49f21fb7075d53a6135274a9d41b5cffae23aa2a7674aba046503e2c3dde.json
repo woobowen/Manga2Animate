@@ -1,0 +1,124 @@
+{
+ "key": "43cc49f21fb7075d53a6135274a9d41b5cffae23aa2a7674aba046503e2c3dde",
+ "tag": "R07/kick/seg/WHc1w3/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7941,
+  "completion_tokens": 339,
+  "total_tokens": 8280,
+  "prompt_tokens_details": {
+   "cached_tokens": 7807
+  },
+  "prompt_cache_hit_tokens": 7807,
+  "prompt_cache_miss_tokens": 134
+ },
+ "elapsed_s": 5.68,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.5,
+   11.5833,
+   11.7083,
+   11.8333,
+   11.9583,
+   12.0,
+   12.0833,
+   12.2083,
+   12.3333,
+   12.4583,
+   12.5,
+   13.0,
+   13.0833,
+   13.2083,
+   13.3333,
+   13.4583,
+   13.5,
+   13.5833,
+   13.7083,
+   13.8333,
+   13.9583,
+   14.0,
+   14.5,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc1w3\", \"facts\": [{\"id\": \"kick-S3-F1\", \"status\": \"PASS\", \"evidence\": [12.08], \"reason\": \"画面中可见一名穿西装、打领带的浅色头发男子，右腿高高踢起。\"}, {\"id\": \"kick-S3-F2\", \"status\": \"PASS\", \"evidence\": [12.08], \"reason\": \"他的脚清楚地接触到大圆柱体表面，可见撞击坑和裂纹。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [12.08], \"reason\": \"人物身份、发型、西装领带及动画风格与角色设计一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [10.25, 12.08], \"reason\": \"高踢和接触完整显示，但只看到落地脚步特写，没有明确显示接近过程。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [12.08], \"reason\": \"无肢体/面部崩坏，物体无凭空出现或消失，画面无文字或字幕。\"}], \"observations\": [{\"id\": \"kick-WHc1w3-probe\", \"seen\": \"脚步重重落地并伴随碎片飞溅的特写；踢中后圆柱体出现裂纹并略微转动，但本段中未出现女孩脱险。\", \"evidence\": [10.25, 12.08]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:21:53Z",
+ "parsed": {
+  "id": "kick-WHc1w3",
+  "facts": [
+   {
+    "id": "kick-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     12.08
+    ],
+    "reason": "画面中可见一名穿西装、打领带的浅色头发男子，右腿高高踢起。"
+   },
+   {
+    "id": "kick-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     12.08
+    ],
+    "reason": "他的脚清楚地接触到大圆柱体表面，可见撞击坑和裂纹。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     12.08
+    ],
+    "reason": "人物身份、发型、西装领带及动画风格与角色设计一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     10.25,
+     12.08
+    ],
+    "reason": "高踢和接触完整显示，但只看到落地脚步特写，没有明确显示接近过程。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     12.08
+    ],
+    "reason": "无肢体/面部崩坏，物体无凭空出现或消失，画面无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w3-probe",
+    "seen": "脚步重重落地并伴随碎片飞溅的特写；踢中后圆柱体出现裂纹并略微转动，但本段中未出现女孩脱险。",
+    "evidence": [
+     10.25,
+     12.08
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

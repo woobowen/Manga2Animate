@@ -1,0 +1,141 @@
+{
+ "key": "ded6fa65dceaaf2a99005bfcdca63325ef40e25ee01f6f72443dd30c0bef0cfa",
+ "tag": "R07/elf3/seg/s3c3/P2/J3/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7803,
+  "total_tokens": 8257,
+  "completion_tokens": 454,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6629
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 40.25,
+ "n_images": 30,
+ "prompt_variant": "J3",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s3c3\",\n  \"facts\": [\n    {\n      \"id\": \"elf3-S3-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [1.75, 2.00, 2.25],\n      \"reason\": \"多帧显示男孩在数只张大嘴的生物前方奔跑。\"\n    },\n    {\n      \"id\": \"elf3-S3-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.88, 3.00, 3.12],\n      \"reason\": \"画面左侧出现眼睛呈叉形的生物。\"\n    },\n    {\n      \"id\": \"elf3-S3-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.62, 2.75, 2.88],\n      \"reason\": \"男孩在被击倒的生物旁跃起并举剑。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"0.5\",\n      \"evidence\": [0.00, 5.00],\n      \"reason\": \"角色发型和服饰基本一致，但剧情中男孩的剑突然变为弓，与原设定不符。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.00, 2.62, 3.00],\n      \"reason\": \"奔跑与跃起挥剑的动作完整呈现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0\",\n      \"evidence\": [2.62, 3.00],\n      \"reason\": \"男孩手中的武器从剑突然变更为弓，且画面出现无支撑的悬浮手掌。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"elf3-s3c3-probe\",\n      \"seen\": \"视频中可见多只生物追赶男孩，具体数量随镜头变化。\",\n      \"evidence\": [0.88, 1.75]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:10:44Z",
+ "parsed": {
+  "id": "elf3-s3c3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.75,
+     2.0,
+     2.25
+    ],
+    "reason": "多帧显示男孩在数只张大嘴的生物前方奔跑。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.0,
+     3.12
+    ],
+    "reason": "画面左侧出现眼睛呈叉形的生物。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     2.62,
+     2.75,
+     2.88
+    ],
+    "reason": "男孩在被击倒的生物旁跃起并举剑。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "角色发型和服饰基本一致，但剧情中男孩的剑突然变为弓，与原设定不符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.62,
+     3.0
+    ],
+    "reason": "奔跑与跃起挥剑的动作完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.62,
+     3.0
+    ],
+    "reason": "男孩手中的武器从剑突然变更为弓，且画面出现无支撑的悬浮手掌。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c3-probe",
+    "seen": "视频中可见多只生物追赶男孩，具体数量随镜头变化。",
+    "evidence": [
+     0.88,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

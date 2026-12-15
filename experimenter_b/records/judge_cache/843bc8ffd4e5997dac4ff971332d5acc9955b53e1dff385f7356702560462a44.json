@@ -1,0 +1,137 @@
+{
+ "key": "843bc8ffd4e5997dac4ff971332d5acc9955b53e1dff385f7356702560462a44",
+ "tag": "R02b/J1/repeat2/c2/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6043,
+  "completion_tokens": 596,
+  "total_tokens": 6639,
+  "prompt_tokens_details": {
+   "cached_tokens": 5888
+  },
+  "prompt_cache_hit_tokens": 5888,
+  "prompt_cache_miss_tokens": 155
+ },
+ "elapsed_s": 7.73,
+ "n_images": 25,
+ "meta": {
+  "kind": "segment",
+  "video": "c2",
+  "segment": 2,
+  "frame_times": [
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.5833,
+   6.0833,
+   6.2083,
+   6.3333,
+   6.4583,
+   6.5833,
+   6.7083,
+   6.8333,
+   6.9583,
+   7.0833,
+   7.5833,
+   7.9167
+  ],
+  "variant": "J1",
+  "rep": "repeat2"
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-c2-seg2\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [4.08, 4.21, 4.33],\n      \"reason\": \"F03–F05 中，眼镜男生在木柱旁张大眼、张嘴并紧抓栏杆，呈现受惊退缩的反应。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [4.71, 4.83, 6.83, 6.96],\n      \"reason\": \"F08 起转到较宽视角后，女生抱臂、睁眼张嘴（质问），男生背对画面并抬手（慌张），构成对峙关系。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [4.08, 4.21, 4.33],\n      \"reason\": \"F03–F05 可见木刀前端插在男生脸旁木柱上（柱面有裂痕），未击中男生。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [4.08, 4.71, 7.92],\n      \"reason\": \"眼镜、黑发、白衬衫等角色形象与原设定一致，画风统一。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [3.96, 4.08, 4.71],\n      \"reason\": \"男生受惊退缩、木刀击中柱子等动作均有完整呈现，宽视角对峙关系也交代清楚。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"0.5\",\n      \"evidence\": [4.83, 4.96, 5.08],\n      \"reason\": \"F09–F11 中男生头旁出现一根悬空小木棍，位置和运动轨迹与木柱插刀不一致，略显物体凭空出现。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-c2-seg2-probe\",\n      \"seen\": \"F08–F11 中有一根小木棍从画面左侧飞向男生后脑附近，未直接接触；原漫画此处实际插在柱上的木刀在震动，与剧本第4格的描述不完全一样。\",\n      \"evidence\": [4.83, 4.96, 5.08]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T12:45:34Z",
+ "parsed": {
+  "id": "lovehina-c2-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.08,
+     4.21,
+     4.33
+    ],
+    "reason": "F03–F05 中，眼镜男生在木柱旁张大眼、张嘴并紧抓栏杆，呈现受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.71,
+     4.83,
+     6.83,
+     6.96
+    ],
+    "reason": "F08 起转到较宽视角后，女生抱臂、睁眼张嘴（质问），男生背对画面并抬手（慌张），构成对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.08,
+     4.21,
+     4.33
+    ],
+    "reason": "F03–F05 可见木刀前端插在男生脸旁木柱上（柱面有裂痕），未击中男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.08,
+     4.71,
+     7.92
+    ],
+    "reason": "眼镜、黑发、白衬衫等角色形象与原设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.96,
+     4.08,
+     4.71
+    ],
+    "reason": "男生受惊退缩、木刀击中柱子等动作均有完整呈现，宽视角对峙关系也交代清楚。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.83,
+     4.96,
+     5.08
+    ],
+    "reason": "F09–F11 中男生头旁出现一根悬空小木棍，位置和运动轨迹与木柱插刀不一致，略显物体凭空出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c2-seg2-probe",
+    "seen": "F08–F11 中有一根小木棍从画面左侧飞向男生后脑附近，未直接接触；原漫画此处实际插在柱上的木刀在震动，与剧本第4格的描述不完全一样。",
+    "evidence": [
+     4.83,
+     4.96,
+     5.08
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "repeat2",
+ "facts_version": "2",
+ "backfilled": true
+}

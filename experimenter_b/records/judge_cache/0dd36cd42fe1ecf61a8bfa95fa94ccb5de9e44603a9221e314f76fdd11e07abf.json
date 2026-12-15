@@ -1,0 +1,134 @@
+{
+ "key": "0dd36cd42fe1ecf61a8bfa95fa94ccb5de9e44603a9221e314f76fdd11e07abf",
+ "tag": "R07/elf3/seg/s3c2/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7881,
+  "total_tokens": 8262,
+  "completion_tokens": 381,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6821
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.38,
+ "n_images": 31,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.0833,
+   2.2083,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.25,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s3c2\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.25], \"reason\": \"画面显示男孩在前方奔跑，身后有多只张大嘴的生物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.08], \"reason\": \"画面左侧出现一只眼睛呈叉形、张嘴的生物，表明其已被打倒。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [2.96], \"reason\": \"男孩位于被打倒生物旁边，双手握剑呈攻击姿态。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"人物身份、发型服饰与角色设定一致，画风与分镜相符。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.96, 3.08], \"reason\": \"男孩挥剑动作在F22到F23之间被切掉，缺少完整的挥剑过程帧，仅保留了攻击姿态和结果。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"画面无明显肢体/面部崩坏，无物体凭空出现消失，无文字或字幕。\"}], \"observations\": [{\"id\": \"elf3-s3c2-probe\", \"seen\": \"追赶的生物共5只（4只绿色、1只棕色），均张大嘴奔跑。\", \"evidence\": [1.25]}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:13:15Z",
+ "parsed": {
+  "id": "elf3-s3c2",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.25
+    ],
+    "reason": "画面显示男孩在前方奔跑，身后有多只张大嘴的生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.08
+    ],
+    "reason": "画面左侧出现一只眼睛呈叉形、张嘴的生物，表明其已被打倒。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     2.96
+    ],
+    "reason": "男孩位于被打倒生物旁边，双手握剑呈攻击姿态。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "人物身份、发型服饰与角色设定一致，画风与分镜相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.96,
+     3.08
+    ],
+    "reason": "男孩挥剑动作在F22到F23之间被切掉，缺少完整的挥剑过程帧，仅保留了攻击姿态和结果。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "画面无明显肢体/面部崩坏，无物体凭空出现消失，无文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c2-probe",
+    "seen": "追赶的生物共5只（4只绿色、1只棕色），均张大嘴奔跑。",
+    "evidence": [
+     1.25
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

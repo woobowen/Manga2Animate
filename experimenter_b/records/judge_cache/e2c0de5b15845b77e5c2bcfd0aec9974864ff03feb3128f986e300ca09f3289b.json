@@ -1,0 +1,51 @@
+{
+ "key": "e2c0de5b15845b77e5c2bcfd0aec9974864ff03feb3128f986e300ca09f3289b",
+ "tag": "R07/elf3/L1/s3c1/3.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3082,
+  "completion_tokens": 206,
+  "total_tokens": 3288,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3082
+ },
+ "elapsed_s": 4.55,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "t": 3.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.75, \"content\": \"主角举剑蓄力的特写，背景为放射状速度线。\"}, {\"t\": 3.00, \"content\": \"全黑画面中出现一道白色剑光。\"}, {\"t\": 3.12, \"content\": \"镜头切至主角踢击怪兽的构图，怪兽头部带有X形标记。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 2.75, \"t1\": 3.25, \"region\": \"画面中心区域\", \"evidence\": \"2.75s-2.88s为主角蓄力，3.00s插入刀光帧，3.12s切至踢击画面；与分镜格Panel 5到Panel 6的叙事顺序一致。\", \"reason\": \"刀光帧与镜头切换属于正常的动画表现手法，不存在凭空出现的物体或角色异常。\"}",
+ "time_utc": "2026-12-13T05:44:10Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.75,
+    "content": "主角举剑蓄力的特写，背景为放射状速度线。"
+   },
+   {
+    "t": 3.0,
+    "content": "全黑画面中出现一道白色剑光。"
+   },
+   {
+    "t": 3.12,
+    "content": "镜头切至主角踢击怪兽的构图，怪兽头部带有X形标记。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 2.75,
+  "t1": 3.25,
+  "region": "画面中心区域",
+  "evidence": "2.75s-2.88s为主角蓄力，3.00s插入刀光帧，3.12s切至踢击画面；与分镜格Panel 5到Panel 6的叙事顺序一致。",
+  "reason": "刀光帧与镜头切换属于正常的动画表现手法，不存在凭空出现的物体或角色异常。"
+ }
+}

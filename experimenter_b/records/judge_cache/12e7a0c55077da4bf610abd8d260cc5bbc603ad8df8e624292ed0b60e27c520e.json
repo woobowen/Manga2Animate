@@ -1,0 +1,96 @@
+{
+ "key": "12e7a0c55077da4bf610abd8d260cc5bbc603ad8df8e624292ed0b60e27c520e",
+ "tag": "R07/elf3/seam/WHc2w1->WHc2w2/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4766,
+  "completion_tokens": 360,
+  "total_tokens": 5126,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 158
+ },
+ "elapsed_s": 5.72,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w1->WHc2w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w1->WHc2w2\", \"before\": {\"people\": \"精灵少女（银长发、精灵耳、紫披风、浅紫衣）；小动物（棕色、长耳、有尾巴）\", \"objects\": \"无道具\", \"scene\": \"户外，椰树与浅色天空\"}, \"after\": {\"people\": \"精灵少女（银发紫披风、左手出画）；远处两个黑色剪影（疑似人物）\", \"objects\": \"无\", \"scene\": \"崖边，白色放射线背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.71], \"evidence_after\": [4.5], \"reason\": \"精灵少女的银发、尖耳、紫披风在前后两段一致，符合人物切换允许的视点变化。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.46], \"evidence_after\": [4.5], \"reason\": \"前段结尾少女伸着手指，后段开头直接呈现张开的手掌拍地，动作衔接处有轻微跳步，但在漫画夸张反应的表现逻辑下可接受。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.46], \"evidence_after\": [5.25], \"reason\": \"从晴朗的椰树场景直接跳到崖边放射线背景，虽然切镜类型允许换景，但空间跳跃较为突兀，需要观众自行补足镜头移动。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:31:41Z",
+ "parsed": {
+  "id": "elf3-WHc2w1->WHc2w2",
+  "before": {
+   "people": "精灵少女（银长发、精灵耳、紫披风、浅紫衣）；小动物（棕色、长耳、有尾巴）",
+   "objects": "无道具",
+   "scene": "户外，椰树与浅色天空"
+  },
+  "after": {
+   "people": "精灵少女（银发紫披风、左手出画）；远处两个黑色剪影（疑似人物）",
+   "objects": "无",
+   "scene": "崖边，白色放射线背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.71
+    ],
+    "evidence_after": [
+     4.5
+    ],
+    "reason": "精灵少女的银发、尖耳、紫披风在前后两段一致，符合人物切换允许的视点变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.46
+    ],
+    "evidence_after": [
+     4.5
+    ],
+    "reason": "前段结尾少女伸着手指，后段开头直接呈现张开的手掌拍地，动作衔接处有轻微跳步，但在漫画夸张反应的表现逻辑下可接受。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.46
+    ],
+    "evidence_after": [
+     5.25
+    ],
+    "reason": "从晴朗的椰树场景直接跳到崖边放射线背景，虽然切镜类型允许换景，但空间跳跃较为突兀，需要观众自行补足镜头移动。"
+   }
+  ],
+  "review_needed": false
+ }
+}

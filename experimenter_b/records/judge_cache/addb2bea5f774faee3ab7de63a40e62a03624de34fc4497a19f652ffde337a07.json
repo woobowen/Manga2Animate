@@ -1,0 +1,80 @@
+{
+ "key": "addb2bea5f774faee3ab7de63a40e62a03624de34fc4497a19f652ffde337a07",
+ "tag": "R07/kick/SPEC/s3c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 596,
+  "completion_tokens": 435,
+  "total_tokens": 1031,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 468
+ },
+ "elapsed_s": 2.71,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 2 (kicker) has short, spiky light-colored hair\", \"status\": \"CONSISTENT\", \"quote\": \"人物：棕色短刺发\", \"t0\": 1.71, \"t1\": 5.0}, {\"spec\": \"Character 2 (kicker) wears a light-colored button-up shirt\", \"status\": \"CONSISTENT\", \"quote\": \"内搭白衬衫\", \"t0\": 1.71, \"t1\": 5.0}, {\"spec\": \"Character 2 (kicker) wears a dark necktie\", \"status\": \"CONSISTENT\", \"quote\": \"系深蓝色领带\", \"t0\": 1.71, \"t1\": 5.0}, {\"spec\": \"Character 2 (kicker) wears a dark suit jacket\", \"status\": \"CONSISTENT\", \"quote\": \"穿深灰色西装\", \"t0\": 1.71, \"t1\": 5.0}, {\"spec\": \"Character 2 (kicker) wears dark trousers\", \"status\": \"CONSISTENT\", \"quote\": \"深灰色裤脚\", \"t0\": 0.0, \"t1\": 1.71}, {\"spec\": \"Character 2 (kicker) wears sturdy hiking-style shoes\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"Impact shot: exactly three main entities are visible — a large cylindrical object on the left, a man mid-kick on the right, and a girl in the bottom center\", \"status\": \"CONSISTENT\", \"quote\": \"人物：棕色短刺发...做高踢腿动作; 人物（背对，仅见头部和肩部）：黑色双马尾; 左侧为巨大的灰色金属圆柱体\", \"t0\": 1.71, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:39:43Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 2 (kicker) has short, spiky light-colored hair",
+    "status": "CONSISTENT",
+    "quote": "人物：棕色短刺发",
+    "t0": 1.71,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 2 (kicker) wears a light-colored button-up shirt",
+    "status": "CONSISTENT",
+    "quote": "内搭白衬衫",
+    "t0": 1.71,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 2 (kicker) wears a dark necktie",
+    "status": "CONSISTENT",
+    "quote": "系深蓝色领带",
+    "t0": 1.71,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 2 (kicker) wears a dark suit jacket",
+    "status": "CONSISTENT",
+    "quote": "穿深灰色西装",
+    "t0": 1.71,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 2 (kicker) wears dark trousers",
+    "status": "CONSISTENT",
+    "quote": "深灰色裤脚",
+    "t0": 0.0,
+    "t1": 1.71
+   },
+   {
+    "spec": "Character 2 (kicker) wears sturdy hiking-style shoes",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "Impact shot: exactly three main entities are visible — a large cylindrical object on the left, a man mid-kick on the right, and a girl in the bottom center",
+    "status": "CONSISTENT",
+    "quote": "人物：棕色短刺发...做高踢腿动作; 人物（背对，仅见头部和肩部）：黑色双马尾; 左侧为巨大的灰色金属圆柱体",
+    "t0": 1.71,
+    "t1": 5.0
+   }
+  ]
+ }
+}

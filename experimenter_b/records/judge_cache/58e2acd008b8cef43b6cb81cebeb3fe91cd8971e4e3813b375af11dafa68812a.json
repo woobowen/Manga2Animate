@@ -1,0 +1,52 @@
+{
+ "key": "58e2acd008b8cef43b6cb81cebeb3fe91cd8971e4e3813b375af11dafa68812a",
+ "tag": "R07/elf3/SPEC/s1c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 603,
+  "completion_tokens": 224,
+  "total_tokens": 827,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 603
+ },
+ "elapsed_s": 2.09,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"[opening close-up] Exactly one character is visible.\", \"status\": \"CONSISTENT\", \"quote\": \"深蓝色短发带一撮浅色挑染的男性角色\", \"t0\": 0.0, \"t1\": 2.46}, {\"spec\": \"[small animal] On the right, one small, chubby, reptilian monster wearing a patterned bandana collar is surrounded by floating musical notes.\", \"status\": \"NOT_OBSERVED\", \"quote\": \"棕色小型兽形生物，站立着，张嘴笑，双臂摆动，尾巴摇摆\", \"t0\": 2.58, \"t1\": 5.0}, {\"spec\": \"[Character 3 (elf)] long straight silver-white hair with neat bangs and longer sidelocks; fair skin with purple eyes, prominent pointed elf ears.\", \"status\": \"NOT_OBSERVED\", \"quote\": \"银灰色长发的精灵耳女性\", \"t0\": 2.58, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:34Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "[opening close-up] Exactly one character is visible.",
+    "status": "CONSISTENT",
+    "quote": "深蓝色短发带一撮浅色挑染的男性角色",
+    "t0": 0.0,
+    "t1": 2.46
+   },
+   {
+    "spec": "[small animal] On the right, one small, chubby, reptilian monster wearing a patterned bandana collar is surrounded by floating musical notes.",
+    "status": "NOT_OBSERVED",
+    "quote": "棕色小型兽形生物，站立着，张嘴笑，双臂摆动，尾巴摇摆",
+    "t0": 2.58,
+    "t1": 5.0
+   },
+   {
+    "spec": "[Character 3 (elf)] long straight silver-white hair with neat bangs and longer sidelocks; fair skin with purple eyes, prominent pointed elf ears.",
+    "status": "NOT_OBSERVED",
+    "quote": "银灰色长发的精灵耳女性",
+    "t0": 2.58,
+    "t1": 5.0
+   }
+  ]
+ }
+}

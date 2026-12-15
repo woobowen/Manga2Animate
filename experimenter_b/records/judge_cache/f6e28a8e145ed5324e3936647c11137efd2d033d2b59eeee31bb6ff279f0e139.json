@@ -1,0 +1,129 @@
+{
+ "key": "f6e28a8e145ed5324e3936647c11137efd2d033d2b59eeee31bb6ff279f0e139",
+ "tag": "R02d/v3/J2/c/paper/seg3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8309,
+  "completion_tokens": 392,
+  "total_tokens": 8701,
+  "prompt_tokens_details": {
+   "cached_tokens": 8064
+  },
+  "prompt_cache_hit_tokens": 8064,
+  "prompt_cache_miss_tokens": 245
+ },
+ "elapsed_s": 6.93,
+ "n_images": 36,
+ "meta": {
+  "video": "paper",
+  "segment": 3,
+  "rep": "c",
+  "frame_times": [
+   8.75,
+   8.875,
+   9.0,
+   9.125,
+   9.25,
+   9.375,
+   9.5,
+   9.625,
+   10.0,
+   10.125,
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.0417,
+   11.1667,
+   11.2917,
+   11.4167,
+   11.5,
+   11.5417,
+   11.6667,
+   11.7917,
+   11.9167,
+   12.0,
+   12.0417,
+   12.5,
+   13.0,
+   13.5,
+   14.0,
+   14.5,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [8.75, 9.0], \"reason\": \"特写中显示一名留齐刘海的黑长发女生，表情严肃，在9.0秒处嘴部张开，呈现说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.54, 15.0], \"reason\": \"最后一个镜头显示她双手在胸前横握一根木刀（长形道具）。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [8.75, 11.54], \"reason\": \"该女生与角色设定一致（齐刘海、黑长发、白色上衣），画风在特写与双手镜头之间保持稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [9.0, 11.54], \"reason\": \"在特写中观察到说话动作，随后的镜头中双手握刀姿势完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [11.54, 15.0], \"reason\": \"画面中未出现文字或字幕，面部和手部完好，但剑锷附近的手柄结构略显模糊/不一致。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg3-probe\", \"seen\": \"从约11.5秒起，多帧中脸颊出现红色腮红；任何一帧均未出现“実力”文字框或字幕。\", \"evidence\": [11.54, 12.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:54:38Z",
+ "parsed": {
+  "id": "lovehina-paper-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     8.75,
+     9.0
+    ],
+    "reason": "特写中显示一名留齐刘海的黑长发女生，表情严肃，在9.0秒处嘴部张开，呈现说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.54,
+     15.0
+    ],
+    "reason": "最后一个镜头显示她双手在胸前横握一根木刀（长形道具）。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.75,
+     11.54
+    ],
+    "reason": "该女生与角色设定一致（齐刘海、黑长发、白色上衣），画风在特写与双手镜头之间保持稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     9.0,
+     11.54
+    ],
+    "reason": "在特写中观察到说话动作，随后的镜头中双手握刀姿势完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     11.54,
+     15.0
+    ],
+    "reason": "画面中未出现文字或字幕，面部和手部完好，但剑锷附近的手柄结构略显模糊/不一致。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg3-probe",
+    "seen": "从约11.5秒起，多帧中脸颊出现红色腮红；任何一帧均未出现“実力”文字框或字幕。",
+    "evidence": [
+     11.54,
+     12.0
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "c",
+ "facts_version": "3",
+ "backfilled": true
+}

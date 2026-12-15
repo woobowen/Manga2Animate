@@ -1,0 +1,57 @@
+{
+ "key": "abd56cc78c3c38b87792ce0f5d3072f91b2295fabfbc2ecde44013426b18a34a",
+ "tag": "R063ctl/J4-observe/s2c3__orig/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6666,
+  "completion_tokens": 243,
+  "total_tokens": 6909,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6538
+ },
+ "elapsed_s": 5.08,
+ "n_images": 31,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__orig",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.79, \"people\": [\"男性：黑色短发，圆框眼镜，浅灰色衬衫，表情由闭眼咬牙紧张变为睁大眼睛张嘴惊恐，身体前倾，双手扶在木栏杆上\"], \"props\": [\"木棒：画面左侧，1根，木质，棕色，从画面外刺入木柱\"], \"scene\": \"室内或走廊，有木柱和木栏杆，背景为竖条纹墙壁\", \"text\": \"无\"}, {\"t0\": 0.92, \"t1\": 4.0, \"people\": [\"女性：黑色长直发，白色上衣，深灰色百褶裙，面带微笑，双臂交叉站立；男性：黑色短发，戴圆框眼镜，浅灰色衬衫，背对镜头，头部有汗滴，坐在或蹲在木栏杆旁\"], \"props\": [\"木棒：女性右肩后方，1根，木质，棕色\"], \"scene\": \"室外木质走廊，有木栏杆和木柱，背景为蓝天白云\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:20:28Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 0.79,
+    "people": [
+     "男性：黑色短发，圆框眼镜，浅灰色衬衫，表情由闭眼咬牙紧张变为睁大眼睛张嘴惊恐，身体前倾，双手扶在木栏杆上"
+    ],
+    "props": [
+     "木棒：画面左侧，1根，木质，棕色，从画面外刺入木柱"
+    ],
+    "scene": "室内或走廊，有木柱和木栏杆，背景为竖条纹墙壁",
+    "text": "无"
+   },
+   {
+    "t0": 0.92,
+    "t1": 4.0,
+    "people": [
+     "女性：黑色长直发，白色上衣，深灰色百褶裙，面带微笑，双臂交叉站立；男性：黑色短发，戴圆框眼镜，浅灰色衬衫，背对镜头，头部有汗滴，坐在或蹲在木栏杆旁"
+    ],
+    "props": [
+     "木棒：女性右肩后方，1根，木质，棕色"
+    ],
+    "scene": "室外木质走廊，有木栏杆和木柱，背景为蓝天白云",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "key": "e00b135916809ba696b64b310ef8f6b7e695a88aeb32c4ae72732e92f35becfd",
+ "tag": "R04/base/seam/s1c3->s2c2/J1-seam/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "completion_tokens": 420,
+  "total_tokens": 4639,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 251
+ },
+ "elapsed_s": 64.05,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3->s2c2\", \"before\": {\"people\": \"黑发齐刘海长直发女生，穿白色短袖上衣与深灰百褶裙，手持木刀，处于挥刀姿态，表情愤怒\", \"objects\": \"木刀（女生手持）、深灰色单肩包（悬挂或飞在空中，无归属，处于动态）\", \"scene\": \"带速度线的纯白背景，属于动作特写\"}, \"after\": {\"people\": \"黑色短发戴圆框眼镜的男生，穿白色衬衣，双手紧握木栏杆，满脸冷汗、张嘴惊恐状\", \"objects\": \"木柱（男生身后）、木栏杆（男生手扶）、木刀（嵌入木柱中）\", \"scene\": \"木制走廊或阳台，有木柱和栏杆，背景仍有速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [3.25, 3.75], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为动作接反应，前后镜头为不同人物，不要求人物同屏，故本项不适用。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.0], \"evidence_after\": [0.0], \"reason\": \"前段结尾女生正挥动木刀劈下，后段开头木刀已击中并嵌入男生旁边木柱，男生受惊反应，动作因果衔接自然。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.0], \"evidence_after\": [0.0], \"reason\": \"允许速度线转到木柱特写，前段动作特写经切镜转为后段男生受惊及木柱特写，空间逻辑顺畅。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:44:49Z",
+ "parsed": {
+  "id": "lovehina-s1c3->s2c2",
+  "before": {
+   "people": "黑发齐刘海长直发女生，穿白色短袖上衣与深灰百褶裙，手持木刀，处于挥刀姿态，表情愤怒",
+   "objects": "木刀（女生手持）、深灰色单肩包（悬挂或飞在空中，无归属，处于动态）",
+   "scene": "带速度线的纯白背景，属于动作特写"
+  },
+  "after": {
+   "people": "黑色短发戴圆框眼镜的男生，穿白色衬衣，双手紧握木栏杆，满脸冷汗、张嘴惊恐状",
+   "objects": "木柱（男生身后）、木栏杆（男生手扶）、木刀（嵌入木柱中）",
+   "scene": "木制走廊或阳台，有木柱和栏杆，背景仍有速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     3.75
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为动作接反应，前后镜头为不同人物，不要求人物同屏，故本项不适用。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段结尾女生正挥动木刀劈下，后段开头木刀已击中并嵌入男生旁边木柱，男生受惊反应，动作因果衔接自然。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "允许速度线转到木柱特写，前段动作特写经切镜转为后段男生受惊及木柱特写，空间逻辑顺畅。"
+   }
+  ],
+  "review_needed": false
+ }
+}

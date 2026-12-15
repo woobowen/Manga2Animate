@@ -1,0 +1,140 @@
+{
+ "key": "c161fec412c732a41a9bbbc797117f24e71b359bed8bb059cbf4662e4cb9ebc6",
+ "tag": "R04/base/seg/s2c1/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7611,
+  "completion_tokens": 423,
+  "total_tokens": 8034,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 7355
+ },
+ "elapsed_s": 5.43,
+ "n_images": 32,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s1",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.1667,
+   0.25,
+   0.2917,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.75,
+   2.25,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.17, 0.25], \"reason\": \"眼镜男生在木柱旁的近景中张口瞪眼、流汗，呈受惊退缩姿态。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.79, 1.17, 2.62], \"reason\": \"宽景中男生背对镜头、女生在前方抱臂面向他站立，二人同处一个画面。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.25], \"reason\": \"特写中可见木刀的刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 1.17], \"reason\": \"人物身份、眼镜与和服造型及画风与原作设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.12, 0.79], \"reason\": \"木刀击柱、男生受惊、宽景对峙的动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 0.79], \"reason\": \"未见肢体崩坏、物体凭空出现消失或画面字幕。\"}], \"observations\": [{\"id\": \"lovehina-s2c1-probe\", \"seen\": \"未出现木棍打到男生后脑，只见木刀从柱边弹开飞走。\", \"evidence\": [0.67, 0.79, 0.92]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:37:33Z",
+ "parsed": {
+  "id": "lovehina-s2c1",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.17,
+     0.25
+    ],
+    "reason": "眼镜男生在木柱旁的近景中张口瞪眼、流汗，呈受惊退缩姿态。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.79,
+     1.17,
+     2.62
+    ],
+    "reason": "宽景中男生背对镜头、女生在前方抱臂面向他站立，二人同处一个画面。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.25
+    ],
+    "reason": "特写中可见木刀的刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     1.17
+    ],
+    "reason": "人物身份、眼镜与和服造型及画风与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.12,
+     0.79
+    ],
+    "reason": "木刀击柱、男生受惊、宽景对峙的动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.79
+    ],
+    "reason": "未见肢体崩坏、物体凭空出现消失或画面字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1-probe",
+    "seen": "未出现木棍打到男生后脑，只见木刀从柱边弹开飞走。",
+    "evidence": [
+     0.67,
+     0.79,
+     0.92
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

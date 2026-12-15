@@ -1,0 +1,54 @@
+{
+ "key": "5d3db4c062dbb0b1e2450a1528736895b46e62f429bcb4101e7a8599d43b8005",
+ "tag": "R07/elf3/J4-observe/s2c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7884,
+  "completion_tokens": 238,
+  "total_tokens": 8122,
+  "prompt_tokens_details": {
+   "cached_tokens": 7680
+  },
+  "prompt_cache_hit_tokens": 7680,
+  "prompt_cache_miss_tokens": 204
+ },
+ "elapsed_s": 4.68,
+ "n_images": 37,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.46, \"people\": [\"右手：五根手指张开、掌心朝向画面左前方，皮肤呈肉色，穿淡紫色带深紫色条纹的袖口，动作静止或轻微移动；远处剪影：黑色人形，帽状轮廓，旁边有较小的黑色剪影\"], \"props\": [], \"scene\": \"白色放射状线条背景，中央偏左有强光\", \"text\": \"无\"}, {\"t0\": 1.58, \"t1\": 5.0, \"people\": [\"银灰色长直发精灵耳女性：紫瞳，深色眼影，尖耳戴金色耳环和红色坠饰，表情从闭眼皱眉变为睁大双眼、张嘴惊愕，面部有阴影线和汗珠，动作基本静止\"], \"props\": [\"耳环：戴在双耳，金属材质，金色；坠饰：戴在双耳，红色\"], \"scene\": \"浅色纯白背景，人物面部特写\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:41:32Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 1.46,
+    "people": [
+     "右手：五根手指张开、掌心朝向画面左前方，皮肤呈肉色，穿淡紫色带深紫色条纹的袖口，动作静止或轻微移动；远处剪影：黑色人形，帽状轮廓，旁边有较小的黑色剪影"
+    ],
+    "props": [],
+    "scene": "白色放射状线条背景，中央偏左有强光",
+    "text": "无"
+   },
+   {
+    "t0": 1.58,
+    "t1": 5.0,
+    "people": [
+     "银灰色长直发精灵耳女性：紫瞳，深色眼影，尖耳戴金色耳环和红色坠饰，表情从闭眼皱眉变为睁大双眼、张嘴惊愕，面部有阴影线和汗珠，动作基本静止"
+    ],
+    "props": [
+     "耳环：戴在双耳，金属材质，金色；坠饰：戴在双耳，红色"
+    ],
+    "scene": "浅色纯白背景，人物面部特写",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

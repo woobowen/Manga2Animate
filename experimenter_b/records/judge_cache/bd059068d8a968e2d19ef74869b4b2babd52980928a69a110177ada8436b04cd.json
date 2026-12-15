@@ -1,0 +1,47 @@
+{
+ "key": "bd059068d8a968e2d19ef74869b4b2babd52980928a69a110177ada8436b04cd",
+ "tag": "R07/kick/L1b/s3c3/1.25/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3119,
+  "completion_tokens": 243,
+  "total_tokens": 3362,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 2991
+ },
+ "elapsed_s": 6.77,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "t": 1.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.0, \"content\": \"框内为一名浅棕色刺猬头、穿深灰西装浅蓝衬衫打领带的年轻男子，头部与肩部特写，皱眉张嘴喊叫，面颊有汗滴。\"}, {\"t\": 1.5, \"content\": \"同一男子保持喊叫表情，嘴型由张变咬紧，面颊汗滴位置略有变化，头部轻微晃动，无新增物体或消失。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 1.0, \"t1\": 1.5, \"region\": \"画面中心人物头部与肩部\", \"evidence\": \"视频帧为男子面部特写，分镜格Panel 6中同一角色位于远景全身，仅机位与景别不同，角色发型、西装、衬衫、领带及喊叫关系一致，框内无多出分镜没有的物体或异常色块。\", \"reason\": \"属于同角色不同机位/景别及表情连续变化，无持续矛盾或短时错误。\"}",
+ "time_utc": "2026-12-13T05:39:15Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.0,
+    "content": "框内为一名浅棕色刺猬头、穿深灰西装浅蓝衬衫打领带的年轻男子，头部与肩部特写，皱眉张嘴喊叫，面颊有汗滴。"
+   },
+   {
+    "t": 1.5,
+    "content": "同一男子保持喊叫表情，嘴型由张变咬紧，面颊汗滴位置略有变化，头部轻微晃动，无新增物体或消失。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 1.0,
+  "t1": 1.5,
+  "region": "画面中心人物头部与肩部",
+  "evidence": "视频帧为男子面部特写，分镜格Panel 6中同一角色位于远景全身，仅机位与景别不同，角色发型、西装、衬衫、领带及喊叫关系一致，框内无多出分镜没有的物体或异常色块。",
+  "reason": "属于同角色不同机位/景别及表情连续变化，无持续矛盾或短时错误。"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "key": "e4a0266ef3d12b5638b2d0f03a18f4f1f6a663bb920a1970c6dbb3be92a1968a",
+ "tag": "R07/elf3/seam/s1c2->s2c1/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5157,
+  "completion_tokens": 394,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 35.39,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c2->s2c1\", \"before\": {\"people\": \"银发紫瞳精灵少女（紫衣披肩），棕色小型魔兽（戴项圈）\", \"objects\": \"无特殊物品，魔兽周围有音符特效\", \"scene\": \"白天的沙地，左侧有棕榈树\"}, \"after\": {\"people\": \"穿紫衣的人（仅见手部），远处有两个剪影（一大一小）\", \"objects\": \"无\", \"scene\": \"岩石悬崖边缘，背景为放射状速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": 0.5, \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段画面中的精灵少女与后段仅露出的紫衣手臂通过服饰颜色构成暗示，但后段未直接展示面部，且镜头切至远景剪影，视觉连续性存在跳跃。\"}, {\"name\": \"动作和物品状态\", \"score\": 0.5, \"evidence_before\": [4.25], \"evidence_after\": [0.0], \"reason\": \"前段少女指向魔兽，后段手掌张开伸向远方，动作逻辑从互动转为震惊反应，符合漫画分镜，但手部特写与远景剪影的衔接存在构图上的突变（缺少过渡分镜）。\"}, {\"name\": \"空间与转场逻辑\", \"score\": 0.5, \"evidence_after\": [0.0], \"evidence_before\": [4.25], \"reason\": \"场景从沙地直接跳转至悬崖，属于典型的漫画‘切镜/反打’，虽然允许切换视点，但缺乏中间过渡，空间跳跃感较强，需观众脑补场景转换。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:15:35Z",
+ "parsed": {
+  "id": "elf3-s1c2->s2c1",
+  "before": {
+   "people": "银发紫瞳精灵少女（紫衣披肩），棕色小型魔兽（戴项圈）",
+   "objects": "无特殊物品，魔兽周围有音符特效",
+   "scene": "白天的沙地，左侧有棕榈树"
+  },
+  "after": {
+   "people": "穿紫衣的人（仅见手部），远处有两个剪影（一大一小）",
+   "objects": "无",
+   "scene": "岩石悬崖边缘，背景为放射状速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 0.5,
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段画面中的精灵少女与后段仅露出的紫衣手臂通过服饰颜色构成暗示，但后段未直接展示面部，且镜头切至远景剪影，视觉连续性存在跳跃。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 0.5,
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段少女指向魔兽，后段手掌张开伸向远方，动作逻辑从互动转为震惊反应，符合漫画分镜，但手部特写与远景剪影的衔接存在构图上的突变（缺少过渡分镜）。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 0.5,
+    "evidence_after": [
+     0.0
+    ],
+    "evidence_before": [
+     4.25
+    ],
+    "reason": "场景从沙地直接跳转至悬崖，属于典型的漫画‘切镜/反打’，虽然允许切换视点，但缺乏中间过渡，空间跳跃感较强，需观众脑补场景转换。"
+   }
+  ],
+  "review_needed": false
+ }
+}

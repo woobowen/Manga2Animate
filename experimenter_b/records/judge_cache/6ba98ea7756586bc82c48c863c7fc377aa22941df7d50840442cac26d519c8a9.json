@@ -1,0 +1,128 @@
+{
+ "key": "6ba98ea7756586bc82c48c863c7fc377aa22941df7d50840442cac26d519c8a9",
+ "tag": "R07/elf3/seg/s2c2/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9612,
+  "completion_tokens": 327,
+  "total_tokens": 9939,
+  "prompt_tokens_details": {
+   "cached_tokens": 9472
+  },
+  "prompt_cache_hit_tokens": 9472,
+  "prompt_cache_miss_tokens": 140
+ },
+ "elapsed_s": 8.81,
+ "n_images": 39,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.2917,
+   0.4167,
+   0.5417,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.0833,
+   1.1667,
+   1.2083,
+   1.25,
+   1.2917,
+   1.3333,
+   1.4583,
+   1.5833,
+   1.7083,
+   1.75,
+   1.8333,
+   1.9583,
+   2.25,
+   2.75,
+   3.25,
+   3.75,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.25,
+   4.3333,
+   4.4583,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01 秒起画面中出现朝向左侧、五指张开的手掌，保持张开姿势直至 F17 秒。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.71], \"reason\": \"F19 秒起近景中的尖耳女孩睁大眼睛、张嘴并带汗滴，呈惊愕表情，持续至 F37 秒。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.71], \"reason\": \"人物身份、银发尖耳及服饰与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0], \"reason\": \"张开手掌招呼与近景惊愕反应均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0], \"reason\": \"未发现肢体崩坏、道具突变、悬浮物或画面文字字幕。\"}], \"observations\": [{\"id\": \"elf3-s2c2-probe\", \"seen\": \"远处山丘上有带角人物剪影及旁边小鸟状轮廓，画面中无喊话男孩。\", \"evidence\": [0.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:08:55Z",
+ "parsed": {
+  "id": "elf3-s2c2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01 秒起画面中出现朝向左侧、五指张开的手掌，保持张开姿势直至 F17 秒。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.71
+    ],
+    "reason": "F19 秒起近景中的尖耳女孩睁大眼睛、张嘴并带汗滴，呈惊愕表情，持续至 F37 秒。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.71
+    ],
+    "reason": "人物身份、银发尖耳及服饰与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0
+    ],
+    "reason": "张开手掌招呼与近景惊愕反应均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0
+    ],
+    "reason": "未发现肢体崩坏、道具突变、悬浮物或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s2c2-probe",
+    "seen": "远处山丘上有带角人物剪影及旁边小鸟状轮廓，画面中无喊话男孩。",
+    "evidence": [
+     0.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

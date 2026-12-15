@@ -1,0 +1,5430 @@
+{
+ "j4": [
+  {
+   "unit": "s1c1",
+   "seg": 1,
+   "sample": "u1",
+   "observe": {
+    "key": "c83871905daa2d66098b8a0a42b54c0aa9c46b280f845f1869180a429f563b8e",
+    "cached": false,
+    "elapsed_s": 5.52,
+    "usage": {
+     "prompt_tokens": 7072,
+     "completion_tokens": 250,
+     "total_tokens": 7322,
+     "prompt_tokens_details": {
+      "cached_tokens": 6912
+     },
+     "prompt_cache_hit_tokens": 6912,
+     "prompt_cache_miss_tokens": 160
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "c29be878edf5dd3d7429239708b7460567837bf6d7be53f6c59c9e6a6554758c",
+    "cached": false,
+    "elapsed_s": 33.19,
+    "usage": {
+     "prompt_tokens": 8945,
+     "total_tokens": 9358,
+     "completion_tokens": 413,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 7252
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.75, \"people\": [], \"props\": [\"灰色金属罐：1个，金属，灰色，居中旋转\"], \"scene\": \"白色背景，带线条和飞散碎片\", \"text\": \"无\"}, {\"t0\": 1.88, \"t1\": 4.0, \"people\": [\"男子A：棕发，西装领带，张嘴奔跑\", \"女孩：黑发双马尾，米色外套深色裙，站立面露担忧\", \"男子B：棕发，西装领带，蹲下抱头\"], \"props\": [\"巨大金属圆柱：1个，金属，灰色带裂纹，悬于女孩上方\", \"公文包：1个，深色，持于男子A手中\"], \"scene\": \"铺瓷砖的房间，天花板有裂纹\", \"text\": \"无\"}, {\"t0\": 4.12, \"t1\": 5.0, \"people\": [\"女孩：黑发，睁大双眼，流汗\"], \"props\": [], \"scene\": \"面部特写\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 3,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S1-F1": {
+      "status": "UNKNOWN",
+      "evidence": [],
+      "evidence_on_frames": null,
+      "reason": "双马尾女孩在 1.88-4.00 秒的帧中出现，但在任何帧中都没有清楚显示她抬起头；只有 4.12-5.00 秒的眼睛特写，无法确定头部朝向。"
+     },
+     "kick-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.88,
+       3.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "一个带有裂纹的巨大灰色圆柱体在 1.88-4.00 秒期间出现在女孩上方，向画面右侧倾斜/下落。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 1,
+    "fact_unknown": 1,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s1c1",
+   "seg": 1,
+   "sample": "u2",
+   "observe": {
+    "key": "0ad646188685fe3d78fa55eb6a352ee96e8712cc86dcae9623f95425efbe66d3",
+    "cached": false,
+    "elapsed_s": 5.24,
+    "usage": {
+     "prompt_tokens": 7072,
+     "completion_tokens": 306,
+     "total_tokens": 7378,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 6944
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "42eb9e1141cca200c2b15aa75e31deb11c541750179d9b11691ea21adc10863f",
+    "cached": false,
+    "elapsed_s": 7.27,
+    "usage": {
+     "prompt_tokens": 9001,
+     "completion_tokens": 408,
+     "total_tokens": 9409,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 8361
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.75, \"people\": [], \"props\": [\"金属圆柱体：无持有人，1个，金属，灰色\"], \"scene\": \"白色背景，一个灰色圆柱体在旋转，周围有线条和碎片\", \"text\": \"无\"}, {\"t0\": 1.88, \"t1\": 3.75, \"people\": [\"男性：棕色短发，深色西装、白衬衫、蓝领带，愤怒，奔跑；男性：棕色短发，深色西装、白衬衫、蓝领带，抱头蹲下；女孩：黑色双马尾，米色外套、深色裙子，站立\"], \"props\": [], \"scene\": \"瓷砖地面、墙砖和龟裂天花板的室内空间，右侧有一个巨大的灰色圆柱体\", \"text\": \"无\"}, {\"t0\": 3.88, \"t1\": 5.0, \"people\": [\"女孩：黑色双马尾，米色外套，睁大眼睛的特写，表情震惊\"], \"props\": [], \"scene\": \"女孩脸部的特写\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 4.12, \"t1\": 5.0, \"region\": \"中心\", \"what\": \"女孩眼睛的特写，可见左眼（画面中心）有异常大的虹膜和瞳孔\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 3,
+    "anomalies": [
+     {
+      "t0": 4.12,
+      "t1": 5.0,
+      "region": "中心",
+      "what": "女孩眼睛的特写，可见左眼（画面中心）有异常大的虹膜和瞳孔",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 0.5,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       4.12
+      ],
+      "evidence_on_frames": true,
+      "reason": "眼睛特写中瞳孔偏向上方，显示视线向上。"
+     },
+     "kick-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.88
+      ],
+      "evidence_on_frames": true,
+      "reason": "女孩右侧可见一个巨大的灰色圆柱体，已穿透龟裂的天花板，暗示其落下。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 4.12,
+     "t1": 5.0,
+     "region": "中心",
+     "evidence": "眼睛特写中可见异常大的虹膜和瞳孔。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c1",
+   "seg": 1,
+   "sample": "u3",
+   "observe": {
+    "key": "ba9f855a96f67a8037c8f692dc2a1c011266be93718c58aca88706acf5c1c709",
+    "cached": false,
+    "elapsed_s": 5.57,
+    "usage": {
+     "prompt_tokens": 7072,
+     "completion_tokens": 254,
+     "total_tokens": 7326,
+     "prompt_tokens_details": {
+      "cached_tokens": 6912
+     },
+     "prompt_cache_hit_tokens": 6912,
+     "prompt_cache_miss_tokens": 160
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "abb67aed0585bb93c9382871960d4e4532b49ef3ca4db49bac3248c810dc0909",
+    "cached": false,
+    "elapsed_s": 6.43,
+    "usage": {
+     "prompt_tokens": 8949,
+     "completion_tokens": 629,
+     "total_tokens": 9578,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 8437
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.88, \"people\": [], \"props\": [\"圆柱形物体：无持有人，1个，金属，灰色\"], \"scene\": \"白色背景，圆柱形物体旋转并伴有同心圆线和碎片\", \"text\": \"无\"}, {\"t0\": 1.88, \"t1\": 4.12, \"people\": [\"男子：短发，灰色西装，奔跑，表情紧张\", \"女孩：黑色双马尾，米色连帽衫和深色裙子，站立，表情惊恐\", \"男子：短发，灰色西装，蹲下抱头，表情恐惧\"], \"props\": [\"大型圆柱结构：位于右上角，1个，金属，银灰色，表面有裂纹\"], \"scene\": \"铺有瓷砖的房间，墙面和天花板有裂纹\", \"text\": \"无\"}, {\"t0\": 4.12, \"t1\": 5.0, \"people\": [\"女孩：黑色头发，米色连帽衫，眼睛睁大，脸上有汗滴\"], \"props\": [], \"scene\": \"女孩眼睛特写\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 3,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 0.5,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S1-F1": {
+      "status": "PARTIAL",
+      "evidence": [
+       2.0,
+       4.12
+      ],
+      "evidence_on_frames": true,
+      "reason": "女孩在 2.0s 的广角镜头中抬头仰望（朝向落下的圆柱体），并在 4.12s 的特写镜头中眼睛向上看，但广角镜头中她的头并非完全向上仰，因此是部分符合。"
+     },
+     "kick-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.88,
+       4.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "一个巨大的裂缝金属圆柱体从约 1.88s 起出现在右上方，并在 1.88–4.00s 的整个镜头中朝女孩方向向下移动。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 1,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 1.88,
+     "t1": 2.25,
+     "region": "右下角",
+     "evidence": "蹲下的男子在画面中的位置/姿势突然变化，与相邻帧相比显得不连续。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c2",
+   "seg": 1,
+   "sample": "u1",
+   "observe": {
+    "key": "6edac80f066a263b77c88efa49c598345ce7963580e255fe2e3c614b6ee3c58f",
+    "cached": false,
+    "elapsed_s": 4.54,
+    "usage": {
+     "prompt_tokens": 8087,
+     "completion_tokens": 343,
+     "total_tokens": 8430,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 7959
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "04ff932953c1f13d089c84c83860550dc0cb21024f1a0b02f07b47e0dc63aff0",
+    "cached": false,
+    "elapsed_s": 5.89,
+    "usage": {
+     "prompt_tokens": 10053,
+     "completion_tokens": 363,
+     "total_tokens": 10416,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 9541
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.42, \"people\": [], \"props\": [\"深灰色金属圆柱体：中心，1个，表面带有裂纹的金属，深灰色/黑色\"], \"scene\": \"白色背景上，圆柱体旋转，伴有弧线轨迹、碎屑和小石子，镜头逐渐推近圆柱体表面\", \"text\": \"无\"}, {\"t0\": 1.42, \"t1\": 3.92, \"people\": [\"左侧男子：浅棕色短发，深灰色西装、白衬衫、深色领带，表情恐慌，向右跑动\", \"中央女孩：黑色双马尾，米白色连帽外套、深色短裙、黑色长袜、棕色鞋，表情震惊，站立不动\", \"右下男子：棕色短发，深灰色西装、白衬衫、深色领带，双手抱头，蹲伏或跪地\"], \"props\": [\"深灰色金属圆柱体：右侧，1个，表面带有裂纹的金属，深灰色/黑色\"], \"scene\": \"室内铺有白色瓷砖地面和墙面，天花板有裂纹，上方有灯光，地面有散落的碎屑和阴影\", \"text\": \"无\"}, {\"t0\": 3.92, \"t1\": 5.0, \"people\": [\"女孩（眼部特写）：黑色头发、刘海，右眼大特写，瞳孔深色，表情震惊或恐惧\"], \"props\": [], \"scene\": \"女孩右眼的极特写，可见皮肤，光线来自右侧\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 3,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S1-F1": {
+      "status": "UNKNOWN",
+      "evidence": [
+       1.67,
+       4.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "女孩的视线被眼部的极特写结束，而在包含她的全景镜头中，她的头部角度并未清楚显示出向上看。"
+     },
+     "kick-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.67,
+       3.79
+      ],
+      "evidence_on_frames": true,
+      "reason": "一个大型金属圆柱体从上方进入画面并朝女孩的方向向下移动。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 1,
+    "fact_unknown": 1,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s1c2",
+   "seg": 1,
+   "sample": "u2",
+   "observe": {
+    "key": "534a3ed37837488ffc73475cec8595af9270c0ae2e26062bd7284d791426a259",
+    "cached": false,
+    "elapsed_s": 5.74,
+    "usage": {
+     "prompt_tokens": 8087,
+     "completion_tokens": 297,
+     "total_tokens": 8384,
+     "prompt_tokens_details": {
+      "cached_tokens": 7936
+     },
+     "prompt_cache_hit_tokens": 7936,
+     "prompt_cache_miss_tokens": 151
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "da0d88d177146e6ca96d6786485b392efaeb43dee6ee4b6957fda471d358e959",
+    "cached": false,
+    "elapsed_s": 6.1,
+    "usage": {
+     "prompt_tokens": 10007,
+     "completion_tokens": 552,
+     "total_tokens": 10559,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 9367
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.38, \"people\": [], \"props\": [\"金属圆柱：中心，1个，金属，灰色，表面有裂纹\"], \"scene\": \"白色背景，圆柱体旋转并放大，周围有碎石和线条\", \"text\": \"无\"}, {\"t0\": 1.42, \"t1\": 3.79, \"people\": [\"左侧男子：金色短发，穿深色西装、白衬衫、深色领带，表情紧张，向左侧跑动\", \"中央女孩：黑色双马尾，穿浅色连帽外套、深色短裙、深色靴子，表情惊恐，站立不动\", \"右下男子：深色头发，穿深色西装、白衬衫、深色领带，抱头蹲下\"], \"props\": [\"金属圆柱：右上方，1个，金属，灰色，表面有裂纹，倾斜倒下\"], \"scene\": \"铺有浅色方格地砖的房间，天花板有裂纹，金属圆柱倾斜倒下，有碎片落下\", \"text\": \"无\"}, {\"t0\": 3.92, \"t1\": 5.0, \"people\": [\"女孩：黑色头发，可见一只眼睛，瞳孔放大，表情惊恐\"], \"props\": [], \"scene\": \"女孩眼睛的特写\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 3,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       3.92,
+       4.04,
+       4.17,
+       4.25,
+       4.29,
+       4.42,
+       4.75,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "女孩眼睛特写帧中瞳孔朝上，表明她在向上看。"
+     },
+     "kick-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.42,
+       1.54,
+       1.67,
+       1.75,
+       1.79,
+       1.92,
+       2.25,
+       2.75,
+       3.25,
+       3.42,
+       3.54,
+       3.67,
+       3.75,
+       3.79
+      ],
+      "evidence_on_frames": true,
+      "reason": "一个大型破裂金属圆柱体从上方朝向站立的女孩落下。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": true
+   },
+   "defects": [
+    {
+     "t0": 1.42,
+     "t1": 3.79,
+     "region": "右上角倒下的圆柱体",
+     "evidence": "1.42 秒时圆柱体相对于人物较小，到 3.79 秒时增长到几乎与女孩身高相当，尽管没有向镜头靠近。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c2",
+   "seg": 1,
+   "sample": "u3",
+   "observe": {
+    "key": "66cba13bf20fea4e3faa2665e36a13b58e7ce569e3d24d4384856105668a0aef",
+    "cached": false,
+    "elapsed_s": 4.53,
+    "usage": {
+     "prompt_tokens": 8087,
+     "completion_tokens": 246,
+     "total_tokens": 8333,
+     "prompt_tokens_details": {
+      "cached_tokens": 7936
+     },
+     "prompt_cache_hit_tokens": 7936,
+     "prompt_cache_miss_tokens": 151
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "63a2ec96f52b4ecf5af9c2cf20a3591902c5f1e458988c775c89a6550e5b123c",
+    "cached": false,
+    "elapsed_s": 5.93,
+    "usage": {
+     "prompt_tokens": 9956,
+     "completion_tokens": 507,
+     "total_tokens": 10463,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 9316
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.38, \"people\": [], \"props\": [\"灰色金属圆柱体，有裂缝，中心，1个\"], \"scene\": \"白色背景，圆柱体旋转，周围有碎片\", \"text\": \"无\"}, {\"t0\": 1.42, \"t1\": 3.92, \"people\": [\"左侧男子：浅色短发，深色西装，表情紧张，奔跑\", \"中间女孩：黑色双马尾，米色连帽衫，深色短裙，站立，表情僵硬\", \"右侧男子：深色短发，深色西装，蹲下，双手抱头\"], \"props\": [\"灰色金属圆柱体，有裂缝，右上，1个\"], \"scene\": \"室内，灰色瓷砖地面，天花板有裂缝\", \"text\": \"无\"}, {\"t0\": 4.04, \"t1\": 5.0, \"people\": [\"女孩：黑色头发，左眼特写，瞳孔放大，表情震惊\"], \"props\": [], \"scene\": \"眼睛特写\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 3,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       1.54,
+       1.92,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面中双马尾女孩脸部朝向画面上方，眼睛睁开向上注视，明显在仰头看上方。"
+     },
+     "kick-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.42,
+       2.25,
+       3.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧出现一个带裂纹的大型圆柱形物体从右上方倾斜落下，朝女孩所在位置逼近。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 1.42,
+     "t1": 1.92,
+     "region": "画面右侧圆柱体表面",
+     "evidence": "1.42秒圆柱表面为细碎裂纹，1.92秒变为块状龟裂纹理，前后不一致。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s1c3",
+   "seg": 1,
+   "sample": "u1",
+   "observe": {
+    "key": "180a79c938723117989675538eaf1bf7aa261e7a4d87fa733b2237ea0c9ca64a",
+    "cached": false,
+    "elapsed_s": 7.43,
+    "usage": {
+     "prompt_tokens": 8087,
+     "completion_tokens": 584,
+     "total_tokens": 8671,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 7959
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "8b3937846a03ab30bacd7ee07bd07737b022c7e341389384dad92d4bec29f17c",
+    "cached": false,
+    "elapsed_s": 5.73,
+    "usage": {
+     "prompt_tokens": 10294,
+     "completion_tokens": 543,
+     "total_tokens": 10837,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 9782
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.5, \"people\": [], \"props\": [\"灰色金属圆柱体，1个，金属，灰色，表面带有从外侧向中心汇聚的弧形速度线，四周漂浮着碎石\"], \"scene\": \"白色背景空间，画面中央悬浮着一个圆柱体；F08起切至室内大厅，可见裂纹和巨大金属圆柱\", \"text\": \"无\"}, {\"t0\": 1.5, \"t1\": 3.62, \"people\": [\"左侧成年男子，深色短发，深灰色西装、白衬衫、深色领带，表情惊慌，向右奔跑；中间女孩，黑色双马尾，米白色拉链连帽外套、深色百褶裙、黑色长袜、棕色鞋，神情紧张，站立；右下成年男子，深色短发，深灰色西装、白衬衫、深色领带，表情惊慌，蹲下并抱头\"], \"props\": [\"无可见手持道具\"], \"scene\": \"浅蓝色方格地砖的室内大厅，左侧墙壁和天花板有裂纹，右侧一个巨大的破旧灰色金属圆柱，地面有阴影\", \"text\": \"无\"}, {\"t0\": 3.62, \"t1\": 4.75, \"people\": [\"女孩，黑色双马尾，米白色拉链连帽外套、深色内搭，神情惊慌，视线向上，几乎不动；画面逐渐向女孩的脸部推近，直到眼睛特写，眼睛睁大、瞳孔缩小\"], \"props\": [\"无\"], \"scene\": \"室内大厅，地砖背景；镜头推进到女孩面部和眼睛特写\", \"text\": \"无\"}, {\"t0\": 4.75, \"t1\": 5.0, \"people\": [\"女孩，黑色双马尾，米白色拉链连帽外套、深色百褶裙、黑色长袜、棕色鞋，表情惊慌，站立并看向右上方\"], \"props\": [\"无\"], \"scene\": \"浅蓝色方格地砖的室内大厅，右侧巨大的灰色金属圆柱，地面有阴影\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 0.0, \"t1\": 1.5, \"region\": \"中心\", \"what\": \"灰色金属圆柱体悬空漂浮，周围碎石和弧形速度线环绕，没有支撑物\", \"confidence\": \"高\"}, {\"t0\": 3.62, \"t1\": 4.75, \"region\": \"中心\", \"what\": \"镜头推进到眼睛特写时，瞳孔和虹膜的比例、高光点的位置在相邻帧之间跳动变化（例如高光从一个变成两个，位置也移动）\", \"confidence\": \"低\"}]}",
+   "observation": {
+    "shots": 4,
+    "anomalies": [
+     {
+      "t0": 0.0,
+      "t1": 1.5,
+      "region": "中心",
+      "what": "灰色金属圆柱体悬空漂浮，周围碎石和弧形速度线环绕，没有支撑物",
+      "confidence": "高"
+     },
+     {
+      "t0": 3.62,
+      "t1": 4.75,
+      "region": "中心",
+      "what": "镜头推进到眼睛特写时，瞳孔和虹膜的比例、高光点的位置在相邻帧之间跳动变化（例如高光从一个变成两个，位置也移动）",
+      "confidence": "低"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       3.62,
+       3.71,
+       3.75,
+       4.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "女孩在 F20-F22 中明显向上看，随后眼睛特写中视线朝上。"
+     },
+     "kick-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.12,
+       4.75,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F15-F18 和 F36-F38 显示一个巨大的灰色金属圆柱体从右侧/上方悬在女孩上方并朝她落下。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 4.0,
+     "t1": 4.62,
+     "region": "眼睛特写",
+     "evidence": "在 F30-F35 中，眼睛虹膜和白色高光斑点在相邻帧之间发生跳动并改变位置。",
+     "severity": "轻",
+     "uncertain": "低置信度异常；高光移动可能由于镜头推进和压缩，但相邻帧中看起来不一致。"
+    }
+   ]
+  },
+  {
+   "unit": "s1c3",
+   "seg": 1,
+   "sample": "u2",
+   "observe": {
+    "key": "84ebb3bcc8efb7a2c0c83cde31332d0d082173aa133f8462b5030019a9c28e0f",
+    "cached": false,
+    "elapsed_s": 34.3,
+    "usage": {
+     "prompt_tokens": 8087,
+     "total_tokens": 8539,
+     "completion_tokens": 452,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 7296
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "9e61fd2615e32c9e744b22d1506f05734d86aec09d8123ad81ccc04e9cb4483e",
+    "cached": false,
+    "elapsed_s": 27.42,
+    "usage": {
+     "prompt_tokens": 10161,
+     "total_tokens": 10634,
+     "completion_tokens": 473,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 8212
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.5, \"people\": [], \"props\": [\"圆柱形金属物体：1个，金属，灰蓝色，位于画面中心，在空中旋转；周围有灰色碎屑和小石块\"], \"scene\": \"白色背景，带有弧形运动线，无人物\", \"text\": \"无\"}, {\"t0\": 1.5, \"t1\": 3.62, \"people\": [\"左侧男子：短发，穿深色西装、白衬衫、打领带，表情紧张，从左侧向右跑动\", \"中间女孩：黑色双马尾，穿浅米色外套、深色百褶裙、深色及膝袜、棕色鞋，表情惊讶，站立\", \"右侧男子：短发，穿深色西装、白衬衫、打领带，双手抱头蹲下或蹲跪\"], \"props\": [\"大型金属圆柱体：1个，金属，银色带裂纹，位于右侧，斜向放置\"], \"scene\": \"灰色瓷砖地面和墙面的室内空间，墙面和圆柱体上有裂纹，地面有阴影\", \"text\": \"无\"}, {\"t0\": 3.62, \"t1\": 4.75, \"people\": [\"中间女孩：黑色双马尾，穿浅米色外套，表情由惊讶转为惊恐，眼睛睁大，嘴巴张开，画面逐渐推近至眼部特写\"], \"props\": [], \"scene\": \"灰色瓷砖地面背景，右侧可见金属圆柱体边缘，画面逐渐聚焦于女孩面部\", \"text\": \"无\"}, {\"t0\": 4.75, \"t1\": 5.0, \"people\": [\"中间女孩：黑色双马尾，穿浅米色外套、深色百褶裙、深色及膝袜、棕色鞋，表情惊恐，站立\"], \"props\": [\"大型金属圆柱体：1个，金属，银色带裂纹，位于右侧，斜向放置\"], \"scene\": \"灰色瓷砖地面和墙面的室内空间，墙面和圆柱体上有裂纹，地面有阴影\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 4,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       1.5,
+       4.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "双马尾女孩站立，头部略微后仰，眼睛看向画面上方偏右，随后画面推近至其抬视的眼睛。"
+     },
+     "kick-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.5,
+       4.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧可见一个表面有裂纹的大型金属圆柱体斜置，女孩在旁显得很小，暗示其从上方落下。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s1c3",
+   "seg": 1,
+   "sample": "u3",
+   "observe": {
+    "key": "bf4d3be178748d3484424217d8d6ef1cd6252e4bc9d6ffc52c2b654b885d379a",
+    "cached": false,
+    "elapsed_s": 29.45,
+    "usage": {
+     "prompt_tokens": 8087,
+     "total_tokens": 8466,
+     "completion_tokens": 379,
+     "prompt_tokens_details": {
+      "cached_tokens": 7936,
+      "image_tokens": 7296
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "f343756c812971d3d8a780e94adef595aa56e33797caaa45801f8183547081a6",
+    "cached": false,
+    "elapsed_s": 5.53,
+    "usage": {
+     "prompt_tokens": 10130,
+     "completion_tokens": 529,
+     "total_tokens": 10659,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 9490
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\":[{\"t0\":0.0,\"t1\":1.5,\"people\":[],\"props\":[\"灰色金属圆柱体，位于画面中心，表面有裂纹，无明确持有人\"],\"scene\":\"白色背景，周围有旋转线条与飞散碎片\",\"text\":\"无\"},{\"t0\":1.5,\"t1\":3.62,\"people\":[\"左侧男性：短发，深色西装，奔跑姿态\",\"中间女孩：黑色双马尾，米色连帽外套，深色短裙，站立，表情惊讶\",\"右下男性：短发，深色西装，蹲下/跪地，双手抱头\"],\"props\":[\"灰色金属圆柱体，位于右侧，表面有裂纹，无明确持有人\"],\"scene\":\"浅蓝色瓷砖地面，墙面有裂纹，右侧有巨大的圆柱体结构\",\"text\":\"无\"},{\"t0\":3.62,\"t1\":4.75,\"people\":[\"女孩：黑色双马尾，米色连帽外套，面部特写，表情惊讶，眼睛睁大\"],\"props\":[],\"scene\":\"浅蓝色瓷砖地面，右侧有裂纹的金属圆柱体\",\"text\":\"无\"},{\"t0\":4.75,\"t1\":5.0,\"people\":[\"女孩：黑色双马尾，米色连帽外套，深色短裙，站立，表情惊讶\"],\"props\":[\"灰色金属圆柱体，位于右侧，表面有裂纹，无明确持有人\"],\"scene\":\"浅蓝色瓷砖地面，墙面有裂纹，右侧有巨大的圆柱体结构\",\"text\":\"无\"}],\"anomalies\":[{\"t0\":3.88,\"t1\":4.75,\"region\":\"中心\",\"what\":\"画面变为眼睛的极特写，眼球和瞳孔占据大部分画面，与前后镜头景别突变\",\"confidence\":\"中\"}]}",
+   "observation": {
+    "shots": 4,
+    "anomalies": [
+     {
+      "t0": 3.88,
+      "t1": 4.75,
+      "region": "中心",
+      "what": "画面变为眼睛的极特写，眼球和瞳孔占据大部分画面，与前后镜头景别突变",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S1-F1": {
+      "status": "PASS",
+      "evidence": [
+       3.88,
+       4.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "特写帧中双马尾女孩眼睛睁大、视线向上看。"
+     },
+     "kick-S1-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.5,
+       4.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面右侧有一个带裂纹的巨大圆柱体结构，从上方方向朝女孩一侧延伸/落下。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 0.0,
+     "t1": 1.5,
+     "region": "画面中心",
+     "evidence": "灰色金属圆柱体凭空出现，无明确持有人。",
+     "severity": "轻",
+     "uncertain": "可能是表现险情的特写道具，非角色随身道具。"
+    },
+    {
+     "t0": 3.88,
+     "t1": 4.75,
+     "region": "中心",
+     "evidence": "画面突变为眼睛极特写，眼球和瞳孔占据大部分画面。",
+     "severity": "轻",
+     "uncertain": "镜头景别突变，但可能属于表现惊讶的合法剪辑。"
+    }
+   ]
+  },
+  {
+   "unit": "s2c1",
+   "seg": 2,
+   "sample": "u1",
+   "observe": {
+    "key": "fe99ef2f163c4ec498190736f547ddb6c4fb6a1d1f243c3ad231afd96bf2c86f",
+    "cached": false,
+    "elapsed_s": 11.49,
+    "usage": {
+     "prompt_tokens": 5651,
+     "total_tokens": 5820,
+     "completion_tokens": 169,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 4992
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": "parse: Expecting ',' delimiter: line 1 column 141 (char 140)"
+   },
+   "compare": {
+    "key": "ea910e44a95eb7f63caa2cdc9f620ac2cee97d00d8d2348827717a5e8bd4204d",
+    "cached": false,
+    "elapsed_s": 31.18,
+    "usage": {
+     "prompt_tokens": 7289,
+     "total_tokens": 7646,
+     "completion_tokens": 357,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 5908
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.38, \"people\": [\"黑发双马尾少女，穿米色高领拉链外套，瞪大双眼、张嘴、表情惊恐，面部有汗滴，头部基本静止\"], \"props\": [], \"scene\": \"白色放射状集中线背景，周围漂浮深灰色长方形块\"], \"text\": \"无\"}, {\"t0\": 2.38, \"t1\": 5.0, \"people\": [\"黑发少女右眼及部分脸部特写，睁大眼、瞳孔缩小、脸有汗滴和红晕，表情惊恐\"], \"props\": [], \"scene\": \"灰白斜向速度线背景\"], \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 0,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "女孩双马尾近景，眼睛睁大、嘴张开，呈惊恐表情。"
+     },
+     "kick-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.38,
+       4.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "出现单只眼睛的大特写，瞳孔睁大，表现察觉到险情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s2c1",
+   "seg": 2,
+   "sample": "u2",
+   "observe": {
+    "key": "0a791761b498527e5dcc6f94caaabc40b91b41b1b71d6dc4020e4c09315b824a",
+    "cached": false,
+    "elapsed_s": 3.78,
+    "usage": {
+     "prompt_tokens": 5651,
+     "completion_tokens": 154,
+     "total_tokens": 5805,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 5523
+    },
+    "parse_error": "parse: Expecting ',' delimiter: line 1 column 128 (char 127)"
+   },
+   "compare": {
+    "key": "ea0d6f567e072b396dc30982ecc89c072ea9b1e5fe9ca143815e273ff69564fc",
+    "cached": false,
+    "elapsed_s": 16.58,
+    "usage": {
+     "prompt_tokens": 7289,
+     "total_tokens": 7630,
+     "completion_tokens": 341,
+     "prompt_tokens_details": {
+      "cached_tokens": 7168,
+      "image_tokens": 5908
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.38, \"people\": [\"黑发双马尾少女，穿米色拉链立领上衣，睁大眼睛张嘴，表情震惊\"], \"props\": [], \"scene\": \"灰白放射状集中线背景，周围有多个深灰色矩形色块\"], \"text\": \"无\"}, {\"t0\": 2.38, \"t1\": 5.0, \"people\": [\"黑发少女（仅见右眼及部分侧脸），睁大右眼，表情惊恐\"], \"props\": [], \"scene\": \"灰白与黑色斜向速度线背景\"], \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 0,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "女孩近景中双眼睁大、嘴巴张开，呈惊恐表情。"
+     },
+     "kick-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.38,
+       2.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面切至一只睁大眼睛的特写，表现察觉到险情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s2c1",
+   "seg": 2,
+   "sample": "u3",
+   "observe": {
+    "key": "a3ff0575a01be4cf6833b7b24d1c1446e89fc5f87d384f69073e3055d977af94",
+    "cached": false,
+    "elapsed_s": 13.97,
+    "usage": {
+     "prompt_tokens": 5651,
+     "total_tokens": 5877,
+     "completion_tokens": 226,
+     "prompt_tokens_details": {
+      "cached_tokens": 5632,
+      "image_tokens": 4992
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": "parse: Expecting ',' delimiter: line 1 column 139 (char 138)"
+   },
+   "compare": {
+    "key": "00dcd4f4d3a7b25061ef6b2700a4151e8ac41f7ec3327aad628aa6118a47c9e9",
+    "cached": false,
+    "elapsed_s": 9.22,
+    "usage": {
+     "prompt_tokens": 7289,
+     "completion_tokens": 362,
+     "total_tokens": 7651,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 6777
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.38, \"people\": [\"穿米色高领拉链外套的黑发双马尾女孩；睁大眼睛、张嘴、表情惊恐，画面基本静止不动\"], \"props\": [], \"scene\": \"放射状速度线和多个深灰色矩形碎片环绕在她头部周围\"], \"text\": \"无\"}, {\"t0\": 2.38, \"t1\": 2.88, \"people\": [\"黑发女孩右眼的局部特写，瞳孔收缩、睁大，脸上带冷汗和红晕\"], \"props\": [], \"scene\": \"背景是黑白斜向模糊的线条\"], \"text\": \"无\"}, {\"t0\": 2.88, \"t1\": 5.0, \"people\": [\"黑发女孩右眼的局部特写，瞳孔明显缩小，冷汗沿脸颊滑落；画面缓慢推近\"], \"props\": [], \"scene\": \"背景是黑白斜向模糊的线条\"], \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 0,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "视频约 0.0-2.25 秒的女孩近景中，她眼睛睁大、嘴巴张开，呈惊恐表情。"
+     },
+     "kick-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.38,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "视频约 2.38 秒起切到眼睛大特写，可见瞳孔缩小的睁眼画面。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s2c2",
+   "seg": 2,
+   "sample": "u1",
+   "observe": {
+    "key": "2fd46d99d3fcc44238b4a724c28204b53ab4f7cb93acca3a06b08e6ba1a5591c",
+    "cached": false,
+    "elapsed_s": 4.48,
+    "usage": {
+     "prompt_tokens": 5651,
+     "completion_tokens": 214,
+     "total_tokens": 5865,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 5523
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "2a8c4ee91c1e41f512580b9ca1232139cec9bbde025680625875af9fc87cce87",
+    "cached": false,
+    "elapsed_s": 18.67,
+    "usage": {
+     "prompt_tokens": 7492,
+     "total_tokens": 7835,
+     "completion_tokens": 343,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 5908
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"黑发双马尾少女，穿米色高领拉链运动外套，睁大眼睛、张嘴露出惊讶或惊恐表情，仰视角度，头部随镜头有轻微动作\"], \"props\": [\"少女身旁漂浮的黑色矩形卡片状物体，共5个，深灰/黑色，材质不确定\"], \"scene\": \"以白色为底、布满黑色放射状速度线的背景，画面中心为少女面部特写\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 5.0, \"people\": [\"黑发少女，脸部左侧大面积特写，右眼睁开、瞳孔收缩，脸颊有汗珠，表情惊恐，动作基本静止\"], \"props\": \"无\", \"scene\": \"左侧为黑白相间的放射状速度线条，右侧为少女眼部与头发特写\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "0.00-3.00秒可见女孩近景，双眼睁大、嘴巴张开，呈惊恐表情。"
+     },
+     "kick-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.12,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "3.12秒起出现眼睛大特写，右眼睁大、瞳孔收缩，表现察觉到险情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s2c2",
+   "seg": 2,
+   "sample": "u2",
+   "observe": {
+    "key": "912a0e9301529efa27e3f9b7dcf40ac4522854bab20dcb09c8abf377f420c426",
+    "cached": false,
+    "elapsed_s": 3.95,
+    "usage": {
+     "prompt_tokens": 5651,
+     "completion_tokens": 151,
+     "total_tokens": 5802,
+     "prompt_tokens_details": {
+      "cached_tokens": 5504
+     },
+     "prompt_cache_hit_tokens": 5504,
+     "prompt_cache_miss_tokens": 147
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "05f5e32db5fbbda2ef83a7131230e86eba59a73303db5699fad27dca8572bf76",
+    "cached": false,
+    "elapsed_s": 6.15,
+    "usage": {
+     "prompt_tokens": 7429,
+     "completion_tokens": 404,
+     "total_tokens": 7833,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 6917
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.0, \"people\": [\"黑发双马尾少女，穿米灰色高领拉链外套，睁大眼张口表情惊恐，抬头不动\"], \"props\": [], \"scene\": \"黑白放射状速度线背景，带数个黑色矩形浮块\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 5.0, \"people\": [\"黑发少女右眼特写，黑发刘海，瞳孔放大，脸颊有汗珠，表情惊恐\"], \"props\": [], \"scene\": \"黑白速度线背景\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       2.88
+      ],
+      "evidence_on_frames": true,
+      "reason": "黑发双马尾少女近景，双眼睁大、张嘴，呈惊恐表情。"
+     },
+     "kick-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.12,
+       4.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "切到少女右眼大特写，瞳孔放大、脸颊有汗，表现察觉到险情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 0.0,
+     "t1": 2.88,
+     "region": "画面背景",
+     "evidence": "多个黑色矩形浮块无支撑悬浮，并在前后帧中位置变化、部分凭空消失。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s2c2",
+   "seg": 2,
+   "sample": "u3",
+   "observe": {
+    "key": "2069ef4270b40d7db42d4a5ac2974d9354f7626cd5692f62cc9a6c7fabe12c68",
+    "cached": false,
+    "elapsed_s": 9.29,
+    "usage": {
+     "prompt_tokens": 5651,
+     "total_tokens": 5831,
+     "completion_tokens": 180,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 4992
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "f040501e52ab0b997d509366c296c1feed2097d7ae8d9e735fa4710dc74e4279",
+    "cached": false,
+    "elapsed_s": 7.08,
+    "usage": {
+     "prompt_tokens": 7457,
+     "completion_tokens": 346,
+     "total_tokens": 7803,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 6817
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"女孩：黑色双马尾，黑色刘海，浅灰绿色高领拉链外套，表情惊恐，张嘴，眼睛睁大，脸上有汗珠，头部基本不动\"], \"props\": [], \"scene\": \"白色背景，放射状集中线，周围漂浮多个白边深色矩形框\", \"text\": \"无\"}, {\"t0\": 3.12, \"t1\": 5.0, \"people\": [\"女孩：黑色头发，黑色刘海，右眼大特写，眼睛睁大，瞳孔小，脸上有汗珠\"], \"props\": [], \"scene\": \"左侧为黑白横向模糊速度线，右侧为女孩眼部特写\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25,
+       2.88
+      ],
+      "evidence_on_frames": true,
+      "reason": "女孩近景中眼睛睁大、张嘴，呈惊恐表情。"
+     },
+     "kick-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       3.12,
+       4.0,
+       5.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "出现女孩单只眼睛睁大的眼部特写，表现察觉到险情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s2c3",
+   "seg": 2,
+   "sample": "u1",
+   "observe": {
+    "key": "91d57f342701133a5dfa4399616fc6dae6db5bcbc2acd4b18b48ab915bc89ea6",
+    "cached": false,
+    "elapsed_s": 10.51,
+    "usage": {
+     "prompt_tokens": 7275,
+     "total_tokens": 7523,
+     "completion_tokens": 248,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 6528
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "9fdf7e3b73de09985aa0b895b241a7c64e7492fae0ccdb91327a9bd31bd29681",
+    "cached": false,
+    "elapsed_s": 6.04,
+    "usage": {
+     "prompt_tokens": 9149,
+     "completion_tokens": 473,
+     "total_tokens": 9622,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 8637
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.75, \"people\": [\"黑色双马尾、黑色刘海、深色皮肤、浅褐色高领拉链外套、睁大眼睛张嘴、抬头震惊表情\"], \"props\": [], \"scene\": \"灰白放射状集中线背景，周围有黑色与灰色矩形碎片浮动\", \"text\": \"无\"}, {\"t0\": 2.75, \"t1\": 5.0, \"people\": [\"黑色短发、深色皮肤、睁大的右眼、面颊有汗滴、侧脸近景\"], \"props\": [], \"scene\": \"灰白放射状模糊背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.88, \"t1\": 2.88, \"region\": \"右中\", \"what\": \"眼睛闭合又睁开，单帧闭眼\", \"confidence\": \"高\"}, {\"t0\": 2.75, \"t1\": 5.0, \"region\": \"右下\", \"what\": \"面颊汗滴反复出现又消失\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 2,
+    "anomalies": [
+     {
+      "t0": 2.88,
+      "t1": 2.88,
+      "region": "右中",
+      "what": "眼睛闭合又睁开，单帧闭眼",
+      "confidence": "高"
+     },
+     {
+      "t0": 2.75,
+      "t1": 5.0,
+      "region": "右下",
+      "what": "面颊汗滴反复出现又消失",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       1.25,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "女孩双马尾近景，眼睛睁大、嘴巴张开，呈惊恐表情。"
+     },
+     "kick-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.75,
+       3.54,
+       4.67
+      ],
+      "evidence_on_frames": true,
+      "reason": "出现侧脸眼睛大特写，眼睛睁大，表现察觉到险情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.88,
+     "t1": 2.88,
+     "region": "右中",
+     "evidence": "眼睛特写单帧闭眼，随后睁开，造成不自然的闪烁。",
+     "severity": "轻",
+     "uncertain": ""
+    },
+    {
+     "t0": 2.75,
+     "t1": 5.0,
+     "region": "右下",
+     "evidence": "面颊汗滴反复出现又消失，存在局部闪烁。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s2c3",
+   "seg": 2,
+   "sample": "u2",
+   "observe": {
+    "key": "884879a5452e340b2bed2afd438d3e4031bd42058db9d528b8257e0da2ecc6b9",
+    "cached": false,
+    "elapsed_s": 4.63,
+    "usage": {
+     "prompt_tokens": 7275,
+     "completion_tokens": 145,
+     "total_tokens": 7420,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 7147
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "c6a11c8693cf689aae1da9636e159c5584a8779d1cb98c61622967e5484ca89e",
+    "cached": false,
+    "elapsed_s": 6.24,
+    "usage": {
+     "prompt_tokens": 9047,
+     "completion_tokens": 397,
+     "total_tokens": 9444,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 8407
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.75, \"people\": [\"黑发双马尾少女，穿灰绿色高领拉链上衣，表情惊恐，张嘴抬头\"], \"props\": [], \"scene\": \"浅色背景带放射状速度线，四周漂浮深灰色长方形块\", \"text\": \"无\"}, {\"t0\": 2.75, \"t1\": 5.0, \"people\": [\"黑发少女侧脸特写，睁大眼睛，脸颊有汗滴\"], \"props\": [], \"scene\": \"深灰色斜向速度线背景\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0,
+       0.75,
+       2.62
+      ],
+      "evidence_on_frames": true,
+      "reason": "女孩正面近景中眼睛睁大、嘴巴张开，表现惊恐。"
+     },
+     "kick-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.75,
+       3.0,
+       4.92
+      ],
+      "evidence_on_frames": true,
+      "reason": "出现眼睛睁大的极近特写，侧脸可见汗滴。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s2c3",
+   "seg": 2,
+   "sample": "u3",
+   "observe": {
+    "key": "2c4b1f1421ceabe578ea88bd61e6b74c3b8a825b53c6f7a31c6131ce8a218251",
+    "cached": false,
+    "elapsed_s": 4.14,
+    "usage": {
+     "prompt_tokens": 7275,
+     "completion_tokens": 176,
+     "total_tokens": 7451,
+     "prompt_tokens_details": {
+      "cached_tokens": 7040
+     },
+     "prompt_cache_hit_tokens": 7040,
+     "prompt_cache_miss_tokens": 235
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "84b87b757ef0360b99e292637dffcdcece3d964148518ab22b178d55754aab73",
+    "cached": false,
+    "elapsed_s": 23.6,
+    "usage": {
+     "prompt_tokens": 9078,
+     "total_tokens": 9435,
+     "completion_tokens": 357,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 7444
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.75, \"people\": [\"黑发双马尾少女，身穿浅卡其色高领拉链外套，睁大眼睛、张嘴，表情惊恐，脸部有汗滴，身体基本静止\"], \"props\": [], \"scene\": \"白色放射状集中线背景，四周悬浮着深灰色长方形块状物\", \"text\": \"无\"}, {\"t0\": 2.75, \"t1\": 5.0, \"people\": [\"黑发少女侧脸特写，仅露出右眼和部分脸颊，肤色偏浅，睁大眼睛，脸颊有汗滴，表情紧张\"], \"props\": [], \"scene\": \"背景为黑灰白斜向速度线\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S2-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "F01起，黑发双马尾少女近景中睁大双眼、张嘴，呈惊恐表情。"
+     },
+     "kick-S2-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.75
+      ],
+      "evidence_on_frames": true,
+      "reason": "F10起切换为侧面眼睛特写，眼球睁大，表现察觉到险情。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.88,
+     "t1": 2.88,
+     "region": "左眼",
+     "evidence": "F11中左眼完全闭合，前后帧均为睁眼，表情在连续特写中突变。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s3c1",
+   "seg": 3,
+   "sample": "u1",
+   "observe": {
+    "key": "3545a724053c46e57e0688188784f4fb6df8a87fb644210bdeb0425d2b47be03",
+    "cached": false,
+    "elapsed_s": 5.09,
+    "usage": {
+     "prompt_tokens": 5448,
+     "completion_tokens": 366,
+     "total_tokens": 5814,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 5320
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "744ce7ff7f15d31c821301511cc697bfee63f094c6f2e3cc571ac23df97352bd",
+    "cached": false,
+    "elapsed_s": 6.27,
+    "usage": {
+     "prompt_tokens": 7462,
+     "completion_tokens": 569,
+     "total_tokens": 8031,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 6950
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.62, \"people\": [\"仅见腿部：穿深蓝色裤子，动作：棕色高帮鞋踩向地面\"], \"props\": [\"棕色高帮鞋：穿着者腿部，1只，皮革与橡胶材质，卡其色与深棕色\"], \"scene\": \"白色瓷砖地面，带有速度线背景\", \"text\": \"无\"}, {\"t0\": 1.75, \"t1\": 2.0, \"people\": [\"男子：棕色短发，穿深灰色西装外套、白色衬衫、系蓝色领带，表情愤怒，动作：凌空侧踢；女孩：黑色双马尾，穿浅色上衣，背对镜头，动作：站立\"], \"props\": [\"棕色高帮鞋：男子脚上，1只，皮革与橡胶材质，卡其色与深棕色\", \"大型金属桶：位于左侧，1个，金属材质，银色\"], \"scene\": \"白色背景，带有速度线\", \"text\": \"无\"}, {\"t0\": 2.12, \"t1\": 5.0, \"people\": [\"男子：棕色短发，穿深灰色西装外套、白色衬衫、系蓝色领带，表情愤怒，动作：保持侧踢姿势；女孩：黑色双马尾，穿浅色上衣，背对镜头，动作：站立\"], \"props\": [\"棕色高帮鞋：男子脚上，1只，皮革与橡胶材质，卡其色与深棕色\", \"大型金属桶：位于左侧，1个，金属材质，银色，表面有裂纹\"], \"scene\": \"白色背景，带有速度线\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 3,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.6667,
+    "items": {
+     "score": 0.6667,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       1.75,
+       2.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面中可见浅棕色短发、深灰西装、白衬衫、系蓝色领带的男生做出高踢动作。"
+     },
+     "kick-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.0,
+       2.12,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "男生高踢的棕色鞋面与左侧银色大圆柱体接触，圆柱体表面出现裂纹。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 0.0,
+     "t1": 1.62,
+     "region": "地面/鞋周围",
+     "evidence": "F02-F11鞋周围存在黑色墨线状速度线，属于表现动作的线条。",
+     "severity": "轻",
+     "uncertain": ""
+    },
+    {
+     "t0": 2.25,
+     "t1": 5.0,
+     "region": "圆柱体上部及右侧",
+     "evidence": "F16-F25圆柱体上部的黑色裂纹状墨线向右侧延伸，F22-F25圆柱体上出现类似黑色墨迹的标记。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s3c1",
+   "seg": 3,
+   "sample": "u2",
+   "observe": {
+    "key": "ceb9fc38e6dd1190fbc867cca85356876ba118f80c3ac90b7330d87eba2941f7",
+    "cached": false,
+    "elapsed_s": 6.02,
+    "usage": {
+     "prompt_tokens": 5448,
+     "completion_tokens": 514,
+     "total_tokens": 5962,
+     "prompt_tokens_details": {
+      "cached_tokens": 5248
+     },
+     "prompt_cache_hit_tokens": 5248,
+     "prompt_cache_miss_tokens": 200
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "642e4cb3f3f80192d5c1e6a7d748805c8349649c1f7df63f1b9eae33f1354e46",
+    "cached": false,
+    "elapsed_s": 6.61,
+    "usage": {
+     "prompt_tokens": 7610,
+     "completion_tokens": 547,
+     "total_tokens": 8157,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 6970
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.75, \"people\": [\"人物：只看到脚，穿着深灰色裤子，裤脚有褶皱，棕色带黑色底的登山鞋，鞋带系紧，脚向下踩，动作从悬空到落地，并在原地轻微移动\"], \"props\": [\"棕色登山鞋：1只（右脚），材质为皮革和橡胶，棕色和黑色\", \"深灰色裤子：1条，布料\"], \"scene\": \"灰色瓷砖地面，周围背景有放射状的速度线\", \"text\": \"无\"}, {\"t0\": 1.88, \"t1\": 2.0, \"people\": [\"人物1：未看到面部，黑色双马尾，穿着浅米色上衣，背影，静止站立\", \"人物2：棕色刺猬头，穿着深灰色西装外套，白色衬衫，深蓝色领带，深灰色西装裤，棕色皮带，表情愤怒，张嘴，动作是抬起右脚飞踢\"], \"props\": [\"棕色皮鞋：2只，皮革，棕色（右脚踢出，左脚在下方）\", \"深蓝色领带：1条，布料\"], \"scene\": \"浅灰色背景，有放射状速度线\", \"text\": \"无\"}, {\"t0\": 2.12, \"t1\": 5.0, \"people\": [\"人物1：未看到面部，黑色双马尾，穿着浅米色上衣，背影，静止站立\", \"人物2：棕色刺猬头，穿着深灰色西装外套，白色衬衫，深蓝色领带，深灰色西装裤，棕色皮带，表情愤怒，张嘴，动作是右脚踢中银色罐子\"], \"props\": [\"棕色皮鞋：2只，皮革，棕色\", \"深蓝色领带：1条，布料\", \"银色大罐子：1个，金属，银色，表面有裂纹\"], \"scene\": \"浅灰色背景，有放射状速度线\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.12, \"t1\": 5.0, \"region\": \"中心\", \"what\": \"银色罐子上的裂纹在持续扩大，但人物2的右脚踢中罐子后动作几帧内几乎完全停滞，罐子也是静态的，只有裂纹在变化，看起来像是踢击动作被定格，但破坏效果在持续\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 3,
+    "anomalies": [
+     {
+      "t0": 2.12,
+      "t1": 5.0,
+      "region": "中心",
+      "what": "银色罐子上的裂纹在持续扩大，但人物2的右脚踢中罐子后动作几帧内几乎完全停滞，罐子也是静态的，只有裂纹在变化，看起来像是踢击动作被定格，但破坏效果在持续",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       1.88,
+       2.0
+      ],
+      "evidence_on_frames": true,
+      "reason": "在第1.88至2.0秒期间，一名浅棕/金色刺猬头男生身着深灰色西装、白衬衫和深蓝色领带，正在施展高踢动作。"
+     },
+     "kick-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.12,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "在2.12秒及之后，该男生的皮鞋明显接触并抵在银色圆柱形物体上，接触点周围出现裂纹。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.25,
+     "t1": 5.0,
+     "region": "中心及右侧",
+     "evidence": "罐子裂纹持续扩大，但人物2踢腿姿态和罐子本身的位置在约2.25秒后完全僵硬定格，动作破坏效果持续与人物动作停滞分离。",
+     "severity": "中",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s3c1",
+   "seg": 3,
+   "sample": "u3",
+   "observe": {
+    "key": "1d33d359faef9586461cfe91b77319d152966307d0bcca47f4d015aaf5d5a5b3",
+    "cached": false,
+    "elapsed_s": 6.66,
+    "usage": {
+     "prompt_tokens": 5448,
+     "completion_tokens": 556,
+     "total_tokens": 6004,
+     "prompt_tokens_details": {
+      "cached_tokens": 5248
+     },
+     "prompt_cache_hit_tokens": 5248,
+     "prompt_cache_miss_tokens": 200
+    },
+    "parse_error": "parse: Expecting ',' delimiter: line 1 column 547 (char 546)"
+   },
+   "compare": {
+    "key": "4591957bf6233c8e8a002edb92745c0b028cda375f3f5865ce302653ee20c4c6",
+    "cached": false,
+    "elapsed_s": 18.58,
+    "usage": {
+     "prompt_tokens": 7107,
+     "total_tokens": 7552,
+     "completion_tokens": 445,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 5716
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.75, \"people\": [\"人物：仅见腿部，穿深蓝色长裤，脚穿棕褐色系带高帮工装靴，鞋底黑色；动作：右脚抬起后向下踩踏\"], \"props\": [\"靴子：本人，1只（可见），材质疑似皮革与橡胶，棕褐色\"], \"scene\": \"白色网格地面，背景有放射状速度线\", \"text\": \"无\"}, {\"t0\": 1.25, \"t1\": 1.75, \"people\": [\"人物：仅见腿部，穿深蓝色长裤，脚穿棕褐色系带高帮工装靴，鞋底黑色；动作：右脚踩在地面上并持续用力\"], \"props\": [\"靴子：本人，1只（可见），材质疑似皮革与橡胶，棕褐色\"], \"scene\": \"白色网格地面，背景有放射状速度线\", \"text\": \"无\"}, {\"t0\": 1.88, \"t1\": 2.0, \"people\": [\"人物1：男性，棕色刺猬头，穿深灰色西装外套、敞开的白衬衫、深色领带，深灰色西裤，棕色皮带，棕色皮鞋，表情愤怒，动作：腾空踢腿；人物2：女性，黑色双马尾，穿浅米色上衣，背对镜头，未见表情\"], \"props\": [\"无可见手持道具\"], \"scene\": \"白色背景，有放射状速度线，画面左下角出现一个银色金属圆桶\"], \"text\": \"无\"}, {\"t0\": 2.12, \"t1\": 5.0, \"people\": [\"人物1：男性，棕色刺猬头，穿深灰色西装外套、敞开的白衬衫、深色领带，深灰色西裤，棕色皮带，棕色皮鞋，表情愤怒，动作：右腿高踢，脚接触金属桶表面，身体悬空；人物2：女性，黑色双马尾，穿浅米色上衣，背对镜头，静止站立，未见表情\"], \"props\": [\"金属桶：无持有人，1个，金属材质，银色\"], \"scene\": \"白色背景，有放射状速度线\", \"text\": \"黑色日文拟声词（バン）\"}], \"anomalies\": [{\"t0\": 2.12, \"t1\": 5.0, \"region\": \"左上\", \"what\": \"金属桶表面的裂纹在时间推移中逐渐增多并扩大，但金属桶没有发生碎裂或形变\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 0,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       1.75,
+       2.12
+      ],
+      "evidence_on_frames": true,
+      "reason": "F12起可见穿西装打领带的浅色头发男生抬腿高踢。"
+     },
+     "kick-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.0,
+       2.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "F14起脚掌接触大圆罐表面并出现冲击裂纹，非踢空。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.0,
+     "t1": 5.0,
+     "region": "大圆罐上方及右侧",
+     "evidence": "接触圆罐后出现多个黑色粗笔画符号，形似日文拟声词或画面文字。",
+     "severity": "中",
+     "uncertain": "是否为风格化冲击特效线或字幕样式，需结合后续帧确认。"
+    }
+   ]
+  },
+  {
+   "unit": "s3c2",
+   "seg": 3,
+   "sample": "u1",
+   "observe": {
+    "key": "b6f71745c5d524c7ced69034229ff7d40419226eae245a9546a97fd92a5357ac",
+    "cached": false,
+    "elapsed_s": 7.11,
+    "usage": {
+     "prompt_tokens": 6666,
+     "completion_tokens": 414,
+     "total_tokens": 7080,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 6538
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "87350e5a42079f3cb6e381bd8fc64e1df1f5702b0d784536b687a6f96ebc4fe0",
+    "cached": false,
+    "elapsed_s": 7.48,
+    "usage": {
+     "prompt_tokens": 8728,
+     "completion_tokens": 536,
+     "total_tokens": 9264,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 8216
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.71, \"people\": [\"男子（仅脚部和裤脚可见）：深灰蓝色裤子、棕黄相间厚底登山靴、动作：脚向下踩\"], \"props\": [\"靴子：该男子脚上、1只、皮革与橡胶、棕黄色（鞋面）与黑色（鞋底）\"], \"scene\": \"金属质感的浅色地面，有高光反射\", \"text\": \"无\"}, {\"t0\": 1.71, \"t1\": 2.08, \"people\": [\"男子：棕色短发、黑色西装外套、白衬衫、深蓝领带、深灰裤子、棕色皮带、表情愤怒、动作：奔跑、抬腿踢出\"], \"props\": [\"领带：男子胸前、1条、布料、深蓝色\"], \"scene\": \"白色背景，带有速度线\", \"text\": \"无\"}, {\"t0\": 2.08, \"t1\": 5.0, \"people\": [\"男子：棕色短发、黑色西装外套、白衬衫、深蓝领带、深灰裤子、棕色皮带、表情愤怒、动作：腾空踢腿\", \"女子（仅背影）：黑色双马尾、米色上衣、动作：站立\"], \"props\": [\"金属罐：画面左侧、1个、金属、银灰色，表面有裂纹\", \"领带：男子胸前、1条、布料、深蓝色\"], \"scene\": \"白色背景，带有速度线\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.08, \"t1\": 5.0, \"region\": \"中心\", \"what\": \"男子踢击金属罐时，罐体上的裂纹在F18至F19之间出现明显加深，但男子踢击的姿势几乎没有变化，裂纹的扩展与踢击动作不同步\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 3,
+    "anomalies": [
+     {
+      "t0": 2.08,
+      "t1": 5.0,
+      "region": "中心",
+      "what": "男子踢击金属罐时，罐体上的裂纹在F18至F19之间出现明显加深，但男子踢击的姿势几乎没有变化，裂纹的扩展与踢击动作不同步",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       1.71,
+       1.83,
+       1.96
+      ],
+      "evidence_on_frames": true,
+      "reason": "从1.71秒起可见一名浅棕色头发、穿黑色西装外套、白衬衫并打深蓝色领带的男子奔跑并抬腿高踢。"
+     },
+     "kick-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.96,
+       2.08,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "在1.96秒可见男子的靴子接触画面左侧的金属圆柱体，该物体随后出现裂纹。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.08,
+     "t1": 2.25,
+     "region": "中心金属圆柱体",
+     "evidence": "金属圆柱体裂纹在2.08秒至2.25秒之间明显加深，但男子踢击的姿势几乎未变，裂纹的扩展与踢击动作不同步。",
+     "severity": "轻",
+     "uncertain": ""
+    }
+   ]
+  },
+  {
+   "unit": "s3c2",
+   "seg": 3,
+   "sample": "u2",
+   "observe": {
+    "key": "e65d8024a09ed6e5a8c4cd0d144b88cdf9f08c20e9fdb5a5201e5c18e61fa06c",
+    "cached": false,
+    "elapsed_s": 7.81,
+    "usage": {
+     "prompt_tokens": 6666,
+     "completion_tokens": 213,
+     "total_tokens": 6879,
+     "prompt_tokens_details": {
+      "cached_tokens": 6528
+     },
+     "prompt_cache_hit_tokens": 6528,
+     "prompt_cache_miss_tokens": 138
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "aed5309c3dd76944295c763bc545304e0cea0a5f4ada95fb20292472ee4def81",
+    "cached": false,
+    "elapsed_s": 5.74,
+    "usage": {
+     "prompt_tokens": 8527,
+     "completion_tokens": 399,
+     "total_tokens": 8926,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 7887
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.71, \"people\": [\"人物：棕褐色工装靴，深灰色裤脚，动作从抬起变为踩踏\"], \"props\": [\"工装靴：人物穿着，1只，皮革和橡胶材质，棕褐色\"], \"scene\": \"带有条纹的金属表面\", \"text\": \"无\"}, {\"t0\": 1.71, \"t1\": 5.0, \"people\": [\"人物：棕色短刺发，穿深灰色西装，内搭白衬衫，系深蓝色领带，咬牙切齿，表情愤怒，做高踢腿动作\", \"人物（背对，仅见头部和肩部）：黑色双马尾，穿浅色上衣\"], \"props\": [\"领带：人物系着，1条，布料，深蓝色\"], \"scene\": \"带有速度线的白色背景，左侧为巨大的灰色金属圆柱体\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 2,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       1.71,
+       1.83
+      ],
+      "evidence_on_frames": true,
+      "reason": "一个穿深灰西装打深蓝领带、浅棕刺发的男生出现，并在F15抬腿做出高踢动作。"
+     },
+     "kick-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.96,
+       2.08
+      ],
+      "evidence_on_frames": true,
+      "reason": "F16起其靴尖接触左侧巨大灰色金属圆柱体并使其破裂。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s3c2",
+   "seg": 3,
+   "sample": "u3",
+   "observe": {
+    "key": "67b4331baeaf6d0458f24e76519d9cad6fc28cc485fee3ff06f96fdd104a51aa",
+    "cached": false,
+    "elapsed_s": 32.74,
+    "usage": {
+     "prompt_tokens": 6666,
+     "total_tokens": 7247,
+     "completion_tokens": 581,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 5952
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "f92a65aaa8bf4238cf4d5f0380c622186d036f7fbe9cb0f066da2ece1fa54a09",
+    "cached": false,
+    "elapsed_s": 27.84,
+    "usage": {
+     "prompt_tokens": 8894,
+     "total_tokens": 9336,
+     "completion_tokens": 442,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 6868
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.33, \"people\": [\"男性：棕色短发，穿深灰西裤，脚穿棕褐色高帮工装靴，动作从抬脚到踩实地面\"], \"props\": [\"工装靴：男性，1只，材质为皮革与橡胶，棕褐色\"], \"scene\": \"灰色金属质地面，表面有反光条纹\", \"text\": \"无\"}, {\"t0\": 1.46, \"t1\": 1.58, \"people\": [\"男性：棕色短发，穿深灰西裤，脚穿棕褐色高帮工装靴，动作向前滑步产生烟尘\"], \"props\": [\"工装靴：男性，1只，材质为皮革与橡胶，棕褐色\"], \"scene\": \"灰色金属质地面，表面有反光条纹，有烟尘扬起\", \"text\": \"无\"}, {\"t0\": 1.71, \"t1\": 2.08, \"people\": [\"男性：棕色短发，穿黑色西装外套、白色衬衫、深色领带、深灰西裤、棕色皮带，表情愤怒，动作向前奔跑并踢腿\", \"女性（仅头部和肩部）：黑色双马尾，穿浅色带领上衣，背对镜头\"], \"props\": [\"金属桶：出现在画面左侧，1个，金属材质，银色，表面有裂纹\"], \"scene\": \"白色背景，带有放射状速度线\", \"text\": \"无\"}, {\"t0\": 2.25, \"t1\": 4.38, \"people\": [\"男性：棕色短发，穿黑色西装外套、白色衬衫、深色领带、深灰西裤、棕色皮带，表情愤怒，保持踢腿动作，腿部接触金属桶\", \"女性（仅头部和肩部）：黑色双马尾，穿浅色带领上衣，背对镜头\"], \"props\": [\"金属桶：男性脚部接触，1个，金属材质，银色，表面有明显裂纹\"], \"scene\": \"白色背景，带有放射状速度线\", \"text\": \"无\"}, {\"t0\": 4.5, \"t1\": 5.0, \"people\": [\"男性：棕色短发，穿黑色西装外套、白色衬衫、深色领带、深灰西裤、棕色皮带，表情愤怒，保持踢腿动作\", \"女性（仅头部和肩部）：黑色双马尾，穿浅色带领上衣，背对镜头\"], \"props\": [\"金属桶：被踢飞向画面左侧，1个，金属材质，银色，表面有裂纹\"], \"scene\": \"白色背景，带有放射状速度线\", \"text\": \"无\"}], \"anomalies\": []}",
+   "observation": {
+    "shots": 5,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       1.96,
+       2.25
+      ],
+      "evidence_on_frames": true,
+      "reason": "画面显示一名浅色/棕色头发、穿黑西装白衬衫打领带的男子，在1.96秒至4.38秒期间保持高踢腿动作。"
+     },
+     "kick-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       1.96,
+       4.38
+      ],
+      "evidence_on_frames": true,
+      "reason": "男子的脚在1.96秒至4.38秒期间接触画面左侧的银色金属大圆柱形物体，物体表面有裂纹。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  },
+  {
+   "unit": "s3c3",
+   "seg": 3,
+   "sample": "u1",
+   "observe": {
+    "key": "8b6f83e24b052f3c783073b409dd1eb7954b45a0af7891ac4489be18dca7e264",
+    "cached": false,
+    "elapsed_s": 5.77,
+    "usage": {
+     "prompt_tokens": 9305,
+     "completion_tokens": 488,
+     "total_tokens": 9793,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     },
+     "prompt_cache_hit_tokens": 128,
+     "prompt_cache_miss_tokens": 9177
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "eb1e081f482d796ed044838e6f222894e54286a27e3650fe1770ff87beb3fa27",
+    "cached": false,
+    "elapsed_s": 16.86,
+    "usage": {
+     "prompt_tokens": 11441,
+     "completion_tokens": 588,
+     "total_tokens": 12029,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 10929
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.62, \"people\": [\"仅露出脚部，穿着深灰蓝色长裤和棕褐色系带登山鞋，脚踩向瓷砖地面\"], \"props\": [\"棕褐色系带登山鞋，1只（右脚），皮革材质，深棕色鞋头和鞋底\"], \"scene\": \"浅灰蓝色瓷砖地面，背景有放射状速度线\", \"text\": \"无\"}, {\"t0\": 0.75, \"t1\": 2.04, \"people\": [\"棕褐色短发青年，身穿深灰色西装外套和浅灰蓝色衬衫，深蓝色领带，咬牙皱眉，身体前倾，表情愤怒\"], \"props\": [\"深蓝色领带，1条，布料，系在颈部\"], \"scene\": \"蓝灰色放射状速度线背景\", \"text\": \"无\"}, {\"t0\": 2.08, \"t1\": 2.33, \"people\": [\"棕褐色短发青年，身穿深灰色西装外套和浅灰蓝色衬衫，深蓝色领带，咬牙皱眉，身体前倾，表情愤怒；左下角出现一名黑色双马尾背影人物（仅露头部），穿着浅色上衣\"], \"props\": [\"深蓝色领带，1条，布料，系在颈部\"], \"scene\": \"蓝灰色放射状速度线背景\", \"text\": \"无\"}, {\"t0\": 2.42, \"t1\": 5.0, \"people\": [\"棕褐色短发青年，身穿深灰色西装外套和浅灰蓝色衬衫，深蓝色领带，咬牙皱眉，腾空踢腿；下方中间出现黑色双马尾背影人物（仅露头部），穿着浅色上衣\"], \"props\": [\"深蓝色领带，1条，布料，系在颈部；银色金属圆桶，1个，金属材质，表面有裂纹\"], \"scene\": \"银灰色金属圆桶，浅蓝色放射状速度线背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.42, \"t1\": 5.0, \"region\": \"左中\", \"what\": \"银色金属圆桶表面裂纹位置和形态在连续帧中略有变化，桶身轻微变形\", \"confidence\": \"低\"}]}",
+   "observation": {
+    "shots": 4,
+    "anomalies": [
+     {
+      "t0": 2.42,
+      "t1": 5.0,
+      "region": "左中",
+      "what": "银色金属圆桶表面裂纹位置和形态在连续帧中略有变化，桶身轻微变形",
+      "confidence": "低"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       2.42,
+       2.54,
+       2.67
+      ],
+      "evidence_on_frames": true,
+      "reason": "视频中浅色短发青年身穿深灰色西装和深蓝色领带，在 t=2.42s 腾空做出高踢动作。"
+     },
+     "kick-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.42,
+       2.54,
+       2.67
+      ],
+      "evidence_on_frames": true,
+      "reason": "在 t=2.42s 及之后，他的鞋尖接触并踢中银色金属圆桶，桶身随后出现裂纹。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.42,
+     "t1": 5.0,
+     "region": "左中金属桶",
+     "evidence": "金属桶表面的裂纹在连续帧中呈现不同形态。",
+     "severity": "轻",
+     "uncertain": "抽帧可能导致裂纹细节变化判断不准确，需加密此段帧数确认。"
+    }
+   ]
+  },
+  {
+   "unit": "s3c3",
+   "seg": 3,
+   "sample": "u2",
+   "observe": {
+    "key": "1e7ed4e451af6f36625eaf0b1b2b94da582f94d73de4eb22f719e78340cf39cd",
+    "cached": false,
+    "elapsed_s": 36.15,
+    "usage": {
+     "prompt_tokens": 9305,
+     "total_tokens": 9887,
+     "completion_tokens": 582,
+     "prompt_tokens_details": {
+      "cached_tokens": 256,
+      "image_tokens": 8448
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "compare": {
+    "key": "c09915a8e76edccee341e62139bbe2d2e91adf9a5366ee9b8043ee3a5fd5b999",
+    "cached": false,
+    "elapsed_s": 34.16,
+    "usage": {
+     "prompt_tokens": 11534,
+     "total_tokens": 12143,
+     "completion_tokens": 609,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 9364
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.75, \"people\": [\"仅见一只穿着棕色登山靴的脚，深灰蓝色裤腿，动作是踩踏地面\"], \"props\": [\"登山靴：穿着者，1只，皮革与橡胶材质，棕色系，鞋带为深棕色\"], \"scene\": \"浅灰色网格瓷砖地面，画面四周有放射状速度线\", \"text\": \"无\"}, {\"t0\": 0.75, \"t1\": 2.08, \"people\": [\"男性，短金棕色刺猬头，浓眉，穿深灰色西装和浅蓝色衬衫，系深蓝色领带，咬牙皱眉，表情愤怒，身体前倾并向前冲刺\"], \"props\": [\"领带：佩戴者，1条，布料，深蓝色\"], \"scene\": \"蓝色放射状速度线背景\", \"text\": \"无\"}, {\"t0\": 2.08, \"t1\": 2.42, \"people\": [\"男性，短金棕色刺猬头，深灰色西装，浅蓝色衬衫，深蓝色领带飞扬，咬牙瞪眼，抬腿奔跑；画面左下出现一名双马尾黑发女性的后脑勺，穿浅色上衣\"], \"props\": [\"领带：男性，1条，布料，深蓝色；画面中未见其他明确道具\"], \"scene\": \"蓝色速度线背景\", \"text\": \"无\"}, {\"t0\": 2.42, \"t1\": 5.0, \"people\": [\"男性，短金棕色刺猬头，深灰色西装，浅蓝色衬衫，深蓝色领带飞扬，咬牙瞪眼，右腿高踢向左侧；前景下方为双马尾黑发女性背影，穿浅色上衣，静止不动\"], \"props\": [\"金属桶：被踢对象，1个，金属，银灰色，表面带裂纹；领带：男性，1条，布料，深蓝色\"], \"scene\": \"浅蓝色放射状速度线背景，金属桶在画面左侧\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 0.0, \"t1\": 0.75, \"region\": \"中心\", \"what\": \"靴子在地面投下清晰的深色阴影，但地面四周有放射状速度线，且靴子悬空时阴影位置与光源方向不一致\", \"confidence\": \"低\"}, {\"t0\": 2.42, \"t1\": 5.0, \"region\": \"左中\", \"what\": \"金属桶被踢后持续处于悬空倾斜状态，裂纹不再扩大，且桶的倾斜角度在多帧间几乎不变\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 4,
+    "anomalies": [
+     {
+      "t0": 0.0,
+      "t1": 0.75,
+      "region": "中心",
+      "what": "靴子在地面投下清晰的深色阴影，但地面四周有放射状速度线，且靴子悬空时阴影位置与光源方向不一致",
+      "confidence": "低"
+     },
+     {
+      "t0": 2.42,
+      "t1": 5.0,
+      "region": "左中",
+      "what": "金属桶被踢后持续处于悬空倾斜状态，裂纹不再扩大，且桶的倾斜角度在多帧间几乎不变",
+      "confidence": "中"
+     }
+    ]
+   },
+   "summary": {
+    "q": 0.8333,
+    "items": {
+     "score": 0.8333,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 0.5
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       2.42,
+       2.54,
+       3.04
+      ],
+      "evidence_on_frames": true,
+      "reason": "金棕色刺猬头、穿深灰西装、浅蓝衬衫并系深蓝领带的男性在多帧中右腿向左侧高踢。"
+     },
+     "kick-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.42,
+       2.54,
+       3.04
+      ],
+      "evidence_on_frames": true,
+      "reason": "2.42-2.54秒处，其棕色靴子鞋尖与左侧的银灰色大金属桶接触，桶身带有裂纹。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": [
+    {
+     "t0": 2.42,
+     "t1": 5.0,
+     "region": "左中",
+     "evidence": "金属桶被踢后持续悬空倾斜，裂纹不再扩大，倾斜角度多帧几乎不变。",
+     "severity": "中",
+     "uncertain": "镜头持续固定，无法判断是否为有意慢动作或定格。"
+    },
+    {
+     "t0": 0.0,
+     "t1": 0.75,
+     "region": "中心",
+     "evidence": "靴子在地面投下清晰深色阴影，但地面有放射状速度线，靴子悬空时阴影位置与光源方向不一致。",
+     "severity": "轻",
+     "uncertain": "阴影方向与速度线的透视关系不易准确判断。"
+    }
+   ]
+  },
+  {
+   "unit": "s3c3",
+   "seg": 3,
+   "sample": "u3",
+   "observe": {
+    "key": "7b0b89afb0f655dd7c117135237da19148435f02a4ec6eee333a34357f98ad7a",
+    "cached": false,
+    "elapsed_s": 6.06,
+    "usage": {
+     "prompt_tokens": 9305,
+     "completion_tokens": 610,
+     "total_tokens": 9915,
+     "prompt_tokens_details": {
+      "cached_tokens": 9088
+     },
+     "prompt_cache_hit_tokens": 9088,
+     "prompt_cache_miss_tokens": 217
+    },
+    "parse_error": "parse: Expecting ',' delimiter: line 1 column 500 (char 499)"
+   },
+   "compare": {
+    "key": "78c345c76ec05026687c28e1f1dfc285f00b52ff018953e5b43a73b8d3d2b67c",
+    "cached": false,
+    "elapsed_s": 19.72,
+    "usage": {
+     "prompt_tokens": 10964,
+     "total_tokens": 11328,
+     "completion_tokens": 364,
+     "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "image_tokens": 9364
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "parse_error": null
+   },
+   "observation_raw": "{\"shots\": [{\"t0\": 0.0, \"t1\": 0.62, \"people\": [\"仅见小腿与脚：穿深灰蓝长裤，裤脚堆叠，脚穿棕黄拼深棕高帮登山靴，鞋带系结，动作从抬脚到踏地定格\"], \"props\": [\"登山靴：1双，皮革与橡胶材质，棕黄配深棕，穿在脚上\"], \"scene\": \"灰白瓷砖地面，画面边缘有放射状速度线，地面有斜向阴影\", \"text\": \"无\"}, {\"t0\": 0.75, \"t1\": 2.04, \"people\": [\"男性：金棕色短刺发，穿深灰西装外套、白衬衫、深蓝领带，皱眉咬牙、额头脸颊有汗珠，身体前倾，表情愤怒紧张\"], \"props\": [\"领带：1条，深蓝色，系在颈部\"], \"scene\": \"蓝灰斜向速度线背景\", \"text\": \"无\"}, {\"t0\": 2.08, \"t1\": 2.33, \"people\": [\"男性：金棕色短刺发，深灰西装、白衬衫、深蓝领带，咬牙皱眉，向前冲刺摆臂；左下出现女性背影：黑色双马尾，米白上衣\"], \"props\": [\"领带：1条，深蓝，飘动\"], \"scene\": \"蓝灰横向速度线背景，左下可见女性后脑\"], \"text\": \"无\"}, {\"t0\": 2.42, \"t1\": 5.0, \"people\": [\"男性：金棕色短刺发，深灰西装、白衬衫、深蓝领带，咬牙切齿，右腿高踢触及大罐，身体悬空；下方女性背影：黑色双马尾，米白上衣，背对镜头\"], \"props\": [\"大罐：1个，金属材质，银灰色，表面有裂纹；领带：1条，深蓝色，飘动；鞋：棕色登山靴\"], \"scene\": \"浅蓝放射状速度线背景，金属大罐倾斜，黑色冲击线集中于踢击点\"], \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.42, \"t1\": 5.0, \"region\": \"左上\", \"what\": \"金属大罐表面裂纹在连续帧中位置与形态基本不变，但罐体与踢击点持续发生位移，裂纹未随罐体形变扩展，疑似固定贴图\", \"confidence\": \"低\"}, {\"t0\": 2.42, \"t1\": 5.0, \"region\": \"中心\", \"what\": \"男性踢罐时身体悬空且与罐体接触点长时间保持同一姿态，动作重复无推进，疑似定格或循环重复\", \"confidence\": \"中\"}]}",
+   "observation": {
+    "shots": 0,
+    "anomalies": []
+   },
+   "summary": {
+    "q": 1.0,
+    "items": {
+     "score": 1.0,
+     "values": {
+      "人物与画风": 1.0,
+      "动作完成": 1.0,
+      "画面完整性": 1.0
+     },
+     "unknown": [],
+     "na": [],
+     "invalid": [],
+     "missing": []
+    },
+    "facts": {
+     "kick-S3-F1": {
+      "status": "PASS",
+      "evidence": [
+       0.75,
+       2.42
+      ],
+      "evidence_on_frames": true,
+      "reason": "帧0.75秒起显示浅色头发、西装领带男生，帧2.42秒起显示其高踢动作。"
+     },
+     "kick-S3-F2": {
+      "status": "PASS",
+      "evidence": [
+       2.54
+      ],
+      "evidence_on_frames": true,
+      "reason": "帧2.54秒起脚与圆柱形物体接触，接触处出现裂纹与冲击线。"
+     }
+    },
+    "fact_fail": false,
+    "fact_pass": 2,
+    "fact_unknown": 0,
+    "located_ratio": 1.0,
+    "review_needed": false
+   },
+   "defects": []
+  }
+ ],
+ "l1": {
+  "windows": {
+   "s1c1": [
+    {
+     "t": 0.25,
+     "box": [
+      45,
+      45,
+      1188,
+      675
+     ]
+    },
+    {
+     "t": 4.5,
+     "box": [
+      45,
+      0,
+      1280,
+      720
+     ]
+    }
+   ],
+   "s1c2": [
+    {
+     "t": 1.0,
+     "box": [
+      0,
+      0,
+      1142,
+      720
+     ]
+    },
+    {
+     "t": 5.0,
+     "box": [
+      0,
+      0,
+      1280,
+      720
+     ]
+    }
+   ],
+   "s1c3": [
+    {
+     "t": 4.5,
+     "box": [
+      0,
+      0,
+      1280,
+      720
+     ]
+    },
+    {
+     "t": 0.0,
+     "box": [
+      502,
+      495,
+      685,
+      630
+     ]
+    }
+   ],
+   "s2c1": [
+    {
+     "t": 5.0,
+     "box": [
+      137,
+      0,
+      1234,
+      720
+     ]
+    },
+    {
+     "t": 3.25,
+     "box": [
+      45,
+      0,
+      1280,
+      720
+     ]
+    }
+   ],
+   "s2c2": [
+    {
+     "t": 4.25,
+     "box": [
+      137,
+      0,
+      1280,
+      720
+     ]
+    },
+    {
+     "t": 3.5,
+     "box": [
+      45,
+      0,
+      1280,
+      720
+     ]
+    }
+   ],
+   "s2c3": [
+    {
+     "t": 2.75,
+     "box": [
+      45,
+      0,
+      1280,
+      720
+     ]
+    },
+    {
+     "t": 4.25,
+     "box": [
+      137,
+      0,
+      1280,
+      720
+     ]
+    }
+   ],
+   "s3c1": [
+    {
+     "t": 1.75,
+     "box": [
+      0,
+      45,
+      1234,
+      720
+     ]
+    },
+    {
+     "t": 0.0,
+     "box": [
+      45,
+      45,
+      1234,
+      720
+     ]
+    }
+   ],
+   "s3c2": [
+    {
+     "t": 1.75,
+     "box": [
+      0,
+      45,
+      1280,
+      720
+     ]
+    },
+    {
+     "t": 0.0,
+     "box": [
+      502,
+      405,
+      1234,
+      720
+     ]
+    }
+   ],
+   "s3c3": [
+    {
+     "t": 1.25,
+     "box": [
+      45,
+      0,
+      1280,
+      720
+     ]
+    },
+    {
+     "t": 2.0,
+     "box": [
+      45,
+      0,
+      1280,
+      720
+     ]
+    }
+   ]
+  },
+  "rows": [
+   {
+    "unit": "s1c1",
+    "variant": "L1",
+    "window_t": 0.25,
+    "box": [
+     45,
+     45,
+     1188,
+     675
+    ],
+    "call": {
+     "key": "7c081503539e6366bed8df4b2c208c9b7ea4bc9f209efde458a5f9c3e52045a8",
+     "cached": false,
+     "elapsed_s": 15.5,
+     "usage": {
+      "prompt_tokens": 2676,
+      "total_tokens": 3008,
+      "completion_tokens": 332,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2172
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.5,
+     "region": "中心约在中心，像素框 x 45–1188，y 45–675",
+     "evidence": "从F01到F05可见，罐体在旋转并伴随碎屑和运动弧线，属于连续旋转动画的正常表现；分镜Panel 1展示的正是罐体旋转飞散的场景，无物体凭空出现、消失或材质突变。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c1",
+    "variant": "L1",
+    "window_t": 4.5,
+    "box": [
+     45,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "5b2d9c08502cec06c838cbb306a785e57155ce20c4689783f8346ebee3bb5ef8",
+     "cached": false,
+     "elapsed_s": 4.24,
+     "usage": {
+      "prompt_tokens": 2676,
+      "completion_tokens": 222,
+      "total_tokens": 2898,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2676
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.25,
+     "t1": 4.75,
+     "region": "画面中心全屏",
+     "evidence": "4.25s 至 4.75s 均为同一人物眼部特写，瞳孔、高光、睫毛及皮肤纹理连续稳定，无凭空出现消失、色块突变或闪烁撕裂，且与分镜格中插入的眼睛特写一致，属正常镜头切换",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c2",
+    "variant": "L1",
+    "window_t": 1.0,
+    "box": [
+     0,
+     0,
+     1142,
+     720
+    ],
+    "call": {
+     "key": "aaba89bcf4b4f270ddddc38549b3ae6d9928034304fdabb1d03bcd8ec7de0090",
+     "cached": false,
+     "elapsed_s": 9.09,
+     "usage": {
+      "prompt_tokens": 3081,
+      "completion_tokens": 295,
+      "total_tokens": 3376,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3081
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.75,
+     "t1": 1.25,
+     "region": "画面中心区域 (x 0–1142, y 0–720)",
+     "evidence": "框内区域在连续帧中仅出现正常的视角缩放和裂纹细节的透视变化，材质、数量保持稳定，背景动感线与前后帧一致。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c2",
+    "variant": "L1",
+    "window_t": 5.0,
+    "box": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "af5e4a84b964811eb91e92398826bd830a5821fd0cc19106d2f88d66ba504c92",
+     "cached": false,
+     "elapsed_s": 14.19,
+     "usage": {
+      "prompt_tokens": 1866,
+      "total_tokens": 2159,
+      "completion_tokens": 293,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 1404
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.75,
+     "t1": 5.25,
+     "region": "中心约在中心，像素框 x 0–1280，y 0–720（画面 1280x720）",
+     "evidence": "4.75s至5.0s框内为角色眼睛特写，前后帧仅存在轻微位移，无凭空出现或消失、无道具数量或材质突变、无异常色块或肢体错乱。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c3",
+    "variant": "L1",
+    "window_t": 4.5,
+    "box": [
+     0,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "2eebe31596bb3295d72147a868c13519a7e5e03e64dca8793ac5758b37f37243",
+     "cached": false,
+     "elapsed_s": 5.21,
+     "usage": {
+      "prompt_tokens": 2676,
+      "completion_tokens": 334,
+      "total_tokens": 3010,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2676
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.25,
+     "t1": 4.75,
+     "region": "全体画面（重点为面部/眼部区域）",
+     "evidence": "4.25s-4.62s为分镜格中Panel 2插图所示的眼睛特写，属于动画表现手法中的合法镜头切换，而非生成错误；4.75s切回全景，结构完整，无凭空出现或消失。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c3",
+    "variant": "L1",
+    "window_t": 0.0,
+    "box": [
+     502,
+     495,
+     685,
+     630
+    ],
+    "call": {
+     "key": "8767ee77f9b1f0f33647b44530840f798f42e524d8fc9902e18920fbb3cbf79c",
+     "cached": false,
+     "elapsed_s": 4.45,
+     "usage": {
+      "prompt_tokens": 1893,
+      "completion_tokens": 229,
+      "total_tokens": 2122,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1893
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.25,
+     "region": "中心约在下中，x 502–685，y 495–630",
+     "evidence": "0.12s和0.25s时框内灰色碎片出现并随画面运动，属罐体旋转时正常甩出的碎片；罐体形状、数量和材质前后一致，无异常色块或穿透现象。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c1",
+    "variant": "L1",
+    "window_t": 5.0,
+    "box": [
+     137,
+     0,
+     1234,
+     720
+    ],
+    "call": {
+     "key": "74d1b1a9f3a827be071e3da7279a6ae0a64bd794bef938b692e007113c5cc4ad",
+     "cached": false,
+     "elapsed_s": 5.43,
+     "usage": {
+      "prompt_tokens": 1866,
+      "completion_tokens": 264,
+      "total_tokens": 2130,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1866
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.75,
+     "t1": 5.25,
+     "region": "中心约在中心，像素框 x 137–1234，y 0–720",
+     "evidence": "逐帧观察显示瞳孔形态、大小、位置及眼部线条连贯无突变，没有出现凭空物体、数量或材质突变、异常色块、肢体异常等问题。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c1",
+    "variant": "L1",
+    "window_t": 3.25,
+    "box": [
+     45,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "8b6fad069c2f88fab014dae4f80873cf64feededd2fb66bb9b94bc8a7970a632",
+     "cached": false,
+     "elapsed_s": 22.08,
+     "usage": {
+      "prompt_tokens": 3081,
+      "total_tokens": 3345,
+      "completion_tokens": 264,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2556
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 3.0,
+     "t1": 3.5,
+     "region": "中心约在中心，像素框 x 45–1280，y 0–720",
+     "evidence": "3.00s–3.50s 内眼睛、头发与面部轮廓保持连续，仅见正常轻微表情及镜头运动，无生成错误痕迹",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c2",
+    "variant": "L1",
+    "window_t": 4.25,
+    "box": [
+     137,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "70bf5521ab65c890bf0b1e67f0bd981d4ac0a0cc8c67f9b905b0ad7ae5250eab",
+     "cached": false,
+     "elapsed_s": 23.49,
+     "usage": {
+      "prompt_tokens": 3081,
+      "total_tokens": 3391,
+      "completion_tokens": 310,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2556
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.0,
+     "t1": 4.5,
+     "region": "中心约在中心，像素框 x 137–1280，y 0–720",
+     "evidence": "分镜格Panel 4展示了相同的大特写构图，视频中框内没有物体凭空出现或消失、道具突变、异常色块或肢体结构错误，变化仅为背景速度线的常规运动。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c2",
+    "variant": "L1",
+    "window_t": 3.5,
+    "box": [
+     45,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "5af9fdcd59e7511782e1e048d45b72a538fe1972b590558d9de3d9a1a242f1a3",
+     "cached": false,
+     "elapsed_s": 25.99,
+     "usage": {
+      "prompt_tokens": 3081,
+      "total_tokens": 3417,
+      "completion_tokens": 336,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2556
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 3.25,
+     "t1": 3.75,
+     "region": "中心至全画面（x 45–1280, y 0–720）",
+     "evidence": "在 3.25s–3.75s 的帧中，眼睛、刘海发丝和汗珠保持稳定，仅漫画风格的速度线背景有轻微移动；这与分镜 Panel 4 一致，后者也是眼睛极近景配斜向速度线。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c3",
+    "variant": "L1",
+    "window_t": 2.75,
+    "box": [
+     45,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "8410a156c6f095086e6ba7d64da610fba6088ccd65616d9efcf4fd78c2768d1d",
+     "cached": false,
+     "elapsed_s": 5.99,
+     "usage": {
+      "prompt_tokens": 3081,
+      "completion_tokens": 279,
+      "total_tokens": 3360,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3081
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 2.62,
+     "t1": 2.75,
+     "region": "中心（画面 1280x720）",
+     "evidence": "在 2.62s 至 2.75s 之间，构图从女生的面部切换到眼睛极近特写，与分镜格 Panel 4 一致；从 2.75s 到 2.88s 出现的短暂闭眼属于正常眨眼，角色外观和道具均无凭空出现或消失。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c3",
+    "variant": "L1",
+    "window_t": 4.25,
+    "box": [
+     137,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "70d706fa3461d92a7c8f13a66b0d1de0a4af84a418248b1c9f106cadc3fe0d91",
+     "cached": false,
+     "elapsed_s": 6.17,
+     "usage": {
+      "prompt_tokens": 3081,
+      "completion_tokens": 364,
+      "total_tokens": 3445,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3081
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.0,
+     "t1": 4.5,
+     "region": "x 137–1280, y 0–720（中心约在中心）",
+     "evidence": "4.00–4.50s 全窗口内，框内角色侧脸、大眼、鼻尖和汗珠保持连续，变化仅为背景运动速度线位移与轻微表情线条，无凭空出现/消失、材质突变、色块、肢体异常或画面撕裂。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c1",
+    "variant": "L1",
+    "window_t": 1.75,
+    "box": [
+     0,
+     45,
+     1234,
+     720
+    ],
+    "call": {
+     "key": "917b088772af0a673283a67ddf2029197a2f057e626dbaee984de83b73358882",
+     "cached": false,
+     "elapsed_s": 6.89,
+     "usage": {
+      "prompt_tokens": 3081,
+      "completion_tokens": 294,
+      "total_tokens": 3375,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 3081
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 1.5,
+     "t1": 2.0,
+     "region": "画面中心",
+     "evidence": "镜头在 1.62s 至 1.75s 间由靴子特写切换至广角动作画面，符合分镜 Panel 5 到 Panel 6 的顺序；前后靴子的颜色、材质和鞋带保持一致。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c1",
+    "variant": "L1",
+    "window_t": 0.0,
+    "box": [
+     45,
+     45,
+     1234,
+     720
+    ],
+    "call": {
+     "key": "65630cf2596e113d008da0e0ef234ee6b2a26c7b9d048116ebf6b24617b5c343",
+     "cached": false,
+     "elapsed_s": 11.51,
+     "usage": {
+      "prompt_tokens": 1866,
+      "total_tokens": 2120,
+      "completion_tokens": 254,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 1404
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.25,
+     "region": "中心区域",
+     "evidence": "从抬脚到落地的连贯动作符合分镜格 Panel 5 的画面，框内区域中靴子的形状、颜色、材质没有突变，也没有出现凭空消失或出现的物体。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c2",
+    "variant": "L1",
+    "window_t": 1.75,
+    "box": [
+     0,
+     45,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "7401afde7ea01be3b96a315fa9232aa83b240d944ba2c7dc042658f2bd068f26",
+     "cached": false,
+     "elapsed_s": 12.23,
+     "usage": {
+      "prompt_tokens": 3081,
+      "total_tokens": 3369,
+      "completion_tokens": 288,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2556
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 1.5,
+     "t1": 2.0,
+     "region": "center full frame",
+     "evidence": "1.50s–1.62s 的特写展示了一个合法的踩踏动作并伴有磨痕效果。1.75s 的镜头切换是合法的反打/切镜，展示了踢踹动作前的角色。动作与分镜中的 Panel 5 和 Panel 6 相符。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c2",
+    "variant": "L1",
+    "window_t": 0.0,
+    "box": [
+     502,
+     405,
+     1234,
+     720
+    ],
+    "call": {
+     "key": "5efa424f42d9a336968c644fecd47f7fd4d01fab7aeeb0e72e0314df7d817bd3",
+     "cached": false,
+     "elapsed_s": 23.11,
+     "usage": {
+      "prompt_tokens": 1882,
+      "total_tokens": 2107,
+      "completion_tokens": 225,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 1420
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.25,
+     "region": "右下角靴子及周围地面",
+     "evidence": "",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c3",
+    "variant": "L1",
+    "window_t": 1.25,
+    "box": [
+     45,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "dce5624e38d4a45c3e7eea2b4c4cdd408ecc94aa7b5fbf19f9d7fda5f506c1f0",
+     "cached": false,
+     "elapsed_s": 23.44,
+     "usage": {
+      "prompt_tokens": 3081,
+      "total_tokens": 3344,
+      "completion_tokens": 263,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2556
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 1.0,
+     "t1": 1.5,
+     "region": "画面中心人物面部及上半身",
+     "evidence": "1.00s-1.50s 内角色五官、发型、衣着结构稳定，仅有嘴部开合和轻微表情变化，背景速度线保持一致，无凭空出现、材质突变或闪烁撕裂",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c3",
+    "variant": "L1",
+    "window_t": 2.0,
+    "box": [
+     45,
+     0,
+     1280,
+     720
+    ],
+    "call": {
+     "key": "dae6809b5690710a099992f7bb5f049439bd6bd55b29c2196f426a49bcce4001",
+     "cached": false,
+     "elapsed_s": 26.63,
+     "usage": {
+      "prompt_tokens": 3081,
+      "total_tokens": 3362,
+      "completion_tokens": 281,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2556
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 1.75,
+     "t1": 2.25,
+     "region": "中心至全画面",
+     "evidence": "1.75s–2.12s为男子面部特写的正常表情变化，2.12s–2.25s为正常镜头切换至全身动作，领带飘动符合动作逻辑，女孩出现为合理构图。",
+     "type": "合法差异"
+    }
+   }
+  ]
+ },
+ "l1b": {
+  "windows": {
+   "s1c1": [
+    {
+     "t": 0.25,
+     "box": [
+      457,
+      225,
+      822,
+      540
+     ]
+    },
+    {
+     "t": 4.5,
+     "box": [
+      868,
+      450,
+      1188,
+      675
+     ]
+    }
+   ],
+   "s1c2": [
+    {
+     "t": 1.0,
+     "box": [
+      0,
+      0,
+      1142,
+      720
+     ]
+    },
+    {
+     "t": 1.25,
+     "box": [
+      0,
+      0,
+      502,
+      405
+     ]
+    }
+   ],
+   "s1c3": [
+    {
+     "t": 0.0,
+     "box": [
+      548,
+      495,
+      685,
+      630
+     ]
+    },
+    {
+     "t": 4.0,
+     "box": [
+      457,
+      450,
+      868,
+      720
+     ]
+    }
+   ],
+   "s2c1": [
+    {
+     "t": 0.5,
+     "box": [
+      685,
+      675,
+      731,
+      720
+     ]
+    },
+    {
+     "t": 5.0,
+     "box": [
+      137,
+      45,
+      640,
+      720
+     ]
+    }
+   ],
+   "s2c2": [
+    {
+     "t": 4.25,
+     "box": [
+      320,
+      0,
+      868,
+      720
+     ]
+    }
+   ],
+   "s2c3": [
+    {
+     "t": 4.25,
+     "box": [
+      365,
+      0,
+      685,
+      495
+     ]
+    }
+   ],
+   "s3c1": [
+    {
+     "t": 0.0,
+     "box": [
+      594,
+      405,
+      960,
+      540
+     ]
+    },
+    {
+     "t": 1.75,
+     "box": [
+      0,
+      45,
+      320,
+      720
+     ]
+    }
+   ],
+   "s3c2": [
+    {
+     "t": 0.0,
+     "box": [
+      685,
+      495,
+      960,
+      585
+     ]
+    },
+    {
+     "t": 1.75,
+     "box": [
+      0,
+      315,
+      320,
+      630
+     ]
+    }
+   ],
+   "s3c3": [
+    {
+     "t": 0.0,
+     "box": [
+      640,
+      450,
+      914,
+      585
+     ]
+    },
+    {
+     "t": 1.25,
+     "box": [
+      45,
+      225,
+      1234,
+      720
+     ]
+    }
+   ]
+  },
+  "rows": [
+   {
+    "unit": "s1c1",
+    "variant": "L1b",
+    "window_t": 0.25,
+    "box": [
+     457,
+     225,
+     822,
+     540
+    ],
+    "call": {
+     "key": "7c6024faffd9d092fdc8bb93706453abdc8c934c160465e3178f581c9a9cc0b6",
+     "cached": false,
+     "elapsed_s": 5.16,
+     "usage": {
+      "prompt_tokens": 2723,
+      "completion_tokens": 396,
+      "total_tokens": 3119,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2595
+     },
+     "parse_error": "parse: Expecting ',' delimiter: line 30 column 3 (char 658)"
+    },
+    "summary": null
+   },
+   {
+    "unit": "s1c1",
+    "variant": "L1b",
+    "window_t": 4.5,
+    "box": [
+     868,
+     450,
+     1188,
+     675
+    ],
+    "call": {
+     "key": "a68bd820eec8fbf050765d34ee41258987a84d3387d9943dfb312414a65688b4",
+     "cached": false,
+     "elapsed_s": 14.28,
+     "usage": {
+      "prompt_tokens": 2752,
+      "total_tokens": 3049,
+      "completion_tokens": 297,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 2160
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.25,
+     "t1": 4.75,
+     "region": "画面右下角女童右侧脸颊、耳朵及鬓发",
+     "evidence": "分镜格中仅有女童大眼特写，未清晰给出该侧脸颊与耳部细节；视频帧中该区域为正常人物皮肤、耳部和头发，无道具数量异常、非角色色块、凭空出现或消失，前后帧一致，属景别/构图与作画细节的合法差异。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c2",
+    "variant": "L1b",
+    "window_t": 1.0,
+    "box": [
+     0,
+     0,
+     1142,
+     720
+    ],
+    "call": {
+     "key": "ce8544f2a9c9e67d5ae6313a279660baf49da4e0cc2b300366df7212c519beea",
+     "cached": false,
+     "elapsed_s": 5.7,
+     "usage": {
+      "prompt_tokens": 3169,
+      "completion_tokens": 322,
+      "total_tokens": 3491,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3041
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.75,
+     "t1": 1.25,
+     "region": "画面中心，罐状金属物体",
+     "evidence": "视频为金属圆柱体坠落/旋转的特写镜头，表面有碎裂纹理；分镜Panel 1为同一圆柱体在空中的远景，Panel 2为圆柱体落地后的场景。视频中框内内容与分镜Panel 1/2的对应物体一致，差异属于景别切换（近景特写）和运动造成的构图变化，无凭空多出或消失的物体。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c2",
+    "variant": "L1b",
+    "window_t": 1.25,
+    "box": [
+     0,
+     0,
+     502,
+     405
+    ],
+    "call": {
+     "key": "1a6c58b9656b04a84929abe8640d5a547f0e9574ca0e38c802784635e5779655",
+     "cached": false,
+     "elapsed_s": 5.52,
+     "usage": {
+      "prompt_tokens": 3178,
+      "completion_tokens": 264,
+      "total_tokens": 3442,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3050
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 1.0,
+     "t1": 1.5,
+     "region": "中心约在左上，像素框 x 0–502，y 0–405",
+     "evidence": "该区域为圆柱体道具的局部特写，与分镜格中管道/机械臂的特写或整体画面中的管道元素一致；差异为分镜未提供的特写视角，属于合法差异",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c3",
+    "variant": "L1b",
+    "window_t": 0.0,
+    "box": [
+     548,
+     495,
+     685,
+     630
+    ],
+    "call": {
+     "key": "e03b2d7001513a720df38867b50da62442dd983a364e8b4c8f73297d947d8fc9",
+     "cached": false,
+     "elapsed_s": 9.06,
+     "usage": {
+      "prompt_tokens": 1963,
+      "total_tokens": 2178,
+      "completion_tokens": 215,
+      "prompt_tokens_details": {
+       "cached_tokens": 0,
+       "image_tokens": 1414
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.25,
+     "region": "中心约在下中，像素框 x 548–685，y 495–630",
+     "evidence": "标记区域内的物体为飞散的灰色碎屑/颗粒，与分镜格1中围绕罐子的碎片运动轨迹一致，属于背景细节或运动模糊造成的合法差异。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s1c3",
+    "variant": "L1b",
+    "window_t": 4.0,
+    "box": [
+     457,
+     450,
+     868,
+     720
+    ],
+    "call": {
+     "key": "099f03a02cfdbe84cd90396ad0a35de18f19e95e4508349fceb3569e83eb9acb",
+     "cached": false,
+     "elapsed_s": 5.44,
+     "usage": {
+      "prompt_tokens": 3168,
+      "completion_tokens": 354,
+      "total_tokens": 3522,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3040
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 3.75,
+     "t1": 4.25,
+     "region": "中心偏下，画面中下部至面部特写区域",
+     "evidence": "从3.75s到4.25s为连续推镜，由少女半身推至面部特写，框内人物衣着、发型、配件保持一致，仅因景别变化造成入框内容不同。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c1",
+    "variant": "L1b",
+    "window_t": 0.5,
+    "box": [
+     685,
+     675,
+     731,
+     720
+    ],
+    "call": {
+     "key": "c14e789d0e3452ca6e377ba78dbe811a82a3d5f64269020b7a494f9710104201",
+     "cached": false,
+     "elapsed_s": 5.11,
+     "usage": {
+      "prompt_tokens": 2771,
+      "completion_tokens": 327,
+      "total_tokens": 3098,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2643
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.25,
+     "t1": 0.75,
+     "region": "中心约在下中，像素框 x 685–731，y 675–720",
+     "evidence": "框内仅为少女左脸颊下缘与米色高领外套衣领交界的肤色和衣物区域，前后帧内容一致，无非角色设定的色块、标记或凭空出现的道具；分镜 Panel 3 中对应位置同样是脸颊与衣领，内容相符。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c1",
+    "variant": "L1b",
+    "window_t": 5.0,
+    "box": [
+     137,
+     45,
+     640,
+     720
+    ],
+    "call": {
+     "key": "7c54488468a5334e5defbb36d8316358859b07baa08cd7037e80b298b934ba2b",
+     "cached": false,
+     "elapsed_s": 6.65,
+     "usage": {
+      "prompt_tokens": 1964,
+      "completion_tokens": 244,
+      "total_tokens": 2208,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1836
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.75,
+     "t1": 5.25,
+     "region": "左中区域（x 137–640，y 45–720）",
+     "evidence": "框内主要包含人物黑发、侧脸和背景速度线，与分镜 Panel 4 的局部特写构图一致；窗口内仅见头发随运镜轻微位移、背景速度线细节变化，未见多出道具、凭空消失或肢体异常。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c2",
+    "variant": "L1b",
+    "window_t": 4.25,
+    "box": [
+     320,
+     0,
+     868,
+     720
+    ],
+    "call": {
+     "key": "eaa683cd9e52066099aa12efe39af536cc7d3a91c9a773fa49fb32e274098f1d",
+     "cached": false,
+     "elapsed_s": 7.06,
+     "usage": {
+      "prompt_tokens": 3193,
+      "completion_tokens": 258,
+      "total_tokens": 3451,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3065
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.0,
+     "t1": 4.5,
+     "region": "中心约在中心，像素框 x 320–868，y 0–720",
+     "evidence": "视频帧是角色眼部特写；分镜格 Panel 4 也是同一角色眼睛和脸颊的特写，速度线背景与构图一致；标记区域的内容只是分镜格的裁切放大，不含分镜之外的新增物体",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s2c3",
+    "variant": "L1b",
+    "window_t": 4.25,
+    "box": [
+     365,
+     0,
+     685,
+     495
+    ],
+    "call": {
+     "key": "8a05cabe6ffb7f9288fa0a735bc02412aa90b442cb5639c4de2304541a433082",
+     "cached": false,
+     "elapsed_s": 11.81,
+     "usage": {
+      "prompt_tokens": 3193,
+      "completion_tokens": 337,
+      "total_tokens": 3530,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3065
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 4.0,
+     "t1": 4.5,
+     "region": "画面中心偏左，x 365–685，y 0–495",
+     "evidence": "框内可见角色左眼局部、黑色刘海及鬓发、皮肤脸颊和灰白速度线背景；5帧放大图中这些元素持续存在，仅位置和线状特效有连续微动，无多出道具、无凭空消失、无闪烁撕裂或肢体异常。与分镜Panel 4的眼部特写构图、黑发和面部特征一致，差异属于机位/景别及运动表情的合法差异。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c1",
+    "variant": "L1b",
+    "window_t": 0.0,
+    "box": [
+     594,
+     405,
+     960,
+     540
+    ],
+    "call": {
+     "key": "99de60371f69a576a6def45161a5b2dbef3ad60c0fdf07e32b765fa233a1ed50",
+     "cached": false,
+     "elapsed_s": 5.64,
+     "usage": {
+      "prompt_tokens": 1941,
+      "completion_tokens": 310,
+      "total_tokens": 2251,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1813
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.12,
+     "t1": 0.25,
+     "region": "画面中心下方，靴底及地面区域（x 594–960, y 405–540）",
+     "evidence": "视频帧里是黄棕色拼接深棕色鞋头、黑色深纹橡胶底的靴子压在地上，碎屑和速度线渲染了踩踏力度。分镜5里同样是黄棕色户外靴踩向白色瓷砖（只是画成了抬脚准备落下的姿态），两者材质、配色、鞋底结构一致。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c1",
+    "variant": "L1b",
+    "window_t": 1.75,
+    "box": [
+     0,
+     45,
+     320,
+     720
+    ],
+    "call": {
+     "key": "967b3ee018a24205943303df5cd17d1b3562206c45b67d27198da4782835d207",
+     "cached": false,
+     "elapsed_s": 5.14,
+     "usage": {
+      "prompt_tokens": 3209,
+      "completion_tokens": 366,
+      "total_tokens": 3575,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3081
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 1.5,
+     "t1": 2.0,
+     "region": "画面左中区域",
+     "evidence": "1.50s-1.62s框内为地面速度线与靴尖，1.75s起分镜切换至全身/全景，框内依次出现鞋底后跟、金属桶和踢击裂痕，与分镜Panel 5（跺脚）和Panel 6（飞踢金属桶）的剧情连续过渡一致。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c2",
+    "variant": "L1b",
+    "window_t": 0.0,
+    "box": [
+     685,
+     495,
+     960,
+     585
+    ],
+    "call": {
+     "key": "8c326247ffd9d78c16127eed6f2ad5a9382fea3b133f1c81081e2859237b1cf2",
+     "cached": false,
+     "elapsed_s": 5.67,
+     "usage": {
+      "prompt_tokens": 1957,
+      "completion_tokens": 340,
+      "total_tokens": 2297,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1829
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.25,
+     "region": "中心约在下中（x 685–960，y 495–585）",
+     "evidence": "视频中靴子鞋底在不同帧中展现的是同一只靴子侧面底部的防滑纹路，因镜头从下方仰视到侧面的运动（机位/景别变化）以及动画特有的速度线表现，导致框选区域在分镜格中无法找到完全一致的静态构图。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c2",
+    "variant": "L1b",
+    "window_t": 1.75,
+    "box": [
+     0,
+     315,
+     320,
+     630
+    ],
+    "call": {
+     "key": "24d87edeae30b5b0751b780ebe40978f7a3632899c33adedeb3c061a253970fa",
+     "cached": false,
+     "elapsed_s": 7.13,
+     "usage": {
+      "prompt_tokens": 3194,
+      "completion_tokens": 285,
+      "total_tokens": 3479,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 3066
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 1.5,
+     "t1": 2.0,
+     "region": "左中区域",
+     "evidence": "视频开头为运动鞋在地面摩擦的特写画面，1.75秒切换至人物踢击动作，2.0秒切至金属桶裂纹特写。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c3",
+    "variant": "L1b",
+    "window_t": 0.0,
+    "box": [
+     640,
+     450,
+     914,
+     585
+    ],
+    "call": {
+     "key": "f73a90086ea01f7f8072acdc60ac7c76f717c8b0b52425a01c8a610f698b6c15",
+     "cached": false,
+     "elapsed_s": 5.21,
+     "usage": {
+      "prompt_tokens": 1973,
+      "completion_tokens": 318,
+      "total_tokens": 2291,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1845
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 0.0,
+     "t1": 0.25,
+     "region": "画面下中，像素框 x 640–914, y 450–585",
+     "evidence": "可疑窗口内为靴底与地面的特写，多帧间仅存在正常的构图与动作变化，未见多出道具、凭空出现/消失、肢体异常、色块或撕裂等错误。分镜格 Panel 5 同样表现靴底踩踏地面，材质与颜色一致，因此判定为合法差异。",
+     "type": "合法差异"
+    }
+   },
+   {
+    "unit": "s3c3",
+    "variant": "L1b",
+    "window_t": 1.25,
+    "box": [
+     45,
+     225,
+     1234,
+     720
+    ],
+    "call": {
+     "key": "bd059068d8a968e2d19ef74869b4b2babd52980928a69a110177ada8436b04cd",
+     "cached": false,
+     "elapsed_s": 6.77,
+     "usage": {
+      "prompt_tokens": 3119,
+      "completion_tokens": 243,
+      "total_tokens": 3362,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2991
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "verdict": "LEGAL",
+     "t0": 1.0,
+     "t1": 1.5,
+     "region": "画面中心人物头部与肩部",
+     "evidence": "视频帧为男子面部特写，分镜格Panel 6中同一角色位于远景全身，仅机位与景别不同，角色发型、西装、衬衫、领带及喊叫关系一致，框内无多出分镜没有的物体或异常色块。",
+     "type": "合法差异"
+    }
+   }
+  ]
+ },
+ "spec": [
+  {
+   "unit": "s1c1",
+   "sample": "u1",
+   "items": 4,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "273a552764096a371c984bfe850e4364d870e768242a5bb37ede23dbf5a5a45c",
+     "cached": false,
+     "elapsed_s": 2.23,
+     "usage": {
+      "prompt_tokens": 665,
+      "completion_tokens": 332,
+      "total_tokens": 997,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 665
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "[falling object (first shot)] Exactly one main object (the spinning cylinder) is visible in the center",
+       "status": "CONSISTENT",
+       "quote": "灰色金属罐：1个，金属，灰色，居中旋转"
+      },
+      {
+       "spec": "[falling object] A massive, cracked cylindrical object is falling from the upper right, surrounded by falling debris",
+       "status": "CONSISTENT",
+       "quote": "巨大金属圆柱：1个，金属，灰色带裂纹，悬于女孩上方"
+      },
+      {
+       "spec": "[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right",
+       "status": "CONSISTENT",
+       "quote": "男子A：棕发，西装领带，张嘴奔跑；女孩：黑发双马尾，米色外套深色裙，站立面露担忧；男子B：棕发，西装领带，蹲下抱头"
+      },
+      {
+       "spec": "[Character 1 (girl)] Black hair styled in long twin tails",
+       "status": "CONSISTENT",
+       "quote": "女孩：黑发双马尾，米色外套深色裙，站立面露担忧"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c1",
+   "sample": "u2",
+   "items": 4,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "912681f30f1d71a3c3bca419f2d82ed84a0b5bad8f88df22f837f025ce7e8ce8",
+     "cached": false,
+     "elapsed_s": 2.54,
+     "usage": {
+      "prompt_tokens": 666,
+      "completion_tokens": 342,
+      "total_tokens": 1008,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 666
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "第一镜头：画面中央恰好一个主要物体（旋转圆柱体），周围有弧形运动线和小块碎片；允许碎片；音效文字可缺席",
+       "status": "CONSISTENT",
+       "quote": "白色背景，一个灰色圆柱体在旋转，周围有线条和碎片"
+      },
+      {
+       "spec": "房间内恰好三个人：中间一名女孩、左侧一名男子、右侧一名男子（若摄影裁掉人物则 NOT_OBSERVED，不算冲突）",
+       "status": "CONSISTENT",
+       "quote": "男性：棕色短发，深色西装、白衬衫、蓝领带，愤怒，奔跑；男性：棕色短发，深色西装、白衬衫、蓝领带，抱头蹲下；女孩：黑色双马尾，米色外套、深色裙子，站立"
+      },
+      {
+       "spec": "下落物体：一个巨大的、开裂的圆柱形物体从右上方下落，周围有下落碎片（方向可镜像）",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "角色1（女孩）：黑色长发双马尾（头发可部分被遮挡）",
+       "status": "CONSISTENT",
+       "quote": "女孩：黑色双马尾，米色外套、深色裙子，站立"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c1",
+   "sample": "u3",
+   "items": 4,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "b58dee3f43fcd93a84c6dca7f55703937e0d35844154c38bfb9df35d19d532b0",
+     "cached": false,
+     "elapsed_s": 2.5,
+     "usage": {
+      "prompt_tokens": 669,
+      "completion_tokens": 328,
+      "total_tokens": 997,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 669
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "第一个镜头：画面中央恰好有1个主要物体（旋转的圆柱），周围有弧形运动线和小碎片",
+       "status": "CONSISTENT",
+       "quote": "圆柱形物体：无持有人，1个，金属，灰色"
+      },
+      {
+       "spec": "房间内恰好有3个人：中间1个女孩、左边1个男子、右边1个男子",
+       "status": "CONSISTENT",
+       "quote": "男子：短发，灰色西装，奔跑，表情紧张；女孩：黑色双马尾，米色连帽衫和深色裙子，站立，表情惊恐；男子：短发，灰色西装，蹲下抱头，表情恐惧"
+      },
+      {
+       "spec": "下落物体：巨大的、有裂纹的圆柱形物体从右上方落下，周围有下落碎片",
+       "status": "CONSISTENT",
+       "quote": "大型圆柱结构：位于右上角，1个，金属，银灰色，表面有裂纹"
+      },
+      {
+       "spec": "角色1（女孩）：黑色头发，梳成长双马尾",
+       "status": "CONSISTENT",
+       "quote": "女孩：黑色双马尾，米色连帽衫和深色裙子，站立，表情惊恐"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c2",
+   "sample": "u1",
+   "items": 4,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "d13df41278622f8b14969cc1b7e17a0ebb11df906cee83f483ba595050f74dad",
+     "cached": false,
+     "elapsed_s": 12.67,
+     "usage": {
+      "prompt_tokens": 758,
+      "total_tokens": 1427,
+      "completion_tokens": 669,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "[falling object (first shot)] Exactly one main object (the spinning cylinder) is visible in the center, surrounded by curved motion lines and small debris.",
+       "status": "CONSISTENT",
+       "quote": "深灰色金属圆柱体：中心，1个，表面带有裂纹的金属，深灰色/黑色"
+      },
+      {
+       "spec": "[falling object (first shot)] Exactly one main object (the spinning cylinder) is visible in the center, surrounded by curved motion lines and small debris.",
+       "status": "CONSISTENT",
+       "quote": "白色背景上，圆柱体旋转，伴有弧线轨迹、碎屑和小石子"
+      },
+      {
+       "spec": "[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right.",
+       "status": "CONSISTENT",
+       "quote": "左侧男子：浅棕色短发，深灰色西装、白衬衫、深色领带，表情恐慌，向右跑动"
+      },
+      {
+       "spec": "[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right.",
+       "status": "CONSISTENT",
+       "quote": "中央女孩：黑色双马尾，米白色连帽外套、深色短裙、黑色长袜、棕色鞋，表情震惊，站立不动"
+      },
+      {
+       "spec": "[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right.",
+       "status": "CONSISTENT",
+       "quote": "右下男子：棕色短发，深灰色西装、白衬衫、深色领带，双手抱头，蹲伏或跪地"
+      },
+      {
+       "spec": "[falling object] A massive, cracked cylindrical object is falling from the upper right, surrounded by falling debris.",
+       "status": "CONSISTENT",
+       "quote": "深灰色金属圆柱体：右侧，1个，表面带有裂纹的金属，深灰色/黑色"
+      },
+      {
+       "spec": "[falling object] A massive, cracked cylindrical object is falling from the upper right, surrounded by falling debris.",
+       "status": "NOT_OBSERVED",
+       "quote": "地面有散落的碎屑和阴影"
+      },
+      {
+       "spec": "[Character 1 (girl)] Black hair styled in long twin tails.",
+       "status": "CONSISTENT",
+       "quote": "中央女孩：黑色双马尾"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c2",
+   "sample": "u2",
+   "items": 4,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "6a4a65cd7abc6100aaa920ad6a2087818a9b0b6536d9177e26098c7415de29a2",
+     "cached": false,
+     "elapsed_s": 2.68,
+     "usage": {
+      "prompt_tokens": 712,
+      "completion_tokens": 352,
+      "total_tokens": 1064,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 584
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "第一个镜头：画面中央恰好可见一个主体物体（旋转的圆柱体），周围有弧形运动线和少量碎片",
+       "status": "CONSISTENT",
+       "quote": "金属圆柱：中心，1个，金属，灰色，表面有裂纹"
+      },
+      {
+       "spec": "房间内恰好可见三个人：中间一个女孩，左边一个男人，右边一个男人",
+       "status": "CONSISTENT",
+       "quote": "左侧男子：金色短发，穿深色西装、白衬衫、深色领带，表情紧张，向左侧跑动"
+      },
+      {
+       "spec": "一个巨大的、有裂纹的圆柱体物体从右上方落下，周围有下落的碎片",
+       "status": "CONSISTENT",
+       "quote": "金属圆柱：右上方，1个，金属，灰色，表面有裂纹，倾斜倒下"
+      },
+      {
+       "spec": "角色1（女孩）：黑色头发，梳成双马尾（允许部分隐藏）",
+       "status": "CONSISTENT",
+       "quote": "中央女孩：黑色双马尾"
+      },
+      {
+       "spec": "第一个镜头：圆柱体是主体物体，允许有碎片，音效文字可以缺失",
+       "status": "NOT_OBSERVED",
+       "quote": "无"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c2",
+   "sample": "u3",
+   "items": 4,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "065f1e9c8558e7488313a42b0862d54729eefecad1385242884c2afe3ff328c9",
+     "cached": false,
+     "elapsed_s": 2.51,
+     "usage": {
+      "prompt_tokens": 661,
+      "completion_tokens": 311,
+      "total_tokens": 972,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 533
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "第一个镜头中，画面中心恰好可见一个主要物体（旋转圆柱体），周围有曲线运动线和小碎片",
+       "status": "CONSISTENT",
+       "quote": "灰色金属圆柱体，有裂缝，中心，1个"
+      },
+      {
+       "spec": "房间里恰好有三个人：中间一个女孩，左边一个男人，右边一个男人",
+       "status": "CONSISTENT",
+       "quote": "左侧男子：浅色短发，深色西装，表情紧张，奔跑 / 中间女孩：黑色双马尾，米色连帽衫，深色短裙，站立，表情僵硬 / 右侧男子：深色短发，深色西装，蹲下，双手抱头"
+      },
+      {
+       "spec": "一个巨大的、有裂缝的圆柱形物体从右上方落下，周围有下落的碎片",
+       "status": "CONSISTENT",
+       "quote": "灰色金属圆柱体，有裂缝，右上，1个"
+      },
+      {
+       "spec": "角色1（女孩）：黑色头发，梳成长双马尾",
+       "status": "CONSISTENT",
+       "quote": "中间女孩：黑色双马尾"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c3",
+   "sample": "u1",
+   "items": 4,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "d60ef56544888d039a426d89e86a5a192513868a86ca76fd2c699abdace7a81b",
+     "cached": false,
+     "elapsed_s": 10.67,
+     "usage": {
+      "prompt_tokens": 873,
+      "total_tokens": 1229,
+      "completion_tokens": 356,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "第一个镜头：画面中央恰好可见一个主体物体（旋转圆柱体），周围有弧形运动线和碎石",
+       "status": "CONSISTENT",
+       "quote": "灰色金属圆柱体，1个，金属，灰色，表面带有从外侧向中心汇聚的弧形速度线，四周漂浮着碎石"
+      },
+      {
+       "spec": "第一个镜头：除主物体外允许出现碎石；音效文字可以缺失",
+       "status": "CONSISTENT",
+       "quote": "无"
+      },
+      {
+       "spec": "房间内恰好可见三个人：中间一名女孩，左侧一名男子，右侧一名男子（允许镜头裁切导致未观察到，不算冲突）",
+       "status": "CONSISTENT",
+       "quote": "左侧成年男子……；中间女孩……；右下成年男子……"
+      },
+      {
+       "spec": "一个巨大的、有裂纹的圆柱形物体从右上方落下，周围有下落碎石（方向可镜像）",
+       "status": "CONSISTENT",
+       "quote": "右侧一个巨大的破旧灰色金属圆柱，地面有阴影"
+      },
+      {
+       "spec": "角色1（女孩）：黑色长发双马尾（允许头发部分被遮挡）",
+       "status": "CONSISTENT",
+       "quote": "中间女孩，黑色双马尾"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c3",
+   "sample": "u2",
+   "items": 4,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "c3176bd3ce8d3f36fdcec869ae727313889c34a53db3a97f8255a2f73c9129fa",
+     "cached": false,
+     "elapsed_s": 9.33,
+     "usage": {
+      "prompt_tokens": 866,
+      "total_tokens": 1253,
+      "completion_tokens": 387,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "[falling object (first shot)] Exactly one main object (the spinning cylinder) is visible in the center, surrounded by curved motion lines and small debris.",
+       "status": "CONSISTENT",
+       "quote": "圆柱形金属物体：1个，金属，灰蓝色，位于画面中心，在空中旋转；周围有灰色碎屑和小石块"
+      },
+      {
+       "spec": "[people in the room] Exactly three people are visible in the room: one girl in the center, one man on the left, and one man on the right.",
+       "status": "CONSISTENT",
+       "quote": "左侧男子：短发，穿深色西装、白衬衫、打领带，表情紧张，从左侧向右跑动；中间女孩：黑色双马尾，穿浅米色外套、深色百褶裙、深色及膝袜、棕色鞋，表情惊讶，站立；右侧男子：短发，穿深色西装、白衬衫、打领带，双手抱头蹲下或蹲跪"
+      },
+      {
+       "spec": "[falling object] A massive, cracked cylindrical object is falling from the upper right, surrounded by falling debris.",
+       "status": "CONSISTENT",
+       "quote": "大型金属圆柱体：1个，金属，银色带裂纹，位于右侧，斜向放置"
+      },
+      {
+       "spec": "[Character 1 (girl)] Black hair styled in long twin tails.",
+       "status": "CONSISTENT",
+       "quote": "中间女孩：黑色双马尾"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s1c3",
+   "sample": "u3",
+   "items": 4,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "adead3e806f4282dc1bb8435f1faa8c8b16478284432989ec79505a211e706fd",
+     "cached": false,
+     "elapsed_s": 2.44,
+     "usage": {
+      "prompt_tokens": 778,
+      "completion_tokens": 317,
+      "total_tokens": 1095,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 650
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "第一个镜头中画面中心可见恰好一个主要物体（旋转圆柱体），周围有弧形运动线和小碎片",
+       "status": "CONSISTENT",
+       "quote": "灰色金属圆柱体，位于画面中心，表面有裂纹，无明确持有人"
+      },
+      {
+       "spec": "房间内可见恰好三个人：中间一名女孩、左侧一名男子、右侧一名男子",
+       "status": "CONSISTENT",
+       "quote": "左侧男性：短发，深色西装，奔跑姿态；中间女孩：黑色双马尾，米色连帽外套，深色短裙，站立，表情惊讶；右下男性：短发，深色西装，蹲下/跪地，双手抱头"
+      },
+      {
+       "spec": "一个巨大的、有裂纹的圆柱形物体从右上方落下，周围有坠落碎片",
+       "status": "CONSISTENT",
+       "quote": "灰色金属圆柱体，位于右侧，表面有裂纹，无明确持有人"
+      },
+      {
+       "spec": "角色1（女孩）留着黑色长发双马尾（允许头发部分被遮挡）",
+       "status": "CONSISTENT",
+       "quote": "中间女孩：黑色双马尾"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c1",
+   "sample": "u1",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": "NO_OBSERVATION"
+  },
+  {
+   "unit": "s2c1",
+   "sample": "u2",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": "NO_OBSERVATION"
+  },
+  {
+   "unit": "s2c1",
+   "sample": "u3",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": "NO_OBSERVATION"
+  },
+  {
+   "unit": "s2c2",
+   "sample": "u1",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "84db9e06993d1c7fdf7df470b3249280145ae178420650066b1a5025e0a06095",
+     "cached": false,
+     "elapsed_s": 7.44,
+     "usage": {
+      "prompt_tokens": 528,
+      "total_tokens": 709,
+      "completion_tokens": 181,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "[girl close-up] Exactly one character is visible in the center. (allowed: background people blurred or absent)",
+       "status": "CONSISTENT",
+       "quote": "少女身旁漂浮的黑色矩形卡片状物体，共5个，深灰/黑色，材质不确定"
+      },
+      {
+       "spec": "[Character 1 (girl)] Black hair styled in long twin tails (allowed: extreme close-up may hide the tails)",
+       "status": "CONSISTENT",
+       "quote": "黑发双马尾少女，穿米色高领拉链运动外套，睁大眼睛、张嘴露出惊讶或惊恐表情，仰视角度，头部随镜头有轻微动作"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c2",
+   "sample": "u2",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "fd1b74c35009080f269e5b3a0b522e830a490597f18f42174e77f69a3e31b1e5",
+     "cached": false,
+     "elapsed_s": 2.5,
+     "usage": {
+      "prompt_tokens": 465,
+      "completion_tokens": 318,
+      "total_tokens": 783,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 465
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "画面中央恰好可见一个角色（允许背景人物模糊或缺失）",
+       "status": "CONSISTENT",
+       "quote": "黑发双马尾少女，穿米灰色高领拉链外套，睁大眼张口表情惊恐，抬头不动"
+      },
+      {
+       "spec": "画面中央恰好可见一个角色（允许背景人物模糊或缺失）",
+       "status": "CONSISTENT",
+       "quote": "黑发少女右眼特写，黑发刘海，瞳孔放大，脸颊有汗珠，表情惊恐"
+      },
+      {
+       "spec": "角色1（少女）：黑色长发扎成长双马尾（允许：极近特写可能看不到马尾）",
+       "status": "CONSISTENT",
+       "quote": "黑发双马尾少女，穿米灰色高领拉链外套，睁大眼张口表情惊恐，抬头不动"
+      },
+      {
+       "spec": "角色1（少女）：黑色长发扎成长双马尾（允许：极近特写可能看不到马尾）",
+       "status": "NOT_OBSERVED",
+       "quote": "黑发少女右眼特写，黑发刘海，瞳孔放大，脸颊有汗珠，表情惊恐"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c2",
+   "sample": "u3",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "599793303f1bda48d46dc2007b4805e6c68c4088c712b927d3a300fca4afcf9f",
+     "cached": false,
+     "elapsed_s": 5.34,
+     "usage": {
+      "prompt_tokens": 493,
+      "total_tokens": 654,
+      "completion_tokens": 161,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "画面中央恰好可见一个角色（背景人物可模糊或缺失）",
+       "status": "CONSISTENT",
+       "quote": "女孩：黑色双马尾，黑色刘海，浅灰绿色高领拉链外套，表情惊恐，张嘴，眼睛睁大，脸上有汗珠，头部基本不动"
+      },
+      {
+       "spec": "角色1（女孩）：黑色头发，梳成长双马尾（允许：极特写可能遮住双马尾）",
+       "status": "CONSISTENT",
+       "quote": "女孩：黑色双马尾，黑色刘海"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c3",
+   "sample": "u1",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "2caead1fc9956e60ea18b3b7858da8128a1f088cdaec46e400bfffd3515d728d",
+     "cached": false,
+     "elapsed_s": 2.04,
+     "usage": {
+      "prompt_tokens": 472,
+      "completion_tokens": 168,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 344
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "画面中央恰好可见一个角色（背景人物可以模糊或缺失）",
+       "status": "CONSISTENT",
+       "quote": "黑色双马尾、黑色刘海、深色皮肤、浅褐色高领拉链外套、睁大眼睛张嘴、抬头震惊表情"
+      },
+      {
+       "spec": "角色1（女孩）：黑色头发，梳成长双马尾（允许：极度特写可能看不到双马尾）",
+       "status": "CONSISTENT",
+       "quote": "黑色双马尾、黑色刘海、深色皮肤、浅褐色高领拉链外套、睁大眼睛张嘴、抬头震惊表情"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c3",
+   "sample": "u2",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "0a0ad1c69125a47e30ae16af5cd397ac5d4c5cadd32f131ae8924b0214bedfd6",
+     "cached": false,
+     "elapsed_s": 3.4,
+     "usage": {
+      "prompt_tokens": 459,
+      "total_tokens": 595,
+      "completion_tokens": 136,
+      "prompt_tokens_details": {
+       "cached_tokens": 256
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "画面中心恰好可见一个角色（允许背景人物模糊或缺失）",
+       "status": "CONSISTENT",
+       "quote": "黑发双马尾少女，穿灰绿色高领拉链上衣，表情惊恐，张嘴抬头"
+      },
+      {
+       "spec": "角色1（女孩）：黑色长发双马尾（允许极端特写遮挡马尾）",
+       "status": "CONSISTENT",
+       "quote": "黑发双马尾少女"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s2c3",
+   "sample": "u3",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "68b254836a3fb7d5d3c46506960fc4636c0666685a6aa5559599b33da4677c8f",
+     "cached": false,
+     "elapsed_s": 2.34,
+     "usage": {
+      "prompt_tokens": 490,
+      "completion_tokens": 180,
+      "total_tokens": 670,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 362
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "画面中央恰好有一名角色可见（背景人物可模糊或缺失）",
+       "status": "CONSISTENT",
+       "quote": "黑发双马尾少女，身穿浅卡其色高领拉链外套，睁大眼睛、张嘴，表情惊恐，脸部有汗滴，身体基本静止"
+      },
+      {
+       "spec": "角色1（少女）：黑色长发扎成双马尾（极近特写可隐藏马尾）",
+       "status": "CONSISTENT",
+       "quote": "黑发双马尾少女，身穿浅卡其色高领拉链外套，睁大眼睛、张嘴，表情惊恐，脸部有汗滴，身体基本静止"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c1",
+   "sample": "u1",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "2fe5048c67bf198781e92c32bb8cba0838041d74a2b32a53bb749570a15d8fd7",
+     "cached": false,
+     "elapsed_s": 2.72,
+     "usage": {
+      "prompt_tokens": 749,
+      "completion_tokens": 508,
+      "total_tokens": 1257,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 749
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 2 (kicker) has short, spiky light-colored hair",
+       "status": "CONSISTENT",
+       "quote": "男子：棕色短发"
+      },
+      {
+       "spec": "Character 2 (kicker) wears a light-colored button-up shirt",
+       "status": "CONSISTENT",
+       "quote": "穿深灰色西装外套、白色衬衫"
+      },
+      {
+       "spec": "Character 2 (kicker) wears a dark necktie",
+       "status": "CONSISTENT",
+       "quote": "系蓝色领带"
+      },
+      {
+       "spec": "Character 2 (kicker) wears a dark suit jacket",
+       "status": "CONSISTENT",
+       "quote": "穿深灰色西装外套"
+      },
+      {
+       "spec": "Character 2 (kicker) wears dark trousers",
+       "status": "CONSISTENT",
+       "quote": "穿深蓝色裤子"
+      },
+      {
+       "spec": "Character 2 (kicker) wears sturdy hiking-style shoes",
+       "status": "CONSISTENT",
+       "quote": "棕色高帮鞋"
+      },
+      {
+       "spec": "Impact shot: exactly three main entities visible (large cylindrical object left, man mid-kick right, girl bottom center)",
+       "status": "CONSISTENT",
+       "quote": "男子：棕色短发...动作：凌空侧踢；女孩：黑色双马尾...动作：站立"
+      },
+      {
+       "spec": "Large cylindrical object is on the left",
+       "status": "CONSISTENT",
+       "quote": "大型金属桶：位于左侧"
+      },
+      {
+       "spec": "Man mid-kick is on the right",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c1",
+   "sample": "u2",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "e1feb41e18d6d7712ae4c29ded9d19fc6ac4b0630db4e573acef0d7d71878457",
+     "cached": false,
+     "elapsed_s": 2.57,
+     "usage": {
+      "prompt_tokens": 810,
+      "completion_tokens": 461,
+      "total_tokens": 1271,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 682
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 2 (kicker): short, spiky light-colored hair",
+       "status": "CONTRADICT",
+       "quote": "人物2：棕色刺猬头"
+      },
+      {
+       "spec": "Character 2 (kicker): wears a light-colored button-up shirt",
+       "status": "CONSISTENT",
+       "quote": "白色衬衫"
+      },
+      {
+       "spec": "Character 2 (kicker): wears a dark necktie",
+       "status": "CONSISTENT",
+       "quote": "深蓝色领带：1条，布料"
+      },
+      {
+       "spec": "Character 2 (kicker): wears a dark suit jacket",
+       "status": "CONSISTENT",
+       "quote": "深灰色西装外套"
+      },
+      {
+       "spec": "Character 2 (kicker): wears dark trousers",
+       "status": "CONSISTENT",
+       "quote": "深灰色西装裤"
+      },
+      {
+       "spec": "Character 2 (kicker): wears sturdy hiking-style shoes",
+       "status": "CONTRADICT",
+       "quote": "棕色皮鞋：2只，皮革，棕色"
+      },
+      {
+       "spec": "Impact shot: exactly three main entities visible — a large cylindrical object on the left, a man mid-kick on the right, and a girl in the bottom center",
+       "status": "CONSISTENT",
+       "quote": "人物1：未看到面部，黑色双马尾，穿着浅米色上衣，背影，静止站立 / 人物2：棕色刺猬头...动作是右脚踢中银色罐子 / 银色大罐子：1个，金属，银色"
+      }
+     ],
+     "contradict": [
+      {
+       "spec": "Character 2 (kicker): short, spiky light-colored hair",
+       "status": "CONTRADICT",
+       "quote": "人物2：棕色刺猬头"
+      },
+      {
+       "spec": "Character 2 (kicker): wears sturdy hiking-style shoes",
+       "status": "CONTRADICT",
+       "quote": "棕色皮鞋：2只，皮革，棕色"
+      }
+     ]
+    },
+    "flag": true
+   }
+  },
+  {
+   "unit": "s3c1",
+   "sample": "u3",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": "NO_OBSERVATION"
+  },
+  {
+   "unit": "s3c2",
+   "sample": "u1",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "d54ad726d23931d3f77debd3e2f6cf7fbfbb8a98631ccee6e868220778c60a98",
+     "cached": false,
+     "elapsed_s": 6.46,
+     "usage": {
+      "prompt_tokens": 721,
+      "total_tokens": 1116,
+      "completion_tokens": 395,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "completion_tokens_details": {
+       "reasoning_tokens": 0
+      }
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 2 (kicker) has short, spiky light-colored hair",
+       "status": "CONTRADICT",
+       "quote": "男子：棕色短发"
+      },
+      {
+       "spec": "Character 2 wears a light-colored button-up shirt",
+       "status": "CONSISTENT",
+       "quote": "白衬衫"
+      },
+      {
+       "spec": "Character 2 wears a dark necktie",
+       "status": "CONSISTENT",
+       "quote": "深蓝领带"
+      },
+      {
+       "spec": "Character 2 wears a dark suit jacket",
+       "status": "CONSISTENT",
+       "quote": "黑色西装外套"
+      },
+      {
+       "spec": "Character 2 wears dark trousers",
+       "status": "CONSISTENT",
+       "quote": "深灰蓝色裤子"
+      },
+      {
+       "spec": "Character 2 wears sturdy hiking-style shoes",
+       "status": "CONSISTENT",
+       "quote": "棕黄相间厚底登山靴"
+      },
+      {
+       "spec": "Impact shot shows exactly three main entities: a large cylindrical object on the left, a man mid-kick on the right, and a girl in the bottom center",
+       "status": "CONSISTENT",
+       "quote": "金属罐：画面左侧、1个、金属、银灰色，表面有裂纹"
+      }
+     ],
+     "contradict": [
+      {
+       "spec": "Character 2 (kicker) has short, spiky light-colored hair",
+       "status": "CONTRADICT",
+       "quote": "男子：棕色短发"
+      }
+     ]
+    },
+    "flag": true
+   }
+  },
+  {
+   "unit": "s3c2",
+   "sample": "u2",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "addb2bea5f774faee3ab7de63a40e62a03624de34fc4497a19f652ffde337a07",
+     "cached": false,
+     "elapsed_s": 2.71,
+     "usage": {
+      "prompt_tokens": 596,
+      "completion_tokens": 435,
+      "total_tokens": 1031,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 468
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 2 (kicker) has short, spiky light-colored hair",
+       "status": "CONSISTENT",
+       "quote": "人物：棕色短刺发"
+      },
+      {
+       "spec": "Character 2 (kicker) wears a light-colored button-up shirt",
+       "status": "CONSISTENT",
+       "quote": "内搭白衬衫"
+      },
+      {
+       "spec": "Character 2 (kicker) wears a dark necktie",
+       "status": "CONSISTENT",
+       "quote": "系深蓝色领带"
+      },
+      {
+       "spec": "Character 2 (kicker) wears a dark suit jacket",
+       "status": "CONSISTENT",
+       "quote": "穿深灰色西装"
+      },
+      {
+       "spec": "Character 2 (kicker) wears dark trousers",
+       "status": "CONSISTENT",
+       "quote": "深灰色裤脚"
+      },
+      {
+       "spec": "Character 2 (kicker) wears sturdy hiking-style shoes",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "Impact shot: exactly three main entities are visible — a large cylindrical object on the left, a man mid-kick on the right, and a girl in the bottom center",
+       "status": "CONSISTENT",
+       "quote": "人物：棕色短刺发...做高踢腿动作; 人物（背对，仅见头部和肩部）：黑色双马尾; 左侧为巨大的灰色金属圆柱体"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c2",
+   "sample": "u3",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "15979545bee3281dd8c0070fff8b5df1ae11a8b613d7a23d6b842d3d312b94d8",
+     "cached": false,
+     "elapsed_s": 2.79,
+     "usage": {
+      "prompt_tokens": 963,
+      "completion_tokens": 406,
+      "total_tokens": 1369,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 835
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 2 (kicker) has short, spiky light-colored hair",
+       "status": "NOT_OBSERVED",
+       "quote": ""
+      },
+      {
+       "spec": "Character 2 wears a light-colored button-up shirt",
+       "status": "CONSISTENT",
+       "quote": "白色衬衫"
+      },
+      {
+       "spec": "Character 2 wears a dark necktie",
+       "status": "CONSISTENT",
+       "quote": "深色领带"
+      },
+      {
+       "spec": "Character 2 wears a dark suit jacket",
+       "status": "CONSISTENT",
+       "quote": "黑色西装外套"
+      },
+      {
+       "spec": "Character 2 wears dark trousers",
+       "status": "CONSISTENT",
+       "quote": "深灰西裤"
+      },
+      {
+       "spec": "Character 2 wears sturdy hiking-style shoes",
+       "status": "NOT_OBSERVED",
+       "quote": "脚穿棕褐色高帮工装靴"
+      },
+      {
+       "spec": "Impact shot shows exactly three main entities: a large cylindrical object on the left, a man mid-kick on the right, and a girl in the bottom center",
+       "status": "CONSISTENT",
+       "quote": "金属桶：出现在画面左侧，1个；男性…动作向前奔跑并踢腿；女性（仅头部和肩部）…背对镜头"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c3",
+   "sample": "u1",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "3fb10463269853e886148464a2e90fedb3ab3629b1627eb252be12159f966b46",
+     "cached": false,
+     "elapsed_s": 2.56,
+     "usage": {
+      "prompt_tokens": 814,
+      "completion_tokens": 450,
+      "total_tokens": 1264,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 686
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "Character 2 (kicker) has short, spiky light-colored hair",
+       "status": "CONSISTENT",
+       "quote": "棕褐色短发青年"
+      },
+      {
+       "spec": "Character 2 (kicker) wears a light-colored button-up shirt",
+       "status": "CONSISTENT",
+       "quote": "浅灰蓝色衬衫"
+      },
+      {
+       "spec": "Character 2 (kicker) wears a dark necktie",
+       "status": "CONSISTENT",
+       "quote": "深蓝色领带"
+      },
+      {
+       "spec": "Character 2 (kicker) wears a dark suit jacket",
+       "status": "CONSISTENT",
+       "quote": "深灰色西装外套"
+      },
+      {
+       "spec": "Character 2 (kicker) wears dark trousers",
+       "status": "CONSISTENT",
+       "quote": "深灰蓝色长裤"
+      },
+      {
+       "spec": "Character 2 (kicker) wears sturdy hiking-style shoes",
+       "status": "CONSISTENT",
+       "quote": "棕褐色系带登山鞋"
+      },
+      {
+       "spec": "Impact shot: exactly three main entities are visible — a large cylindrical object on the left, a man mid-kick on the right, and a girl in the bottom center",
+       "status": "CONSISTENT",
+       "quote": "棕褐色短发青年，身穿深灰色西装外套和浅灰蓝色衬衫，深蓝色领带，咬牙皱眉，腾空踢腿；下方中间出现黑色双马尾背影人物（仅露头部）；银色金属圆桶，1个"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c3",
+   "sample": "u2",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": {
+    "call": {
+     "key": "2f1465e4e5d178a2bcc1f483e87065f152ee8849f9b5c01a35f12effe508d0be",
+     "cached": false,
+     "elapsed_s": 3.3,
+     "usage": {
+      "prompt_tokens": 834,
+      "completion_tokens": 536,
+      "total_tokens": 1370,
+      "prompt_tokens_details": {
+       "cached_tokens": 128
+      },
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 706
+     },
+     "parse_error": null
+    },
+    "summary": {
+     "items": [
+      {
+       "spec": "角色2：短而尖的浅色头发",
+       "status": "CONSISTENT",
+       "quote": "男性，短金棕色刺猬头"
+      },
+      {
+       "spec": "角色2：穿着浅色系扣衬衫",
+       "status": "CONSISTENT",
+       "quote": "浅蓝色衬衫"
+      },
+      {
+       "spec": "角色2：系深色领带",
+       "status": "CONSISTENT",
+       "quote": "系深蓝色领带"
+      },
+      {
+       "spec": "角色2：穿深色西装外套",
+       "status": "CONSISTENT",
+       "quote": "穿深灰色西装"
+      },
+      {
+       "spec": "角色2：穿深色长裤",
+       "status": "CONSISTENT",
+       "quote": "深灰蓝色裤腿"
+      },
+      {
+       "spec": "角色2：穿结实的徒步风格鞋",
+       "status": "CONSISTENT",
+       "quote": "穿着棕色登山靴的脚"
+      },
+      {
+       "spec": "冲击镜头：恰好三个主要实体可见——左侧大型圆柱形物体、右侧踢腿中的男子、下方中央的女孩",
+       "status": "NOT_OBSERVED",
+       "quote": "金属桶：被踢对象，1个，金属，银灰色，表面带裂纹"
+      },
+      {
+       "spec": "左侧大型圆柱形物体",
+       "status": "CONSISTENT",
+       "quote": "金属桶在画面左侧"
+      },
+      {
+       "spec": "右侧踢腿中的男子",
+       "status": "CONSISTENT",
+       "quote": "右腿高踢向左侧"
+      },
+      {
+       "spec": "下方中央的女孩",
+       "status": "NOT_OBSERVED",
+       "quote": "前景下方为双马尾黑发女性背影"
+      }
+     ],
+     "contradict": []
+    },
+    "flag": false
+   }
+  },
+  {
+   "unit": "s3c3",
+   "sample": "u3",
+   "items": 2,
+   "deterministic": "NOT_APPLICABLE",
+   "llm": "NO_OBSERVATION"
+  }
+ ]
+}

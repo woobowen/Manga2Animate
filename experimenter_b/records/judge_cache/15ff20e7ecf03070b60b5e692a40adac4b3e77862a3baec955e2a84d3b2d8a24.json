@@ -1,0 +1,47 @@
+{
+ "key": "15ff20e7ecf03070b60b5e692a40adac4b3e77862a3baec955e2a84d3b2d8a24",
+ "tag": "R063ctl/SPEC/s3c2__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 443,
+  "total_tokens": 540,
+  "completion_tokens": 97,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 2.04,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__freeze"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"一把木剑\", \"status\": \"CONSISTENT\", \"quote\": \"木剑：女性持有，1把，木质，棕色\", \"t0\": 4.0, \"t1\": 7.0}, {\"spec\": \"一个小文本框\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:29:19Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "一把木剑",
+    "status": "CONSISTENT",
+    "quote": "木剑：女性持有，1把，木质，棕色",
+    "t0": 4.0,
+    "t1": 7.0
+   },
+   {
+    "spec": "一个小文本框",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

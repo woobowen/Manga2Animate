@@ -1,0 +1,137 @@
+{
+ "key": "e8a096636d7af1778512efc053eb7c30decbefcff4b3e6884f2e7d608cd499ab",
+ "tag": "R07/lovehina/seg/D01c1w3/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9248,
+  "total_tokens": 9654,
+  "completion_tokens": 406,
+  "prompt_tokens_details": {
+   "cached_tokens": 9216,
+   "image_tokens": 7940
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.66,
+ "n_images": 40,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.75,
+   9.25,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.75,
+   9.8333,
+   9.9583,
+   10.0833,
+   10.2083,
+   10.25,
+   10.2917,
+   10.3333,
+   10.4167,
+   10.5417,
+   10.6667,
+   10.75,
+   10.7917,
+   10.9167,
+   11.0417,
+   11.1667,
+   11.25,
+   11.2917,
+   11.75,
+   12.25,
+   12.75,
+   13.25,
+   13.75,
+   14.25,
+   14.75,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [7.5, 7.62], \"reason\": \"F01-F24 为同一齐刘海黑长发女生的近景，F02 起嘴部张开，呈说话状态。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.04, 14.25], \"reason\": \"F27-F38 中她双手在胸前横握一根木刀，剑柄与刀身连续可见。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [7.5, 10.79], \"reason\": \"黑长发齐刘海、白衬衫与分镜角色一致，画风未出现明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [7.62, 11.04], \"reason\": \"近景说话动作发生，镜头切至末镜后双手横握木刀完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [27.0], \"reason\": \"末镜分镜里有“実力”文字框，但视频 F25-F38 中没有出现该文字；此外 F26 起脸部的红晕是否属于角色设定标记需对照检查，其余未见消失或多出的道具。\"}], \"observations\": [{\"id\": \"lovehina-D01c1w3-probe\", \"seen\": \"末镜脸颊有红晕；F25-F38 未出现“実力”文字框；没有英语音频信息。\", \"evidence\": [25.0, 38.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T03:26:15Z",
+ "parsed": {
+  "id": "lovehina-D01c1w3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     7.5,
+     7.62
+    ],
+    "reason": "F01-F24 为同一齐刘海黑长发女生的近景，F02 起嘴部张开，呈说话状态。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.04,
+     14.25
+    ],
+    "reason": "F27-F38 中她双手在胸前横握一根木刀，剑柄与刀身连续可见。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     7.5,
+     10.79
+    ],
+    "reason": "黑长发齐刘海、白衬衫与分镜角色一致，画风未出现明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     7.62,
+     11.04
+    ],
+    "reason": "近景说话动作发生，镜头切至末镜后双手横握木刀完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     27.0
+    ],
+    "reason": "末镜分镜里有“実力”文字框，但视频 F25-F38 中没有出现该文字；此外 F26 起脸部的红晕是否属于角色设定标记需对照检查，其余未见消失或多出的道具。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c1w3-probe",
+    "seen": "末镜脸颊有红晕；F25-F38 未出现“実力”文字框；没有英语音频信息。",
+    "evidence": [
+     25.0,
+     38.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

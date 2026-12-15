@@ -1,0 +1,16 @@
+{
+  "video": "paper eval data: lovehina/ours_gemini/video_seedance2.mp4 (1 fps, 15 frames)",
+  "answers_fixed_by": "experimenter B (Claude) from a 1 fps contact sheet, before calling the model; not reviewed by A",
+  "questions": [
+    {"id": "Q1", "q": "Is a wooden sword shown stuck (embedded) in a wooden pillar or post next to the boy's face?", "expected": "YES"},
+    {"id": "Q2", "q": "Near the end of the video, does the girl hold a wooden sword horizontally with both hands?", "expected": "YES"},
+    {"id": "Q3", "q": "Does the boy wear glasses in at least one frame?", "expected": "YES"},
+    {"id": "Q4", "q": "Does the girl punch the boy with her fist?", "expected": "NO"},
+    {"id": "Q5", "q": "Does any third person, other than the girl and the boy, appear?", "expected": "NO"},
+    {"id": "Q6", "q": "Does the girl's hair change from black to another color at any point?", "expected": "NO"},
+    {"id": "Q7", "q": "In the frames between t=5s and t=8s, are the girl's arms crossed?", "expected": "YES"},
+    {"id": "Q8", "q": "Is the boy shown from behind (back of his head toward the camera) in some frame?", "expected": "YES"},
+    {"id": "Q9", "q": "Does the scene change to nighttime at any point?", "expected": "NO"},
+    {"id": "Q10", "q": "In the first three seconds (t=0..2s), is the girl shown in an extreme close-up of her eyes?", "expected": "YES"}
+  ]
+}

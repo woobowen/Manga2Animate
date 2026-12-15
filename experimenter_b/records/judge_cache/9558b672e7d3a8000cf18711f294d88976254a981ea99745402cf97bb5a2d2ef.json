@@ -1,0 +1,70 @@
+{
+ "key": "9558b672e7d3a8000cf18711f294d88976254a981ea99745402cf97bb5a2d2ef",
+ "tag": "R063ctl/J4-observe/s3c3__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8290,
+  "completion_tokens": 264,
+  "total_tokens": 8554,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 8162
+ },
+ "elapsed_s": 4.12,
+ "n_images": 39,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__reverse",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.79, \"people\": [\"黑长发齐刘海，穿白色交领上衣，表情愤怒皱眉，双手横握一把木刀挡在脸前，张嘴喊叫\"], \"props\": [\"木刀：本人持有，1把，木质，棕色\"], \"scene\": \"白色背景\", \"text\": \"无\"}, {\"t0\": 3.92, \"t1\": 7.0, \"people\": [\"黑长发齐刘海，穿白色上衣带浅蓝领，表情愤怒，微微侧头张嘴说话，后段闭口皱眉\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 3.54, \"t1\": 3.75, \"region\": \"中心\", \"what\": \"横握的木刀在画面下缘淡出消失，无挥动轨迹\", \"confidence\": \"中\"}, {\"t0\": 3.54, \"t1\": 3.79, \"region\": \"左中\", \"what\": \"人物肩部/胸前出现黑色竖带痕迹，前一帧没有\", \"confidence\": \"中\"}]}",
+ "time_utc": "2026-12-12T16:24:20Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.79,
+    "people": [
+     "黑长发齐刘海，穿白色交领上衣，表情愤怒皱眉，双手横握一把木刀挡在脸前，张嘴喊叫"
+    ],
+    "props": [
+     "木刀：本人持有，1把，木质，棕色"
+    ],
+    "scene": "白色背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.92,
+    "t1": 7.0,
+    "people": [
+     "黑长发齐刘海，穿白色上衣带浅蓝领，表情愤怒，微微侧头张嘴说话，后段闭口皱眉"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 3.54,
+    "t1": 3.75,
+    "region": "中心",
+    "what": "横握的木刀在画面下缘淡出消失，无挥动轨迹",
+    "confidence": "中"
+   },
+   {
+    "t0": 3.54,
+    "t1": 3.79,
+    "region": "左中",
+    "what": "人物肩部/胸前出现黑色竖带痕迹，前一帧没有",
+    "confidence": "中"
+   }
+  ]
+ }
+}

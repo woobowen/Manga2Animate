@@ -1,0 +1,101 @@
+{
+ "key": "8ffeb4d075aaa2033af74cfb89e9865b2a027b01a7d6516f050d827a1e8e6096",
+ "tag": "R05b/seam/s2c2->s3c3/S2/t1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "completion_tokens": 427,
+  "total_tokens": 4719,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 4164
+ },
+ "elapsed_s": 5.66,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t1",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2->s3c3\", \"before\": {\"people\": \"左侧男生，黑色短发、戴眼镜、穿白色衬衫；右侧女生，黑色长直发齐刘海（公主切）、穿白色短袖上衣与深蓝/黑色百褶裙，双臂抱胸\", \"objects\": \"女生右肩后方挂着一根长木刀（木刀柄沿肩后斜下，刀刃朝下）\", \"scene\": \"户外，蓝天白云，左侧可见木制建筑构件\"}, \"after\": {\"people\": \"女生，黑色长直发齐刘海（公主切）、穿白色上衣（领口可见），面部特写\", \"objects\": \"无\", \"scene\": \"户外，蓝天白云\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4], \"evidence_after\": [0, 0.75], \"reason\": \"两段中女生的发型（黑色长直发、齐刘海）、衣服（白色上衣）在前后段完全一致，符合切镜类型下换角度的要求。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [3.25, 4], \"evidence_after\": [0, 0.75], \"reason\": \"前段女生抱胸、木刀挂在肩后，后段为女生面部特写，木刀和抱胸动作不在画面内，无法进行比对。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4], \"evidence_after\": [0, 0.75], \"reason\": \"前段为对峙全景，后段切至女生面部特写，背景同为空旷蓝天白云，能够通过“对峙转特写”的切镜逻辑自然过渡，空出男生不入镜也符合允许的变化。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:08:06Z",
+ "parsed": {
+  "id": "lovehina-s2c2->s3c3",
+  "before": {
+   "people": "左侧男生，黑色短发、戴眼镜、穿白色衬衫；右侧女生，黑色长直发齐刘海（公主切）、穿白色短袖上衣与深蓝/黑色百褶裙，双臂抱胸",
+   "objects": "女生右肩后方挂着一根长木刀（木刀柄沿肩后斜下，刀刃朝下）",
+   "scene": "户外，蓝天白云，左侧可见木制建筑构件"
+  },
+  "after": {
+   "people": "女生，黑色长直发齐刘海（公主切）、穿白色上衣（领口可见），面部特写",
+   "objects": "无",
+   "scene": "户外，蓝天白云"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4
+    ],
+    "evidence_after": [
+     0,
+     0.75
+    ],
+    "reason": "两段中女生的发型（黑色长直发、齐刘海）、衣服（白色上衣）在前后段完全一致，符合切镜类型下换角度的要求。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     4
+    ],
+    "evidence_after": [
+     0,
+     0.75
+    ],
+    "reason": "前段女生抱胸、木刀挂在肩后，后段为女生面部特写，木刀和抱胸动作不在画面内，无法进行比对。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4
+    ],
+    "evidence_after": [
+     0,
+     0.75
+    ],
+    "reason": "前段为对峙全景，后段切至女生面部特写，背景同为空旷蓝天白云，能够通过“对峙转特写”的切镜逻辑自然过渡，空出男生不入镜也符合允许的变化。"
+   }
+  ],
+  "review_needed": false
+ }
+}

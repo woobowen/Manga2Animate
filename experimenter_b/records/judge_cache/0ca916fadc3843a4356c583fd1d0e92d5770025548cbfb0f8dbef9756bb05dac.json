@@ -1,0 +1,124 @@
+{
+ "key": "0ca916fadc3843a4356c583fd1d0e92d5770025548cbfb0f8dbef9756bb05dac",
+ "tag": "R063/J4/s2c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8473,
+  "completion_tokens": 684,
+  "total_tokens": 9157,
+  "prompt_tokens_details": {
+   "cached_tokens": 768
+  },
+  "prompt_cache_hit_tokens": 768,
+  "prompt_cache_miss_tokens": 7705
+ },
+ "elapsed_s": 6.19,
+ "n_images": 32,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.5, 0.62], \"reason\": \"F02-F10中，眼镜男生趴在木栏杆上，睁大眼睛、张嘴惊恐，额头有汗。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.75, 1.04, 2.5], \"reason\": \"F11起宽景中，女生黑色长直发、站姿抱臂，与前景中趴栏杆的男生同处一个画面。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 0.5], \"reason\": \"F01特写显示木棒刀尖插在木柱裂缝中，F02-F10男生俯身时该木棒仍可见。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [1.04, 3.38], \"reason\": \"主要角色身份、服饰与设定一致；但男生发型从F15起由短发变为刺状爆炸头，前后不连贯。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.0, 0.12, 0.75], \"reason\": \"受惊与对峙动作发生；但分镜中木棒击打后脑并弹开的过程未清晰呈现，只见到木棒先是插在柱上，随后出现在男生头后。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [0.67, 1.04], \"reason\": \"F13-F14木棒无支撑地贴在后脑附近，并且男生头发在F15后突然变成刺状，存在道具悬浮与角色形态突变。\"}], \"observations\": [{\"id\": \"lovehina-s2c1-probe\", \"seen\": \"木棒先插在木柱上，后从男生后脑附近出现；未见清晰击打后脑并震动的完整过程。\", \"evidence\": [0.0, 0.12, 0.75, 0.92]}], \"review_needed\": true, \"defects\": [{\"t0\": 0.75, \"t1\": 2.5, \"region\": \"画面上中\", \"evidence\": \"男生后脑附近出现木棒，有悬浮/穿入未完全接触的表现。\", \"severity\": \"中\", \"uncertain\": \"镜头切换与抽帧，需0.62-1.04秒间的加密帧确认木棒与头的接触关系。\"}, {\"t0\": 1.04, \"t1\": 3.75, \"region\": \"画面左中\", \"evidence\": \"男生头发从平滑短发变为刺状爆炸头。\", \"severity\": \"中\", \"uncertain\": \"可能是表现受击，但形态变化与前后帧不一致。\"}]}",
+ "time_utc": "2026-12-12T16:01:28Z",
+ "parsed": {
+  "id": "lovehina-s2c1",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.5,
+     0.62
+    ],
+    "reason": "F02-F10中，眼镜男生趴在木栏杆上，睁大眼睛、张嘴惊恐，额头有汗。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     1.04,
+     2.5
+    ],
+    "reason": "F11起宽景中，女生黑色长直发、站姿抱臂，与前景中趴栏杆的男生同处一个画面。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     0.5
+    ],
+    "reason": "F01特写显示木棒刀尖插在木柱裂缝中，F02-F10男生俯身时该木棒仍可见。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     1.04,
+     3.38
+    ],
+    "reason": "主要角色身份、服饰与设定一致；但男生发型从F15起由短发变为刺状爆炸头，前后不连贯。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     0.12,
+     0.75
+    ],
+    "reason": "受惊与对峙动作发生；但分镜中木棒击打后脑并弹开的过程未清晰呈现，只见到木棒先是插在柱上，随后出现在男生头后。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     0.67,
+     1.04
+    ],
+    "reason": "F13-F14木棒无支撑地贴在后脑附近，并且男生头发在F15后突然变成刺状，存在道具悬浮与角色形态突变。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1-probe",
+    "seen": "木棒先插在木柱上，后从男生后脑附近出现；未见清晰击打后脑并震动的完整过程。",
+    "evidence": [
+     0.0,
+     0.12,
+     0.75,
+     0.92
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 0.75,
+    "t1": 2.5,
+    "region": "画面上中",
+    "evidence": "男生后脑附近出现木棒，有悬浮/穿入未完全接触的表现。",
+    "severity": "中",
+    "uncertain": "镜头切换与抽帧，需0.62-1.04秒间的加密帧确认木棒与头的接触关系。"
+   },
+   {
+    "t0": 1.04,
+    "t1": 3.75,
+    "region": "画面左中",
+    "evidence": "男生头发从平滑短发变为刺状爆炸头。",
+    "severity": "中",
+    "uncertain": "可能是表现受击，但形态变化与前后帧不一致。"
+   }
+  ]
+ }
+}

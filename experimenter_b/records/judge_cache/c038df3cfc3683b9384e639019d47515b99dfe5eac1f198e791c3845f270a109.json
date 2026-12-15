@@ -1,0 +1,134 @@
+{
+ "key": "c038df3cfc3683b9384e639019d47515b99dfe5eac1f198e791c3845f270a109",
+ "tag": "R05b/seg/s1c2/P2/J3/t2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6828,
+  "total_tokens": 7252,
+  "completion_tokens": 424,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 5660
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 44.33,
+ "n_images": 28,
+ "prompt_variant": "J3",
+ "sample_id": "t2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "t2",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0417,
+   2.1667,
+   2.25,
+   2.2917,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.875,
+   2.9167,
+   3.0,
+   3.0417,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.42], \"reason\": \"F01–F10 持续呈现齐刘海黑发女生的眼睛近景，眼神警觉怀疑。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.54, 4.0], \"reason\": \"F12 起女生举起木刀并向前挥出，F17–F26 保持攻击姿态，并非站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 2.42], \"reason\": \"F01–F10 可见戴眼镜的男生躲在栏杆后露出头。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.67, 4.0], \"reason\": \"人物身份与画风与设定大体一致，但 F12–F26 握刀手出现多余手指、结构异常。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.54, 4.0], \"reason\": \"女生从举刀到向前挥出，动作连续完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.67, 4.0], \"reason\": \"F12–F26 握刀的手出现多余手指，手部结构崩坏。\"}], \"observations\": [{\"id\": \"lovehina-s1c2-probe\", \"seen\": \"F12 起深色刀袋出现在画面右侧，并在后续帧中保持下落状态。\", \"evidence\": [2.67, 4.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:00:35Z",
+ "parsed": {
+  "id": "lovehina-s1c2",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.42
+    ],
+    "reason": "F01–F10 持续呈现齐刘海黑发女生的眼睛近景，眼神警觉怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.54,
+     4.0
+    ],
+    "reason": "F12 起女生举起木刀并向前挥出，F17–F26 保持攻击姿态，并非站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.42
+    ],
+    "reason": "F01–F10 可见戴眼镜的男生躲在栏杆后露出头。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.67,
+     4.0
+    ],
+    "reason": "人物身份与画风与设定大体一致，但 F12–F26 握刀手出现多余手指、结构异常。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.54,
+     4.0
+    ],
+    "reason": "女生从举刀到向前挥出，动作连续完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.67,
+     4.0
+    ],
+    "reason": "F12–F26 握刀的手出现多余手指，手部结构崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c2-probe",
+    "seen": "F12 起深色刀袋出现在画面右侧，并在后续帧中保持下落状态。",
+    "evidence": [
+     2.67,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "key": "d209aa4a855bb2717267d9d191ccdb65615170bf5da43c5537a531ef89acff6c",
+ "tag": "R063ctl/L1/s1c2__local_glitch/4.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1902,
+  "completion_tokens": 241,
+  "total_tokens": 2143,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1902
+ },
+ "elapsed_s": 4.6,
+ "n_images": 7,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__local_glitch",
+  "t": 4.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 3.75, \"content\": \"右侧为飞出的黑色剑道护具（面罩），带一条长黑色松紧带，角色持木刀处于挥砍姿态。\"}, {\"t\": 3.88, \"content\": \"护具略向右上移动，黑色松紧带形状随运动调整，边缘有正常运动模糊。\"}, {\"t\": 4.0, \"content\": \"护具继续向画框右侧移动，角色挥刀动作连续，画面无闪烁或撕裂。\"}], \"verdict\": \"LEGAL\", \"t0\": 3.75, \"t1\": 4.0, \"region\": \"右中至右侧画框，x 502–1280，y 0–585\", \"evidence\": \"护具和松紧带连续同向位移，形变为透视与运动模糊所致；无凭空出现/消失，角色肢体和道具数量正常。\", \"reason\": \"符合分镜格 Panel 2 中角色挥刀击飞护具的动作，属于合法的连续运动与动画夸张变形，不是生成错误。\"}",
+ "time_utc": "2026-12-12T16:26:03Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 3.75,
+    "content": "右侧为飞出的黑色剑道护具（面罩），带一条长黑色松紧带，角色持木刀处于挥砍姿态。"
+   },
+   {
+    "t": 3.88,
+    "content": "护具略向右上移动，黑色松紧带形状随运动调整，边缘有正常运动模糊。"
+   },
+   {
+    "t": 4.0,
+    "content": "护具继续向画框右侧移动，角色挥刀动作连续，画面无闪烁或撕裂。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 3.75,
+  "t1": 4.0,
+  "region": "右中至右侧画框，x 502–1280，y 0–585",
+  "evidence": "护具和松紧带连续同向位移，形变为透视与运动模糊所致；无凭空出现/消失，角色肢体和道具数量正常。",
+  "reason": "符合分镜格 Panel 2 中角色挥刀击飞护具的动作，属于合法的连续运动与动画夸张变形，不是生成错误。"
+ }
+}

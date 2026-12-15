@@ -1,0 +1,56 @@
+{
+ "key": "1d8463ff619ef70ae330649f2b7c8a79e1cff634143e4f05362c64f59b8def28",
+ "tag": "R063/J4-observe/s3c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8899,
+  "total_tokens": 9061,
+  "completion_tokens": 162,
+  "prompt_tokens_details": {
+   "cached_tokens": 8704,
+   "image_tokens": 8064
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 12.36,
+ "n_images": 42,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.25, \"people\": [\"黑色长直发齐刘海、白色衬衫衣领、表情严肃愤怒、嘴部开合说话、随后画面逐渐拉近为面部特写\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 3.25, \"t1\": 7.0, \"people\": [\"黑色长直发齐刘海、白色交领上衣（道服）、表情坚毅愤怒、双手握持木剑横于胸前、面部有红晕\"], \"props\": [\"木剑：持有人为黑发女子，1把，木质，棕色\"]}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:03:26Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.25,
+    "people": [
+     "黑色长直发齐刘海、白色衬衫衣领、表情严肃愤怒、嘴部开合说话、随后画面逐渐拉近为面部特写"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.25,
+    "t1": 7.0,
+    "people": [
+     "黑色长直发齐刘海、白色交领上衣（道服）、表情坚毅愤怒、双手握持木剑横于胸前、面部有红晕"
+    ],
+    "props": [
+     "木剑：持有人为黑发女子，1把，木质，棕色"
+    ]
+   }
+  ],
+  "anomalies": []
+ }
+}

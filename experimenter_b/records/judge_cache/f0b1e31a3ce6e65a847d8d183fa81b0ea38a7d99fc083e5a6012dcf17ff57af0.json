@@ -1,0 +1,137 @@
+{
+ "key": "f0b1e31a3ce6e65a847d8d183fa81b0ea38a7d99fc083e5a6012dcf17ff57af0",
+ "tag": "R05b/seg/s2c2/P2/J3/t3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8142,
+  "completion_tokens": 544,
+  "total_tokens": 8686,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7758
+ },
+ "elapsed_s": 6.71,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "t3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "t3",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.75], \"reason\": \"F01 至 F11 画面显示，戴眼镜的男生在木柱旁冒汗、瞪大双眼、张嘴缩身，表现出受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 4.0], \"reason\": \"F13 至 F32 的较宽镜头中，女生与眼镜男生同处一个画面，女生面向男生并抱臂站立。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12], \"reason\": \"F01 的男生惊恐特写中，左侧木柱上插有一根木刀的刀尖。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"人物的身份、眼镜和短发、女生的长发校服，以及画面风格均与原作设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [1.17, 1.75], \"reason\": \"分镜格有木棍击中男生后脑并飞起的动作，但视频中木棍在 F14 时凭空出现、F15 到 F17 才向远处飞，缺少击中后脑的接触过程。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 1.29], \"reason\": \"F14 起画面中男生后脑附近突然多出一根木棍，且缺少人物把木棍掷出的动作；F12 的女生长发与木刀刀柄发生无支撑的异常连接，局部存在画面完整性问题。\"}], \"observations\": [{\"id\": \"lovehina-s2c2-probe\", \"seen\": \"视频中 F14 后脑附近出现木棍，F15 至 F17 木棍向男生后脑飞起并飞远，没有出现木棍与后脑接触的瞬间，画面与分镜的飞棍动作一致，但缺少明确的击打过程。\", \"evidence\": [1.17, 1.42]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T14:01:43Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.75
+    ],
+    "reason": "F01 至 F11 画面显示，戴眼镜的男生在木柱旁冒汗、瞪大双眼、张嘴缩身，表现出受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     4.0
+    ],
+    "reason": "F13 至 F32 的较宽镜头中，女生与眼镜男生同处一个画面，女生面向男生并抱臂站立。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12
+    ],
+    "reason": "F01 的男生惊恐特写中，左侧木柱上插有一根木刀的刀尖。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "人物的身份、眼镜和短发、女生的长发校服，以及画面风格均与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.75
+    ],
+    "reason": "分镜格有木棍击中男生后脑并飞起的动作，但视频中木棍在 F14 时凭空出现、F15 到 F17 才向远处飞，缺少击中后脑的接触过程。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.29
+    ],
+    "reason": "F14 起画面中男生后脑附近突然多出一根木棍，且缺少人物把木棍掷出的动作；F12 的女生长发与木刀刀柄发生无支撑的异常连接，局部存在画面完整性问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "视频中 F14 后脑附近出现木棍，F15 至 F17 木棍向男生后脑飞起并飞远，没有出现木棍与后脑接触的瞬间，画面与分镜的飞棍动作一致，但缺少明确的击打过程。",
+    "evidence": [
+     1.17,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

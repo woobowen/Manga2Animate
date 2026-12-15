@@ -1,0 +1,52 @@
+{
+ "key": "efa20e9d3200d6bd45a563d92b2aef74996941ab3bc0db1e410f370fb9eca084",
+ "tag": "R07/elf3/SPEC/s1c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 541,
+  "completion_tokens": 227,
+  "total_tokens": 768,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 413
+ },
+ "elapsed_s": 2.19,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"开场特写画面中恰好出现一个角色（允许：零个）\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"右侧有一只小型、圆胖、戴图案头巾项圈的爬行类怪物，周围环绕漂浮音符（允许：音符可缺席）\", \"status\": \"CONTRADICT\", \"quote\": \"棕色小型毛茸茸生物，胸前有浅色V形图案，挥舞双臂跳舞\", \"t0\": 2.96, \"t1\": 5.0}, {\"spec\": \"角色3（精灵）有长直银白头发、齐刘海和较长的侧发；白皙皮肤、紫色眼睛、明显的尖精灵耳（允许：不检查眼睛颜色）\", \"status\": \"CONSISTENT\", \"quote\": \"精灵女性，浅紫色长银发，尖耳\", \"t0\": 2.96, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:37Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "开场特写画面中恰好出现一个角色（允许：零个）",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "右侧有一只小型、圆胖、戴图案头巾项圈的爬行类怪物，周围环绕漂浮音符（允许：音符可缺席）",
+    "status": "CONTRADICT",
+    "quote": "棕色小型毛茸茸生物，胸前有浅色V形图案，挥舞双臂跳舞",
+    "t0": 2.96,
+    "t1": 5.0
+   },
+   {
+    "spec": "角色3（精灵）有长直银白头发、齐刘海和较长的侧发；白皙皮肤、紫色眼睛、明显的尖精灵耳（允许：不检查眼睛颜色）",
+    "status": "CONSISTENT",
+    "quote": "精灵女性，浅紫色长银发，尖耳",
+    "t0": 2.96,
+    "t1": 5.0
+   }
+  ]
+ }
+}

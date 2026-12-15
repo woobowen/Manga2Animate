@@ -1,0 +1,91 @@
+{
+ "key": "04ff932953c1f13d089c84c83860550dc0cb21024f1a0b02f07b47e0dc63aff0",
+ "tag": "R07/kick/J4/s1c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10053,
+  "completion_tokens": 363,
+  "total_tokens": 10416,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 9541
+ },
+ "elapsed_s": 5.89,
+ "n_images": 41,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2"
+ },
+ "raw_text": "{\"id\": \"kick-s1c2\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"UNKNOWN\", \"evidence\": [1.67, 4.42], \"reason\": \"女孩的视线被眼部的极特写结束，而在包含她的全景镜头中，她的头部角度并未清楚显示出向上看。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [1.67, 3.79], \"reason\": \"一个大型金属圆柱体从上方进入画面并朝女孩的方向向下移动。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.55, 3.92], \"reason\": \"角色设计（双马尾、米白色连帽衫、西装男子）与分镜一致，画风保持连贯。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.67, 3.92], \"reason\": \"圆柱体下落并悬停在女孩上方，随后切至眼部特写。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [1.67, 4.0], \"reason\": \"未发现异常的肢体、悬浮道具、文字或颜色变化。\"}], \"observations\": [{\"id\": \"kick-s1c2-probe\", \"seen\": \"开头圆柱体在白色背景中旋转并放大，之后动作切到室内场景，此时它已靠近女孩，落下过程快于眼睛特写。\", \"evidence\": [0.0, 1.67]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:32:57Z",
+ "parsed": {
+  "id": "kick-s1c2",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "UNKNOWN",
+    "evidence": [
+     1.67,
+     4.42
+    ],
+    "reason": "女孩的视线被眼部的极特写结束，而在包含她的全景镜头中，她的头部角度并未清楚显示出向上看。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     1.67,
+     3.79
+    ],
+    "reason": "一个大型金属圆柱体从上方进入画面并朝女孩的方向向下移动。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.55,
+     3.92
+    ],
+    "reason": "角色设计（双马尾、米白色连帽衫、西装男子）与分镜一致，画风保持连贯。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.67,
+     3.92
+    ],
+    "reason": "圆柱体下落并悬停在女孩上方，随后切至眼部特写。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     1.67,
+     4.0
+    ],
+    "reason": "未发现异常的肢体、悬浮道具、文字或颜色变化。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c2-probe",
+    "seen": "开头圆柱体在白色背景中旋转并放大，之后动作切到室内场景，此时它已靠近女孩，落下过程快于眼睛特写。",
+    "evidence": [
+     0.0,
+     1.67
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

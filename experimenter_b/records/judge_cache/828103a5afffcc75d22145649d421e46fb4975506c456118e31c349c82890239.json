@@ -1,0 +1,133 @@
+{
+ "key": "828103a5afffcc75d22145649d421e46fb4975506c456118e31c349c82890239",
+ "tag": "R07/kick/seg/WHc1w2/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8451,
+  "completion_tokens": 440,
+  "total_tokens": 8891,
+  "prompt_tokens_details": {
+   "cached_tokens": 8317
+  },
+  "prompt_cache_hit_tokens": 8317,
+  "prompt_cache_miss_tokens": 134
+ },
+ "elapsed_s": 5.33,
+ "n_images": 36,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   6.0,
+   6.25,
+   6.75,
+   7.25,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.0833,
+   8.125,
+   8.2083,
+   8.25,
+   8.3333,
+   8.375,
+   8.4583,
+   8.5,
+   8.5833,
+   8.7083,
+   8.75,
+   8.8333,
+   8.9583,
+   9.0833,
+   9.2083,
+   9.25,
+   9.3333,
+   9.4583,
+   9.5833,
+   9.7083,
+   9.75,
+   9.8333,
+   9.9583,
+   10.2083
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"kick-WHc1w2\",\n  \"facts\": [\n    {\n      \"id\": \"kick-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [1.0, 3.0, 3.62, 4.88],\n      \"reason\": \"画面显示一名双马尾女孩睁大眼睛、张嘴且额头冒汗的多帧近景，符合惊恐表情。\"\n    },\n    {\n      \"id\": \"kick-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.0, 2.25, 2.83, 3.71],\n      \"reason\": \"画面显示一只眼睛的特写从F09起逐渐睁大，并在8.21秒左右完全圆睁，表现出察觉到险情。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [1.0, 8.0],\n      \"reason\": \"女孩双马尾和拉链外套、男性角色的刺猬头，以及整体动画画风均符合角色设定。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [1.0, 8.0, 10.21],\n      \"reason\": \"惊恐表情、眼睛特写的睁大过程以及结尾踩击脚部动作已完整呈现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [1.0, 6.0, 10.21],\n      \"reason\": \"画面未发现肢体崩坏、道具凭空消失或出现多余文字、字幕等问题。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"kick-WHc1w2-probe\",\n      \"seen\": \"无音轨无法判断喊声，且画面未出现赶来的人。\",\n      \"evidence\": []\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:20:51Z",
+ "parsed": {
+  "id": "kick-WHc1w2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     1.0,
+     3.0,
+     3.62,
+     4.88
+    ],
+    "reason": "画面显示一名双马尾女孩睁大眼睛、张嘴且额头冒汗的多帧近景，符合惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0,
+     2.25,
+     2.83,
+     3.71
+    ],
+    "reason": "画面显示一只眼睛的特写从F09起逐渐睁大，并在8.21秒左右完全圆睁，表现出察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.0,
+     8.0
+    ],
+    "reason": "女孩双马尾和拉链外套、男性角色的刺猬头，以及整体动画画风均符合角色设定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.0,
+     8.0,
+     10.21
+    ],
+    "reason": "惊恐表情、眼睛特写的睁大过程以及结尾踩击脚部动作已完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     1.0,
+     6.0,
+     10.21
+    ],
+    "reason": "画面未发现肢体崩坏、道具凭空消失或出现多余文字、字幕等问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc1w2-probe",
+    "seen": "无音轨无法判断喊声，且画面未出现赶来的人。",
+    "evidence": []
+   }
+  ],
+  "review_needed": false
+ }
+}

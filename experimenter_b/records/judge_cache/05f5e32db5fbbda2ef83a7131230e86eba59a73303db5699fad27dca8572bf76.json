@@ -1,0 +1,97 @@
+{
+ "key": "05f5e32db5fbbda2ef83a7131230e86eba59a73303db5699fad27dca8572bf76",
+ "tag": "R07/kick/J4/s2c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7429,
+  "completion_tokens": 404,
+  "total_tokens": 7833,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 6917
+ },
+ "elapsed_s": 6.15,
+ "n_images": 29,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"id\": \"kick-s2c2\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.88], \"reason\": \"黑发双马尾少女近景，双眼睁大、张嘴，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.12, 4.0], \"reason\": \"切到少女右眼大特写，瞳孔放大、脸颊有汗，表现察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"双马尾、米灰高领外套与设定一致，画风统一，未见崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.12], \"reason\": \"近景惊恐表情与随后眼部特写均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 3.12], \"reason\": \"背景黑色矩形浮块无支撑悬浮，且随时间出现/消失，属道具凭空出现消失问题。\"}], \"observations\": [{\"id\": \"kick-s2c2-probe\", \"seen\": \"图像无文字；画外喊声仅能听音轨，图像审核记 NA。\", \"evidence\": []}], \"review_needed\": false, \"defects\": [{\"t0\": 0.0, \"t1\": 2.88, \"region\": \"画面背景\", \"evidence\": \"多个黑色矩形浮块无支撑悬浮，并在前后帧中位置变化、部分凭空消失。\", \"severity\": \"轻\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-13T05:34:19Z",
+ "parsed": {
+  "id": "kick-s2c2",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.88
+    ],
+    "reason": "黑发双马尾少女近景，双眼睁大、张嘴，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.12,
+     4.0
+    ],
+    "reason": "切到少女右眼大特写，瞳孔放大、脸颊有汗，表现察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "双马尾、米灰高领外套与设定一致，画风统一，未见崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "近景惊恐表情与随后眼部特写均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "背景黑色矩形浮块无支撑悬浮，且随时间出现/消失，属道具凭空出现消失问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c2-probe",
+    "seen": "图像无文字；画外喊声仅能听音轨，图像审核记 NA。",
+    "evidence": []
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 0.0,
+    "t1": 2.88,
+    "region": "画面背景",
+    "evidence": "多个黑色矩形浮块无支撑悬浮，并在前后帧中位置变化、部分凭空消失。",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

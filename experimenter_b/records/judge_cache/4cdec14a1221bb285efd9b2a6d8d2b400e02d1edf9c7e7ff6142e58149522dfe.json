@@ -1,0 +1,70 @@
+{
+ "key": "4cdec14a1221bb285efd9b2a6d8d2b400e02d1edf9c7e7ff6142e58149522dfe",
+ "tag": "R063/J4-observe/s3c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8899,
+  "completion_tokens": 304,
+  "total_tokens": 9203,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 8771
+ },
+ "elapsed_s": 4.47,
+ "n_images": 42,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.12, \"people\": [\"黑长直齐刘海少女，白色衣领上衣，表情从愤怒张嘴逐渐转为严肃咬牙，面部正面及侧脸特写\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 3.25, \"t1\": 7.0, \"people\": [\"黑长直齐刘海少女，白色交领上衣，双手持木刀，表情愤怒、脸红、张嘴喊叫\"], \"props\": [\"木刀：少女双手持，1把，木制，棕色\"], \"scene\": \"纯白背景\", \"text\": \"无\"}], \"anomalies\": [{\"t0\": 3.25, \"t1\": 7.0, \"region\": \"中心\", \"what\": \"少女双手握持的棕色木刀在画面中呈现为一条长条状，其左端悬空于画面左侧，未见其穿过身体或悬浮，但柄部与手部接触处轮廓略显模糊\", \"confidence\": \"低\"}, {\"t0\": 3.25, \"t1\": 7.0, \"region\": \"中心\", \"what\": \"少女脸颊在3.38s后出现明显的红色色块（红晕），且随时间推移红色色块面积逐渐扩大\", \"confidence\": \"高\"}]}",
+ "time_utc": "2026-12-12T16:03:18Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.12,
+    "people": [
+     "黑长直齐刘海少女，白色衣领上衣，表情从愤怒张嘴逐渐转为严肃咬牙，面部正面及侧脸特写"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 3.25,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海少女，白色交领上衣，双手持木刀，表情愤怒、脸红、张嘴喊叫"
+    ],
+    "props": [
+     "木刀：少女双手持，1把，木制，棕色"
+    ],
+    "scene": "纯白背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": [
+   {
+    "t0": 3.25,
+    "t1": 7.0,
+    "region": "中心",
+    "what": "少女双手握持的棕色木刀在画面中呈现为一条长条状，其左端悬空于画面左侧，未见其穿过身体或悬浮，但柄部与手部接触处轮廓略显模糊",
+    "confidence": "低"
+   },
+   {
+    "t0": 3.25,
+    "t1": 7.0,
+    "region": "中心",
+    "what": "少女脸颊在3.38s后出现明显的红色色块（红晕），且随时间推移红色色块面积逐渐扩大",
+    "confidence": "高"
+   }
+  ]
+ }
+}

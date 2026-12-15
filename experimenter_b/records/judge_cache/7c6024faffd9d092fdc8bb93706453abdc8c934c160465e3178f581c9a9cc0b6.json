@@ -1,0 +1,29 @@
+{
+ "key": "7c6024faffd9d092fdc8bb93706453abdc8c934c160465e3178f581c9a9cc0b6",
+ "tag": "R07/kick/L1b/s1c1/0.25/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2723,
+  "completion_tokens": 396,
+  "total_tokens": 3119,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 2595
+ },
+ "elapsed_s": 5.16,
+ "n_images": 11,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "t": 0.25
+ },
+ "raw_text": "```json\n{\n  \"observed\": [\n    {\n      \"t\": 0.0,\n      \"content\": \"框内为一个深灰色金属圆柱体（易拉罐/金属罐），表面有横向高光与螺旋状运动轨迹线，周围散落少量碎屑。\"\n    },\n    {\n      \"t\": 0.12,\n      \"content\": \"金属罐保持旋转并缓慢改变朝向，周围碎屑变多，运动线条更明显。\"\n    },\n    {\n      \"t\": 0.25,\n      \"content\": \"金属罐倾斜角度变化，周围碎屑与运动线条持续扩散。\"\n    },\n    {\n      \"t\": 0.38,\n      \"content\": \"金属罐继续翻转，碎屑和气流线条更加密集，无凭空出现或消失的异常物体。\"\n    },\n    {\n      \"t\": 0.5,\n      \"content\": \"金属罐旋转至另一角度，周围碎屑与螺旋线条围绕其分布，整体运动连贯。\"\n    }\n  ],\n  \"verdict\": \"LEGAL\",\n  \"type\": \"合法差异\",\n  \"t0\": 0.0,\n  \"t1\": 0.5,\n  \"region\": \"画面中心区域（像素约 x 457–822, y 225–540）\",\n  \"evidence\": \"视频中的金属罐、碎屑及螺旋运动线条与分镜格 Panel 1 中的对应内容在构图、角度和动态细节上有所不同，但整体物体材质、数量和叙事逻辑一致，属于旋转运动导致的合法差异。\"\n  \"reason\": \"框内金属罐及碎屑的运动轨迹在分镜格 Panel 1 中有对应体现，虽然具体线条形状和构图位置存在差异，但属于旋转动态和机位变化造成的合法差异，未发现持续矛盾或短时错误。\"\n}\n```",
+ "time_utc": "2026-12-13T05:38:39Z",
+ "error": "parse: Expecting ',' delimiter: line 30 column 3 (char 658)"
+}

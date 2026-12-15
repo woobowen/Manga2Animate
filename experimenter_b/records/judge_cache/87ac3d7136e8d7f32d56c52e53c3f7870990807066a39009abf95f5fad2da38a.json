@@ -1,0 +1,101 @@
+{
+ "key": "87ac3d7136e8d7f32d56c52e53c3f7870990807066a39009abf95f5fad2da38a",
+ "tag": "R05b/seam/s1c1->s2c3/S2/t1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4321,
+  "completion_tokens": 488,
+  "total_tokens": 4809,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 4193
+ },
+ "elapsed_s": 5.88,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "t1",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-s1c1->s2c3\",\n  \"before\": {\n    \"people\": \"黑发齐刘海长发女性，身穿白色上衣和深色袴裙，双手持木刀\",\n    \"objects\": \"木刀（女性持有），深色长条布袋（位于女性身侧）\",\n    \"scene\": \"带有背景速度线的侧面/斜侧面视角，显示女性正准备挥刀\"\n  },\n  \"after\": {\n    \"people\": \"黑色短发戴圆框眼镜的男性，身穿浅色衬衫\",\n    \"objects\": \"木刀（插在木柱上），木质柱子/栏杆\",\n    \"scene\": \"带有速度线的木柱特写，显示男生的头部躲在柱子后\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"NA\",\n      \"evidence_before\": [3.25, 4.00],\n      \"evidence_after\": [0.00, 0.75],\n      \"reason\": \"前段画面为穿白衣深色袴裙的黑发女性，后段画面为戴眼镜的短发男性。切镜类型为动作接反应，允许不同人物同屏，此项不适用。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"1\",\n      \"evidence_before\": [3.25, 4.00],\n      \"evidence_after\": [0.00, 0.75],\n      \"reason\": \"前段女性高举木刀准备攻击，后段木刀插入木柱，男生做出受惊闪避的夸张表情和汗滴。能合理接上女性的突然行动和男生的受惊反应，木刀状态延续。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"1\",\n      \"evidence_before\": [3.25, 4.00],\n      \"evidence_after\": [0.00, 0.75],\n      \"reason\": \"前段蓄力攻击，后段闪避和受惊反应，动作时间线紧凑连贯，符合动作接反应逻辑，背景从速度线自然过渡到木柱特写。\"\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T14:04:04Z",
+ "parsed": {
+  "id": "lovehina-s1c1->s2c3",
+  "before": {
+   "people": "黑发齐刘海长发女性，身穿白色上衣和深色袴裙，双手持木刀",
+   "objects": "木刀（女性持有），深色长条布袋（位于女性身侧）",
+   "scene": "带有背景速度线的侧面/斜侧面视角，显示女性正准备挥刀"
+  },
+  "after": {
+   "people": "黑色短发戴圆框眼镜的男性，身穿浅色衬衫",
+   "objects": "木刀（插在木柱上），木质柱子/栏杆",
+   "scene": "带有速度线的木柱特写，显示男生的头部躲在柱子后"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段画面为穿白衣深色袴裙的黑发女性，后段画面为戴眼镜的短发男性。切镜类型为动作接反应，允许不同人物同屏，此项不适用。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女性高举木刀准备攻击，后段木刀插入木柱，男生做出受惊闪避的夸张表情和汗滴。能合理接上女性的突然行动和男生的受惊反应，木刀状态延续。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段蓄力攻击，后段闪避和受惊反应，动作时间线紧凑连贯，符合动作接反应逻辑，背景从速度线自然过渡到木柱特写。"
+   }
+  ],
+  "review_needed": false
+ }
+}

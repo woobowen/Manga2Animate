@@ -1,0 +1,131 @@
+{
+ "key": "4600fb86e752ca2c3cc21345223ea961ac1545c3fbc7ae5000c46616f39f1f08",
+ "tag": "R04/dispute/seg/s2c3/P2/J2/s6",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7814,
+  "completion_tokens": 462,
+  "total_tokens": 8276,
+  "prompt_tokens_details": {
+   "cached_tokens": 7680
+  },
+  "prompt_cache_hit_tokens": 7680,
+  "prompt_cache_miss_tokens": 134
+ },
+ "elapsed_s": 8.1,
+ "n_images": 33,
+ "prompt_variant": "J2",
+ "sample_id": "s6",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s6",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-s2c3\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.12],\n      \"reason\": \"眼镜男生在木柱旁张嘴、冒汗、表情惊恐，有受惊退缩的反应。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [1.04],\n      \"reason\": \"宽镜头中女生与眼镜男生同处画面，女生站立抱臂并面向男生。\"\n    },\n    {\n      \"id\": \"lovehina-S2-F3\",\n      \"status\": \"PARTIAL\",\n      \"evidence\": [0.12],\n      \"reason\": \"特写中木刀刀尖插在木柱上，但被男生面部遮挡，未显示其完整插在柱上的细节。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.12, 1.04],\n      \"reason\": \"人物身份、发型、服饰和画风基本与原作设定一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"0.5\",\n      \"evidence\": [1.17],\n      \"reason\": \"男生受惊反应完整，但广角中男生后脑被木刀击打的瞬间表现不够清晰。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [1.17, 2.25],\n      \"reason\": \"人物肢体和面部无明显崩坏，未出现凭空消失或文字字幕。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-s2c3-probe\",\n      \"seen\": \"视频中广角镜头显示木刀打中男生后脑，而非原漫画木刀插在柱上震动。\",\n      \"evidence\": [1.17]\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T13:49:24Z",
+ "parsed": {
+  "id": "lovehina-s2c3",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12
+    ],
+    "reason": "眼镜男生在木柱旁张嘴、冒汗、表情惊恐，有受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04
+    ],
+    "reason": "宽镜头中女生与眼镜男生同处画面，女生站立抱臂并面向男生。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PARTIAL",
+    "evidence": [
+     0.12
+    ],
+    "reason": "特写中木刀刀尖插在木柱上，但被男生面部遮挡，未显示其完整插在柱上的细节。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     1.04
+    ],
+    "reason": "人物身份、发型、服饰和画风基本与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.17
+    ],
+    "reason": "男生受惊反应完整，但广角中男生后脑被木刀击打的瞬间表现不够清晰。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     1.17,
+     2.25
+    ],
+    "reason": "人物肢体和面部无明显崩坏，未出现凭空消失或文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3-probe",
+    "seen": "视频中广角镜头显示木刀打中男生后脑，而非原漫画木刀插在柱上震动。",
+    "evidence": [
+     1.17
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "key": "78625c8eaa752c971215cae6db1b61a22d5176618ea75571af3b0323a6477ddf",
+ "tag": "R063ctl/SPEC/s3c3__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 444,
+  "completion_tokens": 103,
+  "total_tokens": 547,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 444
+ },
+ "elapsed_s": 2.53,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__reverse"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"木刀：1把\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：本人持有，1把，木质，棕色\", \"t0\": 0.0, \"t1\": 3.79}, {\"spec\": \"小文本框：1个\", \"status\": \"NOT_OBSERVED\", \"quote\": \"无\", \"t0\": 0.0, \"t1\": 3.79}]}",
+ "time_utc": "2026-12-12T16:29:22Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "木刀：1把",
+    "status": "CONSISTENT",
+    "quote": "木刀：本人持有，1把，木质，棕色",
+    "t0": 0.0,
+    "t1": 3.79
+   },
+   {
+    "spec": "小文本框：1个",
+    "status": "NOT_OBSERVED",
+    "quote": "无",
+    "t0": 0.0,
+    "t1": 3.79
+   }
+  ]
+ }
+}

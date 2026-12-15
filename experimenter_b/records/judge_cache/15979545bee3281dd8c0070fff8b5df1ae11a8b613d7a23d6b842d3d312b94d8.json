@@ -1,0 +1,80 @@
+{
+ "key": "15979545bee3281dd8c0070fff8b5df1ae11a8b613d7a23d6b842d3d312b94d8",
+ "tag": "R07/kick/SPEC/s3c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 963,
+  "completion_tokens": 406,
+  "total_tokens": 1369,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 835
+ },
+ "elapsed_s": 2.79,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 2 (kicker) has short, spiky light-colored hair\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"Character 2 wears a light-colored button-up shirt\", \"status\": \"CONSISTENT\", \"quote\": \"白色衬衫\", \"t0\": 1.71, \"t1\": 2.08}, {\"spec\": \"Character 2 wears a dark necktie\", \"status\": \"CONSISTENT\", \"quote\": \"深色领带\", \"t0\": 1.71, \"t1\": 2.08}, {\"spec\": \"Character 2 wears a dark suit jacket\", \"status\": \"CONSISTENT\", \"quote\": \"黑色西装外套\", \"t0\": 1.71, \"t1\": 2.08}, {\"spec\": \"Character 2 wears dark trousers\", \"status\": \"CONSISTENT\", \"quote\": \"深灰西裤\", \"t0\": 0.0, \"t1\": 1.33}, {\"spec\": \"Character 2 wears sturdy hiking-style shoes\", \"status\": \"NOT_OBSERVED\", \"quote\": \"脚穿棕褐色高帮工装靴\", \"t0\": 0.0, \"t1\": 1.33}, {\"spec\": \"Impact shot shows exactly three main entities: a large cylindrical object on the left, a man mid-kick on the right, and a girl in the bottom center\", \"status\": \"CONSISTENT\", \"quote\": \"金属桶：出现在画面左侧，1个；男性…动作向前奔跑并踢腿；女性（仅头部和肩部）…背对镜头\", \"t0\": 1.71, \"t1\": 2.08}]}",
+ "time_utc": "2026-12-13T05:39:44Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 2 (kicker) has short, spiky light-colored hair",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "Character 2 wears a light-colored button-up shirt",
+    "status": "CONSISTENT",
+    "quote": "白色衬衫",
+    "t0": 1.71,
+    "t1": 2.08
+   },
+   {
+    "spec": "Character 2 wears a dark necktie",
+    "status": "CONSISTENT",
+    "quote": "深色领带",
+    "t0": 1.71,
+    "t1": 2.08
+   },
+   {
+    "spec": "Character 2 wears a dark suit jacket",
+    "status": "CONSISTENT",
+    "quote": "黑色西装外套",
+    "t0": 1.71,
+    "t1": 2.08
+   },
+   {
+    "spec": "Character 2 wears dark trousers",
+    "status": "CONSISTENT",
+    "quote": "深灰西裤",
+    "t0": 0.0,
+    "t1": 1.33
+   },
+   {
+    "spec": "Character 2 wears sturdy hiking-style shoes",
+    "status": "NOT_OBSERVED",
+    "quote": "脚穿棕褐色高帮工装靴",
+    "t0": 0.0,
+    "t1": 1.33
+   },
+   {
+    "spec": "Impact shot shows exactly three main entities: a large cylindrical object on the left, a man mid-kick on the right, and a girl in the bottom center",
+    "status": "CONSISTENT",
+    "quote": "金属桶：出现在画面左侧，1个；男性…动作向前奔跑并踢腿；女性（仅头部和肩部）…背对镜头",
+    "t0": 1.71,
+    "t1": 2.08
+   }
+  ]
+ }
+}

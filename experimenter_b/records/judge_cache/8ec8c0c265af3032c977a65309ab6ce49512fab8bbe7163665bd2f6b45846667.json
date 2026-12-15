@@ -1,0 +1,29 @@
+{
+ "key": "8ec8c0c265af3032c977a65309ab6ce49512fab8bbe7163665bd2f6b45846667",
+ "tag": "R063ctl/J4-observe/s1c2__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 5651,
+  "completion_tokens": 228,
+  "total_tokens": 5879,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 5523
+ },
+ "elapsed_s": 4.73,
+ "n_images": 26,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2__benign_zoom",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.54, \"people\": [\"左侧：黑色长直发齐刘海，穿深色上衣，表情严肃，左脸颊有汗滴，视线向右\", \"右后：黑色短发，戴圆框眼镜，穿白色短袖衬衫，双手扶木栏杆，探头向右看\"], \"props\": [], \"scene\": \"木结构回廊，外侧有木栏杆和绿树，天空为浅蓝色\", \"text\": \"无\"}, {\"t0\": 2.54, \"t1\": 4.0, \"people\": [\"黑发齐刘海，穿白色交领上衣、深色裙，表情愤怒张嘴，双手持刀高举过头，身体前倾\"], \"props\": [\"金属刀：黑发人物持握，1把，银色刀身，木色刀柄\", \"黑色长条物：画面右侧，1件，黑色布料\"]， \"scene\": \"白色放射状集中线背景\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:17:16Z",
+ "error": "parse: Expecting ',' delimiter: line 1 column 322 (char 321)"
+}

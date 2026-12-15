@@ -1,0 +1,104 @@
+{
+ "key": "db3abd4fe90f230de57b0bffd617d0820975630e59aa7cba3d71410056d5e75c",
+ "tag": "R05b/seam/s2c2->s3c1/S2/t4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "total_tokens": 4739,
+  "completion_tokens": 447,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 26.52,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t4",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2->s3c1\", \"before\": {\"people\": \"女生：黑色长直发、齐刘海、白色短袖上衣、深灰色百褶裙、双臂交叉；男生：黑色短发、戴眼镜、白色衬衫（背对镜头，部分入镜）\", \"objects\": \"木刀（女生持有，斜挎在身后）\", \"scene\": \"户外蓝天白云、建筑墙面与木柱背景\"}, \"after\": {\"people\": \"女生：黑色长直发、齐刘海、白色上衣（近景特写，仅露肩部）\", \"objects\": \"无\", \"scene\": \"户外蓝天白云背景（已淡去，仅保留天空）\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后段女生均为黑色长直发、齐刘海、白色上衣，发型与服饰一致；男生在前段背对镜头但发型眼镜衬衫与漫画一致，后段按允许男生不入镜。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双臂交叉持木刀，后段切为近景特写时双臂交叉状态不可见，但木刀归属与状态无冲突；特写切镜允许动作细节被裁切。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"对峙全景切至女生近景特写，符合‘对峙转特写’切镜类型；背景由建筑淡去为天空，属于允许的背景变化，空间关系可由特写角度解释。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:13:57Z",
+ "parsed": {
+  "id": "lovehina-s2c2->s3c1",
+  "before": {
+   "people": "女生：黑色长直发、齐刘海、白色短袖上衣、深灰色百褶裙、双臂交叉；男生：黑色短发、戴眼镜、白色衬衫（背对镜头，部分入镜）",
+   "objects": "木刀（女生持有，斜挎在身后）",
+   "scene": "户外蓝天白云、建筑墙面与木柱背景"
+  },
+  "after": {
+   "people": "女生：黑色长直发、齐刘海、白色上衣（近景特写，仅露肩部）",
+   "objects": "无",
+   "scene": "户外蓝天白云背景（已淡去，仅保留天空）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段女生均为黑色长直发、齐刘海、白色上衣，发型与服饰一致；男生在前段背对镜头但发型眼镜衬衫与漫画一致，后段按允许男生不入镜。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双臂交叉持木刀，后段切为近景特写时双臂交叉状态不可见，但木刀归属与状态无冲突；特写切镜允许动作细节被裁切。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "对峙全景切至女生近景特写，符合‘对峙转特写’切镜类型；背景由建筑淡去为天空，属于允许的背景变化，空间关系可由特写角度解释。"
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,1347 @@
+{
+ "rows": [
+  {
+   "unit": "s1c1__orig",
+   "seg": 1,
+   "window_t": 1.75,
+   "weak": 0.0179,
+   "box": [
+    685,
+    270,
+    914,
+    630
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "16e03b2481f8973a6e21156b5543238d36f49d7719e779d89478b997e486cf8b",
+    "cached": false,
+    "elapsed_s": 5.52,
+    "usage": {
+     "prompt_tokens": 3154,
+     "completion_tokens": 301,
+     "total_tokens": 3455,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3154
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 1.5,
+    "t1": 2.0,
+    "region": "中心约在中心，像素框 x 685–914，y 270–630（画面 1280x720）",
+    "evidence": "1.50s–2.00s框内区域为走廊栏杆、远景树木及男生手臂，逐帧对比结构稳定，未见物体凭空出现或消失、无道具材质突变、无异常色块、无肢体变形或穿模。"
+   }
+  },
+  {
+   "unit": "s1c1__benign_crf32",
+   "seg": 1,
+   "window_t": 2.25,
+   "weak": 0.0179,
+   "box": [
+    685,
+    270,
+    777,
+    630
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "3c56ec612e1d78b5b681761d8e798f2c6fecc1c44c004d25132d35f306a6530c",
+    "cached": false,
+    "elapsed_s": 4.8,
+    "usage": {
+     "prompt_tokens": 3178,
+     "completion_tokens": 326,
+     "total_tokens": 3504,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3178
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 2.0,
+    "t1": 2.5,
+    "region": "x 685–777, y 270–630（画面 1280x720）",
+    "evidence": "t=2.00–2.38s 框内为阳台外的绿色树丛与天空，无异常物体或突变；t=2.50s 整帧切换为极端特写/动作镜头（白底速度线），框内背景随镜头切换自然消失，属于分镜格 Panel 2 的合法场景切换。"
+   }
+  },
+  {
+   "unit": "s1c1__benign_zoom",
+   "seg": 1,
+   "window_t": 1.75,
+   "weak": 0.0179,
+   "box": [
+    685,
+    270,
+    822,
+    630
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "0afeed9ba477a87ef0e4bcdb56afd3b93b9c32e6a175cf94ff94d0cf97c45b7d",
+    "cached": false,
+    "elapsed_s": 4.83,
+    "usage": {
+     "prompt_tokens": 3082,
+     "completion_tokens": 252,
+     "total_tokens": 3334,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3082
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 1.5,
+    "t1": 2.0,
+    "region": "中心约在中心，像素框 x 685–822, y 270–630",
+    "evidence": "框内及周围画面仅是动画中常见的镜头缓推（zoom），前后帧之间的差异仅为轻微的视差位移；无物体突变、无撕裂或闪烁，与分镜格 Panel 1 的背景设计一致。"
+   }
+  },
+  {
+   "unit": "s1c1__local_glitch",
+   "seg": 1,
+   "window_t": 1.0,
+   "weak": 0.0379,
+   "box": [
+    411,
+    180,
+    777,
+    630
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "2114ca0d253cec4c8491d4972959d25ab35e3a26151e505971cbbd4f6b5d9726",
+    "cached": false,
+    "elapsed_s": 15.73,
+    "usage": {
+     "prompt_tokens": 3112,
+     "total_tokens": 3473,
+     "completion_tokens": 361,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2595
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "DEFECT",
+    "t0": 1.0,
+    "t1": 1.25,
+    "region": "中心偏左区域，像素框 x 411–777，y 180–630",
+    "evidence": "在 t=1.0s 至 t=1.25s 间，角色额头及右眼处出现了一个突兀的灰色矩形色块，该色块在前后帧中均不存在。"
+   }
+  },
+  {
+   "unit": "s1c2__orig",
+   "seg": 1,
+   "window_t": 4.0,
+   "weak": 0.058,
+   "box": [
+    502,
+    0,
+    1280,
+    585
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "e0afc67cb161a82418df1b944630b39a435432e5fc8dbe4740c216140a9c5b3d",
+    "cached": false,
+    "elapsed_s": 16.55,
+    "usage": {
+     "prompt_tokens": 1899,
+     "total_tokens": 2270,
+     "completion_tokens": 371,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 1446
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 3.75,
+    "t1": 4.25,
+    "region": "右中位置，像素框 x 502–1280，y 0–585",
+    "evidence": "从帧 F01 至 F04，右中区域的深色包和黑色的提带在画面中正常运动，表现为镜头拉近或物体位移。从 F02 至 F04 的连续帧中，提带的形状与包的轮廓保持一致，无凭空出现/消失、材质突变或画面撕裂迹象，且无异常色块或肢体穿模。"
+   }
+  },
+  {
+   "unit": "s1c2__benign_crf32",
+   "seg": 1,
+   "window_t": 3.5,
+   "weak": 0.0692,
+   "box": [
+    457,
+    0,
+    1280,
+    585
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "effe1929858d0654003d45e1819c62cf83b46b56b8f9fdda43df09ec34e655d9",
+    "cached": false,
+    "elapsed_s": 5.53,
+    "usage": {
+     "prompt_tokens": 2673,
+     "completion_tokens": 251,
+     "total_tokens": 2924,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 2673
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 3.25,
+    "t1": 3.75,
+    "region": "右中区域（x 457–1280，y 0–585）",
+    "evidence": "3.25s–3.75s 间黑色包与背带仅随角色动作平滑移动，分镜格 Panel 2 也明确包含该包，属于合法动画运动。"
+   }
+  },
+  {
+   "unit": "s1c2__benign_zoom",
+   "seg": 1,
+   "window_t": 1.0,
+   "weak": 0.0357,
+   "box": [
+    502,
+    405,
+    685,
+    675
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "d16b6dc839a736002f0b946d3c7c205121e062245fe51e149ad01cf852f6c044",
+    "cached": false,
+    "elapsed_s": 4.17,
+    "usage": {
+     "prompt_tokens": 3097,
+     "completion_tokens": 256,
+     "total_tokens": 3353,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3097
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 0.75,
+    "t1": 1.25,
+    "region": "画面中心偏下，前景黑发与背景树木/栏杆交界处（x 502–685, y 405–675）",
+    "evidence": "7 帧内框区只有平滑的推近缩放，树木、栏杆与前景发丝均无凭空出现、消失或材质突变，也无闪烁、撕裂或倒放。"
+   }
+  },
+  {
+   "unit": "s1c2__local_glitch",
+   "seg": 1,
+   "window_t": 4.0,
+   "weak": 0.058,
+   "box": [
+    502,
+    0,
+    1280,
+    585
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "d209aa4a855bb2717267d9d191ccdb65615170bf5da43c5537a531ef89acff6c",
+    "cached": false,
+    "elapsed_s": 4.6,
+    "usage": {
+     "prompt_tokens": 1902,
+     "completion_tokens": 241,
+     "total_tokens": 2143,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 1902
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 3.75,
+    "t1": 4.0,
+    "region": "右中至右侧画框，x 502–1280，y 0–585",
+    "evidence": "护具和松紧带连续同向位移，形变为透视与运动模糊所致；无凭空出现/消失，角色肢体和道具数量正常。"
+   }
+  },
+  {
+   "unit": "s1c3__orig",
+   "seg": 1,
+   "window_t": 2.5,
+   "weak": 0.0201,
+   "box": [
+    731,
+    90,
+    1051,
+    450
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "0d27d1147b587384d4c9bac16565e4366a6cfd30ad0637e784e210f838542763",
+    "cached": false,
+    "elapsed_s": 4.9,
+    "usage": {
+     "prompt_tokens": 3116,
+     "completion_tokens": 344,
+     "total_tokens": 3460,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3116
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 2.25,
+    "t1": 2.75,
+    "region": "右中区域（x 731–1051, y 90–450）",
+    "evidence": "2.25–2.38s 为少年在走廊的正常表情变化；2.50s 起切换至动作分镜，标记区域内出现黑色手提包并随角色挥刀动作飞出。"
+   }
+  },
+  {
+   "unit": "s1c3__benign_crf32",
+   "seg": 1,
+   "window_t": 2.5,
+   "weak": 0.0312,
+   "box": [
+    731,
+    90,
+    1051,
+    450
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "5d690384eb94a13c0621a8898e3b2d8ba8b58c904305a09ca1c9951f58bc1bd4",
+    "cached": false,
+    "elapsed_s": 17.69,
+    "usage": {
+     "prompt_tokens": 3120,
+     "total_tokens": 3409,
+     "completion_tokens": 289,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2600
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 2.25,
+    "t1": 2.75,
+    "region": "右中像素框 x 731–1051, y 90–450",
+    "evidence": "在 t=2.38s 到 2.50s 之间，画面发生了从走廊场景到剑斗场景的完整切换，这是室内空间里由带有速度线效果的表现性镜头变化所引起的。"
+   }
+  },
+  {
+   "unit": "s1c3__benign_zoom",
+   "seg": 1,
+   "window_t": 2.5,
+   "weak": 0.0045,
+   "box": [
+    777,
+    225,
+    1005,
+    450
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "45ca6215a223eeaa1c1d2cd630dfeb65dddcf363602b410039f78ca7a2cf45ac",
+    "cached": false,
+    "elapsed_s": 5.85,
+    "usage": {
+     "prompt_tokens": 3114,
+     "completion_tokens": 341,
+     "total_tokens": 3455,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3114
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 2.25,
+    "t1": 2.75,
+    "region": "中心约在右中，像素框 x 777–1005，y 225–450",
+    "evidence": "2.38s 至 2.50s 间发生明显镜头切换，画面从前景角色与窗外男性切换为挥动木刀的角色及飞出的黑色包袋，框内内容由窗框/人物头发变为包袋，属于动画正常的剪辑/分镜变化。"
+   }
+  },
+  {
+   "unit": "s1c3__local_glitch",
+   "seg": 1,
+   "window_t": 2.5,
+   "weak": 0.0469,
+   "box": [
+    685,
+    0,
+    960,
+    270
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "072ddb4db5ee2bca6580751e694694ecfa6ff8f20ccf5f216e02b9a23b8caef6",
+    "cached": false,
+    "elapsed_s": 15.57,
+    "usage": {
+     "prompt_tokens": 3097,
+     "total_tokens": 3419,
+     "completion_tokens": 322,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2580
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "DEFECT",
+    "t0": 2.25,
+    "t1": 2.5,
+    "region": "中心偏上，左边缘至右边缘之间",
+    "evidence": "在 2.25 秒至 2.50 秒的连续帧中，画面中心顶部出现了一个边缘锐利、高亮，并且完全没有纹理的纯白色矩形块。这个矩形块遮挡了原有的背景，并在 t=2.50 秒时跨镜头持续存在，直到 2.62 秒才突然消失。"
+   }
+  },
+  {
+   "unit": "s2c1__orig",
+   "seg": 2,
+   "window_t": 1.0,
+   "weak": 0.1987,
+   "box": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "101b200fac86d143b0aeeb36d7df962f4c1d882e8652dcdbcce83784abbabffc",
+    "cached": false,
+    "elapsed_s": 31.77,
+    "usage": {
+     "prompt_tokens": 3096,
+     "total_tokens": 3490,
+     "completion_tokens": 394,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2581
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 0.75,
+    "t1": 1.25,
+    "region": "中心约在中心，像素框 x 0–1280，y 0–720",
+    "evidence": "分镜格 Panel 4 明确画出木棍飞向男孩并导致其头发炸开的喜剧效果，视频在窗口内的木棍飞入、头发形变符合该分镜设计，属于正常的动画表现，并非生成错误。"
+   }
+  },
+  {
+   "unit": "s2c1__benign_crf32",
+   "seg": 2,
+   "window_t": 1.0,
+   "weak": 0.1964,
+   "box": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "920fc55e35baf76602efe00ece9950e0e2e8f7c46751786504cff63e46aa676f",
+    "cached": false,
+    "elapsed_s": 23.2,
+    "usage": {
+     "prompt_tokens": 3100,
+     "total_tokens": 3334,
+     "completion_tokens": 234,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2581
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 0.75,
+    "t1": 1.25,
+    "region": "中心画面及左侧飞入的木棍",
+    "evidence": "分镜图中明确显示木棍飞向青年头部；视频中木棍从左向右移动并伴有合理运动模糊，无凭空出现或消失"
+   }
+  },
+  {
+   "unit": "s2c1__benign_zoom",
+   "seg": 2,
+   "window_t": 1.0,
+   "weak": 0.1674,
+   "box": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "2ac55cf83071f26a2ba6d58b558df3ac23df587df107c30bcf1b594058cf0196",
+    "cached": false,
+    "elapsed_s": 23.71,
+    "usage": {
+     "prompt_tokens": 3099,
+     "total_tokens": 3364,
+     "completion_tokens": 265,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2581
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 0.75,
+    "t1": 1.25,
+    "region": "全画面",
+    "evidence": "在前景角色身上发生了一次由场外飞来木棍造成的击中，这与分镜格Panel 4中表现出的喜剧性击中完全一致。击中后木棍消失、头发竖起，属于预先设计的动画效果，而非生成错误。"
+   }
+  },
+  {
+   "unit": "s2c1__local_glitch",
+   "seg": 2,
+   "window_t": 1.25,
+   "weak": 0.2076,
+   "box": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "6469ca31c2a4e1bc347e1438ab0b6b0c7816970fc7c26f583b42f41c598b385a",
+    "cached": false,
+    "elapsed_s": 5.12,
+    "usage": {
+     "prompt_tokens": 3099,
+     "completion_tokens": 283,
+     "total_tokens": 3382,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3099
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "DEFECT",
+    "t0": 1.12,
+    "t1": 1.38,
+    "region": "画面中央偏上，白色矩形区域",
+    "evidence": "在1.12s至1.38s期间，画面中央偏上出现一个明显的白色矩形插图，内含手部特写，前后帧均无此元素。"
+   }
+  },
+  {
+   "unit": "s2c2__orig",
+   "seg": 2,
+   "window_t": 2.5,
+   "weak": 0.125,
+   "box": [
+    0,
+    0,
+    777,
+    720
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "52d2dbbfa86e55c65a66a293fb1162823e2dd129f426b5e9a3517974c33c9522",
+    "cached": false,
+    "elapsed_s": 4.59,
+    "usage": {
+     "prompt_tokens": 3166,
+     "completion_tokens": 289,
+     "total_tokens": 3455,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3166
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "DEFECT",
+    "t0": 2.25,
+    "t1": 2.75,
+    "region": "左中木柱与男子头部之间",
+    "evidence": "分镜格 Panel 4 显示短木棒应被击飞并带有运动轨迹/速度线；视频帧中短木棒在 2.25s–2.75s 悬停在男子头顶右上方，无运动模糊、无位移，随后直接消失，违反物理规律。"
+   }
+  },
+  {
+   "unit": "s2c2__benign_crf32",
+   "seg": 2,
+   "window_t": 1.0,
+   "weak": 0.125,
+   "box": [
+    0,
+    0,
+    731,
+    720
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "9360616087779c611f3f68ce467b6f6562c1699c334fa03e9175449215faeb28",
+    "cached": false,
+    "elapsed_s": 13.48,
+    "usage": {
+     "prompt_tokens": 3110,
+     "total_tokens": 3432,
+     "completion_tokens": 322,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2591
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 0.75,
+    "t1": 1.25,
+    "region": "左中区域，x 0–731，y 0–720",
+    "evidence": "在 0.75–0.88 秒，木棍保持插在柱子上，少年手部与构图均未发生变化；约 1.0 秒处发生的镜头切换是正常的分镜衔接，1.25 秒处木棍位置的变化与分镜格的叙事一致。"
+   }
+  },
+  {
+   "unit": "s2c2__benign_zoom",
+   "seg": 2,
+   "window_t": 1.0,
+   "weak": 0.0893,
+   "box": [
+    0,
+    0,
+    320,
+    675
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "818563f2196dbad68c964a7f5d8b9e48b2f14a8cc7a688371e4f0f41fe82a03f",
+    "cached": false,
+    "elapsed_s": 8.49,
+    "usage": {
+     "prompt_tokens": 3139,
+     "total_tokens": 3277,
+     "completion_tokens": 138,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2621
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 0.75,
+    "t1": 1.25,
+    "region": "左中区域",
+    "evidence": "0.75-0.88秒可见木棍插在柱子上，1.00秒切换为男主角背影与成濑川奈留对话的镜头，1.25秒有木棍掉落到男主角头上"
+   }
+  },
+  {
+   "unit": "s2c2__local_glitch",
+   "seg": 2,
+   "window_t": 2.5,
+   "weak": 0.1942,
+   "box": [
+    0,
+    0,
+    822,
+    720
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "14f32983f30a8f60ada28932bfe9084305095d431caad480492c73e93d138078",
+    "cached": false,
+    "elapsed_s": 4.28,
+    "usage": {
+     "prompt_tokens": 3084,
+     "completion_tokens": 279,
+     "total_tokens": 3363,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3084
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "DEFECT",
+    "t0": 2.38,
+    "t1": 2.62,
+    "region": "左中偏上（约x 420-630，y 0-155）",
+    "evidence": "在2.38s和2.5s的帧中，左上方天空区域出现异常的白色矩形块，覆盖了面部/木棍，在2.62s消失。"
+   }
+  },
+  {
+   "unit": "s2c3__orig",
+   "seg": 2,
+   "window_t": 1.25,
+   "weak": 0.1629,
+   "box": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "6b86a95b749ccc2edd3280252493bbbdcfac955b556737a70fc582a6f90b241c",
+    "cached": false,
+    "elapsed_s": 5.19,
+    "usage": {
+     "prompt_tokens": 3096,
+     "completion_tokens": 390,
+     "total_tokens": 3486,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3096
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 1.0,
+    "t1": 1.5,
+    "region": "中心约在中心，像素框 x 0–1280，y 0–720",
+    "evidence": "视频帧与分镜格panel 4一致：男主角被木棒击中后，其发型由平整短发变为刺状爆炸头，并伴随汗珠掉落、空中木棒飞行的画面。这些变化是伴随角色受击反应发生的合法动画表现，并非生成错误。"
+   }
+  },
+  {
+   "unit": "s2c3__benign_crf32",
+   "seg": 2,
+   "window_t": 1.25,
+   "weak": 0.1696,
+   "box": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "5b1b5323fcdc7c810d6209fcc56e90375fc42b2fb2670d63ebad9318fdd8e7ae",
+    "cached": false,
+    "elapsed_s": 17.47,
+    "usage": {
+     "prompt_tokens": 3100,
+     "total_tokens": 3430,
+     "completion_tokens": 330,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2581
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 1.0,
+    "t1": 1.5,
+    "region": "中心约在中心，像素框 x 0–1280，y 0–720",
+    "evidence": "木棍从画面外飞入击中男主头部的这一运动在分镜格（Panel 4）中有明确绘制，同时伴随汗滴飞散的击打反馈，属于该动画夸张表现手法的合法分镜内容。"
+   }
+  },
+  {
+   "unit": "s2c3__benign_zoom",
+   "seg": 2,
+   "window_t": 1.5,
+   "weak": 0.1362,
+   "box": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "5397d8e8cd0e64c7eced67001391acd110de4488abc6e96a00b4e3ef2b9a5e9e",
+    "cached": false,
+    "elapsed_s": 4.74,
+    "usage": {
+     "prompt_tokens": 3099,
+     "completion_tokens": 291,
+     "total_tokens": 3390,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3099
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 1.25,
+    "t1": 1.75,
+    "region": "画面中心及右上角",
+    "evidence": "分镜格 Panel 3 到 Panel 4 明确显示木棒从木柱上拔出并飞向男主头部；视频中 F02 到 F03 木棒飞出画外，属于合法的动作表现。"
+   }
+  },
+  {
+   "unit": "s2c3__local_glitch",
+   "seg": 2,
+   "window_t": 1.25,
+   "weak": 0.2567,
+   "box": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "5344680653735272e4264ae8442dbf4d19a0c66f0fc9fe0f0d9a1b69e0326664",
+    "cached": false,
+    "elapsed_s": 15.65,
+    "usage": {
+     "prompt_tokens": 3099,
+     "total_tokens": 3436,
+     "completion_tokens": 337,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2581
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "DEFECT",
+    "t0": 1.0,
+    "t1": 1.38,
+    "region": "画面左侧女性角色头部/面部区域",
+    "evidence": "在 t=1.00s 至 t=1.25s 期间，画面左侧女性角色原本应为头部的区域被一个与背景木柱材质相似的矩形图块遮挡，导致面部缺失。t=1.38s 时该图块消失，完整面部恢复。"
+   }
+  },
+  {
+   "unit": "s3c1__orig",
+   "seg": 3,
+   "window_t": 3.75,
+   "weak": 0.0022,
+   "box": [
+    182,
+    0,
+    228,
+    45
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "c945b0ca27ca2c9e80b00976a392b1361c191fc64daf6d37f1f31f9e0b89e1c8",
+    "cached": false,
+    "elapsed_s": 11.56,
+    "usage": {
+     "prompt_tokens": 3070,
+     "total_tokens": 3359,
+     "completion_tokens": 289,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2556
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 3.5,
+    "t1": 4.0,
+    "region": "左上角 x 182–228, y 0–45",
+    "evidence": "框内自始至终为白色背景或极淡的头发边缘，没有出现物体凭空生成、道具数量/材质突变、奇怪色块或肢体异常；镜头由蓝天切换至白底属于正常场景切换，与分镜格（Panel 5 到 Panel 6）一致。"
+   }
+  },
+  {
+   "unit": "s3c1__benign_crf32",
+   "seg": 3,
+   "window_t": 5.0,
+   "weak": 0.0045,
+   "box": [
+    365,
+    225,
+    914,
+    315
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "14e283633121dc13b426e647f7f613dc389d9416cc99dc6edccf7672a4872654",
+    "cached": false,
+    "elapsed_s": 4.1,
+    "usage": {
+     "prompt_tokens": 3134,
+     "completion_tokens": 311,
+     "total_tokens": 3445,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3134
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 4.75,
+    "t1": 5.25,
+    "region": "中心约在中心，像素框 x 365–914，y 225–315",
+    "evidence": "在标记窗口内，框选区域中的角色面部仅在5.12s处出现嘴部张开的正常表情变化，不涉及物体异常或生成错误。"
+   }
+  },
+  {
+   "unit": "s3c1__benign_zoom",
+   "seg": 3,
+   "window_t": 3.25,
+   "weak": 0.0134,
+   "box": [
+    0,
+    0,
+    1234,
+    135
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "45fbf0b5ff66562774c6e9f5e1e4809d91baf0d3568aff3eb91148176917fcf4",
+    "cached": false,
+    "elapsed_s": 4.21,
+    "usage": {
+     "prompt_tokens": 3039,
+     "completion_tokens": 293,
+     "total_tokens": 3332,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3039
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 3.0,
+    "t1": 3.5,
+    "region": "画面中心上方的头顶头发及背景区域",
+    "evidence": "3.00s为蓝天白云外景，3.12s切至纯白背景的正面镜头，分镜格中同样有外景侧脸和纯白背景正面两个合法切镜。框内头发形状连续，无凭空出现、消失或异常色块。"
+   }
+  },
+  {
+   "unit": "s3c1__local_glitch",
+   "seg": 3,
+   "window_t": 4.25,
+   "weak": 0.0045,
+   "box": [
+    640,
+    405,
+    731,
+    450
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "7f8da520c0d94dbed067850888a415edcc6d7d9db4d8011c89ae576d4cf0322d",
+    "cached": false,
+    "elapsed_s": 14.31,
+    "usage": {
+     "prompt_tokens": 3113,
+     "total_tokens": 3356,
+     "completion_tokens": 243,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2596
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "DEFECT",
+    "t0": 4.12,
+    "t1": 4.38,
+    "region": "中心约在中心，像素框 x 640–731，y 405–450（画面 1280x720）",
+    "evidence": "F03-F05 框内可见明显的水平条带错位和切片复制，嘴唇与手部区域重复、错位，出现不存在的像素块和手指。"
+   }
+  },
+  {
+   "unit": "s3c2__orig",
+   "seg": 3,
+   "window_t": 3.0,
+   "weak": 0.0134,
+   "box": [
+    1142,
+    225,
+    1234,
+    405
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "41b8bebe4a7b805628f2fdc090ff8f51f64fa0e74644ffca21a98d8e524dc627",
+    "cached": false,
+    "elapsed_s": 12.14,
+    "usage": {
+     "prompt_tokens": 3158,
+     "total_tokens": 3395,
+     "completion_tokens": 237,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2641
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 2.75,
+    "t1": 3.25,
+    "region": "右中",
+    "evidence": "3.12s至3.25s之间画面从角色面部特写切换至中景，属于分镜格从Panel 5到Panel 6的合法镜头切换。"
+   }
+  },
+  {
+   "unit": "s3c2__benign_crf32",
+   "seg": 3,
+   "window_t": 2.5,
+   "weak": 0.0112,
+   "box": [
+    1142,
+    225,
+    1234,
+    360
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "d0bbf5f4271e975d2aeec5c93f6b2dd4687dce0797c9c99df166fad10b3f564b",
+    "cached": false,
+    "elapsed_s": 4.69,
+    "usage": {
+     "prompt_tokens": 3077,
+     "completion_tokens": 350,
+     "total_tokens": 3427,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3077
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 2.25,
+    "t1": 2.75,
+    "region": "右中，x 1142–1234，y 225–360",
+    "evidence": "2.25s框内为头发/天空，2.38s起框内出现角色右耳，但这是镜头拉近后同一角色的正常解剖结构，耳部线条与肤色连贯；3.25s切换为完整持刀镜头，无穿模、闪烁、凭空消失或多余色块。"
+   }
+  },
+  {
+   "unit": "s3c2__benign_zoom",
+   "seg": 3,
+   "window_t": 2.5,
+   "weak": 0.0179,
+   "box": [
+    1142,
+    180,
+    1280,
+    405
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "bd11cdd90b9cc1993913cc018dfee81465c89555248df43278fe4e063e143a1b",
+    "cached": false,
+    "elapsed_s": 24.49,
+    "usage": {
+     "prompt_tokens": 3161,
+     "total_tokens": 3465,
+     "completion_tokens": 304,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2641
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 2.25,
+    "t1": 2.75,
+    "region": "中心约在右中，像素框 x 1142–1280，y 180–405",
+    "evidence": "2.25s至2.75s仅表现为正常的镜头推近，框内由头发一部分逐渐显现出耳朵，无物体凭空出现或消失、无材质突变、无异常色块或肢体变形。"
+   }
+  },
+  {
+   "unit": "s3c2__local_glitch",
+   "seg": 3,
+   "window_t": 2.75,
+   "weak": 0.0603,
+   "box": [
+    182,
+    225,
+    1234,
+    675
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "ebeaf465f54bd5a0f5818a78276a077b5969daaea206066463c677d9629f58b9",
+    "cached": false,
+    "elapsed_s": 4.61,
+    "usage": {
+     "prompt_tokens": 3014,
+     "completion_tokens": 337,
+     "total_tokens": 3351,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3014
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "DEFECT",
+    "t0": 2.5,
+    "t1": 2.88,
+    "region": "角色面部左侧（画面左侧偏中，遮挡脸颊和头发）",
+    "evidence": "在2.50s至2.75s之间，分镜画面中角色的脸颊出现了一个突兀的纯黑色几何矩形块，这与原画的线条、阴影和色彩完全不符。在2.88s时该色块突然消失，属于典型的上色/遮罩生成错误。"
+   }
+  },
+  {
+   "unit": "s3c3__orig",
+   "seg": 3,
+   "window_t": 2.5,
+   "weak": 0.0045,
+   "box": [
+    822,
+    225,
+    868,
+    315
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "9979cf4c8a28f6565fb7e52a056b55ffbdc06f8cb819ee4c3d2b09ca92552b68",
+    "cached": false,
+    "elapsed_s": 4.26,
+    "usage": {
+     "prompt_tokens": 3155,
+     "completion_tokens": 308,
+     "total_tokens": 3463,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3155
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 2.25,
+    "t1": 2.75,
+    "region": "中心约在中心，像素框 x 822–868，y 225–315",
+    "evidence": "2.25s–2.75s 期间，框内区域由黑色头发和耳朵肤色构成，线条与色块连续，未出现断裂、异常色块或物体凭空出现/消失。"
+   }
+  },
+  {
+   "unit": "s3c3__benign_zoom",
+   "seg": 3,
+   "window_t": 1.25,
+   "weak": 0.0045,
+   "box": [
+    914,
+    225,
+    960,
+    315
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "b5cb925c76f4b99f9710abd546715886720876cc5946c3c524e770d675877518",
+    "cached": false,
+    "elapsed_s": 4.14,
+    "usage": {
+     "prompt_tokens": 3159,
+     "completion_tokens": 250,
+     "total_tokens": 3409,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 3159
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "LEGAL",
+    "t0": 1.0,
+    "t1": 1.5,
+    "region": "右中（x 914–960, y 225–315）",
+    "evidence": "框内区域在整个窗口期间稳定显示角色的右耳，无物体出现、消失、材质或形状的突变，画面无闪烁、撕裂或倒放；角色口型变化符合说话的正常动画，分镜画面也确认该区域为正常的脸部/耳朵结构。"
+   }
+  },
+  {
+   "unit": "s3c3__local_glitch",
+   "seg": 3,
+   "window_t": 3.25,
+   "weak": 0.0402,
+   "box": [
+    914,
+    225,
+    1188,
+    495
+   ],
+   "sample": "k1",
+   "call": {
+    "key": "d128466ba3e90634237d0a653ac45c289e1919fbd44ceb3e1f036f7ead102423",
+    "cached": false,
+    "elapsed_s": 18.25,
+    "usage": {
+     "prompt_tokens": 3090,
+     "total_tokens": 3393,
+     "completion_tokens": 303,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "image_tokens": 2571
+     },
+     "reasoning_tokens": 0,
+     "completion_tokens_details": {
+      "reasoning_tokens": 0
+     }
+    },
+    "returned_model": "deepseek-flash",
+    "parse_error": null
+   },
+   "summary": {
+    "verdict": "DEFECT",
+    "t0": 3.12,
+    "t1": 3.25,
+    "region": "右中 x914–1188 y225–495",
+    "evidence": "在3.12s–3.25s，框内突然出现一块生硬的纯黑色矩形区域，内含两个疑似汗滴的白色形状；该黑色矩形边缘笔直，与周围动画绘制的发丝、天空和纯白背景完全不融合，随后又突兀消失。"
+   }
+  }
+ ]
+}

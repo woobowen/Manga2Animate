@@ -1,0 +1,66 @@
+{
+ "key": "1b57b78dea7898a94eaa28902023224dc93bba752a58cd4086c9240cd5ba8682",
+ "tag": "R07/elf3/SPEC/s2c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 515,
+  "completion_tokens": 265,
+  "total_tokens": 780,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 515
+ },
+ "elapsed_s": 2.16,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 3 (elf) 脸颊上恰好一滴汗珠滴落\", \"status\": \"NOT_OBSERVED\", \"quote\": \"脸颊有汗珠\", \"t0\": 3.92, \"t1\": 5.0}, {\"spec\": \"Character 3 (elf) 长直银白色头发，齐刘海，鬓角较长\", \"status\": \"CONSISTENT\", \"quote\": \"银白长发\", \"t0\": 3.92, \"t1\": 5.0}, {\"spec\": \"Character 3 (elf) 白皙皮肤\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"Character 3 (elf) 紫色眼睛\", \"status\": \"CONSISTENT\", \"quote\": \"紫色眼睛\", \"t0\": 3.92, \"t1\": 5.0}, {\"spec\": \"Character 3 (elf) 明显的尖精灵耳\", \"status\": \"CONSISTENT\", \"quote\": \"尖耳\", \"t0\": 3.92, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:45Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 3 (elf) 脸颊上恰好一滴汗珠滴落",
+    "status": "NOT_OBSERVED",
+    "quote": "脸颊有汗珠",
+    "t0": 3.92,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 3 (elf) 长直银白色头发，齐刘海，鬓角较长",
+    "status": "CONSISTENT",
+    "quote": "银白长发",
+    "t0": 3.92,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 3 (elf) 白皙皮肤",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "Character 3 (elf) 紫色眼睛",
+    "status": "CONSISTENT",
+    "quote": "紫色眼睛",
+    "t0": 3.92,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 3 (elf) 明显的尖精灵耳",
+    "status": "CONSISTENT",
+    "quote": "尖耳",
+    "t0": 3.92,
+    "t1": 5.0
+   }
+  ]
+ }
+}

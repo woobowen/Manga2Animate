@@ -1,0 +1,100 @@
+{
+ "key": "84b87b757ef0360b99e292637dffcdcece3d964148518ab22b178d55754aab73",
+ "tag": "R07/kick/J4/s2c3/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9078,
+  "total_tokens": 9435,
+  "completion_tokens": 357,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 7444
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 23.6,
+ "n_images": 37,
+ "prompt_variant": "J4",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"id\":\"kick-s2c3\",\"facts\":[{\"id\":\"kick-S2-F1\",\"status\":\"PASS\",\"evidence\":[0.0],\"reason\":\"F01起，黑发双马尾少女近景中睁大双眼、张嘴，呈惊恐表情。\"},{\"id\":\"kick-S2-F2\",\"status\":\"PASS\",\"evidence\":[2.75],\"reason\":\"F10起切换为侧面眼睛特写，眼球睁大，表现察觉到险情。\"}],\"items\":[{\"name\":\"人物与画风\",\"score\":\"1\",\"evidence\":[0.0,2.75],\"reason\":\"双马尾少女的服饰、发型与角色设定一致，画风统一且无明显变形。\"},{\"name\":\"动作完成\",\"score\":\"1\",\"evidence\":[0.0,2.75],\"reason\":\"惊恐近景表情与睁眼特写均在对应时段完整呈现。\"},{\"name\":\"画面完整性\",\"score\":\"0.5\",\"evidence\":[2.88],\"reason\":\"F11约2.88秒处，眼睛特写中出现闭眼帧，与前后睁眼帧连续画面不连贯，面部呈现局部异常。\"}],\"observations\":[{\"id\":\"kick-s2c3-probe\",\"seen\":\"画面仅显示少女惊恐表情与眼睛特写，无赶来的人物；画外喊声需听音轨，图像审核无法判断。\",\"evidence\":[0.0,5.0]}],\"review_needed\":false,\"defects\":[{\"t0\":2.88,\"t1\":2.88,\"region\":\"左眼\",\"evidence\":\"F11中左眼完全闭合，前后帧均为睁眼，表情在连续特写中突变。\",\"severity\":\"轻\",\"uncertain\":\"\"}]}",
+ "time_utc": "2026-12-13T05:35:03Z",
+ "parsed": {
+  "id": "kick-s2c3",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01起，黑发双马尾少女近景中睁大双眼、张嘴，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.75
+    ],
+    "reason": "F10起切换为侧面眼睛特写，眼球睁大，表现察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "双马尾少女的服饰、发型与角色设定一致，画风统一且无明显变形。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "惊恐近景表情与睁眼特写均在对应时段完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.88
+    ],
+    "reason": "F11约2.88秒处，眼睛特写中出现闭眼帧，与前后睁眼帧连续画面不连贯，面部呈现局部异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c3-probe",
+    "seen": "画面仅显示少女惊恐表情与眼睛特写，无赶来的人物；画外喊声需听音轨，图像审核无法判断。",
+    "evidence": [
+     0.0,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 2.88,
+    "t1": 2.88,
+    "region": "左眼",
+    "evidence": "F11中左眼完全闭合，前后帧均为睁眼，表情在连续特写中突变。",
+    "severity": "轻",
+    "uncertain": ""
+   }
+  ]
+ }
+}

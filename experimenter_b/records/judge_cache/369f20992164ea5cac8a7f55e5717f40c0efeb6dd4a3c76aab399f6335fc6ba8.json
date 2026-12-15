@@ -1,0 +1,135 @@
+{
+ "key": "369f20992164ea5cac8a7f55e5717f40c0efeb6dd4a3c76aab399f6335fc6ba8",
+ "tag": "R07/elf3/seg/WHc2w3/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8822,
+  "completion_tokens": 368,
+  "total_tokens": 9190,
+  "prompt_tokens_details": {
+   "cached_tokens": 8576
+  },
+  "prompt_cache_hit_tokens": 8576,
+  "prompt_cache_miss_tokens": 246
+ },
+ "elapsed_s": 15.3,
+ "n_images": 35,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   10.5,
+   10.75,
+   11.25,
+   11.75,
+   11.875,
+   12.0,
+   12.125,
+   12.25,
+   12.375,
+   12.5,
+   12.625,
+   12.75,
+   13.0417,
+   13.1667,
+   13.25,
+   13.2917,
+   13.4167,
+   13.5417,
+   13.6667,
+   13.75,
+   13.7917,
+   13.9167,
+   14.0417,
+   14.1667,
+   14.25,
+   14.2917,
+   14.4167,
+   14.5417,
+   14.6667,
+   14.75,
+   14.7917,
+   14.9167,
+   15.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [10.5], \"reason\": \"F01中男孩在数只张大嘴的生物前方奔跑。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [13.67], \"reason\": \"F19起出现眼睛为叉形的生物。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PASS\", \"evidence\": [13.67], \"reason\": \"F19-F33男孩在叉眼生物旁呈跃起挥剑姿态。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [10.5, 14.92], \"reason\": \"人物身份、服饰及画风与原设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [13.67, 15.0], \"reason\": \"奔跑追逐与挥剑动作均有体现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [10.5, 15.0], \"reason\": \"T=10.50-15.00s 男孩右腰侧多出一个黑色刀柄状道具，疑似与分镜相比多出一把刀，并在近景镜头中持续存在。\"}], \"observations\": [{\"id\": \"elf3-WHc2w3-probe\", \"seen\": \"画面中可见约5-6只生物在追赶男孩。\", \"evidence\": [10.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:30:34Z",
+ "parsed": {
+  "id": "elf3-WHc2w3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     10.5
+    ],
+    "reason": "F01中男孩在数只张大嘴的生物前方奔跑。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     13.67
+    ],
+    "reason": "F19起出现眼睛为叉形的生物。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PASS",
+    "evidence": [
+     13.67
+    ],
+    "reason": "F19-F33男孩在叉眼生物旁呈跃起挥剑姿态。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     10.5,
+     14.92
+    ],
+    "reason": "人物身份、服饰及画风与原设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     13.67,
+     15.0
+    ],
+    "reason": "奔跑追逐与挥剑动作均有体现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     10.5,
+     15.0
+    ],
+    "reason": "T=10.50-15.00s 男孩右腰侧多出一个黑色刀柄状道具，疑似与分镜相比多出一把刀，并在近景镜头中持续存在。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc2w3-probe",
+    "seen": "画面中可见约5-6只生物在追赶男孩。",
+    "evidence": [
+     10.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

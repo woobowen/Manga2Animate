@@ -1,0 +1,67 @@
+{
+ "key": "c83871905daa2d66098b8a0a42b54c0aa9c46b280f845f1869180a429f563b8e",
+ "tag": "R07/kick/J4-observe/s1c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7072,
+  "completion_tokens": 250,
+  "total_tokens": 7322,
+  "prompt_tokens_details": {
+   "cached_tokens": 6912
+  },
+  "prompt_cache_hit_tokens": 6912,
+  "prompt_cache_miss_tokens": 160
+ },
+ "elapsed_s": 5.52,
+ "n_images": 33,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.75, \"people\": [], \"props\": [\"灰色金属罐：1个，金属，灰色，居中旋转\"], \"scene\": \"白色背景，带线条和飞散碎片\", \"text\": \"无\"}, {\"t0\": 1.88, \"t1\": 4.0, \"people\": [\"男子A：棕发，西装领带，张嘴奔跑\", \"女孩：黑发双马尾，米色外套深色裙，站立面露担忧\", \"男子B：棕发，西装领带，蹲下抱头\"], \"props\": [\"巨大金属圆柱：1个，金属，灰色带裂纹，悬于女孩上方\", \"公文包：1个，深色，持于男子A手中\"], \"scene\": \"铺瓷砖的房间，天花板有裂纹\", \"text\": \"无\"}, {\"t0\": 4.12, \"t1\": 5.0, \"people\": [\"女孩：黑发，睁大双眼，流汗\"], \"props\": [], \"scene\": \"面部特写\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-13T05:32:40Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 1.75,
+    "people": [],
+    "props": [
+     "灰色金属罐：1个，金属，灰色，居中旋转"
+    ],
+    "scene": "白色背景，带线条和飞散碎片",
+    "text": "无"
+   },
+   {
+    "t0": 1.88,
+    "t1": 4.0,
+    "people": [
+     "男子A：棕发，西装领带，张嘴奔跑",
+     "女孩：黑发双马尾，米色外套深色裙，站立面露担忧",
+     "男子B：棕发，西装领带，蹲下抱头"
+    ],
+    "props": [
+     "巨大金属圆柱：1个，金属，灰色带裂纹，悬于女孩上方",
+     "公文包：1个，深色，持于男子A手中"
+    ],
+    "scene": "铺瓷砖的房间，天花板有裂纹",
+    "text": "无"
+   },
+   {
+    "t0": 4.12,
+    "t1": 5.0,
+    "people": [
+     "女孩：黑发，睁大双眼，流汗"
+    ],
+    "props": [],
+    "scene": "面部特写",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

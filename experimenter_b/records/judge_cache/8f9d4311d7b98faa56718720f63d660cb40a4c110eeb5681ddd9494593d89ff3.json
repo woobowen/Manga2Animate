@@ -1,0 +1,102 @@
+{
+ "key": "8f9d4311d7b98faa56718720f63d660cb40a4c110eeb5681ddd9494593d89ff3",
+ "tag": "R07/elf3/seam/s2c1->s3c2/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 465,
+  "total_tokens": 5232,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 7.84,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s2c1->s3c2\",\n  \"before\": {\n    \"people\": \"精灵女性，银色长发，紫瞳，尖耳，身穿紫黑色带白边的服饰。状态：极度惊恐，瞪眼张嘴，流汗。\",\n    \"objects\": \"无特定物品。\",\n    \"scene\": \"背景模糊，呈现暗色调。\"\n  },\n  \"after\": {\n    \"people\": \"黑发少年，蓝瞳，身穿蓝色镶白边的束腰上衣及黑裤，手持长剑。状态：奔跑中，表情慌张。\",\n    \"objects\": \"少年手中持有长剑，背景有大量蜥蜴型魔物及扬起的巨大沙尘。\",\n    \"scene\": \"户外泥土/沙地，背景晴朗。\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"NA\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前后段为不同人物（精灵与黑发少年），此切镜类型为反应转揭示，不要求同一人物延续，故评 NA。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"1\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段为精灵的惊恐反应，后段揭示她所看到的场景，即少年被魔物追逐。两段的动作与状态因果逻辑自然衔接。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"1\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"反应转揭示的转场，从因果逻辑上连接了前后段。前段人物视线向外产生期待感，后段展示外部追逐场面，空间逻辑成立。\"\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:16:54Z",
+ "parsed": {
+  "id": "elf3-s2c1->s3c2",
+  "before": {
+   "people": "精灵女性，银色长发，紫瞳，尖耳，身穿紫黑色带白边的服饰。状态：极度惊恐，瞪眼张嘴，流汗。",
+   "objects": "无特定物品。",
+   "scene": "背景模糊，呈现暗色调。"
+  },
+  "after": {
+   "people": "黑发少年，蓝瞳，身穿蓝色镶白边的束腰上衣及黑裤，手持长剑。状态：奔跑中，表情慌张。",
+   "objects": "少年手中持有长剑，背景有大量蜥蜴型魔物及扬起的巨大沙尘。",
+   "scene": "户外泥土/沙地，背景晴朗。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段为不同人物（精灵与黑发少年），此切镜类型为反应转揭示，不要求同一人物延续，故评 NA。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为精灵的惊恐反应，后段揭示她所看到的场景，即少年被魔物追逐。两段的动作与状态因果逻辑自然衔接。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "反应转揭示的转场，从因果逻辑上连接了前后段。前段人物视线向外产生期待感，后段展示外部追逐场面，空间逻辑成立。"
+   }
+  ],
+  "review_needed": false
+ }
+}

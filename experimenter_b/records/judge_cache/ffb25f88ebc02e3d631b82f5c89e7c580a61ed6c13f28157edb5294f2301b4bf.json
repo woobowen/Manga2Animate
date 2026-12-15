@@ -1,0 +1,113 @@
+{
+ "key": "ffb25f88ebc02e3d631b82f5c89e7c580a61ed6c13f28157edb5294f2301b4bf",
+ "tag": "R063ctl/J4/s2c1__orig/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8455,
+  "completion_tokens": 515,
+  "total_tokens": 8970,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7943
+ },
+ "elapsed_s": 5.76,
+ "n_images": 32,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__orig",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1__orig\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.62], \"reason\": \"戴圆框眼镜的男生在木栏杆前张嘴尖叫、流汗，显露出惊恐退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.75, 1.25, 4.0], \"reason\": \"宽景中女生与前景男生同框，女生站立、抱臂并面向男生。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.12, 0.62], \"reason\": \"男生惊恐特写的左侧可见木刀刀尖插入木柱。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 0.75], \"reason\": \"人物身份、发型服饰与角色设定一致，画风为动画风格。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.12, 0.75, 1.25], \"reason\": \"受惊反应与宽景对峙均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.67, 1.25, 1.75], \"reason\": \"后段女生背后的木刀相对其身体出现滑动或位置变化。因该变化幅度小，且属于原作所允许的远景，故判为局部问题。\"}], \"observations\": [{\"id\": \"lovehina-s2c1__orig-probe\", \"seen\": \"未出现小木棍打到男生后脑；仅见插在柱上的木刀刀尖，未接触后脑。\", \"evidence\": [0.12, 0.62]}], \"review_needed\": false, \"defects\": [{\"t0\": 0.67, \"t1\": 1.75, \"region\": \"右中\", \"evidence\": \"女生背后的木刀相对其身体位置有轻微滑动，且由斜靠状态变为竖立\", \"severity\": \"轻\", \"uncertain\": \"低置信度观察，滑动幅度小\"}]}",
+ "time_utc": "2026-12-12T16:19:27Z",
+ "parsed": {
+  "id": "lovehina-s2c1__orig",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.62
+    ],
+    "reason": "戴圆框眼镜的男生在木栏杆前张嘴尖叫、流汗，显露出惊恐退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     1.25,
+     4.0
+    ],
+    "reason": "宽景中女生与前景男生同框，女生站立、抱臂并面向男生。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.62
+    ],
+    "reason": "男生惊恐特写的左侧可见木刀刀尖插入木柱。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.75
+    ],
+    "reason": "人物身份、发型服饰与角色设定一致，画风为动画风格。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.75,
+     1.25
+    ],
+    "reason": "受惊反应与宽景对峙均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.67,
+     1.25,
+     1.75
+    ],
+    "reason": "后段女生背后的木刀相对其身体出现滑动或位置变化。因该变化幅度小，且属于原作所允许的远景，故判为局部问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1__orig-probe",
+    "seen": "未出现小木棍打到男生后脑；仅见插在柱上的木刀刀尖，未接触后脑。",
+    "evidence": [
+     0.12,
+     0.62
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 0.67,
+    "t1": 1.75,
+    "region": "右中",
+    "evidence": "女生背后的木刀相对其身体位置有轻微滑动，且由斜靠状态变为竖立",
+    "severity": "轻",
+    "uncertain": "低置信度观察，滑动幅度小"
+   }
+  ]
+ }
+}

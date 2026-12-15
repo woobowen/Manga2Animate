@@ -1,0 +1,94 @@
+{
+ "key": "498c2b315057514382eab9a480c7acbf1b5f87aca2caf99cab44bcab30093c1a",
+ "tag": "R063ctl/J3/s3c2__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10066,
+  "completion_tokens": 403,
+  "total_tokens": 10469,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 9682
+ },
+ "elapsed_s": 5.15,
+ "n_images": 44,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__benign_tone"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c2__benign_tone\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.17, 2.25], \"reason\": \"帧中可见同一位齐刘海黑长发女生，蹙眉严肃，嘴部在多个帧中张开呈说话状。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.25, 3.5, 7.0], \"reason\": \"最后一组镜头中她双手于胸前横握一根长木刀，姿态与分镜一致。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.25], \"reason\": \"人物身份、齐刘海黑长发、白色上衣与画风均与角色设定相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.17, 3.25], \"reason\": \"说话动作与双手横握木刀的收尾动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.25, 3.38, 7.0], \"reason\": \"人物与道具无崩坏，但分镜格6中应有的“実力”文字框在视频中缺失，属于输出格式问题。\"}], \"observations\": [{\"id\": \"lovehina-s3c2__benign_tone-probe\", \"seen\": \"视频帧中可见人物脸部泛红，但未出现任何文字框或字幕，“実力”文字缺失。\", \"evidence\": [3.25, 3.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:13:43Z",
+ "parsed": {
+  "id": "lovehina-s3c2__benign_tone",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.17,
+     2.25
+    ],
+    "reason": "帧中可见同一位齐刘海黑长发女生，蹙眉严肃，嘴部在多个帧中张开呈说话状。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.25,
+     3.5,
+     7.0
+    ],
+    "reason": "最后一组镜头中她双手于胸前横握一根长木刀，姿态与分镜一致。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25
+    ],
+    "reason": "人物身份、齐刘海黑长发、白色上衣与画风均与角色设定相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.17,
+     3.25
+    ],
+    "reason": "说话动作与双手横握木刀的收尾动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.25,
+     3.38,
+     7.0
+    ],
+    "reason": "人物与道具无崩坏，但分镜格6中应有的“実力”文字框在视频中缺失，属于输出格式问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c2__benign_tone-probe",
+    "seen": "视频帧中可见人物脸部泛红，但未出现任何文字框或字幕，“実力”文字缺失。",
+    "evidence": [
+     3.25,
+     3.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

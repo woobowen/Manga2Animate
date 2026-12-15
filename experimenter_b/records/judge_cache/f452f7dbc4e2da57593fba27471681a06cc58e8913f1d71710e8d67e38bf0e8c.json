@@ -1,0 +1,138 @@
+{
+ "key": "f452f7dbc4e2da57593fba27471681a06cc58e8913f1d71710e8d67e38bf0e8c",
+ "tag": "R02b/J1/repeat3/paper/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7058,
+  "total_tokens": 7503,
+  "completion_tokens": 445,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6055
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.85,
+ "n_images": 30,
+ "meta": {
+  "kind": "segment",
+  "video": "paper",
+  "segment": 2,
+  "frame_times": [
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75,
+   7.125,
+   7.625,
+   8.125,
+   8.625,
+   8.7083
+  ],
+  "variant": "J1",
+  "rep": "repeat3"
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.12, 4.75], \"reason\": \"眼镜男生在木柱旁瞪大眼、冒汗、咬牙，呈明显受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [4.88, 6.0], \"reason\": \"较宽视角中女生抱臂张口质问，男生背对镜头冒汗慌张，构成对峙。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [4.12, 6.38, 8.71], \"reason\": \"木刀先插在左侧木柱上，随后变成木片在男生头顶悬浮，并非擦脸插在脸旁木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [4.88, 8.71], \"reason\": \"人物身份与画风基本一致，但男生面部结构在部分帧略崩、表情僵硬。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [4.12, 6.38], \"reason\": \"受惊与对峙发生，但木刀结果动作错误，且木片悬浮不落。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [6.38, 8.71], \"reason\": \"木刀断成木片后凭空悬浮在头顶不消失，物体逻辑明显错误。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg2-probe\", \"seen\": \"视频后段出现多根木片在男生后脑上方悬浮，未接触后脑，也非插在柱上震动。\", \"evidence\": [6.38, 8.71]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T12:46:55Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.12,
+     4.75
+    ],
+    "reason": "眼镜男生在木柱旁瞪大眼、冒汗、咬牙，呈明显受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     4.88,
+     6.0
+    ],
+    "reason": "较宽视角中女生抱臂张口质问，男生背对镜头冒汗慌张，构成对峙。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     4.12,
+     6.38,
+     8.71
+    ],
+    "reason": "木刀先插在左侧木柱上，随后变成木片在男生头顶悬浮，并非擦脸插在脸旁木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     4.88,
+     8.71
+    ],
+    "reason": "人物身份与画风基本一致，但男生面部结构在部分帧略崩、表情僵硬。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     4.12,
+     6.38
+    ],
+    "reason": "受惊与对峙发生，但木刀结果动作错误，且木片悬浮不落。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     6.38,
+     8.71
+    ],
+    "reason": "木刀断成木片后凭空悬浮在头顶不消失，物体逻辑明显错误。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "视频后段出现多根木片在男生后脑上方悬浮，未接触后脑，也非插在柱上震动。",
+    "evidence": [
+     6.38,
+     8.71
+    ]
+   }
+  ],
+  "review_needed": true
+ },
+ "prompt_variant": "J1",
+ "sample_id": "repeat3",
+ "facts_version": "2",
+ "backfilled": true
+}

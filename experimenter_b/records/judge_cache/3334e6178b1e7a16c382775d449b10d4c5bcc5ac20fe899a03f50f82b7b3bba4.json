@@ -1,0 +1,101 @@
+{
+ "key": "3334e6178b1e7a16c382775d449b10d4c5bcc5ac20fe899a03f50f82b7b3bba4",
+ "tag": "R04/base/seam/s1c1->s2c1/J1-seam/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4219,
+  "completion_tokens": 487,
+  "total_tokens": 4706,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 251
+ },
+ "elapsed_s": 9.79,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1->s2c1\", \"before\": {\"people\": \"黑发齐刘海长发女生，穿白色短袖上衣与深灰百褶裙/袴；远景男生，黑短发戴圆框眼镜，穿白色上衣，在走廊栏杆后\", \"objects\": \"女生右手举木刀（竹刀），身旁悬挂深蓝色包\", \"scene\": \"木制走廊/屋檐下，背景有速度线\"}, \"after\": {\"people\": \"男生黑短发戴圆框眼镜，穿白色上衣，趴伏在木栏杆上，表情惊恐流汗；后帧出现黑发齐刘海长发女生，穿白衣深灰裙，抱臂站立\", \"objects\": \"木刀插在木柱上，女生腰侧/手边可见木刀柄\", \"scene\": \"木制走廊，木柱特写，背景为速度线/天空\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生黑发齐刘海、白衣深灰裙，后段B07女生同样服饰；后段男生黑短发圆眼镜白衣，与前段A01-A07背景远景男生一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.12], \"reason\": \"前段女生高举木刀准备挥下，后段B01木刀已插在木柱上，中间缺少挥击命中过程；但切镜类型为动作接反应，允许速度线转木柱特写，非严重矛盾。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"同一木制走廊场景，前段女生挥刀，后段男生在栏杆处受惊，B07反打交代两人位置，空间逻辑可接上。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:40:38Z",
+ "parsed": {
+  "id": "lovehina-s1c1->s2c1",
+  "before": {
+   "people": "黑发齐刘海长发女生，穿白色短袖上衣与深灰百褶裙/袴；远景男生，黑短发戴圆框眼镜，穿白色上衣，在走廊栏杆后",
+   "objects": "女生右手举木刀（竹刀），身旁悬挂深蓝色包",
+   "scene": "木制走廊/屋檐下，背景有速度线"
+  },
+  "after": {
+   "people": "男生黑短发戴圆框眼镜，穿白色上衣，趴伏在木栏杆上，表情惊恐流汗；后帧出现黑发齐刘海长发女生，穿白衣深灰裙，抱臂站立",
+   "objects": "木刀插在木柱上，女生腰侧/手边可见木刀柄",
+   "scene": "木制走廊，木柱特写，背景为速度线/天空"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生黑发齐刘海、白衣深灰裙，后段B07女生同样服饰；后段男生黑短发圆眼镜白衣，与前段A01-A07背景远景男生一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.12
+    ],
+    "reason": "前段女生高举木刀准备挥下，后段B01木刀已插在木柱上，中间缺少挥击命中过程；但切镜类型为动作接反应，允许速度线转木柱特写，非严重矛盾。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "同一木制走廊场景，前段女生挥刀，后段男生在栏杆处受惊，B07反打交代两人位置，空间逻辑可接上。"
+   }
+  ],
+  "review_needed": false
+ }
+}

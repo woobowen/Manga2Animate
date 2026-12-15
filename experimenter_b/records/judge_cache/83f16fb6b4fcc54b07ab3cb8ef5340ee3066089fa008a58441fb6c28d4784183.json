@@ -1,0 +1,47 @@
+{
+ "key": "83f16fb6b4fcc54b07ab3cb8ef5340ee3066089fa008a58441fb6c28d4784183",
+ "tag": "R063/SPEC/s3c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 487,
+  "total_tokens": 586,
+  "completion_tokens": 99,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 4.74,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"一把木刀\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：女性持握，1把，木，浅棕色\", \"t0\": 3.38, \"t1\": 7.0}, {\"spec\": \"一个小文本框\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:14:12Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "一把木刀",
+    "status": "CONSISTENT",
+    "quote": "木刀：女性持握，1把，木，浅棕色",
+    "t0": 3.38,
+    "t1": 7.0
+   },
+   {
+    "spec": "一个小文本框",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

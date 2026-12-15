@@ -1,0 +1,160 @@
+{
+ "key": "e3a0ef574aa2bebea9f456e772da380328c15186d8a87b7be807d3a0e94685e6",
+ "tag": "R061/escalate/seg/s2c1/P3_4fps_dense12/J3/e1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10781,
+  "total_tokens": 11304,
+  "completion_tokens": 523,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 9319
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 36.09,
+ "n_images": 47,
+ "prompt_variant": "J3",
+ "sample_id": "e1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P3_4fps_dense12",
+  "sample": "e1",
+  "frame_times": [
+   0.0,
+   0.0833,
+   0.125,
+   0.1667,
+   0.25,
+   0.3333,
+   0.375,
+   0.4167,
+   0.5,
+   0.5833,
+   0.625,
+   0.6667,
+   0.75,
+   0.8333,
+   0.875,
+   0.9167,
+   1.0,
+   1.0833,
+   1.125,
+   1.1667,
+   1.375,
+   1.625,
+   1.875,
+   2.125,
+   2.375,
+   2.5,
+   2.5833,
+   2.625,
+   2.6667,
+   2.75,
+   2.8333,
+   2.875,
+   2.9167,
+   3.0,
+   3.0833,
+   3.125,
+   3.1667,
+   3.25,
+   3.3333,
+   3.375,
+   3.4167,
+   3.5,
+   3.625,
+   3.875,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.08, 0.12, 0.17], \"reason\": \"F02-F04 中眼镜男生贴近栏杆，睁大眼睛、张大嘴，表情惊恐并有汗滴，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.83, 1.0, 2.12], \"reason\": \"F13、F17、F24 的宽景中，女生与眼镜男生同处画面，女生站立抱臂面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.12, 0.17, 0.25], \"reason\": \"F03、F04、F05 中，男生惊恐的脸旁可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 1.0, 3.0], \"reason\": \"人物身份、发型服饰与设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.08, 0.5, 1.0], \"reason\": \"受惊反应被拉近镜头并持续特写，随后切至女生抱臂对峙的宽景，动作完整。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.83, 1.0, 1.12], \"reason\": \"宽景中女生背后斜挎的木刀刀柄，在 F13 中显得朝向偏左，到 F14 又转为朝右，随后朝左；同时该木刀与男生后脑附近出现的一根木棍并排，疑似出现第二把道具。\"}], \"observations\": [{\"id\": \"lovehina-s2c1-probe\", \"seen\": \"宽景中男生后脑附近出现一根小木棍，随后向画面左上飞出（F13-F17）；未见明显打到后脑。\", \"evidence\": [1.0, 1.12, 1.38]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T15:38:17Z",
+ "parsed": {
+  "id": "lovehina-s2c1",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.08,
+     0.12,
+     0.17
+    ],
+    "reason": "F02-F04 中眼镜男生贴近栏杆，睁大眼睛、张大嘴，表情惊恐并有汗滴，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.83,
+     1.0,
+     2.12
+    ],
+    "reason": "F13、F17、F24 的宽景中，女生与眼镜男生同处画面，女生站立抱臂面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.17,
+     0.25
+    ],
+    "reason": "F03、F04、F05 中，男生惊恐的脸旁可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     1.0,
+     3.0
+    ],
+    "reason": "人物身份、发型服饰与设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.08,
+     0.5,
+     1.0
+    ],
+    "reason": "受惊反应被拉近镜头并持续特写，随后切至女生抱臂对峙的宽景，动作完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.83,
+     1.0,
+     1.12
+    ],
+    "reason": "宽景中女生背后斜挎的木刀刀柄，在 F13 中显得朝向偏左，到 F14 又转为朝右，随后朝左；同时该木刀与男生后脑附近出现的一根木棍并排，疑似出现第二把道具。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1-probe",
+    "seen": "宽景中男生后脑附近出现一根小木棍，随后向画面左上飞出（F13-F17）；未见明显打到后脑。",
+    "evidence": [
+     1.0,
+     1.12,
+     1.38
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

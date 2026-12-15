@@ -1,0 +1,99 @@
+{
+ "key": "81baf0fc4e3bef31982a99d91f588c6e887f010ab9e926252cd2489ff9b2882a",
+ "tag": "R07/elf3/seam/WHc1w1->WHc1w2/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4766,
+  "completion_tokens": 521,
+  "total_tokens": 5287,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 158
+ },
+ "elapsed_s": 7.92,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w1->WHc1w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "whole",
+  "frame_times": [
+   4.4583,
+   4.5833,
+   4.7083,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.2083,
+   5.25,
+   5.375,
+   5.5,
+   5.625,
+   5.75,
+   5.875,
+   6.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc1w1->WHc1w2\", \"before\": {\"people\": \"银发紫瞳精灵耳女性，穿紫色披风/露肩装；小棕色兽人（穿粉色格纹头巾）；A07出现一个举手视角（属于精灵）\", \"objects\": \"沙滩、棕榈叶、音符（A01-A06）；A07为悬崖剪影和伸出的右手\", \"scene\": \"A01-A06为白天沙滩，A07切换为悬崖视角/漫画格子\"}, \"after\": {\"people\": \"银发紫瞳精灵耳女性（紫色披风、浅紫裤）；小棕色兽人（粉色格纹头巾）；B02起出现深蓝发男性（蓝色上衣）从右向左移动\", \"objects\": \"B01-B07中为悬崖剪影、精灵伸出的右手、沙地\", \"scene\": \"白天沙滩，棕榈叶；B02起有男性高速移动\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [5.21], \"evidence_after\": [5.25], \"reason\": \"A07与B01为同一帧（举手视角），精灵的右手、紫色披风袖口一致；B02出现的深蓝发男性在漫画原作中即前段召唤的Kazuhiko，服饰与漫画页一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [5.08, 5.21], \"evidence_after\": [5.25, 5.38], \"reason\": \"A07和B01直接拼接为同一定格，动作无跳变；但A07之前（A01-A06）与A07之间景别和内容突然由精灵/兽人全身切换为悬崖剪影和手部，缺少过渡帧；B02起男性从右横穿画面，动作开始得较为突兀。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [5.21], \"evidence_after\": [5.25, 5.38], \"reason\": \"A07→B01是完全相同的画面延续，空间与转场逻辑接得上；B02-B07为同一悬崖视角下男性高速跑过，符合漫画分镜中连续动态的表现。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:29:00Z",
+ "parsed": {
+  "id": "elf3-WHc1w1->WHc1w2",
+  "before": {
+   "people": "银发紫瞳精灵耳女性，穿紫色披风/露肩装；小棕色兽人（穿粉色格纹头巾）；A07出现一个举手视角（属于精灵）",
+   "objects": "沙滩、棕榈叶、音符（A01-A06）；A07为悬崖剪影和伸出的右手",
+   "scene": "A01-A06为白天沙滩，A07切换为悬崖视角/漫画格子"
+  },
+  "after": {
+   "people": "银发紫瞳精灵耳女性（紫色披风、浅紫裤）；小棕色兽人（粉色格纹头巾）；B02起出现深蓝发男性（蓝色上衣）从右向左移动",
+   "objects": "B01-B07中为悬崖剪影、精灵伸出的右手、沙地",
+   "scene": "白天沙滩，棕榈叶；B02起有男性高速移动"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     5.21
+    ],
+    "evidence_after": [
+     5.25
+    ],
+    "reason": "A07与B01为同一帧（举手视角），精灵的右手、紫色披风袖口一致；B02出现的深蓝发男性在漫画原作中即前段召唤的Kazuhiko，服饰与漫画页一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     5.08,
+     5.21
+    ],
+    "evidence_after": [
+     5.25,
+     5.38
+    ],
+    "reason": "A07和B01直接拼接为同一定格，动作无跳变；但A07之前（A01-A06）与A07之间景别和内容突然由精灵/兽人全身切换为悬崖剪影和手部，缺少过渡帧；B02起男性从右横穿画面，动作开始得较为突兀。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     5.21
+    ],
+    "evidence_after": [
+     5.25,
+     5.38
+    ],
+    "reason": "A07→B01是完全相同的画面延续，空间与转场逻辑接得上；B02-B07为同一悬崖视角下男性高速跑过，符合漫画分镜中连续动态的表现。"
+   }
+  ],
+  "review_needed": false
+ }
+}

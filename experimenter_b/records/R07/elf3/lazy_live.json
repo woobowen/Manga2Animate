@@ -1,0 +1,206 @@
+{
+ "t_start": 1797136869.8460746,
+ "waves": [
+  {
+   "units": [
+    "s1c2",
+    "s2c3",
+    "s3c3"
+   ],
+   "verdicts": {
+    "s1c2": "PASS",
+    "s2c3": "PASS",
+    "s3c3": "PASS"
+   },
+   "escalated": [],
+   "calls": 9,
+   "cache_hits": 0,
+   "tokens": 83369,
+   "wall_s": 103.1
+  },
+  {
+   "units": [
+    "s1c2->s2c3",
+    "s2c3->s3c3"
+   ],
+   "verdicts": {
+    "s1c2->s2c3": "FAIL",
+    "s2c3->s3c3": "PASS"
+   },
+   "escalated": [],
+   "calls": 6,
+   "cache_hits": 0,
+   "tokens": 31070,
+   "wall_s": 53.9
+  },
+  {
+   "units": [
+    "s1c3"
+   ],
+   "verdicts": {
+    "s1c3": "PASS"
+   },
+   "escalated": [],
+   "calls": 3,
+   "cache_hits": 0,
+   "tokens": 26258,
+   "wall_s": 26.5
+  },
+  {
+   "units": [
+    "s1c3->s2c3"
+   ],
+   "verdicts": {
+    "s1c3->s2c3": "FAIL"
+   },
+   "escalated": [],
+   "calls": 3,
+   "cache_hits": 0,
+   "tokens": 15563,
+   "wall_s": 35.1
+  },
+  {
+   "units": [
+    "s1c1"
+   ],
+   "verdicts": {
+    "s1c1": "PASS"
+   },
+   "escalated": [],
+   "calls": 3,
+   "cache_hits": 0,
+   "tokens": 26818,
+   "wall_s": 31.9
+  },
+  {
+   "units": [
+    "s1c1->s2c3"
+   ],
+   "verdicts": {
+    "s1c1->s2c3": "FAIL"
+   },
+   "escalated": [],
+   "calls": 3,
+   "cache_hits": 0,
+   "tokens": 15873,
+   "wall_s": 38.3
+  },
+  {
+   "units": [
+    "s2c2"
+   ],
+   "verdicts": {
+    "s2c2": "PASS"
+   },
+   "escalated": [],
+   "calls": 3,
+   "cache_hits": 0,
+   "tokens": 29955,
+   "wall_s": 29.7
+  },
+  {
+   "units": [
+    "s1c2->s2c2",
+    "s2c2->s3c3"
+   ],
+   "verdicts": {
+    "s1c2->s2c2": "PASS",
+    "s2c2->s3c3": "PASS"
+   },
+   "escalated": [],
+   "calls": 6,
+   "cache_hits": 0,
+   "tokens": 31176,
+   "wall_s": 74.5
+  }
+ ],
+ "status": "QUALIFIED",
+ "path": [
+  "s1c2",
+  "s2c2",
+  "s3c3"
+ ],
+ "order": [
+  "s1c2",
+  "s2c3",
+  "s3c3",
+  "s1c2->s2c3",
+  "s2c3->s3c3",
+  "s1c3",
+  "s1c3->s2c3",
+  "s1c1",
+  "s1c1->s2c3",
+  "s2c2",
+  "s1c2->s2c2",
+  "s2c2->s3c3"
+ ],
+ "rounds": [
+  {
+   "path": [
+    "s1c2",
+    "s2c3",
+    "s3c3"
+   ],
+   "verified": [
+    "s1c2",
+    "s2c3",
+    "s3c3",
+    "s1c2->s2c3",
+    "s2c3->s3c3"
+   ]
+  },
+  {
+   "path": [
+    "s1c3",
+    "s2c3",
+    "s3c3"
+   ],
+   "verified": [
+    "s1c3",
+    "s1c3->s2c3"
+   ]
+  },
+  {
+   "path": [
+    "s1c1",
+    "s2c3",
+    "s3c3"
+   ],
+   "verified": [
+    "s1c1",
+    "s1c1->s2c3"
+   ]
+  },
+  {
+   "path": [
+    "s1c2",
+    "s2c2",
+    "s3c3"
+   ],
+   "verified": [
+    "s2c2",
+    "s1c2->s2c2",
+    "s2c2->s3c3"
+   ]
+  }
+ ],
+ "verdicts": {
+  "s1c2": "PASS",
+  "s2c3": "PASS",
+  "s3c3": "PASS",
+  "s1c2->s2c3": "FAIL",
+  "s2c3->s3c3": "PASS",
+  "s1c3": "PASS",
+  "s1c3->s2c3": "FAIL",
+  "s1c1": "PASS",
+  "s1c1->s2c3": "FAIL",
+  "s2c2": "PASS",
+  "s1c2->s2c2": "PASS",
+  "s2c2->s3c3": "PASS"
+ },
+ "prefilter_blocked": [],
+ "unverified_on_path": [],
+ "calls": 36,
+ "tokens": 260082,
+ "wall_s": 393.0
+}

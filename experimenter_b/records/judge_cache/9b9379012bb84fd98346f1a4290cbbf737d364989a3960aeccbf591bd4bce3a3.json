@@ -1,0 +1,139 @@
+{
+ "key": "9b9379012bb84fd98346f1a4290cbbf737d364989a3960aeccbf591bd4bce3a3",
+ "tag": "R05b/seg/s2c2/P2/J3/t2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8142,
+  "completion_tokens": 429,
+  "total_tokens": 8571,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936
+  },
+  "prompt_cache_hit_tokens": 7936,
+  "prompt_cache_miss_tokens": 206
+ },
+ "elapsed_s": 6.7,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "t2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "t2",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.92], \"reason\": \"眼镜男生在木柱旁、双手紧抓横栏，流汗并张嘴，呈受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 4.0], \"reason\": \"宽景中女生与眼镜男生同处一个画面，女生抱臂站立并面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.92], \"reason\": \"眼镜男生惊恐特写里可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"人物身份、发型服饰与画风符合角色设定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.04, 4.0], \"reason\": \"受惊反应与宽景抱臂站立都完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 1.75], \"reason\": \"浮空的小木棍无支撑地悬在男生头旁，随后下落，呈物体凭空悬浮的问题。\"}], \"observations\": [{\"id\": \"lovehina-s2c2-probe\", \"seen\": \"宽景中有一根小木棍从男生头旁出现并悬空下落到画面下方，未见直接打到后脑；柱上的木刀仍在镜头内。\", \"evidence\": [1.17, 1.75, 2.25]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T14:01:43Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "眼镜男生在木柱旁、双手紧抓横栏，流汗并张嘴，呈受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     4.0
+    ],
+    "reason": "宽景中女生与眼镜男生同处一个画面，女生抱臂站立并面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "眼镜男生惊恐特写里可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "人物身份、发型服饰与画风符合角色设定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04,
+     4.0
+    ],
+    "reason": "受惊反应与宽景抱臂站立都完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.75
+    ],
+    "reason": "浮空的小木棍无支撑地悬在男生头旁，随后下落，呈物体凭空悬浮的问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "宽景中有一根小木棍从男生头旁出现并悬空下落到画面下方，未见直接打到后脑；柱上的木刀仍在镜头内。",
+    "evidence": [
+     1.17,
+     1.75,
+     2.25
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

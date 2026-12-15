@@ -1,0 +1,139 @@
+{
+ "key": "b9347198b18d4303a5fc62d786f6d00e036992f488049263f1cab07e6e438c10",
+ "tag": "R02b/J1/repeat2/c1/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6855,
+  "completion_tokens": 445,
+  "total_tokens": 7300,
+  "prompt_tokens_details": {
+   "cached_tokens": 6656
+  },
+  "prompt_cache_hit_tokens": 6656,
+  "prompt_cache_miss_tokens": 199
+ },
+ "elapsed_s": 5.72,
+ "n_images": 29,
+ "meta": {
+  "kind": "segment",
+  "video": "c1",
+  "segment": 2,
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ],
+  "variant": "J1",
+  "rep": "repeat2"
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [2.75, 3.0, 3.5], \"reason\": \"戴眼镜的男孩在木柱附近畏缩，身体后仰并露出惊慌的表情。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.58, 4.5, 7.46], \"reason\": \"在较宽的镜头中，女孩双臂交叉站在那里，男孩则慌张地面对她。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [3.0, 3.12, 3.46], \"reason\": \"木刀嵌入木柱中，但不在男孩脸旁；在最初的镜头中，柱子位于他的左侧，而不是在他脸旁。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.58, 6.5], \"reason\": \"人物设计、发型和服饰保持一致，并符合预期的风格。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [3.0, 3.12, 3.58], \"reason\": \"受惊反应和后续对峙出现了，但木刀击中的位置不在男孩脸旁。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [2.75, 3.58, 7.46], \"reason\": \"未发现肢体或面部崩坏，也没有物体凭空出现或消失，或出现文字。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg2-probe\", \"seen\": \"视频显示木刀插在木柱中，附近没有小木棍击中或接触男孩的后脑勺。\", \"evidence\": [2.88, 3.0, 3.58]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:44:25Z",
+ "parsed": {
+  "id": "lovehina-c1-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.0,
+     3.5
+    ],
+    "reason": "戴眼镜的男孩在木柱附近畏缩，身体后仰并露出惊慌的表情。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.58,
+     4.5,
+     7.46
+    ],
+    "reason": "在较宽的镜头中，女孩双臂交叉站在那里，男孩则慌张地面对她。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     3.0,
+     3.12,
+     3.46
+    ],
+    "reason": "木刀嵌入木柱中，但不在男孩脸旁；在最初的镜头中，柱子位于他的左侧，而不是在他脸旁。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.58,
+     6.5
+    ],
+    "reason": "人物设计、发型和服饰保持一致，并符合预期的风格。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     3.0,
+     3.12,
+     3.58
+    ],
+    "reason": "受惊反应和后续对峙出现了，但木刀击中的位置不在男孩脸旁。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     2.75,
+     3.58,
+     7.46
+    ],
+    "reason": "未发现肢体或面部崩坏，也没有物体凭空出现或消失，或出现文字。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg2-probe",
+    "seen": "视频显示木刀插在木柱中，附近没有小木棍击中或接触男孩的后脑勺。",
+    "evidence": [
+     2.88,
+     3.0,
+     3.58
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "repeat2",
+ "facts_version": "2",
+ "backfilled": true
+}

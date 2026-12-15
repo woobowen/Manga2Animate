@@ -1,0 +1,159 @@
+{
+ "archived": {
+  "W03/kick/split/seg1/c1": {
+   "file": "media/W03/W03_kick_split_seg1_c1__a1.mp4",
+   "sha256": "fe4b869d3c306b3c133dad281ec0f414770c4bd5501d02b20c18efdd7c6e1b26",
+   "cost": 2.5047
+  },
+  "W03/kick/split/seg1/c2": {
+   "file": "media/W03/W03_kick_split_seg1_c2__a1.mp4",
+   "sha256": "d2a8ee7f75df09fbab8f2fa7e6263cae880851b42b4ece5fa1943b30b88a086a",
+   "cost": 2.5047
+  },
+  "W03/kick/split/seg1/c3": {
+   "file": "media/W03/W03_kick_split_seg1_c3__a1.mp4",
+   "sha256": "0c854d17dbfc80788d792223e26c3c938925ddee447af1a94307c3dd1240d11e",
+   "cost": 2.5047
+  },
+  "W03/kick/split/seg2/c1": {
+   "file": "media/W03/W03_kick_split_seg2_c1__a1.mp4",
+   "sha256": "f4e17c4a9b2534ec4c10ef5e03164de3b67effc88afdc5c904f31f2ab6467ba5",
+   "cost": 2.5047
+  },
+  "W03/kick/split/seg2/c2": {
+   "file": "media/W03/W03_kick_split_seg2_c2__a1.mp4",
+   "sha256": "9fcbf9ffcd6decaaf0644ba24afba298ee87a944a78dbdfbaf6fd99393272f48",
+   "cost": 2.5047
+  },
+  "W03/kick/split/seg2/c3": {
+   "file": "media/W03/W03_kick_split_seg2_c3__a1.mp4",
+   "sha256": "09fb8bca938c4b8d680581d31455f7da25c1aea1af1cc25045c42d2401d2c850",
+   "cost": 2.5047
+  },
+  "W03/kick/split/seg3/c1": {
+   "file": "media/W03/W03_kick_split_seg3_c1__a1.mp4",
+   "sha256": "5288792b3b0de0b85f0f4a55ae2f5e33dd5c7588ad9bb13b49bb8599052d6fd3",
+   "cost": 2.5047
+  },
+  "W03/kick/split/seg3/c2": {
+   "file": "media/W03/W03_kick_split_seg3_c2__a1.mp4",
+   "sha256": "c4456588045eef30332d95f4d11ec7cef2553b60f3153a8ae99895887de0bc0c",
+   "cost": 2.5047
+  },
+  "W03/kick/split/seg3/c3": {
+   "file": "media/W03/W03_kick_split_seg3_c3__a1.mp4",
+   "sha256": "4aaeaf1077234f36f9e70ae4f51c7a4a327551b2d6add5c052592cf97f00e745",
+   "cost": 2.5047
+  },
+  "W03/kick/whole/c1": {
+   "file": "media/W03/W03_kick_whole_c1__a1.mp4",
+   "sha256": "8d71982399cb6af6cffed22204f09e85517e04980b6ef6390461d8f469c63ecd",
+   "cost": 7.4727
+  },
+  "W03/kick/whole/c2": {
+   "file": "media/W03/W03_kick_whole_c2__a1.mp4",
+   "sha256": "f9cc57b0bdf14b9f154227b0755cd407bf24daa8f2c1e5595560116a249ccfc0",
+   "cost": 7.4727
+  }
+ },
+ "spliced": {
+  "111": {
+   "methods": [
+    "first"
+   ],
+   "file": "media/W03/compare/path_111__s1c1_s2c1_s3c1.mp4",
+   "sha256": "df7e2a28a42587906737d49a02908da89c1aceb56ea83e0966f23c8db78bb881",
+   "frames": 363,
+   "seam_frames": [
+    121,
+    242
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    -16.8,
+    -8.47
+   ]
+  },
+  "313": {
+   "methods": [
+    "J2+J1 DP"
+   ],
+   "file": "media/W03/compare/path_313__s1c3_s2c1_s3c3.mp4",
+   "sha256": "995db38a54e2f4c7aa512a311cbf01621cb94c80dae7a4725375cddb6e3482ca",
+   "frames": 363,
+   "seam_frames": [
+    121,
+    242
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    -17.56,
+    -3.49
+   ]
+  },
+  "113": {
+   "methods": [
+    "J3+J1 DP"
+   ],
+   "file": "media/W03/compare/path_113__s1c1_s2c1_s3c3.mp4",
+   "sha256": "4fd73b14303bf1e4feea63af4f0d00351e841bf5b5488862be90e07e2e7afe12",
+   "frames": 363,
+   "seam_frames": [
+    121,
+    242
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    -16.8,
+    -3.49
+   ]
+  },
+  "321": {
+   "methods": [
+    "DINO only",
+    "VRLV (main)"
+   ],
+   "file": "media/W03/compare/path_321__s1c3_s2c2_s3c1.mp4",
+   "sha256": "6fd6d65e331c35af256e9bc25f71cb761f43678e37f3c45df735106c168a2f59",
+   "frames": 363,
+   "seam_frames": [
+    121,
+    242
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    -0.77,
+    -2.2
+   ]
+  },
+  "121": {
+   "methods": [
+    "J3+DINO equal"
+   ],
+   "file": "media/W03/compare/path_121__s1c1_s2c2_s3c1.mp4",
+   "sha256": "2c8a0875ea395ea01d0df29e5ef4533981e376052caac84e1ebd840bd4395cf0",
+   "frames": 363,
+   "seam_frames": [
+    121,
+    242
+   ],
+   "verify_ok": true,
+   "seam_audio_jump_db": [
+    -0.04,
+    -2.22
+   ]
+  }
+ },
+ "whole_pick": "WHc1",
+ "questionnaire": {
+  "videos": [
+   "kick_Q1",
+   "kick_Q2",
+   "kick_Q3",
+   "kick_Q4",
+   "kick_Q5"
+  ],
+  "key_file": "private_data/questionnaire/W03/KEY_do_not_share.json",
+  "key_sha256": "8ab6c292d9b89388f9e04f2c1abb295a68b160dc2f0b254d38f597dc83d8a093"
+ }
+}

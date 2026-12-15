@@ -1,0 +1,121 @@
+{
+ "key": "f8aedb69d527a04268be513dc2823f03015eb6a1704a1e3ddc2a1a6636f2b1e4",
+ "tag": "R02/seam/23/c2->c1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4188,
+  "completion_tokens": 532,
+  "total_tokens": 4720,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4188
+ },
+ "elapsed_s": 6.93,
+ "n_images": 17,
+ "meta": {
+  "step": "seams",
+  "from_seg": 2,
+  "a": "c2",
+  "b": "c1",
+  "same_video": false,
+  "frame_times": [
+   7.1667,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.7917,
+   7.9167,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25
+  ],
+  "tail_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.167_n0172.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.292_n0175.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.417_n0178.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.542_n0181.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.667_n0184.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.792_n0187.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c2/seg2/S_tail_0.75s_8fps/t007.917_n0190.jpg"
+  ],
+  "head_files": [
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.500_n0180.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.625_n0183.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.750_n0186.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t007.875_n0189.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t008.000_n0192.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t008.125_n0195.jpg",
+   "/home/dev/workspace/m2a/cv-m2a/private_data/review/R02/frames/c1/seg3/S_head_0.75s_8fps/t008.250_n0198.jpg"
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-seam23-c2-c1\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣，深蓝/黑色百褶裙，双臂交叉，背后斜挎木刀；男生：黑色短发，眼镜，白色上衣，背对镜头，左手扶木柱、右手抬起\", \"objects\": \"木刀（斜挎在女生背后）；木柱/木结构（男生扶靠）；男生眼镜\", \"scene\": \"户外/半户外，淡白色背景，可见木结构\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色上衣（仅上半身可见），手持木刀\", \"objects\": \"木刀（女生手持，位于画面左侧）\", \"scene\": \"户外，蓝天白云背景，淡去木结构\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [7.17, 7.92], \"evidence_after\": [7.5, 8.25], \"reason\": \"前段A01-A07和后段B01-B07中的女生均为黑色长直发齐刘海、白色上衣，发型和上半身服饰一致；男生在前段可见白上衣、眼镜、黑色短发，后段按允许男生不入镜，不扣分。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [7.17, 7.92], \"evidence_after\": [7.5, 8.25], \"reason\": \"前段女生双臂交叉、木刀斜挎在背后，后段女生双手握木刀举于身前，木刀由背后斜挎变为手持；对峙转特写允许换角度和淡去背景，但木刀状态有明显跳变，属可察觉但不严重的问题。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [7.17, 7.92], \"evidence_after\": [7.5, 8.25], \"reason\": \"前段为男生背对女生、女生面对男生的对峙空间，后段切为女生近景特写，符合“对峙转特写”的切镜类型；背景由淡白木结构变为蓝天白云，属允许的淡去背景，但木刀从背后变到手中使空间动作逻辑有轻微不连续。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T12:40:02Z",
+ "parsed": {
+  "id": "lovehina-seam23-c2-c1",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，白色上衣，深蓝/黑色百褶裙，双臂交叉，背后斜挎木刀；男生：黑色短发，眼镜，白色上衣，背对镜头，左手扶木柱、右手抬起",
+   "objects": "木刀（斜挎在女生背后）；木柱/木结构（男生扶靠）；男生眼镜",
+   "scene": "户外/半户外，淡白色背景，可见木结构"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，白色上衣（仅上半身可见），手持木刀",
+   "objects": "木刀（女生手持，位于画面左侧）",
+   "scene": "户外，蓝天白云背景，淡去木结构"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前段A01-A07和后段B01-B07中的女生均为黑色长直发齐刘海、白色上衣，发型和上半身服饰一致；男生在前段可见白上衣、眼镜、黑色短发，后段按允许男生不入镜，不扣分。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前段女生双臂交叉、木刀斜挎在背后，后段女生双手握木刀举于身前，木刀由背后斜挎变为手持；对峙转特写允许换角度和淡去背景，但木刀状态有明显跳变，属可察觉但不严重的问题。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.5,
+     8.25
+    ],
+    "reason": "前段为男生背对女生、女生面对男生的对峙空间，后段切为女生近景特写，符合“对峙转特写”的切镜类型；背景由淡白木结构变为蓝天白云，属允许的淡去背景，但木刀从背后变到手中使空间动作逻辑有轻微不连续。"
+   }
+  ],
+  "review_needed": true
+ },
+ "prompt_variant": "J1-seam",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

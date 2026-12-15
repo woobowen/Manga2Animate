@@ -1,0 +1,942 @@
+{
+ "rows": [
+  {
+   "video": "c1",
+   "segment": 1,
+   "rep": "a",
+   "key": "f8fb8e871557214c9eacc91fe9a87c7a886d86a2f1ee306bc49ad0325873cd49",
+   "usage": {
+    "prompt_tokens": 6299,
+    "completion_tokens": 431,
+    "total_tokens": 6730,
+    "prompt_tokens_details": {
+     "cached_tokens": 6144
+    },
+    "prompt_cache_hit_tokens": 6144,
+    "prompt_cache_miss_tokens": 155
+   },
+   "elapsed_s": 7.06,
+   "q": 0.6667,
+   "items": {
+    "人物与画风": 0.5,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS",
+    "lovehina-S1-F3": "PASS"
+   }
+  },
+  {
+   "video": "c1",
+   "segment": 1,
+   "rep": "b",
+   "key": "d554ebd5c38ef433fd119da56f1c12cd06c6fa202f32d0ed205497ccbbb23bad",
+   "usage": {
+    "prompt_tokens": 6299,
+    "completion_tokens": 533,
+    "total_tokens": 6832,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 6043
+   },
+   "elapsed_s": 6.24,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS",
+    "lovehina-S1-F3": "PASS"
+   }
+  },
+  {
+   "video": "c1",
+   "segment": 1,
+   "rep": "c",
+   "key": "b9d2211d9046fcbd4c64c0595107651f8a6b1e84a1d5d053fe13bf4eef7bbca8",
+   "usage": {
+    "prompt_tokens": 6299,
+    "total_tokens": 6957,
+    "completion_tokens": 658,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 5276
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "elapsed_s": 24.65,
+   "q": 1.0,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 1.0
+   },
+   "facts": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS",
+    "lovehina-S1-F3": "PASS"
+   }
+  },
+  {
+   "video": "c1",
+   "segment": 2,
+   "rep": "a",
+   "key": "b25b07abfe81d08aa925b10eae4b614b9700154eec3865a8f5dc9be2e3783fa2",
+   "usage": {
+    "prompt_tokens": 7004,
+    "completion_tokens": 402,
+    "total_tokens": 7406,
+    "prompt_tokens_details": {
+     "cached_tokens": 6784
+    },
+    "prompt_cache_hit_tokens": 6784,
+    "prompt_cache_miss_tokens": 220
+   },
+   "elapsed_s": 7.76,
+   "q": 1.0,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 1.0
+   },
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "PASS"
+   }
+  },
+  {
+   "video": "c1",
+   "segment": 2,
+   "rep": "b",
+   "key": "43688e093169d2c28a0b4b0c5ac15db037159d3038e383276fdc7f2053d24809",
+   "usage": {
+    "prompt_tokens": 7004,
+    "completion_tokens": 463,
+    "total_tokens": 7467,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 6748
+   },
+   "elapsed_s": 6.15,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "PASS"
+   }
+  },
+  {
+   "video": "c1",
+   "segment": 2,
+   "rep": "c",
+   "key": "91a8adac33b9a337c65fdbb27b2df0443d41b62cf33b9dfe9dde550ff95c7d4d",
+   "usage": {
+    "prompt_tokens": 7004,
+    "total_tokens": 7419,
+    "completion_tokens": 415,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 5863
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "elapsed_s": 19.84,
+   "q": 1.0,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 1.0
+   },
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "PASS"
+   }
+  },
+  {
+   "video": "c1",
+   "segment": 3,
+   "rep": "a",
+   "key": "5218fa32ac8a3ba4e09992f4f7e9a883eb152046136dd248fb229004e5cf4896",
+   "usage": {
+    "prompt_tokens": 9121,
+    "completion_tokens": 305,
+    "total_tokens": 9426,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 8865
+   },
+   "elapsed_s": 6.3,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "video": "c1",
+   "segment": 3,
+   "rep": "b",
+   "key": "06e7175199894bfdf61b4cc1195718232ba683652d3cd8439897264dabde7903",
+   "usage": {
+    "prompt_tokens": 9121,
+    "completion_tokens": 350,
+    "total_tokens": 9471,
+    "prompt_tokens_details": {
+     "cached_tokens": 8960
+    },
+    "prompt_cache_hit_tokens": 8960,
+    "prompt_cache_miss_tokens": 161
+   },
+   "elapsed_s": 5.46,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "video": "c1",
+   "segment": 3,
+   "rep": "c",
+   "key": "28be2d8c9a97cdd0f691d63f06255cd82bcbcfd86eeac26527132b83b8542db8",
+   "usage": {
+    "prompt_tokens": 9121,
+    "completion_tokens": 347,
+    "total_tokens": 9468,
+    "prompt_tokens_details": {
+     "cached_tokens": 8960
+    },
+    "prompt_cache_hit_tokens": 8960,
+    "prompt_cache_miss_tokens": 161
+   },
+   "elapsed_s": 5.48,
+   "q": 1.0,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 1.0
+   },
+   "facts": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "video": "c2",
+   "segment": 1,
+   "rep": "a",
+   "key": "9a039ba3555f9f10f51b0897fa9f068bd2c626e828ac066ea5bfeb3c390a5937",
+   "usage": {
+    "prompt_tokens": 6502,
+    "total_tokens": 6907,
+    "completion_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 6400,
+     "image_tokens": 5468
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "elapsed_s": 47.34,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS",
+    "lovehina-S1-F3": "PASS"
+   }
+  },
+  {
+   "video": "c2",
+   "segment": 1,
+   "rep": "b",
+   "key": "11d3fe9b1949da0d1b7967e65bb190cb2a03023306bf29d235419b72f8e542a6",
+   "usage": {
+    "prompt_tokens": 6502,
+    "total_tokens": 7007,
+    "completion_tokens": 505,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 5468
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "elapsed_s": 49.06,
+   "q": 1.0,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 1.0
+   },
+   "facts": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS",
+    "lovehina-S1-F3": "PASS"
+   }
+  },
+  {
+   "video": "c2",
+   "segment": 1,
+   "rep": "c",
+   "key": "9bdbcd59942286867a9b89ddc51f997d2a3dcc6e92fb706de412bf444f2886fc",
+   "usage": {
+    "prompt_tokens": 6502,
+    "completion_tokens": 339,
+    "total_tokens": 6841,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 6246
+   },
+   "elapsed_s": 5.47,
+   "q": 1.0,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 1.0
+   },
+   "facts": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS",
+    "lovehina-S1-F3": "PASS"
+   }
+  },
+  {
+   "video": "c2",
+   "segment": 2,
+   "rep": "a",
+   "key": "e719e8ed0aa9913f2d1465cf48d39b95664897fab0ff48dc74d9f75ac186bfbd",
+   "usage": {
+    "prompt_tokens": 6192,
+    "total_tokens": 6621,
+    "completion_tokens": 429,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 5095
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "elapsed_s": 47.62,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "NA"
+   }
+  },
+  {
+   "video": "c2",
+   "segment": 2,
+   "rep": "b",
+   "key": "1084a36c4b4a75203b0ae00fc7a853ae4e3a0552b99afd89d43575e5a1164f2f",
+   "usage": {
+    "prompt_tokens": 6192,
+    "completion_tokens": 442,
+    "total_tokens": 6634,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 5936
+   },
+   "elapsed_s": 5.63,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "FAIL"
+   }
+  },
+  {
+   "video": "c2",
+   "segment": 2,
+   "rep": "c",
+   "key": "e0fcffaed5495a9ce55c459e33ddec4f0788bfc0d281f5adad5c832a1d17e92e",
+   "usage": {
+    "prompt_tokens": 6192,
+    "completion_tokens": 401,
+    "total_tokens": 6593,
+    "prompt_tokens_details": {
+     "cached_tokens": 6016
+    },
+    "prompt_cache_hit_tokens": 6016,
+    "prompt_cache_miss_tokens": 176
+   },
+   "elapsed_s": 16.98,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "PASS"
+   }
+  },
+  {
+   "video": "c2",
+   "segment": 3,
+   "rep": "a",
+   "key": "cf376c88fc76e9ab847c22fdea17447b9355487732d44f587a13833974f90121",
+   "usage": {
+    "prompt_tokens": 9527,
+    "completion_tokens": 398,
+    "total_tokens": 9925,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 9271
+   },
+   "elapsed_s": 8.79,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "video": "c2",
+   "segment": 3,
+   "rep": "b",
+   "key": "341a446f36717f9117734df4e24d2dc771ec3190f821bbaacdd67f96ea2d3761",
+   "usage": {
+    "prompt_tokens": 9527,
+    "completion_tokens": 483,
+    "total_tokens": 10010,
+    "prompt_tokens_details": {
+     "cached_tokens": 9344
+    },
+    "prompt_cache_hit_tokens": 9344,
+    "prompt_cache_miss_tokens": 183
+   },
+   "elapsed_s": 6.5,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "video": "c2",
+   "segment": 3,
+   "rep": "c",
+   "key": "11c936de7f6281f345ada9b36464cb2bf996d85400b234efbba817d797729d47",
+   "usage": {
+    "prompt_tokens": 9527,
+    "total_tokens": 9870,
+    "completion_tokens": 343,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 8324
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "elapsed_s": 19.9,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "video": "paper",
+   "segment": 1,
+   "rep": "a",
+   "key": "47739c9aa2944586e512901deef971bee4c89183ef4eca89f17ea6be03422b27",
+   "usage": {
+    "prompt_tokens": 6705,
+    "completion_tokens": 478,
+    "total_tokens": 7183,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 6449
+   },
+   "elapsed_s": 6.24,
+   "q": 1.0,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 1.0
+   },
+   "facts": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS",
+    "lovehina-S1-F3": "PASS"
+   }
+  },
+  {
+   "video": "paper",
+   "segment": 1,
+   "rep": "b",
+   "key": "e034635b293e96c7793a699f6211a3835ea1920304654b24c458fb8b85d319d2",
+   "usage": {
+    "prompt_tokens": 6705,
+    "total_tokens": 7146,
+    "completion_tokens": 441,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 5660
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "elapsed_s": 29.8,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS",
+    "lovehina-S1-F3": "PASS"
+   }
+  },
+  {
+   "video": "paper",
+   "segment": 1,
+   "rep": "c",
+   "key": "7e8f7166a016d08bd7c3f23ab1f10eb26f459a9e72daf2906d18fa89c565a8fd",
+   "usage": {
+    "prompt_tokens": 6705,
+    "total_tokens": 7230,
+    "completion_tokens": 525,
+    "prompt_tokens_details": {
+     "cached_tokens": 6656,
+     "image_tokens": 5660
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "elapsed_s": 31.88,
+   "q": 1.0,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 1.0
+   },
+   "facts": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS",
+    "lovehina-S1-F3": "PASS"
+   }
+  },
+  {
+   "video": "paper",
+   "segment": 2,
+   "rep": "a",
+   "key": "d29ca5f7bac4762f4122d544ca3ab92bd79b140b09b27a1e108f8ed361d04573",
+   "usage": {
+    "prompt_tokens": 7207,
+    "completion_tokens": 369,
+    "total_tokens": 7576,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 6951
+   },
+   "elapsed_s": 5.56,
+   "q": 1.0,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 1.0
+   },
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "PASS"
+   }
+  },
+  {
+   "video": "paper",
+   "segment": 2,
+   "rep": "b",
+   "key": "b2606243192ee492c844be8abee2945efa0e7218f3ad0daf224710b4742551c9",
+   "usage": {
+    "prompt_tokens": 7207,
+    "total_tokens": 7693,
+    "completion_tokens": 486,
+    "prompt_tokens_details": {
+     "cached_tokens": 256,
+     "image_tokens": 6055
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "elapsed_s": 23.64,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "FAIL"
+   }
+  },
+  {
+   "video": "paper",
+   "segment": 2,
+   "rep": "c",
+   "key": "14a5f853b17db02ffcf8b0a5dbf56fdc30936424a890f86713457b180469c3f4",
+   "usage": {
+    "prompt_tokens": 7207,
+    "total_tokens": 7587,
+    "completion_tokens": 380,
+    "prompt_tokens_details": {
+     "cached_tokens": 7168,
+     "image_tokens": 6055
+    },
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+     "reasoning_tokens": 0
+    }
+   },
+   "elapsed_s": 23.53,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "PASS"
+   }
+  },
+  {
+   "video": "paper",
+   "segment": 3,
+   "rep": "a",
+   "key": "f31c95bcf62ef5c1251a59fdf7f01e3485dc91ea2239fc1a9fc1009b75c4017e",
+   "usage": {
+    "prompt_tokens": 8309,
+    "completion_tokens": 390,
+    "total_tokens": 8699,
+    "prompt_tokens_details": {
+     "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 8053
+   },
+   "elapsed_s": 5.61,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "video": "paper",
+   "segment": 3,
+   "rep": "b",
+   "key": "34992301e5ea8ca3dfc762ef4217e77e9308e6b6cfbf1eae63bf93ebd8720bb6",
+   "usage": {
+    "prompt_tokens": 8309,
+    "completion_tokens": 370,
+    "total_tokens": 8679,
+    "prompt_tokens_details": {
+     "cached_tokens": 8064
+    },
+    "prompt_cache_hit_tokens": 8064,
+    "prompt_cache_miss_tokens": 245
+   },
+   "elapsed_s": 5.39,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "video": "paper",
+   "segment": 3,
+   "rep": "c",
+   "key": "f6e28a8e145ed5324e3936647c11137efd2d033d2b59eeee31bb6ff279f0e139",
+   "usage": {
+    "prompt_tokens": 8309,
+    "completion_tokens": 392,
+    "total_tokens": 8701,
+    "prompt_tokens_details": {
+     "cached_tokens": 8064
+    },
+    "prompt_cache_hit_tokens": 8064,
+    "prompt_cache_miss_tokens": 245
+   },
+   "elapsed_s": 6.93,
+   "q": 0.8333,
+   "items": {
+    "人物与画风": 1.0,
+    "动作完成": 1.0,
+    "画面完整性": 0.5
+   },
+   "facts": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  }
+ ],
+ "units": [
+  {
+   "video": "c1",
+   "segment": 1,
+   "q_samples": [
+    0.6667,
+    0.8333,
+    1.0
+   ],
+   "q_mean": 0.8333,
+   "q_range": 0.3333,
+   "facts_unanimous": 3,
+   "n_facts": 3,
+   "majority": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS",
+    "lovehina-S1-F3": "PASS"
+   }
+  },
+  {
+   "video": "c1",
+   "segment": 2,
+   "q_samples": [
+    1.0,
+    0.8333,
+    1.0
+   ],
+   "q_mean": 0.9444,
+   "q_range": 0.1667,
+   "facts_unanimous": 3,
+   "n_facts": 3,
+   "majority": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "PASS"
+   }
+  },
+  {
+   "video": "c1",
+   "segment": 3,
+   "q_samples": [
+    0.8333,
+    0.8333,
+    1.0
+   ],
+   "q_mean": 0.8889,
+   "q_range": 0.1667,
+   "facts_unanimous": 2,
+   "n_facts": 2,
+   "majority": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "video": "c2",
+   "segment": 1,
+   "q_samples": [
+    0.8333,
+    1.0,
+    1.0
+   ],
+   "q_mean": 0.9444,
+   "q_range": 0.1667,
+   "facts_unanimous": 3,
+   "n_facts": 3,
+   "majority": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS",
+    "lovehina-S1-F3": "PASS"
+   }
+  },
+  {
+   "video": "c2",
+   "segment": 2,
+   "q_samples": [
+    0.8333,
+    0.8333,
+    0.8333
+   ],
+   "q_mean": 0.8333,
+   "q_range": 0.0,
+   "facts_unanimous": 2,
+   "n_facts": 3,
+   "majority": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "UNKNOWN"
+   }
+  },
+  {
+   "video": "c2",
+   "segment": 3,
+   "q_samples": [
+    0.8333,
+    0.8333,
+    0.8333
+   ],
+   "q_mean": 0.8333,
+   "q_range": 0.0,
+   "facts_unanimous": 2,
+   "n_facts": 2,
+   "majority": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "video": "paper",
+   "segment": 1,
+   "q_samples": [
+    1.0,
+    0.8333,
+    1.0
+   ],
+   "q_mean": 0.9444,
+   "q_range": 0.1667,
+   "facts_unanimous": 3,
+   "n_facts": 3,
+   "majority": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS",
+    "lovehina-S1-F3": "PASS"
+   }
+  },
+  {
+   "video": "paper",
+   "segment": 2,
+   "q_samples": [
+    1.0,
+    0.8333,
+    0.8333
+   ],
+   "q_mean": 0.8889,
+   "q_range": 0.1667,
+   "facts_unanimous": 2,
+   "n_facts": 3,
+   "majority": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "PASS"
+   }
+  },
+  {
+   "video": "paper",
+   "segment": 3,
+   "q_samples": [
+    0.8333,
+    0.8333,
+    0.8333
+   ],
+   "q_mean": 0.8333,
+   "q_range": 0.0,
+   "facts_unanimous": 2,
+   "n_facts": 2,
+   "majority": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  }
+ ]
+}

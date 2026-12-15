@@ -1,0 +1,102 @@
+{
+ "key": "7ed4a0daa37e236e2e2695ebfc5739a79c9dd57e807fbe1636e520e0b3a0a9a4",
+ "tag": "R07/kick/seam/s2c1->s3c2/J1/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4458,
+  "completion_tokens": 392,
+  "total_tokens": 4850,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4458
+ },
+ "elapsed_s": 6.03,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s1",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c1->s3c2\", \"before\": {\"people\": \"女孩，黑色双马尾，浅米色立领运动外套，表情震惊，汗滴可见\", \"objects\": \"无可见圆柱体（仅面部特写）\", \"scene\": \"高速运动线背景，无明确空间参照\"}, \"after\": {\"people\": \"未露全身，仅见棕色系带登山靴和深灰长裤\", \"objects\": \"无可见圆柱体或女孩（仅靴子特写）\", \"scene\": \"浅灰地面，带运动模糊\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"UNKNOWN\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段仅见女孩眼部与黑发，后段仅见靴子和裤腿，无共同可见特征可判定是否为同一人服饰延续\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为女孩察觉险情的静止面部特写，后段直接切入下踩的靴子，省略了男生起脚与女孩反应过程，属漫画式省帧可接受但动作衔接略跳\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"UNKNOWN\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段特写无空间参照，后段仅见局部地面，无法确认女孩与圆柱体相对位置是否一致\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:02:59Z",
+ "parsed": {
+  "id": "kick-s2c1->s3c2",
+  "before": {
+   "people": "女孩，黑色双马尾，浅米色立领运动外套，表情震惊，汗滴可见",
+   "objects": "无可见圆柱体（仅面部特写）",
+   "scene": "高速运动线背景，无明确空间参照"
+  },
+  "after": {
+   "people": "未露全身，仅见棕色系带登山靴和深灰长裤",
+   "objects": "无可见圆柱体或女孩（仅靴子特写）",
+   "scene": "浅灰地面，带运动模糊"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段仅见女孩眼部与黑发，后段仅见靴子和裤腿，无共同可见特征可判定是否为同一人服饰延续"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为女孩察觉险情的静止面部特写，后段直接切入下踩的靴子，省略了男生起脚与女孩反应过程，属漫画式省帧可接受但动作衔接略跳"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "UNKNOWN",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段特写无空间参照，后段仅见局部地面，无法确认女孩与圆柱体相对位置是否一致"
+   }
+  ],
+  "review_needed": true
+ }
+}

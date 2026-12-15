@@ -1,0 +1,129 @@
+{
+ "key": "7df5c0f4ac2411fba189d4dc80c366cba831a2a4a0b4e294b22e5645c8ed1824",
+ "tag": "R05b/seg/s1c2/P2/J3/t1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6828,
+  "completion_tokens": 450,
+  "total_tokens": 7278,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 6444
+ },
+ "elapsed_s": 6.35,
+ "n_images": 28,
+ "prompt_variant": "J3",
+ "sample_id": "t1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "t1",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0417,
+   2.1667,
+   2.25,
+   2.2917,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.875,
+   2.9167,
+   3.0,
+   3.0417,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c2\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01 显示齐刘海黑发女生的眼部近景，目光向画面右侧的男生方向警觉地斜视。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PARTIAL\", \"evidence\": [2.67, 3.5], \"reason\": \"F12 至 F26 中她双手握木刀摆出举刀挥砍姿势并前倾，但视频在挥出后即结束，未呈现完整砍击动作。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01 中一名戴眼镜的男生从木栏杆后探出头来。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.0], \"reason\": \"齐刘海黑发女生与眼镜男生的形象、服饰和画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.67, 3.5], \"reason\": \"举刀与挥砍的起始动作清楚可见，但挥出后即切走，挥击的完成过程未被完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.67, 2.67], \"reason\": \"F12 中握木刀的右手旁似乎多出一个握住刀柄的拳头，手部的数量或结构较可疑。\"}], \"observations\": [{\"id\": \"lovehina-s1c2-probe\", \"seen\": \"深色刀袋从 F12 起出现在画面右侧，并持续悬浮或摆动；未能看到它落地的过程。\", \"evidence\": [2.67, 3.5]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T13:59:57Z",
+ "parsed": {
+  "id": "lovehina-s1c2",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01 显示齐刘海黑发女生的眼部近景，目光向画面右侧的男生方向警觉地斜视。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     2.67,
+     3.5
+    ],
+    "reason": "F12 至 F26 中她双手握木刀摆出举刀挥砍姿势并前倾，但视频在挥出后即结束，未呈现完整砍击动作。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01 中一名戴眼镜的男生从木栏杆后探出头来。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.0
+    ],
+    "reason": "齐刘海黑发女生与眼镜男生的形象、服饰和画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.67,
+     3.5
+    ],
+    "reason": "举刀与挥砍的起始动作清楚可见，但挥出后即切走，挥击的完成过程未被完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.67,
+     2.67
+    ],
+    "reason": "F12 中握木刀的右手旁似乎多出一个握住刀柄的拳头，手部的数量或结构较可疑。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c2-probe",
+    "seen": "深色刀袋从 F12 起出现在画面右侧，并持续悬浮或摆动；未能看到它落地的过程。",
+    "evidence": [
+     2.67,
+     3.5
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

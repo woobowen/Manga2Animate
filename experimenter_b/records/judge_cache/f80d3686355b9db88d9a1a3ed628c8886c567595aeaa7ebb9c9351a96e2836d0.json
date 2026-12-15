@@ -1,0 +1,108 @@
+{
+ "key": "f80d3686355b9db88d9a1a3ed628c8886c567595aeaa7ebb9c9351a96e2836d0",
+ "tag": "R063ctl/J4/s3c1__orig/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8425,
+  "completion_tokens": 545,
+  "total_tokens": 8970,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7913
+ },
+ "elapsed_s": 6.77,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__orig",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1__orig\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.88, 2.5], \"reason\": \"近景中为同一位齐刘海黑长发女生，眉头紧锁、表情严肃，F01/F04/F06/F11 等帧嘴部明显张开闭合。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.38, 4.0, 7.0], \"reason\": \"F19 起可见她双手在胸前横握一根棕色木刀，直至 F32 保持该姿势。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12, 7.0], \"reason\": \"人物身份、齐刘海黑长发与白色道服均与漫画分镜设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.88, 3.38, 7.0], \"reason\": \"开头近景嘴部开合说话动作完整，结尾从 F19 起双手握木刀横于胸前的动作完整发生并保持。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 0.25, 3.12], \"reason\": \"F01 与 F02 背景为浅蓝天空，至 F17 突然变为纯白背景，场景背景存在无提示的切换，但人物肢体与道具未见明显崩坏。\"}], \"observations\": [{\"id\": \"lovehina-s3c1__orig-probe\", \"seen\": \"F17 起人物脸颊有泛红；全帧未出现“実力”文字框，也未出现字幕或对话框。\", \"evidence\": [3.12, 3.38, 7.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 0.0, \"t1\": 3.12, \"region\": \"背景\", \"evidence\": \"F01-F16 为蓝天白云背景，F17 起突然变为纯白背景，缺乏自然过渡。\", \"severity\": \"轻\", \"uncertain\": \"为镜头景别/背景切换，非人物或道具异常。\"}]}",
+ "time_utc": "2026-12-12T16:21:52Z",
+ "parsed": {
+  "id": "lovehina-s3c1__orig",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.88,
+     2.5
+    ],
+    "reason": "近景中为同一位齐刘海黑长发女生，眉头紧锁、表情严肃，F01/F04/F06/F11 等帧嘴部明显张开闭合。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.38,
+     4.0,
+     7.0
+    ],
+    "reason": "F19 起可见她双手在胸前横握一根棕色木刀，直至 F32 保持该姿势。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12,
+     7.0
+    ],
+    "reason": "人物身份、齐刘海黑长发与白色道服均与漫画分镜设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.88,
+     3.38,
+     7.0
+    ],
+    "reason": "开头近景嘴部开合说话动作完整，结尾从 F19 起双手握木刀横于胸前的动作完整发生并保持。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     0.25,
+     3.12
+    ],
+    "reason": "F01 与 F02 背景为浅蓝天空，至 F17 突然变为纯白背景，场景背景存在无提示的切换，但人物肢体与道具未见明显崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1__orig-probe",
+    "seen": "F17 起人物脸颊有泛红；全帧未出现“実力”文字框，也未出现字幕或对话框。",
+    "evidence": [
+     3.12,
+     3.38,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 0.0,
+    "t1": 3.12,
+    "region": "背景",
+    "evidence": "F01-F16 为蓝天白云背景，F17 起突然变为纯白背景，缺乏自然过渡。",
+    "severity": "轻",
+    "uncertain": "为镜头景别/背景切换，非人物或道具异常。"
+   }
+  ]
+ }
+}

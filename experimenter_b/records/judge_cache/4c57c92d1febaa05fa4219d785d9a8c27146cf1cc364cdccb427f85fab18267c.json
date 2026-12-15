@@ -1,0 +1,94 @@
+{
+ "key": "4c57c92d1febaa05fa4219d785d9a8c27146cf1cc364cdccb427f85fab18267c",
+ "tag": "R063ctl/SPEC/s2c3__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 583,
+  "completion_tokens": 464,
+  "total_tokens": 1047,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 455
+ },
+ "elapsed_s": 2.69,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__benign_tone"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 3: 一根木柱\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一根水平木栏杆\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一把木剑的剑尖\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"戴圆框眼镜\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 3: 惊恐表情，圆点状睁大的眼睛和汗滴\", \"status\": \"CONSISTENT\", \"quote\": \"表情由闭眼咬牙变为睁大眼睛张嘴惊恐\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 4: 一把木剑\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一根小棍\", \"status\": \"CONSISTENT\", \"quote\": \"木棍：1根，木质，浅棕色，被女性扛在右肩\", \"t0\": 0.92, \"t1\": 4.0}, {\"spec\": \"clip 4: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"戴眼镜\", \"t0\": 0.92, \"t1\": 4.0}, {\"spec\": \"clip 4: 刺猬头竖起，一根小棍打在后脑勺\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:29:06Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: 一根木柱",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一根水平木栏杆",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一把木剑的剑尖",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "戴圆框眼镜",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: 惊恐表情，圆点状睁大的眼睛和汗滴",
+    "status": "CONSISTENT",
+    "quote": "表情由闭眼咬牙变为睁大眼睛张嘴惊恐",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 4: 一把木剑",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一根小棍",
+    "status": "CONSISTENT",
+    "quote": "木棍：1根，木质，浅棕色，被女性扛在右肩",
+    "t0": 0.92,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "戴眼镜",
+    "t0": 0.92,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: 刺猬头竖起，一根小棍打在后脑勺",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

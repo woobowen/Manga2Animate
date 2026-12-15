@@ -1,0 +1,66 @@
+{
+ "key": "db93e542554a66ea1f235fd0b7ed2886c882e2681e7f7cc69ce6402b78ce998e",
+ "tag": "R07/elf3/SPEC/s2c3/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 554,
+  "completion_tokens": 273,
+  "total_tokens": 827,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 426
+ },
+ "elapsed_s": 2.46,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 3 (elf) shock close-up: exactly one drop of sweat drips down her cheek\", \"status\": \"NOT_OBSERVED\", \"quote\": \"表情为惊讶、冒汗、屏息\", \"t0\": 1.42, \"t1\": 5.0}, {\"spec\": \"Character 3 (elf): long straight silver-white hair with neat bangs and longer sidelocks\", \"status\": \"CONSISTENT\", \"quote\": \"长直银发\", \"t0\": 1.42, \"t1\": 5.0}, {\"spec\": \"Character 3 (elf): fair skin\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"Character 3 (elf): purple eyes\", \"status\": \"CONSISTENT\", \"quote\": \"紫瞳\", \"t0\": 1.42, \"t1\": 5.0}, {\"spec\": \"Character 3 (elf): prominent pointed elf ears\", \"status\": \"CONSISTENT\", \"quote\": \"尖耳\", \"t0\": 1.42, \"t1\": 5.0}]}",
+ "time_utc": "2026-12-13T05:45:50Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 3 (elf) shock close-up: exactly one drop of sweat drips down her cheek",
+    "status": "NOT_OBSERVED",
+    "quote": "表情为惊讶、冒汗、屏息",
+    "t0": 1.42,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 3 (elf): long straight silver-white hair with neat bangs and longer sidelocks",
+    "status": "CONSISTENT",
+    "quote": "长直银发",
+    "t0": 1.42,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 3 (elf): fair skin",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "Character 3 (elf): purple eyes",
+    "status": "CONSISTENT",
+    "quote": "紫瞳",
+    "t0": 1.42,
+    "t1": 5.0
+   },
+   {
+    "spec": "Character 3 (elf): prominent pointed elf ears",
+    "status": "CONSISTENT",
+    "quote": "尖耳",
+    "t0": 1.42,
+    "t1": 5.0
+   }
+  ]
+ }
+}

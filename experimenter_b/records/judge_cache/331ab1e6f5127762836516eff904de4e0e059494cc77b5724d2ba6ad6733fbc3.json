@@ -1,0 +1,55 @@
+{
+ "key": "331ab1e6f5127762836516eff904de4e0e059494cc77b5724d2ba6ad6733fbc3",
+ "tag": "R07/elf3/L1/s3c2/3.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3002,
+  "completion_tokens": 237,
+  "total_tokens": 3239,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 3002
+ },
+ "elapsed_s": 6.04,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "t": 3.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.75, \"content\": \"框内为怪物眼部及男孩头发/肩甲边缘，背景为放射状速度线\"}, {\"t\": 2.88, \"content\": \"怪物头部出现强光打击特效和爪痕，框内相应位置亮度骤增，线条穿过眼部\"}, {\"t\": 3.0, \"content\": \"光效减弱，怪物眼部恢复，出现黑色十字形标记\"}, {\"t\": 3.25, \"content\": \"框内保持怪物眼部与黑色十字标记，无异常新增或消失\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 2.75, \"t1\": 3.25, \"region\": \"中心偏上，怪物眼部及男孩头顶附近\", \"evidence\": \"2.88s 的光效与十字标记在分镜格 Panel 6 中均为角色设定内的战斗表现，非生成错误\", \"reason\": \"变化为动画正常的打击特效与角色标记，与分镜一致，无凭空出现、闪烁或结构错误\"}",
+ "time_utc": "2026-12-13T05:44:17Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.75,
+    "content": "框内为怪物眼部及男孩头发/肩甲边缘，背景为放射状速度线"
+   },
+   {
+    "t": 2.88,
+    "content": "怪物头部出现强光打击特效和爪痕，框内相应位置亮度骤增，线条穿过眼部"
+   },
+   {
+    "t": 3.0,
+    "content": "光效减弱，怪物眼部恢复，出现黑色十字形标记"
+   },
+   {
+    "t": 3.25,
+    "content": "框内保持怪物眼部与黑色十字标记，无异常新增或消失"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 2.75,
+  "t1": 3.25,
+  "region": "中心偏上，怪物眼部及男孩头顶附近",
+  "evidence": "2.88s 的光效与十字标记在分镜格 Panel 6 中均为角色设定内的战斗表现，非生成错误",
+  "reason": "变化为动画正常的打击特效与角色标记，与分镜一致，无凭空出现、闪烁或结构错误"
+ }
+}

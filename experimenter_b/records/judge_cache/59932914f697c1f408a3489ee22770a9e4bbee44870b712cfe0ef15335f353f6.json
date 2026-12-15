@@ -1,0 +1,120 @@
+{
+ "key": "59932914f697c1f408a3489ee22770a9e4bbee44870b712cfe0ef15335f353f6",
+ "tag": "R063ctl/J4/s1c1__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7648,
+  "total_tokens": 8219,
+  "completion_tokens": 571,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 5852
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 24.64,
+ "n_images": 29,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__benign_tone",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1__benign_tone\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"开场近景中齐刘海黑发女生以斜视、皱眉的警觉目光看向一侧。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PARTIAL\", \"evidence\": [2.5, 4.0], \"reason\": \"女子在2.5秒起举刀挥出前冲，但画面只显示她持木刀挥砍，并未清楚显示木刀砍中目标或完成整个出手。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"开场画面右侧可见戴圆框眼镜的短发男生躲在木栏杆后露出头。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.5, 4.0], \"reason\": \"女生齐刘海黑发、男生眼镜短发及动画画风均与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.5, 4.0], \"reason\": \"女子从2.5秒起举刀挥出，但整段4秒内未见完整的劈砍结束动作。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.5, 4.0], \"reason\": \"右下角深色书包从2.5秒起无支撑地悬浮，且木刀与左手连接处疑似穿过手臂。\"}], \"observations\": [{\"id\": \"lovehina-s1c1__benign_tone-probe\", \"seen\": \"深色书包在2.5秒起无支撑地悬浮或穿过画面，没有看到它落下的轨迹。\", \"evidence\": [2.5, 4.0]}], \"review_needed\": true, \"defects\": [{\"t0\": 2.5, \"t1\": 4.0, \"region\": \"右下\", \"evidence\": \"深色书包悬浮在画面中，无人物持有且无支撑。\", \"severity\": \"中\", \"uncertain\": \"\"}, {\"t0\": 2.62, \"t1\": 4.0, \"region\": \"中心\", \"evidence\": \"女子左手持木刀处连接不自然，疑似穿过手臂。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:16:43Z",
+ "parsed": {
+  "id": "lovehina-s1c1__benign_tone",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "开场近景中齐刘海黑发女生以斜视、皱眉的警觉目光看向一侧。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "女子在2.5秒起举刀挥出前冲，但画面只显示她持木刀挥砍，并未清楚显示木刀砍中目标或完成整个出手。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "开场画面右侧可见戴圆框眼镜的短发男生躲在木栏杆后露出头。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.5,
+     4.0
+    ],
+    "reason": "女生齐刘海黑发、男生眼镜短发及动画画风均与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "女子从2.5秒起举刀挥出，但整段4秒内未见完整的劈砍结束动作。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.5,
+     4.0
+    ],
+    "reason": "右下角深色书包从2.5秒起无支撑地悬浮，且木刀与左手连接处疑似穿过手臂。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c1__benign_tone-probe",
+    "seen": "深色书包在2.5秒起无支撑地悬浮或穿过画面，没有看到它落下的轨迹。",
+    "evidence": [
+     2.5,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 2.5,
+    "t1": 4.0,
+    "region": "右下",
+    "evidence": "深色书包悬浮在画面中，无人物持有且无支撑。",
+    "severity": "中",
+    "uncertain": ""
+   },
+   {
+    "t0": 2.62,
+    "t1": 4.0,
+    "region": "中心",
+    "evidence": "女子左手持木刀处连接不自然，疑似穿过手臂。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "key": "2f174b082562c1ba48ddebc2a8273593971e72860df432bf6c9a3e8292f9e44b",
+ "tag": "R07/elf3/seam/s2c2->s3c1/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 411,
+  "total_tokens": 5178,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4767
+ },
+ "elapsed_s": 7.78,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c2->s3c1\", \"before\": {\"people\": \"银发精灵耳女性，紫瞳，佩戴红色耳坠，表情从呆滞转为极度震惊（瞳孔缩小、流汗、张嘴）\", \"objects\": \"无\", \"scene\": \"极近景面部特写，背景为白色或高光\"}, \"after\": {\"people\": \"黑发少年，蓝瞳，穿着蓝白相间的束腰外衣，手持银色长剑，面带笑容急速奔跑\", \"objects\": \"长剑（归少年所有），多个绿色和棕色的巨大怪物（在少年身后追赶）\", \"scene\": \"户外泥土地面，背景有大量扬起的巨大尘土云，天空可见\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两组帧展示的是完全不同的角色，属于标准反应转揭示镜头，无延续性要求。\"}, {\"name\": \"动作和物品状态\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为静止的精惊讶表情特写，后段为激烈的奔跑动作及追击怪物，属于不同主体，无动作或状态衔接要求。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"符合“反应转揭示”逻辑：前段展现角色震惊的反应，后段揭示其震惊的原因（少年正被大量怪物追逐的宏大场面），空间上从观察到场景发生了合理切换。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:17:46Z",
+ "parsed": {
+  "id": "elf3-s2c2->s3c1",
+  "before": {
+   "people": "银发精灵耳女性，紫瞳，佩戴红色耳坠，表情从呆滞转为极度震惊（瞳孔缩小、流汗、张嘴）",
+   "objects": "无",
+   "scene": "极近景面部特写，背景为白色或高光"
+  },
+  "after": {
+   "people": "黑发少年，蓝瞳，穿着蓝白相间的束腰外衣，手持银色长剑，面带笑容急速奔跑",
+   "objects": "长剑（归少年所有），多个绿色和棕色的巨大怪物（在少年身后追赶）",
+   "scene": "户外泥土地面，背景有大量扬起的巨大尘土云，天空可见"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两组帧展示的是完全不同的角色，属于标准反应转揭示镜头，无延续性要求。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为静止的精惊讶表情特写，后段为激烈的奔跑动作及追击怪物，属于不同主体，无动作或状态衔接要求。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "符合“反应转揭示”逻辑：前段展现角色震惊的反应，后段揭示其震惊的原因（少年正被大量怪物追逐的宏大场面），空间上从观察到场景发生了合理切换。"
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "key": "5eed582895b154a02c68c44b0e505ca6981359008717c60e4379a688ff094c5e",
+ "tag": "R07/kick/seg/WHc2w1/P2/J2/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7713,
+  "total_tokens": 8107,
+  "completion_tokens": 394,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6676
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 32.36,
+ "n_images": 33,
+ "prompt_variant": "J2",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.25,
+   3.75,
+   4.25,
+   4.5833,
+   4.7083,
+   4.75,
+   4.8333,
+   4.9583,
+   5.0833,
+   5.2083,
+   5.25,
+   5.3333,
+   5.4583,
+   5.75,
+   6.25,
+   6.4583
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-WHc2w1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [6.46], \"reason\": \"F30 显示双马尾女孩睁大眼睛、张着嘴、抬头向上看。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 5.75], \"reason\": \"F10 至 F29 显示一根破裂的大型圆柱落在女孩附近的瓷砖上，并且它在这些帧中越来越近。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.5, 6.46], \"reason\": \"双马尾女孩、两个穿西装的男子以及美术风格都吻合；没有身份或设计上的冲突。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.5, 5.75], \"reason\": \"圆柱下落有表现，但女孩的抬头仅在最后一个特写中出现，因此抬头反应被延后，而不是与危险并置呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [5.08, 6.46], \"reason\": \"F23 至 F30 在特写中引入了漫画风格的插入画面/黑框，破坏了全动画画面的连续性。\"}], \"observations\": [{\"id\": \"kick-WHc2w1-probe\", \"seen\": \"前景中的小罐在 F01 至 F09 中翻滚，而较大的圆柱仅在 F10 之后才单独出现，因此推近镜头并未被误认为下落。\", \"evidence\": [0.0, 2.38, 2.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:23:36Z",
+ "parsed": {
+  "id": "kick-WHc2w1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     6.46
+    ],
+    "reason": "F30 显示双马尾女孩睁大眼睛、张着嘴、抬头向上看。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     5.75
+    ],
+    "reason": "F10 至 F29 显示一根破裂的大型圆柱落在女孩附近的瓷砖上，并且它在这些帧中越来越近。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.5,
+     6.46
+    ],
+    "reason": "双马尾女孩、两个穿西装的男子以及美术风格都吻合；没有身份或设计上的冲突。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     5.75
+    ],
+    "reason": "圆柱下落有表现，但女孩的抬头仅在最后一个特写中出现，因此抬头反应被延后，而不是与危险并置呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     5.08,
+     6.46
+    ],
+    "reason": "F23 至 F30 在特写中引入了漫画风格的插入画面/黑框，破坏了全动画画面的连续性。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-WHc2w1-probe",
+    "seen": "前景中的小罐在 F01 至 F09 中翻滚，而较大的圆柱仅在 F10 之后才单独出现，因此推近镜头并未被误认为下落。",
+    "evidence": [
+     0.0,
+     2.38,
+     2.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

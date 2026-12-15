@@ -1,0 +1,105 @@
+{
+ "key": "08cfbdead572111aba203a88f42cb0ba3a85749831071eb196dc7562eaabb97e",
+ "tag": "R07/elf3/seam/WHc2w1->WHc2w2/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4766,
+  "total_tokens": 5195,
+  "completion_tokens": 429,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 32.9,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc2w1->WHc2w2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0833,
+   4.2083,
+   4.3333,
+   4.4583,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc2w1->WHc2w2\", \"before\": {\"people\": \"银发精灵耳女性（紫黑色披风、浅紫色内衬），以及一只棕色小兽（无衣物）\", \"objects\": \"小兽周围有音符符号\", \"scene\": \"蓝天、沙滩、棕榈叶的户外场景\"}, \"after\": {\"people\": \"画面右侧可见一只肤色手（穿紫色袖口），左上方远处有黑影（看似人影与一只小兽）\", \"objects\": \"巨大白色岩石或悬崖边缘\", \"scene\": \"白色岩石边缘，背景为速度线特效\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [3.71, 4.46], \"evidence_after\": [4.5, 5.25], \"reason\": \"前段有银发精灵和棕色小兽，后段仅露出手臂（紫色袖口）和远处剪影。虽然漫画对应同一个精灵角色，但视频帧中未直接展示脸部与主要服饰，视觉上存在人物信息的明显跳跃但不算完全矛盾。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [3.71, 4.46], \"evidence_after\": [4.5, 5.25], \"reason\": \"前段精灵是坐姿并伸出一根手指（指引动作），小兽在律动；后段突然变为一只手抓着岩石边缘的特写，动作状态完全不连贯。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [3.71, 4.46], \"evidence_after\": [4.5, 5.25], \"reason\": \"前段为开阔的沙滩户外，后段变为白色悬崖边缘并带有强烈速度线，空间环境发生了突变，缺乏合理的转场过渡。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:31:43Z",
+ "parsed": {
+  "id": "elf3-WHc2w1->WHc2w2",
+  "before": {
+   "people": "银发精灵耳女性（紫黑色披风、浅紫色内衬），以及一只棕色小兽（无衣物）",
+   "objects": "小兽周围有音符符号",
+   "scene": "蓝天、沙滩、棕榈叶的户外场景"
+  },
+  "after": {
+   "people": "画面右侧可见一只肤色手（穿紫色袖口），左上方远处有黑影（看似人影与一只小兽）",
+   "objects": "巨大白色岩石或悬崖边缘",
+   "scene": "白色岩石边缘，背景为速度线特效"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     3.71,
+     4.46
+    ],
+    "evidence_after": [
+     4.5,
+     5.25
+    ],
+    "reason": "前段有银发精灵和棕色小兽，后段仅露出手臂（紫色袖口）和远处剪影。虽然漫画对应同一个精灵角色，但视频帧中未直接展示脸部与主要服饰，视觉上存在人物信息的明显跳跃但不算完全矛盾。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     3.71,
+     4.46
+    ],
+    "evidence_after": [
+     4.5,
+     5.25
+    ],
+    "reason": "前段精灵是坐姿并伸出一根手指（指引动作），小兽在律动；后段突然变为一只手抓着岩石边缘的特写，动作状态完全不连贯。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     3.71,
+     4.46
+    ],
+    "evidence_after": [
+     4.5,
+     5.25
+    ],
+    "reason": "前段为开阔的沙滩户外，后段变为白色悬崖边缘并带有强烈速度线，空间环境发生了突变，缺乏合理的转场过渡。"
+   }
+  ],
+  "review_needed": true
+ }
+}

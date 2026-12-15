@@ -1,0 +1,45 @@
+{
+ "key": "818563f2196dbad68c964a7f5d8b9e48b2f14a8cc7a688371e4f0f41fe82a03f",
+ "tag": "R063ctl/L1/s2c2__benign_zoom/1.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3139,
+  "total_tokens": 3277,
+  "completion_tokens": 138,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2621
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 8.49,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__benign_zoom",
+  "t": 1.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.75, \"content\": \"木柱上插着一根木棍，背景有速度线\"}], \"verdict\": \"LEGAL\", \"t0\": 0.75, \"t1\": 1.25, \"region\": \"左中区域\", \"evidence\": \"0.75-0.88秒可见木棍插在柱子上，1.00秒切换为男主角背影与成濑川奈留对话的镜头，1.25秒有木棍掉落到男主角头上\", \"reason\": \"这属于动画中正常的镜头切换与剧情动作表现，并非生成错误\"}",
+ "time_utc": "2026-12-12T16:26:57Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.75,
+    "content": "木柱上插着一根木棍，背景有速度线"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 0.75,
+  "t1": 1.25,
+  "region": "左中区域",
+  "evidence": "0.75-0.88秒可见木棍插在柱子上，1.00秒切换为男主角背影与成濑川奈留对话的镜头，1.25秒有木棍掉落到男主角头上",
+  "reason": "这属于动画中正常的镜头切换与剧情动作表现，并非生成错误"
+ }
+}

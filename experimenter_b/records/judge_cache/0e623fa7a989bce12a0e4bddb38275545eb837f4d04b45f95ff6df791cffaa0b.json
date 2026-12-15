@@ -1,0 +1,167 @@
+{
+ "key": "0e623fa7a989bce12a0e4bddb38275545eb837f4d04b45f95ff6df791cffaa0b",
+ "tag": "R02/segment/paper/seg2/P2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7058,
+  "completion_tokens": 571,
+  "total_tokens": 7629,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152
+  },
+  "prompt_cache_hit_tokens": 1152,
+  "prompt_cache_miss_tokens": 5906
+ },
+ "elapsed_s": 7.42,
+ "n_images": 30,
+ "meta": {
+  "step": "segments",
+  "video": "paper",
+  "segment": 2,
+  "plan": "P2",
+  "n_frames": 28,
+  "frame_times": [
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75,
+   7.125,
+   7.625,
+   8.125,
+   8.625,
+   8.7083
+  ],
+  "key_times": [
+   4.0417,
+   4.875,
+   6.25
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.0, 4.12, 4.25, 4.38, 4.5, 4.62, 4.75, 4.88], \"reason\": \"眼镜男生在木柱旁惊恐退缩，紧抓栏杆，看到木刀插在柱上后表情惊惧。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [5.0, 5.12, 5.25, 5.38, 5.62, 5.75, 5.88, 6.0], \"reason\": \"较宽视角中女生抱臂质问，男生背对镜头流汗慌张。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [4.0, 4.12, 4.25, 4.38, 4.5, 4.62, 4.75, 4.88, 6.12, 6.25, 6.38, 6.5], \"reason\": \"木刀擦过男生脸颊，插在木柱上，未击中他本人。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.0, 5.0], \"reason\": \"人物身份、眼镜、发型、水手服式校服与画风均与原漫画设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [4.0, 4.12, 4.25, 5.0], \"reason\": \"受惊反应、木刀擦脸插柱、女生抱臂对峙等关键动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [6.12, 6.25, 6.38, 6.5], \"reason\": \"木刀插在柱上后，又有断裂木棍凭空从男生头顶弹出并持续悬浮，明显异常。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg2-probe\", \"seen\": \"未出现小木棍打到男生后脑；出现木刀插柱后，男生头顶上方悬浮断裂木棍，无实际接触。\", \"evidence\": [6.12, 6.25, 6.38, 6.5]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T12:37:50Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.0,
+     4.12,
+     4.25,
+     4.38,
+     4.5,
+     4.62,
+     4.75,
+     4.88
+    ],
+    "reason": "眼镜男生在木柱旁惊恐退缩，紧抓栏杆，看到木刀插在柱上后表情惊惧。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     5.0,
+     5.12,
+     5.25,
+     5.38,
+     5.62,
+     5.75,
+     5.88,
+     6.0
+    ],
+    "reason": "较宽视角中女生抱臂质问，男生背对镜头流汗慌张。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     4.0,
+     4.12,
+     4.25,
+     4.38,
+     4.5,
+     4.62,
+     4.75,
+     4.88,
+     6.12,
+     6.25,
+     6.38,
+     6.5
+    ],
+    "reason": "木刀擦过男生脸颊，插在木柱上，未击中他本人。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.0,
+     5.0
+    ],
+    "reason": "人物身份、眼镜、发型、水手服式校服与画风均与原漫画设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     4.0,
+     4.12,
+     4.25,
+     5.0
+    ],
+    "reason": "受惊反应、木刀擦脸插柱、女生抱臂对峙等关键动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     6.12,
+     6.25,
+     6.38,
+     6.5
+    ],
+    "reason": "木刀插在柱上后，又有断裂木棍凭空从男生头顶弹出并持续悬浮，明显异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "未出现小木棍打到男生后脑；出现木刀插柱后，男生头顶上方悬浮断裂木棍，无实际接触。",
+    "evidence": [
+     6.12,
+     6.25,
+     6.38,
+     6.5
+    ]
+   }
+  ],
+  "review_needed": true
+ },
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

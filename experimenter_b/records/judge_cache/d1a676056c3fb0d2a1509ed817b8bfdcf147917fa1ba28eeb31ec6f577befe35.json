@@ -1,0 +1,102 @@
+{
+ "key": "d1a676056c3fb0d2a1509ed817b8bfdcf147917fa1ba28eeb31ec6f577befe35",
+ "tag": "R04/whole/seam/D01c2w2->D01c2w3/J1-seam/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4194,
+  "total_tokens": 4628,
+  "completion_tokens": 434,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3609
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 17.52,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c2w2->D01c2w3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "frame_times": [
+   7.1667,
+   7.2917,
+   7.4167,
+   7.5417,
+   7.6667,
+   7.7917,
+   7.9167,
+   7.9583,
+   8.0833,
+   8.2083,
+   8.3333,
+   8.4583,
+   8.5833,
+   8.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c2w2->D01c2w3\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，白色衬衫、深蓝百褶裙，双臂交叉，肩后斜靠木刀；男生：黑色短发戴眼镜，白色衬衫，面向女生背对镜头\", \"objects\": \"木刀（归女生，斜靠肩后）；木制建筑结构（归场景，男生手扶）\", \"scene\": \"户外木制建筑旁，淡色天空背景\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色衬衫，近景说话，眼神锐利\", \"objects\": \"木刀（归女生，斜靠肩后，刀柄可见）\", \"scene\": \"淡色天空背景，背景虚化\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [7.17, 7.92], \"evidence_after\": [7.96, 8.71], \"reason\": \"前段结尾女生黑长直齐刘海、白衬衫，后段开头近景女生发型和衬衫完全一致，身份服饰延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [7.17, 7.92], \"evidence_after\": [7.96, 8.71], \"reason\": \"前段女生双臂交叉、木刀斜靠肩后；后段切到近景，无法看到交叉的手臂，木刀仍在肩后但姿态细节不可见，动作状态有可察觉但不严重的跳跃。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [7.92], \"evidence_after\": [7.96], \"reason\": \"对峙转特写，从全景切到女生面部近景，视角切换自然，背景淡去符合允许变化，空间逻辑连贯。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:55:57Z",
+ "parsed": {
+  "id": "lovehina-D01c2w2->D01c2w3",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，白色衬衫、深蓝百褶裙，双臂交叉，肩后斜靠木刀；男生：黑色短发戴眼镜，白色衬衫，面向女生背对镜头",
+   "objects": "木刀（归女生，斜靠肩后）；木制建筑结构（归场景，男生手扶）",
+   "scene": "户外木制建筑旁，淡色天空背景"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，白色衬衫，近景说话，眼神锐利",
+   "objects": "木刀（归女生，斜靠肩后，刀柄可见）",
+   "scene": "淡色天空背景，背景虚化"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "前段结尾女生黑长直齐刘海、白衬衫，后段开头近景女生发型和衬衫完全一致，身份服饰延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     7.17,
+     7.92
+    ],
+    "evidence_after": [
+     7.96,
+     8.71
+    ],
+    "reason": "前段女生双臂交叉、木刀斜靠肩后；后段切到近景，无法看到交叉的手臂，木刀仍在肩后但姿态细节不可见，动作状态有可察觉但不严重的跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     7.92
+    ],
+    "evidence_after": [
+     7.96
+    ],
+    "reason": "对峙转特写，从全景切到女生面部近景，视角切换自然，背景淡去符合允许变化，空间逻辑连贯。"
+   }
+  ],
+  "review_needed": false
+ }
+}

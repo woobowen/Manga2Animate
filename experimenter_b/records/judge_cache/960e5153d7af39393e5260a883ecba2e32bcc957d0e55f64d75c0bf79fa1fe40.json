@@ -1,0 +1,130 @@
+{
+ "key": "960e5153d7af39393e5260a883ecba2e32bcc957d0e55f64d75c0bf79fa1fe40",
+ "tag": "R07/kick/seg/s2c3/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8650,
+  "total_tokens": 8984,
+  "completion_tokens": 334,
+  "prompt_tokens_details": {
+   "cached_tokens": 8448,
+   "image_tokens": 7444
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 19.93,
+ "n_images": 37,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.0417,
+   3.125,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.5417,
+   4.6667,
+   4.75,
+   4.7917,
+   4.9167,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c3\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.75], \"reason\": \"女孩近景中眼睛睁大、嘴巴张开，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.0], \"reason\": \"画面出现一只眼睛的特写，眼睛睁大，表现察觉到危险。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.0], \"reason\": \"双马尾、米色拉链上衣与角色设定一致，惊恐表情和眼部特写的画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.75, 3.0], \"reason\": \"惊恐表情持续完整，随后切至睁大眼睛的特写，符合本段应有的节拍。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [3.04], \"reason\": \"眼部特写镜头中，人物脸上出现不是角色设定的色块及下巴几何标记，双眼皮褶皱附近多出线条，存在画面崩坏问题。\"}], \"observations\": [{\"id\": \"kick-s2c3-probe\", \"seen\": \"画面中未出现赶来的人物或文字台词，画外喊声无法从图像确认。\", \"evidence\": [0.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:50:57Z",
+ "parsed": {
+  "id": "kick-s2c3",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.75
+    ],
+    "reason": "女孩近景中眼睛睁大、嘴巴张开，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.0
+    ],
+    "reason": "画面出现一只眼睛的特写，眼睛睁大，表现察觉到危险。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.0
+    ],
+    "reason": "双马尾、米色拉链上衣与角色设定一致，惊恐表情和眼部特写的画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.75,
+     3.0
+    ],
+    "reason": "惊恐表情持续完整，随后切至睁大眼睛的特写，符合本段应有的节拍。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     3.04
+    ],
+    "reason": "眼部特写镜头中，人物脸上出现不是角色设定的色块及下巴几何标记，双眼皮褶皱附近多出线条，存在画面崩坏问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c3-probe",
+    "seen": "画面中未出现赶来的人物或文字台词，画外喊声无法从图像确认。",
+    "evidence": [
+     0.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

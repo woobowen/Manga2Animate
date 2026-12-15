@@ -1,0 +1,111 @@
+{
+ "key": "b87fe41de35380bb722ade8dc4708edd6abb930f8e8bbf5d07253dbfccc151c4",
+ "tag": "R063/J4/s3c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8484,
+  "total_tokens": 9033,
+  "completion_tokens": 549,
+  "prompt_tokens_details": {
+   "cached_tokens": 8448,
+   "image_tokens": 6788
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 55.53,
+ "n_images": 34,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c1\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.25, 2.5], \"reason\": \"近景中是同一位齐刘海黑长直女生，表情严肃，嘴部在F01、F04、F11等多帧可见张开/闭合的说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.38, 3.75, 7.0], \"reason\": \"F19至F32显示她双手在胸前横握一根浅棕色长木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.12, 3.38], \"reason\": \"黑长直齐刘海、白上衣、严肃/愤怒表情及动画画风与角色设定一致，未发现崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.38, 7.0], \"reason\": \"先有近景说话，后切至双手横握木刀于胸前的镜头，动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.12, 3.25, 6.25], \"reason\": \"人物面部和手部未见明显崩坏，但观察记录与F18-F25等帧显示她有脸红，需确认是否属于角色设定外的色块；另有木刀出现在画面中被裁切的情况，但未见凭空出现或消失。\"}], \"observations\": [{\"id\": \"lovehina-s3c1-probe\", \"seen\": \"F17起女生脸颊明显泛红；全片未出现“実力”文字框，也未出现对话框或字幕。\", \"evidence\": [3.12, 3.38, 3.62, 6.25]}], \"review_needed\": false, \"defects\": [{\"t0\": 3.12, \"t1\": 7.0, \"region\": \"女生面部\", \"evidence\": \"F17至F32脸颊持续泛红，观察记录也确认‘脸颊泛红’；需对照角色设定确认是否允许。\", \"severity\": \"轻\", \"uncertain\": \"无法从现有信息判断脸红是否属于该场景角色设定允许的表情变化。\"}]}",
+ "time_utc": "2026-12-12T16:04:09Z",
+ "parsed": {
+  "id": "lovehina-s3c1",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.25,
+     2.5
+    ],
+    "reason": "近景中是同一位齐刘海黑长直女生，表情严肃，嘴部在F01、F04、F11等多帧可见张开/闭合的说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.38,
+     3.75,
+     7.0
+    ],
+    "reason": "F19至F32显示她双手在胸前横握一根浅棕色长木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12,
+     3.38
+    ],
+    "reason": "黑长直齐刘海、白上衣、严肃/愤怒表情及动画画风与角色设定一致，未发现崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.38,
+     7.0
+    ],
+    "reason": "先有近景说话，后切至双手横握木刀于胸前的镜头，动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.12,
+     3.25,
+     6.25
+    ],
+    "reason": "人物面部和手部未见明显崩坏，但观察记录与F18-F25等帧显示她有脸红，需确认是否属于角色设定外的色块；另有木刀出现在画面中被裁切的情况，但未见凭空出现或消失。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c1-probe",
+    "seen": "F17起女生脸颊明显泛红；全片未出现“実力”文字框，也未出现对话框或字幕。",
+    "evidence": [
+     3.12,
+     3.38,
+     3.62,
+     6.25
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 3.12,
+    "t1": 7.0,
+    "region": "女生面部",
+    "evidence": "F17至F32脸颊持续泛红，观察记录也确认‘脸颊泛红’；需对照角色设定确认是否允许。",
+    "severity": "轻",
+    "uncertain": "无法从现有信息判断脸红是否属于该场景角色设定允许的表情变化。"
+   }
+  ]
+ }
+}

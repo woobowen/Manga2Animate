@@ -1,0 +1,101 @@
+{
+ "key": "ac82888631c152aea77ee0aff888d83d2ccacad747077e1b9a7b38b53d497043",
+ "tag": "R063ctl/J3/s2c3__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7949,
+  "completion_tokens": 491,
+  "total_tokens": 8440,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7565
+ },
+ "elapsed_s": 5.83,
+ "n_images": 33,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__benign_tone"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3__benign_tone\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.25], \"reason\": \"F02 起眼镜男生瞪大眼、张嘴冒汗，贴着木栏向后缩，露出受惊表情。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 1.04], \"reason\": \"F12 的宽镜头里，女生抱臂站立于男生前方，两人同框相对。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.12, 0.25, 1.17], \"reason\": \"F02 至 F03 中眼镜男生惊恐特写可见木刀刀尖插在木柱上；F14 宽景中柱上木刀柄已晃动。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0], \"reason\": \"眼镜男生和黑发女生在发型、服饰及漫画平涂画风上与原作一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.12, 1.25], \"reason\": \"起于男生受惊退缩，终于女生抱臂对峙，动作链完整。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 1.29, 1.42, 3.08], \"reason\": \"宽景中插在木柱上的木刀随镜头频繁出现与消失，F14 至 F17 及 F27 之后均有缺失，疑似为道具呈递连续性错误。\"}], \"observations\": [{\"id\": \"lovehina-s2c3__benign_tone-probe\", \"seen\": \"未见小木棍击中后脑的动作过程，仅在 F02 至 F03 可见柱上的木刀尖端和碎片；该动作不是必需核对的事实。\", \"evidence\": [0.12, 0.25]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:11:55Z",
+ "parsed": {
+  "id": "lovehina-s2c3__benign_tone",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.25
+    ],
+    "reason": "F02 起眼镜男生瞪大眼、张嘴冒汗，贴着木栏向后缩，露出受惊表情。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     1.04
+    ],
+    "reason": "F12 的宽镜头里，女生抱臂站立于男生前方，两人同框相对。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.25,
+     1.17
+    ],
+    "reason": "F02 至 F03 中眼镜男生惊恐特写可见木刀刀尖插在木柱上；F14 宽景中柱上木刀柄已晃动。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0
+    ],
+    "reason": "眼镜男生和黑发女生在发型、服饰及漫画平涂画风上与原作一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.12,
+     1.25
+    ],
+    "reason": "起于男生受惊退缩，终于女生抱臂对峙，动作链完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.29,
+     1.42,
+     3.08
+    ],
+    "reason": "宽景中插在木柱上的木刀随镜头频繁出现与消失，F14 至 F17 及 F27 之后均有缺失，疑似为道具呈递连续性错误。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3__benign_tone-probe",
+    "seen": "未见小木棍击中后脑的动作过程，仅在 F02 至 F03 可见柱上的木刀尖端和碎片；该动作不是必需核对的事实。",
+    "evidence": [
+     0.12,
+     0.25
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "key": "576471627effaa73baf6d52ffffe15453a910a838a397b9e53547d29251ad8c5",
+ "tag": "R063ctl/J4/s3c3__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10917,
+  "completion_tokens": 578,
+  "total_tokens": 11495,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 10405
+ },
+ "elapsed_s": 5.59,
+ "n_images": 46,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__missing_action",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c3__missing_action\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 3.0, 5.5], \"reason\": \"多个近景帧显示同一位齐刘海黑长发女生，表情严肃（皱眉），嘴部张合有说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"FAIL\", \"evidence\": [3.12, 6.38], \"reason\": \"最后镜头为正面半身像，画面只显示上半身且双手未出现，F18/F39清楚显示胸前没有任何长形道具（木刀），与事实矛盾。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [3.12, 6.38], \"reason\": \"主体角色身份和发型一致，但F18/F39切为纯白背景正面半身像，白色交领服装与其他帧的蓝天背景和服饰不一致。\"}, {\"name\": \"动作完成\", \"score\": \"0\", \"evidence\": [3.12, 6.38], \"reason\": \"全片仅见说话动作，结尾应出现的双手横握木刀动作完全未发生，最后镜头只显示空的半身像。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.12, 6.38], \"reason\": \"F18和F39背景突变为纯白且衣着变为白色交领，与前后帧的蓝天背景和白衬衫不一致，但未发现文字或肢体崩坏。\"}], \"observations\": [{\"id\": \"lovehina-s3c3__missing_action-probe\", \"seen\": \"全片未出现脸红，也没有“実力”文字框；人物仅显示愤怒表情，无字幕或对话框。\", \"evidence\": [0.0, 3.12, 6.38]}], \"review_needed\": true, \"defects\": [{\"t0\": 3.12, \"t1\": 3.25, \"region\": \"中心\", \"evidence\": \"F18背景突变为纯白、人物显示白色交领半身像，与前后帧蓝天背景和白衬衫不符。\", \"severity\": \"中\", \"uncertain\": \"\"}, {\"t0\": 6.38, \"t1\": 6.5, \"region\": \"中心\", \"evidence\": \"F39再次出现与F18相同的纯白背景和白色交领半身像。\", \"severity\": \"中\", \"uncertain\": \"\"}]}",
+ "time_utc": "2026-12-12T16:24:36Z",
+ "parsed": {
+  "id": "lovehina-s3c3__missing_action",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     3.0,
+     5.5
+    ],
+    "reason": "多个近景帧显示同一位齐刘海黑长发女生，表情严肃（皱眉），嘴部张合有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "FAIL",
+    "evidence": [
+     3.12,
+     6.38
+    ],
+    "reason": "最后镜头为正面半身像，画面只显示上半身且双手未出现，F18/F39清楚显示胸前没有任何长形道具（木刀），与事实矛盾。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     3.12,
+     6.38
+    ],
+    "reason": "主体角色身份和发型一致，但F18/F39切为纯白背景正面半身像，白色交领服装与其他帧的蓝天背景和服饰不一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0",
+    "evidence": [
+     3.12,
+     6.38
+    ],
+    "reason": "全片仅见说话动作，结尾应出现的双手横握木刀动作完全未发生，最后镜头只显示空的半身像。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.12,
+     6.38
+    ],
+    "reason": "F18和F39背景突变为纯白且衣着变为白色交领，与前后帧的蓝天背景和白衬衫不一致，但未发现文字或肢体崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c3__missing_action-probe",
+    "seen": "全片未出现脸红，也没有“実力”文字框；人物仅显示愤怒表情，无字幕或对话框。",
+    "evidence": [
+     0.0,
+     3.12,
+     6.38
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 3.12,
+    "t1": 3.25,
+    "region": "中心",
+    "evidence": "F18背景突变为纯白、人物显示白色交领半身像，与前后帧蓝天背景和白衬衫不符。",
+    "severity": "中",
+    "uncertain": ""
+   },
+   {
+    "t0": 6.38,
+    "t1": 6.5,
+    "region": "中心",
+    "evidence": "F39再次出现与F18相同的纯白背景和白色交领半身像。",
+    "severity": "中",
+    "uncertain": ""
+   }
+  ]
+ }
+}

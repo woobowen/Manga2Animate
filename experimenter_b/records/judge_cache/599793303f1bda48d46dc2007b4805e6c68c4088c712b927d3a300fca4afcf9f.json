@@ -1,0 +1,47 @@
+{
+ "key": "599793303f1bda48d46dc2007b4805e6c68c4088c712b927d3a300fca4afcf9f",
+ "tag": "R07/kick/SPEC/s2c2/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 493,
+  "total_tokens": 654,
+  "completion_tokens": 161,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 5.34,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"画面中央恰好可见一个角色（背景人物可模糊或缺失）\", \"status\": \"CONSISTENT\", \"quote\": \"女孩：黑色双马尾，黑色刘海，浅灰绿色高领拉链外套，表情惊恐，张嘴，眼睛睁大，脸上有汗珠，头部基本不动\", \"t0\": 0.0, \"t1\": 3.12}, {\"spec\": \"角色1（女孩）：黑色头发，梳成长双马尾（允许：极特写可能遮住双马尾）\", \"status\": \"CONSISTENT\", \"quote\": \"女孩：黑色双马尾，黑色刘海\", \"t0\": 0.0, \"t1\": 3.12}]}",
+ "time_utc": "2026-12-13T05:39:37Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "画面中央恰好可见一个角色（背景人物可模糊或缺失）",
+    "status": "CONSISTENT",
+    "quote": "女孩：黑色双马尾，黑色刘海，浅灰绿色高领拉链外套，表情惊恐，张嘴，眼睛睁大，脸上有汗珠，头部基本不动",
+    "t0": 0.0,
+    "t1": 3.12
+   },
+   {
+    "spec": "角色1（女孩）：黑色头发，梳成长双马尾（允许：极特写可能遮住双马尾）",
+    "status": "CONSISTENT",
+    "quote": "女孩：黑色双马尾，黑色刘海",
+    "t0": 0.0,
+    "t1": 3.12
+   }
+  ]
+ }
+}

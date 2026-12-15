@@ -1,0 +1,123 @@
+{
+ "key": "9293f10fa608e48d72ee30ca8e524a22f8344818b33ac915c149ec9664c51331",
+ "tag": "R07/kick/seg/s2c1/P2/J3/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7026,
+  "total_tokens": 7371,
+  "completion_tokens": 345,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5908
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 17.43,
+ "n_images": 29,
+ "prompt_variant": "J3",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.25,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c1\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.25], \"reason\": \"近景中女孩双眼睁大、嘴微张，表现为惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [2.38, 5.0], \"reason\": \"从 2.38 秒起有一个眼睛特写镜头，其中眼睛睁大，表现有人察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [0.0, 5.0], \"reason\": \"女孩的双马尾和服饰与设定相符，但漫画风格的画风与角色设定之间存在明显差异。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"近景中惊讶表情的完整过程，以及眼睛特写中察觉险情的完整过程，均清晰可见。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"未发现肢体或面部崩坏、物体凭空出现或消失，也没有文字或字幕。\"}], \"observations\": [{\"id\": \"kick-s2c1-probe\", \"seen\": \"视频中没有画外喊声的可见证据；对图像审核而言记为 NA。\", \"evidence\": []}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:50:10Z",
+ "parsed": {
+  "id": "kick-s2c1",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.25
+    ],
+    "reason": "近景中女孩双眼睁大、嘴微张，表现为惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.38,
+     5.0
+    ],
+    "reason": "从 2.38 秒起有一个眼睛特写镜头，其中眼睛睁大，表现有人察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "女孩的双马尾和服饰与设定相符，但漫画风格的画风与角色设定之间存在明显差异。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "近景中惊讶表情的完整过程，以及眼睛特写中察觉险情的完整过程，均清晰可见。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "未发现肢体或面部崩坏、物体凭空出现或消失，也没有文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c1-probe",
+    "seen": "视频中没有画外喊声的可见证据；对图像审核而言记为 NA。",
+    "evidence": []
+   }
+  ],
+  "review_needed": false
+ }
+}

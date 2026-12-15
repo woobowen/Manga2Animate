@@ -1,0 +1,56 @@
+{
+ "key": "e9340f2c448fad3a85e2dbb88a08301032dad96b00c8e785086f98a936fff6d7",
+ "tag": "R063ctl/J4-observe/s1c3__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6057,
+  "completion_tokens": 214,
+  "total_tokens": 6271,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 5929
+ },
+ "elapsed_s": 4.46,
+ "n_images": 28,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__reverse",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 1.42, \"people\": [\"黑发齐刘海少女，穿白色短袖上衣和深色百褶裙，表情愤怒，嘴巴张开，右臂高举，左手握木刀向前挥\"], \"props\": [\"少女左手：1把木刀，棕色木质\", \"少女右前方：1个深蓝色布质书包带\"], \"scene\": \"白色背景，带黑色竖线放射状速度线\", \"text\": \"无\"}, {\"t0\": 1.54, \"t1\": 4.0, \"people\": [\"左侧：黑发齐刘海少女，穿白色上衣，眯眼，怒视，面部特写\", \"右侧：黑发戴圆框眼镜少年，穿白色短袖，表情惊恐，双手扶栏杆\"], \"scene\": \"日式木质走廊，有栏杆和柱子，背景是蓝天和绿树\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:18:37Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 1.42,
+    "people": [
+     "黑发齐刘海少女，穿白色短袖上衣和深色百褶裙，表情愤怒，嘴巴张开，右臂高举，左手握木刀向前挥"
+    ],
+    "props": [
+     "少女左手：1把木刀，棕色木质",
+     "少女右前方：1个深蓝色布质书包带"
+    ],
+    "scene": "白色背景，带黑色竖线放射状速度线",
+    "text": "无"
+   },
+   {
+    "t0": 1.54,
+    "t1": 4.0,
+    "people": [
+     "左侧：黑发齐刘海少女，穿白色上衣，眯眼，怒视，面部特写",
+     "右侧：黑发戴圆框眼镜少年，穿白色短袖，表情惊恐，双手扶栏杆"
+    ],
+    "scene": "日式木质走廊，有栏杆和柱子，背景是蓝天和绿树",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

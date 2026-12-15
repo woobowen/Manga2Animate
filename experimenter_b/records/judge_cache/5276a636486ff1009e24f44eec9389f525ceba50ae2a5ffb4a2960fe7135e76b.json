@@ -1,0 +1,134 @@
+{
+ "key": "5276a636486ff1009e24f44eec9389f525ceba50ae2a5ffb4a2960fe7135e76b",
+ "tag": "R07/kick/seg/s2c3/P2/J3/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8650,
+  "total_tokens": 9054,
+  "completion_tokens": 404,
+  "prompt_tokens_details": {
+   "cached_tokens": 8448,
+   "image_tokens": 7444
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 22.79,
+ "n_images": 37,
+ "prompt_variant": "J3",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.0417,
+   3.125,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.5417,
+   3.6667,
+   3.75,
+   3.7917,
+   3.9167,
+   4.0417,
+   4.1667,
+   4.25,
+   4.2917,
+   4.4167,
+   4.5417,
+   4.6667,
+   4.75,
+   4.7917,
+   4.9167,
+   5.0
+  ]
+ },
+ "raw_text": "```json\n{\n  \"id\": \"kick-s2c3\",\n  \"facts\": [\n    {\n      \"id\": \"kick-S2-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 2.5],\n      \"reason\": \"画面显示女孩面部近景，双眼圆睁、嘴巴张开，呈现惊恐表情。\"\n    },\n    {\n      \"id\": \"kick-S2-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [2.75, 5.0],\n      \"reason\": \"画面切换为一只眼睛的特写，眼睛圆睁，目光锐利，表现出察觉到险情的神态。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 2.75],\n      \"reason\": \"人物身份、双马尾发型、运动服服饰以及整体画风与角色设定保持一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 5.0],\n      \"reason\": \"女孩的惊恐表情和紧接着的眼睛特写动作均完整呈现。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 5.0],\n      \"reason\": \"画面中未发现肢体崩坏、物体凭空出现消失或文字字幕等异常。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"kick-s2c3-probe\",\n      \"seen\": \"图像部分未出现画外音或赶来的人，仅呈现女孩的惊恐表情和眼睛特写。\",\n      \"evidence\": [0.0, 2.75]\n    }\n  ],\n  \"review_needed\": false\n}\n```",
+ "time_utc": "2026-12-13T04:51:01Z",
+ "parsed": {
+  "id": "kick-s2c3",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.5
+    ],
+    "reason": "画面显示女孩面部近景，双眼圆睁、嘴巴张开，呈现惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     5.0
+    ],
+    "reason": "画面切换为一只眼睛的特写，眼睛圆睁，目光锐利，表现出察觉到险情的神态。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "人物身份、双马尾发型、运动服服饰以及整体画风与角色设定保持一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "女孩的惊恐表情和紧接着的眼睛特写动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "画面中未发现肢体崩坏、物体凭空出现消失或文字字幕等异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c3-probe",
+    "seen": "图像部分未出现画外音或赶来的人，仅呈现女孩的惊恐表情和眼睛特写。",
+    "evidence": [
+     0.0,
+     2.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

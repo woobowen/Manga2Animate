@@ -1,0 +1,136 @@
+{
+ "key": "0c290bd7e1de7f8658c3e08ab2ed9d09fa1259e80481a6d62f17fbf3ceddd037",
+ "tag": "R04/base/seg/s1c3/P2/J2/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7109,
+  "total_tokens": 7560,
+  "completion_tokens": 451,
+  "prompt_tokens_details": {
+   "cached_tokens": 6912,
+   "image_tokens": 6044
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 51.77,
+ "n_images": 30,
+ "prompt_variant": "J2",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s4",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.75,
+   3.8333,
+   3.9583,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c3\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 2.38], \"reason\": \"F01 起即为齐刘海黑发女生眼部近景，斜视目光警觉/怀疑。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.5, 3.21], \"reason\": \"F10 起女生手持木刀摆出挥砍架势，向前冲出并挥出，非站立不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 2.38], \"reason\": \"F01–F09 中可清楚看到栏杆后露出头的圆框眼镜男生。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.62], \"reason\": \"女生齐刘海黑发、白上衣深色袴，男生圆框眼镜，画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.5, 3.96], \"reason\": \"从举刀前冲、挥出到持续架势，动作过程完整可见。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.5, 3.96], \"reason\": \"人物肢体与面部较完整，但深色刀袋在 F10 凭空出现在空中并持续悬空/下落方向不明，衔接略突兀。\"}], \"observations\": [{\"id\": \"lovehina-s1c3-probe\", \"seen\": \"F10 起画面右侧出现深色刀袋，F10–F28 持续可见并位置逐渐变化，但未看到从高处落下的起始与落地结果。\", \"evidence\": [2.5, 3.96]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T13:37:33Z",
+ "parsed": {
+  "id": "lovehina-s1c3",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "F01 起即为齐刘海黑发女生眼部近景，斜视目光警觉/怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.5,
+     3.21
+    ],
+    "reason": "F10 起女生手持木刀摆出挥砍架势，向前冲出并挥出，非站立不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "F01–F09 中可清楚看到栏杆后露出头的圆框眼镜男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.62
+    ],
+    "reason": "女生齐刘海黑发、白上衣深色袴，男生圆框眼镜，画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.5,
+     3.96
+    ],
+    "reason": "从举刀前冲、挥出到持续架势，动作过程完整可见。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     3.96
+    ],
+    "reason": "人物肢体与面部较完整，但深色刀袋在 F10 凭空出现在空中并持续悬空/下落方向不明，衔接略突兀。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c3-probe",
+    "seen": "F10 起画面右侧出现深色刀袋，F10–F28 持续可见并位置逐渐变化，但未看到从高处落下的起始与落地结果。",
+    "evidence": [
+     2.5,
+     3.96
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

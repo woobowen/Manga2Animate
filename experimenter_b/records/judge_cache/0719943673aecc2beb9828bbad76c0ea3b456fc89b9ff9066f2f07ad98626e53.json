@@ -1,0 +1,116 @@
+{
+ "key": "0719943673aecc2beb9828bbad76c0ea3b456fc89b9ff9066f2f07ad98626e53",
+ "tag": "R02/segment/paper/seg2/P1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2389,
+  "completion_tokens": 417,
+  "total_tokens": 2806,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 2261
+ },
+ "elapsed_s": 5.37,
+ "n_images": 7,
+ "meta": {
+  "step": "segments",
+  "video": "paper",
+  "segment": 2,
+  "plan": "P1",
+  "n_frames": 5,
+  "frame_times": [
+   4.375,
+   5.375,
+   6.375,
+   7.375,
+   8.375
+  ],
+  "key_times": [
+   4.0417,
+   4.875,
+   6.25
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.38], \"reason\": \"画面中戴眼镜的男生在木柱旁冒汗、面露惊惶，身体退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [5.38, 7.38], \"reason\": \"较宽视角下，女生抱臂站立并张口质问，男生背对镜头冒汗，呈现对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [4.38], \"reason\": \"木刀从画面左侧插入木柱，但未能看到其位于男生脸旁或与脸部擦过的位置。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [4.38, 7.38], \"reason\": \"人物身份明确，眼镜、发型、服饰与漫画设定一致，画风偏差较小。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [4.38, 5.38], \"reason\": \"男生受惊并转为对峙，但木刀擦脸的具体位置未完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [4.38, 5.38, 6.38], \"reason\": \"无肢体崩坏或物体凭空消失，画面未出现文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg2-probe\", \"seen\": \"有多段碎木棍在男生后脑附近悬浮和碎裂，未见直接击中后脑。\", \"evidence\": [6.38, 7.38, 8.38]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:37:45Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.38
+    ],
+    "reason": "画面中戴眼镜的男生在木柱旁冒汗、面露惊惶，身体退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     5.38,
+     7.38
+    ],
+    "reason": "较宽视角下，女生抱臂站立并张口质问，男生背对镜头冒汗，呈现对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     4.38
+    ],
+    "reason": "木刀从画面左侧插入木柱，但未能看到其位于男生脸旁或与脸部擦过的位置。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     4.38,
+     7.38
+    ],
+    "reason": "人物身份明确，眼镜、发型、服饰与漫画设定一致，画风偏差较小。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     4.38,
+     5.38
+    ],
+    "reason": "男生受惊并转为对峙，但木刀擦脸的具体位置未完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     4.38,
+     5.38,
+     6.38
+    ],
+    "reason": "无肢体崩坏或物体凭空消失，画面未出现文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "有多段碎木棍在男生后脑附近悬浮和碎裂，未见直接击中后脑。",
+    "evidence": [
+     6.38,
+     7.38,
+     8.38
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

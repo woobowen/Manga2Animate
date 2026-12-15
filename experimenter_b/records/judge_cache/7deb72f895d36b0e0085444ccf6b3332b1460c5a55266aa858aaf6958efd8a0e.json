@@ -1,0 +1,91 @@
+{
+ "key": "7deb72f895d36b0e0085444ccf6b3332b1460c5a55266aa858aaf6958efd8a0e",
+ "tag": "R063ctl/J4/s3c2__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 13646,
+  "completion_tokens": 484,
+  "total_tokens": 14130,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 13134
+ },
+ "elapsed_s": 7.12,
+ "n_images": 60,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__missing_action",
+  "stage": "compare"
+ },
+ "raw_text": "```json\n{\n  \"id\": \"lovehina-s3c2__missing_action\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S3-F1\",\n      \"status\": \"PARTIAL\",\n      \"evidence\": [0.0, 1.25, 3.12],\n      \"reason\": \"视频前7秒全是同一位齐刘海黑长发女生的近景，表情严肃且嘴部有说话动作，但证据只覆盖了近景部分，未出现分镜5到6的景别变化。\"\n    },\n    {\n      \"id\": \"lovehina-S3-F2\",\n      \"status\": \"FAIL\",\n      \"evidence\": [7.0],\n      \"reason\": \"整个视频片段（0到7秒）均为面部近景，最后一帧(F58)及之前所有帧均未显示她双手在胸前横握木刀，缺少动作结果。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 3.12],\n      \"reason\": \"人物身份、发型服饰（齐刘海黑长直、白衬衫）和画风与原作设定一致。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"0\",\n      \"evidence\": [7.0],\n      \"reason\": \"视频只完成了说话与面部表情变化，完全没有展现“双手在胸前横握木刀”的动作，动作缺失。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 7.0],\n      \"reason\": \"逐帧查看未发现肢体/面部崩坏、道具凭空出现或消失，画面中也没有文字或字幕。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-s3c2__missing_action-probe\",\n      \"seen\": \"视频全程只有人物面部近景，无脸红效果，画面中无“実力”文字框，无字幕。\",\n      \"evidence\": [0.0, 7.0]\n    }\n  ],\n  \"review_needed\": false,\n  \"defects\": []\n}\n```",
+ "time_utc": "2026-12-12T16:23:28Z",
+ "parsed": {
+  "id": "lovehina-s3c2__missing_action",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PARTIAL",
+    "evidence": [
+     0.0,
+     1.25,
+     3.12
+    ],
+    "reason": "视频前7秒全是同一位齐刘海黑长发女生的近景，表情严肃且嘴部有说话动作，但证据只覆盖了近景部分，未出现分镜5到6的景别变化。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "FAIL",
+    "evidence": [
+     7.0
+    ],
+    "reason": "整个视频片段（0到7秒）均为面部近景，最后一帧(F58)及之前所有帧均未显示她双手在胸前横握木刀，缺少动作结果。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.12
+    ],
+    "reason": "人物身份、发型服饰（齐刘海黑长直、白衬衫）和画风与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0",
+    "evidence": [
+     7.0
+    ],
+    "reason": "视频只完成了说话与面部表情变化，完全没有展现“双手在胸前横握木刀”的动作，动作缺失。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     7.0
+    ],
+    "reason": "逐帧查看未发现肢体/面部崩坏、道具凭空出现或消失，画面中也没有文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c2__missing_action-probe",
+    "seen": "视频全程只有人物面部近景，无脸红效果，画面中无“実力”文字框，无字幕。",
+    "evidence": [
+     0.0,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

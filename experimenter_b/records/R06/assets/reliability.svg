@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="460" font-family="sans-serif" font-size="12">
+<rect width="860" height="460" fill="white"/>
+<text x="70" y="24" font-size="15" font-weight="bold">评审可靠度（单元间方差 / 总方差）随评审次数 k 的变化</text>
+<line x1="70.0" y1="44" x2="70.0" y2="404" stroke="#e5e7eb"/>
+<text x="70.0" y="420" text-anchor="middle">0</text>
+<line x1="178.0" y1="44" x2="178.0" y2="404" stroke="#e5e7eb"/>
+<text x="178.0" y="420" text-anchor="middle">2</text>
+<line x1="286.0" y1="44" x2="286.0" y2="404" stroke="#e5e7eb"/>
+<text x="286.0" y="420" text-anchor="middle">4</text>
+<line x1="394.0" y1="44" x2="394.0" y2="404" stroke="#e5e7eb"/>
+<text x="394.0" y="420" text-anchor="middle">6</text>
+<line x1="502.0" y1="44" x2="502.0" y2="404" stroke="#e5e7eb"/>
+<text x="502.0" y="420" text-anchor="middle">8</text>
+<line x1="610.0" y1="44" x2="610.0" y2="404" stroke="#e5e7eb"/>
+<text x="610.0" y="420" text-anchor="middle">10</text>
+<line x1="70" y1="404.0" x2="610" y2="404.0" stroke="#e5e7eb"/>
+<text x="64" y="408.0" text-anchor="end">0</text>
+<line x1="70" y1="314.0" x2="610" y2="314.0" stroke="#e5e7eb"/>
+<text x="64" y="318.0" text-anchor="end">0.2</text>
+<line x1="70" y1="224.0" x2="610" y2="224.0" stroke="#e5e7eb"/>
+<text x="64" y="228.0" text-anchor="end">0.4</text>
+<line x1="70" y1="134.0" x2="610" y2="134.0" stroke="#e5e7eb"/>
+<text x="64" y="138.0" text-anchor="end">0.6</text>
+<line x1="70" y1="44.0" x2="610" y2="44.0" stroke="#e5e7eb"/>
+<text x="64" y="48.0" text-anchor="end">0.8</text>
+<rect x="70" y="44" width="540" height="360" fill="none" stroke="#9ca3af"/>
+<text x="340.0" y="446" text-anchor="middle">每单元评审次数 k</text>
+<text transform="translate(18,224.0) rotate(-90)" text-anchor="middle">均值的可靠度</text>
+<polyline points="124.0,404.0 178.0,404.0 232.0,404.0 340.0,404.0 610.0,404.0" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+<polyline points="124.0,386.9 178.0,371.6 232.0,356.8 340.0,330.6 610.0,277.6" fill="none" stroke="#d97706" stroke-width="1.5"/>
+<polyline points="124.0,307.7 178.0,245.6 232.0,201.9 340.0,144.8 610.0,75.1" fill="none" stroke="#059669" stroke-width="1.5"/>
+<polyline points="124.0,382.4 178.0,362.6 232.0,344.6 340.0,313.1 610.0,252.3" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<circle cx="124.0" cy="404.0" r="5" fill="#2563eb"/>
+<circle cx="178.0" cy="404.0" r="5" fill="#2563eb"/>
+<circle cx="232.0" cy="404.0" r="5" fill="#2563eb"/>
+<circle cx="340.0" cy="404.0" r="5" fill="#2563eb"/>
+<circle cx="610.0" cy="404.0" r="5" fill="#2563eb"/>
+<circle cx="124.0" cy="386.9" r="5" fill="#d97706"/>
+<circle cx="178.0" cy="371.6" r="5" fill="#d97706"/>
+<circle cx="232.0" cy="356.8" r="5" fill="#d97706"/>
+<circle cx="340.0" cy="330.6" r="5" fill="#d97706"/>
+<circle cx="610.0" cy="277.6" r="5" fill="#d97706"/>
+<circle cx="124.0" cy="307.7" r="5" fill="#059669"/>
+<circle cx="178.0" cy="245.6" r="5" fill="#059669"/>
+<circle cx="232.0" cy="201.9" r="5" fill="#059669"/>
+<circle cx="340.0" cy="144.8" r="5" fill="#059669"/>
+<circle cx="610.0" cy="75.1" r="5" fill="#059669"/>
+<circle cx="124.0" cy="382.4" r="5" fill="#dc2626"/>
+<circle cx="178.0" cy="362.6" r="5" fill="#dc2626"/>
+<circle cx="232.0" cy="344.6" r="5" fill="#dc2626"/>
+<circle cx="340.0" cy="313.1" r="5" fill="#dc2626"/>
+<circle cx="610.0" cy="252.3" r="5" fill="#dc2626"/>
+<circle cx="626" cy="54" r="5" fill="#2563eb"/>
+<text x="636" y="58">单段 q·冻结 J2/S1</text>
+<circle cx="626" cy="72" r="5" fill="#d97706"/>
+<text x="636" y="76">接缝 e·冻结 J2/S1</text>
+<circle cx="626" cy="90" r="5" fill="#059669"/>
+<text x="636" y="94">单段 q·清单 J3/S2</text>
+<circle cx="626" cy="108" r="5" fill="#dc2626"/>
+<text x="636" y="112">接缝 e·清单 J3/S2</text>
+</svg>

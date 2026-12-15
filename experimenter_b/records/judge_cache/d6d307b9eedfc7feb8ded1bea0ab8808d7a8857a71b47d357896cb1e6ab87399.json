@@ -1,0 +1,54 @@
+{
+ "key": "d6d307b9eedfc7feb8ded1bea0ab8808d7a8857a71b47d357896cb1e6ab87399",
+ "tag": "R063/L1/s3c2/0.25/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 2724,
+  "completion_tokens": 229,
+  "total_tokens": 2953,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 2724
+ },
+ "elapsed_s": 3.91,
+ "n_images": 11,
+ "prompt_variant": "L1",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2",
+  "t": 0.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.0, \"content\": \"框内区域是纯净的浅蓝色天空，没有任何物体或角色。\"}, {\"t\": 0.12, \"content\": \"框内仍为连续的浅蓝色天空，无变化。\"}, {\"t\": 0.25, \"content\": \"框内背景保持为浅蓝色天空，无新元素出现。\"}, {\"t\": 0.5, \"content\": \"框内区域依旧是均匀的浅蓝色天空，未见异常。\"}], \"verdict\": \"LEGAL\", \"t0\": 0.0, \"t1\": 0.5, \"region\": \"右中（x 1142–1188，y 270–405）\", \"evidence\": \"标记区域在全部采样帧中均为均匀的浅蓝色天空，帧间没有任何物体出现、消失或材质突变，没有闪烁、撕裂等现象。\", \"reason\": \"被框区域仅为动画背景里的天空，该时间窗口内无任何变化，属于正常画面内容，自动标记为误报。\"}",
+ "time_utc": "2026-12-12T16:07:39Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.0,
+    "content": "框内区域是纯净的浅蓝色天空，没有任何物体或角色。"
+   },
+   {
+    "t": 0.12,
+    "content": "框内仍为连续的浅蓝色天空，无变化。"
+   },
+   {
+    "t": 0.25,
+    "content": "框内背景保持为浅蓝色天空，无新元素出现。"
+   },
+   {
+    "t": 0.5,
+    "content": "框内区域依旧是均匀的浅蓝色天空，未见异常。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 0.0,
+  "t1": 0.5,
+  "region": "右中（x 1142–1188，y 270–405）",
+  "evidence": "标记区域在全部采样帧中均为均匀的浅蓝色天空，帧间没有任何物体出现、消失或材质突变，没有闪烁、撕裂等现象。",
+  "reason": "被框区域仅为动画背景里的天空，该时间窗口内无任何变化，属于正常画面内容，自动标记为误报。"
+ }
+}

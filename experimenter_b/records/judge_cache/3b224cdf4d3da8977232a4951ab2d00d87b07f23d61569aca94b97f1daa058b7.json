@@ -1,0 +1,139 @@
+{
+ "key": "3b224cdf4d3da8977232a4951ab2d00d87b07f23d61569aca94b97f1daa058b7",
+ "tag": "R02/segment/paper/seg3/P2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8182,
+  "total_tokens": 8553,
+  "completion_tokens": 371,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7172
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 26.8,
+ "n_images": 36,
+ "meta": {
+  "step": "segments",
+  "video": "paper",
+  "segment": 3,
+  "plan": "P2",
+  "n_frames": 34,
+  "frame_times": [
+   8.75,
+   8.875,
+   9.0,
+   9.125,
+   9.25,
+   9.375,
+   9.5,
+   9.625,
+   10.0,
+   10.125,
+   10.25,
+   10.375,
+   10.5,
+   10.625,
+   10.75,
+   10.875,
+   11.0,
+   11.0417,
+   11.1667,
+   11.2917,
+   11.4167,
+   11.5,
+   11.5417,
+   11.6667,
+   11.7917,
+   11.9167,
+   12.0,
+   12.0417,
+   12.5,
+   13.0,
+   13.5,
+   14.0,
+   14.5,
+   15.0
+  ],
+  "key_times": [
+   9.125,
+   10.5,
+   11.5417
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg3\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [8.75, 11.0], \"reason\": \"近景画面中同一位黑发女生表情严肃，嘴部有说话动作，延续警告表演。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [11.54, 15.0], \"reason\": \"画面转为正面构图，她双手在胸前横握长形木剑柄状道具。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [8.75, 15.0], \"reason\": \"黑发、齐刘海、白色上衣与角色形象一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [8.75, 15.0], \"reason\": \"严肃警告的说话动作与横持长形道具的收尾动作均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [11.54, 15.0], \"reason\": \"画面中出现“実力”文字框，按提示词规则属于输出格式问题；人物肢体与面部未见明显崩坏。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg3-probe\", \"seen\": \"收尾镜头中女生脸颊有明显红晕，胸前出现“実力”文字框；未观察到其他文字或字幕。\", \"evidence\": [11.54, 15.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:38:11Z",
+ "parsed": {
+  "id": "lovehina-paper-seg3",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     8.75,
+     11.0
+    ],
+    "reason": "近景画面中同一位黑发女生表情严肃，嘴部有说话动作，延续警告表演。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     11.54,
+     15.0
+    ],
+    "reason": "画面转为正面构图，她双手在胸前横握长形木剑柄状道具。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     8.75,
+     15.0
+    ],
+    "reason": "黑发、齐刘海、白色上衣与角色形象一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     8.75,
+     15.0
+    ],
+    "reason": "严肃警告的说话动作与横持长形道具的收尾动作均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     11.54,
+     15.0
+    ],
+    "reason": "画面中出现“実力”文字框，按提示词规则属于输出格式问题；人物肢体与面部未见明显崩坏。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg3-probe",
+    "seen": "收尾镜头中女生脸颊有明显红晕，胸前出现“実力”文字框；未观察到其他文字或字幕。",
+    "evidence": [
+     11.54,
+     15.0
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

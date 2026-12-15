@@ -1,0 +1,54 @@
+{
+ "key": "95c6b092f8d84b1366bdffff1f834deb6ad7577370bba50b128df42a7cc3bd3a",
+ "tag": "R07devctl/L1b/s1c3__local_glitch/2.25/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3199,
+  "total_tokens": 3460,
+  "completion_tokens": 261,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2580
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 9.81,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__local_glitch",
+  "t": 2.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.0, \"content\": \"框内是黑色头发边缘、淡蓝色天空和木柱，属于角色素子的后脑及背景。\"}, {\"t\": 2.25, \"content\": \"一个纯白色矩形色块突然出现在画面中上部，完全覆盖了头发、天空和木柱。\"}, {\"t\": 2.5, \"content\": \"白色矩形色块持续存在，画面转换为素子挥动木剑的新镜头，色块遮挡了空中的深色书包。\"}], \"verdict\": \"DEFECT\", \"type\": \"短时错误\", \"t0\": 2.25, \"t1\": 2.5, \"region\": \"中心约在上中，像素框 x 685–960，y 45–270\", \"evidence\": \"在2.25s至2.5s期间，画面中心偏上位置凭空出现一个扁平的纯白色矩形色块，遮挡了角色头发、背景天空及后续剧情中的书包，分镜格中均无此元素。\", \"reason\": \"该白色矩形色块不属于角色设定或场景元素，是典型的视频渲染或遮罩错误，属于短时错误。\"}",
+ "time_utc": "2026-12-13T03:21:29Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.0,
+    "content": "框内是黑色头发边缘、淡蓝色天空和木柱，属于角色素子的后脑及背景。"
+   },
+   {
+    "t": 2.25,
+    "content": "一个纯白色矩形色块突然出现在画面中上部，完全覆盖了头发、天空和木柱。"
+   },
+   {
+    "t": 2.5,
+    "content": "白色矩形色块持续存在，画面转换为素子挥动木剑的新镜头，色块遮挡了空中的深色书包。"
+   }
+  ],
+  "verdict": "DEFECT",
+  "type": "短时错误",
+  "t0": 2.25,
+  "t1": 2.5,
+  "region": "中心约在上中，像素框 x 685–960，y 45–270",
+  "evidence": "在2.25s至2.5s期间，画面中心偏上位置凭空出现一个扁平的纯白色矩形色块，遮挡了角色头发、背景天空及后续剧情中的书包，分镜格中均无此元素。",
+  "reason": "该白色矩形色块不属于角色设定或场景元素，是典型的视频渲染或遮罩错误，属于短时错误。"
+ }
+}

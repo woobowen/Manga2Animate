@@ -1,0 +1,102 @@
+{
+ "key": "f551de14133285471278b088e2971fd355fded9e6754f48d2519451e1d962bdf",
+ "tag": "R07/elf3/seam/s2c1->s3c2/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 369,
+  "total_tokens": 5136,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608
+  },
+  "prompt_cache_hit_tokens": 4608,
+  "prompt_cache_miss_tokens": 159
+ },
+ "elapsed_s": 7.75,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c1->s3c2\", \"before\": {\"people\": \"精灵少女，银白长发，紫瞳，穿紫色镶边浅色上衣，表情极度震惊、冒汗；画面左上角有一个黑色小人剪影\", \"objects\": \"无\", \"scene\": \"浅蓝色背景，近景特写\"}, \"after\": {\"people\": \"黑发少年，穿蓝色镶白边外套、深色裤子、戴腰带，手持剑，奔跑中；身后有多只绿色/棕色哥布林样生物\", \"objects\": \"少年手中的剑、少年身后的尘土/烟雾\", \"scene\": \"户外沙土地面，背景为天空与大量尘土烟雾\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"切镜类型为反应转揭示，前后为不同角色，人物不需延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为惊讶反应，后段揭示追逐场面，符合反应转揭示的逻辑。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"由人物惊讶表情切换到其所见的追逐场面，允许突然扩大景别，转场逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:16:55Z",
+ "parsed": {
+  "id": "elf3-s2c1->s3c2",
+  "before": {
+   "people": "精灵少女，银白长发，紫瞳，穿紫色镶边浅色上衣，表情极度震惊、冒汗；画面左上角有一个黑色小人剪影",
+   "objects": "无",
+   "scene": "浅蓝色背景，近景特写"
+  },
+  "after": {
+   "people": "黑发少年，穿蓝色镶白边外套、深色裤子、戴腰带，手持剑，奔跑中；身后有多只绿色/棕色哥布林样生物",
+   "objects": "少年手中的剑、少年身后的尘土/烟雾",
+   "scene": "户外沙土地面，背景为天空与大量尘土烟雾"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "切镜类型为反应转揭示，前后为不同角色，人物不需延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为惊讶反应，后段揭示追逐场面，符合反应转揭示的逻辑。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "由人物惊讶表情切换到其所见的追逐场面，允许突然扩大景别，转场逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

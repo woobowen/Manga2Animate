@@ -1,0 +1,2 @@
+# Track archived experiment video files only within this subtree.
+!*.mp4

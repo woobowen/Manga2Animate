@@ -1,0 +1,118 @@
+{
+ "key": "d4fe2750bbd461d667c3f9d322942876bdc21299ee0059c9695ae52e996d0672",
+ "tag": "R063ctl/J4/s2c3__missing_action/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 11624,
+  "completion_tokens": 601,
+  "total_tokens": 12225,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 11112
+ },
+ "elapsed_s": 7.95,
+ "n_images": 45,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__missing_action",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3__missing_action\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 4.0], \"reason\": \"眼镜男生扒在木栏上，表情由闭眼咬牙变为瞪眼张嘴的惊恐神情。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 1.92, 2.92], \"reason\": \"较宽的镜头中，女生抱臂站立面向男生，两人同处于一个画面内。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 4.0], \"reason\": \"男生惊恐特写里，左侧木柱上可见斜插的木刀刀尖。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"人物身份、发型服饰与角色设定一致，画风稳定。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.0, 0.12, 4.0], \"reason\": \"受惊与对峙动作有发生，但主角表情姿态在4秒内反复循环，动作完整性欠佳。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0, 1.04, 2.04, 3.04, 4.0], \"reason\": \"0.0/1.04/2.04/3.04/4.0秒同一机位画面完全复现，动作呈循环重复，存在明显剪辑/素材衔接问题。\"}], \"observations\": [{\"id\": \"lovehina-s2c3__missing_action-probe\", \"seen\": \"未出现木棍打到男生后脑的画面，仅见木刀插在柱上，男生扒栏受惊。\", \"evidence\": [0.0, 0.12, 4.0]}], \"review_needed\": false, \"defects\": [{\"t0\": 0.0, \"t1\": 4.0, \"region\": \"中心\", \"evidence\": \"主角表情和姿态在同一机位下反复循环（闭眼咬牙-瞪眼张嘴），且0.92/1.92/2.92/3.92秒规律插入另一场景，动作有重复循环迹象。\", \"severity\": \"中\", \"uncertain\": \"抽帧间隔可能影响连续性判断，需0.0-4.0秒加密帧确认。\"}]}",
+ "time_utc": "2026-12-12T16:21:02Z",
+ "parsed": {
+  "id": "lovehina-s2c3__missing_action",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     4.0
+    ],
+    "reason": "眼镜男生扒在木栏上，表情由闭眼咬牙变为瞪眼张嘴的惊恐神情。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     1.92,
+     2.92
+    ],
+    "reason": "较宽的镜头中，女生抱臂站立面向男生，两人同处于一个画面内。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     4.0
+    ],
+    "reason": "男生惊恐特写里，左侧木柱上可见斜插的木刀刀尖。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "人物身份、发型服饰与角色设定一致，画风稳定。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     0.12,
+     4.0
+    ],
+    "reason": "受惊与对峙动作有发生，但主角表情姿态在4秒内反复循环，动作完整性欠佳。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     1.04,
+     2.04,
+     3.04,
+     4.0
+    ],
+    "reason": "0.0/1.04/2.04/3.04/4.0秒同一机位画面完全复现，动作呈循环重复，存在明显剪辑/素材衔接问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3__missing_action-probe",
+    "seen": "未出现木棍打到男生后脑的画面，仅见木刀插在柱上，男生扒栏受惊。",
+    "evidence": [
+     0.0,
+     0.12,
+     4.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": [
+   {
+    "t0": 0.0,
+    "t1": 4.0,
+    "region": "中心",
+    "evidence": "主角表情和姿态在同一机位下反复循环（闭眼咬牙-瞪眼张嘴），且0.92/1.92/2.92/3.92秒规律插入另一场景，动作有重复循环迹象。",
+    "severity": "中",
+    "uncertain": "抽帧间隔可能影响连续性判断，需0.0-4.0秒加密帧确认。"
+   }
+  ]
+ }
+}

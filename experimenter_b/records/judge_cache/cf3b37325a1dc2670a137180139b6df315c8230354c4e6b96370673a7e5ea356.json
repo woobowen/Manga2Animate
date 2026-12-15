@@ -1,0 +1,102 @@
+{
+ "key": "cf3b37325a1dc2670a137180139b6df315c8230354c4e6b96370673a7e5ea356",
+ "tag": "R07/elf3/seam/s2c3->s3c1/J1/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "completion_tokens": 344,
+  "total_tokens": 5111,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4767
+ },
+ "elapsed_s": 5.6,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s2",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s2c3->s3c1\", \"before\": {\"people\": \"银白发精灵耳女性，紫色眼睛，穿紫灰色上衣\", \"objects\": \"汗滴\", \"scene\": \"浅色背景特写\"}, \"after\": {\"people\": \"深蓝发男性，蓝色上衣配白色袖甲，黑色裤子，持剑；多只绿色和棕色小型恐龙样生物\", \"objects\": \"剑、鞘、尘土\", \"scene\": \"户外沙土地，背景有大量尘土\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"NA\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"两侧为不同人物，属于反应转揭示的切镜，人物无需延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段以角色惊讶表情结束，后段揭示其惊讶的原因，即被生物追逐的场面，动作和物品状态衔接自然。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"由惊讶特写切至追逐全景，符合反应转揭示的逻辑，空间扩大合理，转场自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:18:47Z",
+ "parsed": {
+  "id": "elf3-s2c3->s3c1",
+  "before": {
+   "people": "银白发精灵耳女性，紫色眼睛，穿紫灰色上衣",
+   "objects": "汗滴",
+   "scene": "浅色背景特写"
+  },
+  "after": {
+   "people": "深蓝发男性，蓝色上衣配白色袖甲，黑色裤子，持剑；多只绿色和棕色小型恐龙样生物",
+   "objects": "剑、鞘、尘土",
+   "scene": "户外沙土地，背景有大量尘土"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "两侧为不同人物，属于反应转揭示的切镜，人物无需延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段以角色惊讶表情结束，后段揭示其惊讶的原因，即被生物追逐的场面，动作和物品状态衔接自然。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "由惊讶特写切至追逐全景，符合反应转揭示的逻辑，空间扩大合理，转场自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

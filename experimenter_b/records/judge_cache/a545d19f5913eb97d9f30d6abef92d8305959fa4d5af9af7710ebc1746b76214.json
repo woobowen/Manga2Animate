@@ -1,0 +1,105 @@
+{
+ "key": "a545d19f5913eb97d9f30d6abef92d8305959fa4d5af9af7710ebc1746b76214",
+ "tag": "R07/kick/seam/s1c1->s2c2/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "total_tokens": 4871,
+  "completion_tokens": 433,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.85,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1->s2c2",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1->s2c2\", \"before\": {\"people\": \"双马尾少女（深色头发，浅色高领外套），处于极度惊恐状态，可见面部特写\", \"objects\": \"无其他显著物品（圆柱体已出画）\", \"scene\": \"室内，浅色背景，无具体环境细节\"}, \"after\": {\"people\": \"同一双马尾少女（深色头发，同款浅色高领外套，拉链可见），表情惊恐，半身像；碎片/纸片在周围飞散\", \"objects\": \"飞散的碎片/纸片，速度线背景\", \"scene\": \"室内，速度线/集中线漫画式背景，碎片飞散\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后段均为同一双马尾少女，深色头发、齐刘海、浅色高领外套特征一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.12], \"reason\": \"前段为眼部极特写，后段切至半身并出现飞散碎片，属允许的切至面部及物体出画，但前段圆柱体险情在第1帧已不可见，后段也未交代圆柱体位置，状态衔接略有跳跃。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"动作延续切镜，前段惊恐特写自然过渡到后段同一人物的惊恐表情，背景由简洁转为漫画速度线属合理表现。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:58:03Z",
+ "parsed": {
+  "id": "kick-s1c1->s2c2",
+  "before": {
+   "people": "双马尾少女（深色头发，浅色高领外套），处于极度惊恐状态，可见面部特写",
+   "objects": "无其他显著物品（圆柱体已出画）",
+   "scene": "室内，浅色背景，无具体环境细节"
+  },
+  "after": {
+   "people": "同一双马尾少女（深色头发，同款浅色高领外套，拉链可见），表情惊恐，半身像；碎片/纸片在周围飞散",
+   "objects": "飞散的碎片/纸片，速度线背景",
+   "scene": "室内，速度线/集中线漫画式背景，碎片飞散"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段均为同一双马尾少女，深色头发、齐刘海、浅色高领外套特征一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.12
+    ],
+    "reason": "前段为眼部极特写，后段切至半身并出现飞散碎片，属允许的切至面部及物体出画，但前段圆柱体险情在第1帧已不可见，后段也未交代圆柱体位置，状态衔接略有跳跃。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "动作延续切镜，前段惊恐特写自然过渡到后段同一人物的惊恐表情，背景由简洁转为漫画速度线属合理表现。"
+   }
+  ],
+  "review_needed": false
+ }
+}

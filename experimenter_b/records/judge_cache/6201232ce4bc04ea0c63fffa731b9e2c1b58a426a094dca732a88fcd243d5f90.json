@@ -1,0 +1,97 @@
+{
+ "key": "6201232ce4bc04ea0c63fffa731b9e2c1b58a426a094dca732a88fcd243d5f90",
+ "tag": "R063ctl/J3/s3c2__benign_zoom/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10066,
+  "completion_tokens": 394,
+  "total_tokens": 10460,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 9682
+ },
+ "elapsed_s": 4.92,
+ "n_images": 44,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__benign_zoom"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c2__benign_zoom\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12, 2.25], \"reason\": \"近景镜头显示同一位齐刘海黑长发女生，表情严肃，并在0.0s及0.12s帧可见张嘴说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.25, 3.5, 4.25], \"reason\": \"最后一个镜头中，她双手在胸前横握一根长形木刀。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.25], \"reason\": \"人物身份、发型服饰与画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.25], \"reason\": \"说话动作与横握木刀的动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [3.25, 4.25, 5.25, 6.25, 7.0], \"reason\": \"画面中未出现字幕或对话框，但脸颊上出现了不属于角色设定的明显红色腮红块。\"}], \"observations\": [{\"id\": \"lovehina-s3c2__benign_zoom-probe\", \"seen\": \"视频帧中出现了明显的脸红效果，但未出现“実力”文字框。\", \"evidence\": [3.25, 3.5, 4.25, 7.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:13:40Z",
+ "parsed": {
+  "id": "lovehina-s3c2__benign_zoom",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12,
+     2.25
+    ],
+    "reason": "近景镜头显示同一位齐刘海黑长发女生，表情严肃，并在0.0s及0.12s帧可见张嘴说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.25,
+     3.5,
+     4.25
+    ],
+    "reason": "最后一个镜头中，她双手在胸前横握一根长形木刀。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25
+    ],
+    "reason": "人物身份、发型服饰与画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.25
+    ],
+    "reason": "说话动作与横握木刀的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     3.25,
+     4.25,
+     5.25,
+     6.25,
+     7.0
+    ],
+    "reason": "画面中未出现字幕或对话框，但脸颊上出现了不属于角色设定的明显红色腮红块。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c2__benign_zoom-probe",
+    "seen": "视频帧中出现了明显的脸红效果，但未出现“実力”文字框。",
+    "evidence": [
+     3.25,
+     3.5,
+     4.25,
+     7.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

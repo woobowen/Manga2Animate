@@ -1,0 +1,45 @@
+{
+ "key": "91f383614a00db35e5a660ea7212dcce9675dfa7549335eee562d24ca3d89553",
+ "tag": "R07/elf3/SPEC/s3c2/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1000,
+  "completion_tokens": 139,
+  "total_tokens": 1139,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 872
+ },
+ "elapsed_s": 1.87,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 1 (boy) has short, layered two-tone dark blue/black hair with prominent light streaks (streak may be small)\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"In the strike shot, exactly two main subjects are visible: one human character on the right and one large monster head on the left (left/right may mirror)\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-13T05:45:55Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 1 (boy) has short, layered two-tone dark blue/black hair with prominent light streaks (streak may be small)",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "In the strike shot, exactly two main subjects are visible: one human character on the right and one large monster head on the left (left/right may mirror)",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

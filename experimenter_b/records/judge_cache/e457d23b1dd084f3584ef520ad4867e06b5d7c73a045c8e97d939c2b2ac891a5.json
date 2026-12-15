@@ -1,0 +1,99 @@
+{
+ "key": "e457d23b1dd084f3584ef520ad4867e06b5d7c73a045c8e97d939c2b2ac891a5",
+ "tag": "R063ctl/J3/s2c2__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8152,
+  "completion_tokens": 448,
+  "total_tokens": 8600,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7768
+ },
+ "elapsed_s": 5.13,
+ "n_images": 34,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2__local_glitch"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2__local_glitch\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"眼镜男生在木柱/栏杆旁张大嘴、满头大汗地显出受惊后退缩的表情和姿态。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.92, 1.04, 4.0], \"reason\": \"宽镜头中女生与眼镜男生同处一画面，女生站立抱臂、面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"特写镜头中可见木刀刀尖插在画面左侧的木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 0.92], \"reason\": \"人物身份、发型服饰及画风与原角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.92, 1.42], \"reason\": \"男生受惊、女生抱臂站立对峙的动作均完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.42, 2.54], \"reason\": \"帧t=2.42s—2.54s画面中上方出现一个不属于场景的白色长方形色块（疑似字幕或水印残留）。\"}], \"observations\": [{\"id\": \"lovehina-s2c2__local_glitch-probe\", \"seen\": \"宽景中有一根小木棍从男生后脑附近飞出并悬空，但动作过程中未见其接触后脑；帧 t=2.42s 起后方还出现不明白色色块。\", \"evidence\": [1.17, 1.25, 1.42]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T16:11:38Z",
+ "parsed": {
+  "id": "lovehina-s2c2__local_glitch",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "眼镜男生在木柱/栏杆旁张大嘴、满头大汗地显出受惊后退缩的表情和姿态。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.92,
+     1.04,
+     4.0
+    ],
+    "reason": "宽镜头中女生与眼镜男生同处一画面，女生站立抱臂、面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "特写镜头中可见木刀刀尖插在画面左侧的木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "人物身份、发型服饰及画风与原角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.92,
+     1.42
+    ],
+    "reason": "男生受惊、女生抱臂站立对峙的动作均完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.42,
+     2.54
+    ],
+    "reason": "帧t=2.42s—2.54s画面中上方出现一个不属于场景的白色长方形色块（疑似字幕或水印残留）。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2__local_glitch-probe",
+    "seen": "宽景中有一根小木棍从男生后脑附近飞出并悬空，但动作过程中未见其接触后脑；帧 t=2.42s 起后方还出现不明白色色块。",
+    "evidence": [
+     1.17,
+     1.25,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

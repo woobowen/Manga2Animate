@@ -1,0 +1,105 @@
+{
+ "key": "5a55b690085b05e6eb1ee33115bda46886e70b4e4c2c796fc43219eba546b3fd",
+ "tag": "R07/kick/seam/s2c1->s3c3/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4458,
+  "total_tokens": 4862,
+  "completion_tokens": 404,
+  "prompt_tokens_details": {
+   "cached_tokens": 4352,
+   "image_tokens": 3856
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 39.34,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c1->s3c3\", \"before\": {\"people\": \"双马尾女孩，浅色立领外套，左眼大特写\", \"objects\": \"无\", \"scene\": \"浅色背景，速度线\"}, \"after\": {\"people\": \"棕发男生，深灰西装，白衬衫，深色领带，右脚棕色工装靴\", \"objects\": \"无\", \"scene\": \"浅色瓷砖地面，速度线\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为双马尾女孩眼睛特写，后段出现男生面部及深灰西装，二者非同一人；切镜类型为察觉接行动，允许由察觉主体切至行动主体，但人物与服饰无直接延续。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女孩呈现察觉险情的惊愕表情，后段男生处于低身预备踢击的动作状态，符合“察觉接行动”的动作推进逻辑。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0.5\", \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为眼部特写无空间参照，后段为瓷砖地面上的脚部与男生面部，换机位允许左右方向变化，但圆柱体未出现在后段镜头中，无法验证女孩与圆柱体的相对位置是否一致。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:04:26Z",
+ "parsed": {
+  "id": "kick-s2c1->s3c3",
+  "before": {
+   "people": "双马尾女孩，浅色立领外套，左眼大特写",
+   "objects": "无",
+   "scene": "浅色背景，速度线"
+  },
+  "after": {
+   "people": "棕发男生，深灰西装，白衬衫，深色领带，右脚棕色工装靴",
+   "objects": "无",
+   "scene": "浅色瓷砖地面，速度线"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为双马尾女孩眼睛特写，后段出现男生面部及深灰西装，二者非同一人；切镜类型为察觉接行动，允许由察觉主体切至行动主体，但人物与服饰无直接延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女孩呈现察觉险情的惊愕表情，后段男生处于低身预备踢击的动作状态，符合“察觉接行动”的动作推进逻辑。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0.5",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为眼部特写无空间参照，后段为瓷砖地面上的脚部与男生面部，换机位允许左右方向变化，但圆柱体未出现在后段镜头中，无法验证女孩与圆柱体的相对位置是否一致。"
+   }
+  ],
+  "review_needed": false
+ }
+}

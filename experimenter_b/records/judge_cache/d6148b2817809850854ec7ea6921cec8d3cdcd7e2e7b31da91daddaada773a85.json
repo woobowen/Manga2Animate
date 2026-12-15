@@ -1,0 +1,132 @@
+{
+ "key": "d6148b2817809850854ec7ea6921cec8d3cdcd7e2e7b31da91daddaada773a85",
+ "tag": "R04/whole/seg/D01c1w1/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6301,
+  "completion_tokens": 570,
+  "total_tokens": 6871,
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  },
+  "prompt_cache_hit_tokens": 256,
+  "prompt_cache_miss_tokens": 6045
+ },
+ "elapsed_s": 7.32,
+ "n_images": 26,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s2",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ]
+ },
+ "raw_text": "```json\n{\n  \"id\": \"lovehina-D01c1w1\",\n  \"facts\": [\n    {\n      \"id\": \"lovehina-S1-F1\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 1.92],\n      \"reason\": \"视频开头至1.92秒处，画面持续展示齐刘海黑发女生眼睛的近景，眼神警觉、锐利。\"\n    },\n    {\n      \"id\": \"lovehina-S1-F2\",\n      \"status\": \"PASS\",\n      \"evidence\": [1.92, 2.04, 2.71],\n      \"reason\": \"从1.92秒开始画面切换到女生持木刀的动作，2.04秒至结尾显示其挥出木刀的动态过程，而非静止站立。\"\n    },\n    {\n      \"id\": \"lovehina-S1-F3\",\n      \"status\": \"PASS\",\n      \"evidence\": [0.0, 1.92],\n      \"reason\": \"在0.0秒至1.92秒的近景画面右侧，清晰可见躲在栏杆后、露出半个头的眼镜男生。\"\n    }\n  ],\n  \"items\": [\n    {\n      \"name\": \"人物与画风\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 2.04],\n      \"reason\": \"齐刘海黑发女生的面部特征、发型及男生的眼镜形象均与漫画设定高度一致，画风统一。\"\n    },\n    {\n      \"name\": \"动作完成\",\n      \"score\": \"1\",\n      \"evidence\": [1.92, 2.04, 2.71],\n      \"reason\": \"视频完整呈现了女生从近景警觉到挥动木刀冲出的动作起始与过程，动作流畅完整。\"\n    },\n    {\n      \"name\": \"画面完整性\",\n      \"score\": \"1\",\n      \"evidence\": [0.0, 2.04],\n      \"reason\": \"画面无明显的肢体、面部崩坏，掉落的深色刀袋也与人物动作有合理的绑定与互动，无凭空消失现象。\"\n    }\n  ],\n  \"observations\": [\n    {\n      \"id\": \"lovehina-D01c1w1-probe\",\n      \"seen\": \"在1.92秒至2.71秒的挥刀动作中，一个深色刀袋伴随着女生的动作向右侧抛落，由于动作很快且有动态模糊，难以看清落地过程。\",\n      \"evidence\": [1.92, 2.04, 2.71]\n    }\n  ],\n  \"review_needed\": false\n}\n```",
+ "time_utc": "2026-12-12T13:52:00Z",
+ "parsed": {
+  "id": "lovehina-D01c1w1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.92
+    ],
+    "reason": "视频开头至1.92秒处，画面持续展示齐刘海黑发女生眼睛的近景，眼神警觉、锐利。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     1.92,
+     2.04,
+     2.71
+    ],
+    "reason": "从1.92秒开始画面切换到女生持木刀的动作，2.04秒至结尾显示其挥出木刀的动态过程，而非静止站立。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.92
+    ],
+    "reason": "在0.0秒至1.92秒的近景画面右侧，清晰可见躲在栏杆后、露出半个头的眼镜男生。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.04
+    ],
+    "reason": "齐刘海黑发女生的面部特征、发型及男生的眼镜形象均与漫画设定高度一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.92,
+     2.04,
+     2.71
+    ],
+    "reason": "视频完整呈现了女生从近景警觉到挥动木刀冲出的动作起始与过程，动作流畅完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.04
+    ],
+    "reason": "画面无明显的肢体、面部崩坏，掉落的深色刀袋也与人物动作有合理的绑定与互动，无凭空消失现象。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c1w1-probe",
+    "seen": "在1.92秒至2.71秒的挥刀动作中，一个深色刀袋伴随着女生的动作向右侧抛落，由于动作很快且有动态模糊，难以看清落地过程。",
+    "evidence": [
+     1.92,
+     2.04,
+     2.71
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "key": "8948e597d0cc307a8bfb320c2b3de2000c393183645a334c60fa62641dd49811",
+ "tag": "R07/elf3/seam/s2c2->s3c3/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5244,
+  "completion_tokens": 477,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 32.04,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s2c2->s3c3\",\n  \"before\": {\n    \"people\": \"精灵女性（银色长发、尖耳、紫色眼瞳、戴红色吊坠耳环），处于极度惊讶表情，睁大双眼、冒冷汗、张嘴。\",\n    \"objects\": \"无关键物品。\",\n    \"scene\": \"特写，背景为白色/高光，衔接自悬崖顶地标。\"\n  },\n  \"after\": {\n    \"people\": \"黑发男性剑士（蓝色上衣、银色护肩护胸、深色长裤、黑色长靴、双手持剑），处于奔跑状态，表情紧张/吃力。\",\n    \"objects\": \"剑（剑士持有，双手握持朝前）、蜥蜴型魔物（出现于B07帧，从尘土中显现）。\",\n    \"scene\": \"荒野土地，背景为高耸的尘土云。\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"NA\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"反应转揭示镜头，画面由精灵切换至黑发剑士，人物不同属于切镜类型允许的变化。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"1\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段为静态惊讶反应，后段为持剑奔跑并逐渐揭示出魔物，动作状态的切换符合反应转揭示的逻辑。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"1\",\n      \"evidence_before\": [4.25, 5.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段跨越悬崖的惊讶反应，后段直接揭示其看到的内容（被追逐场面），空间与转场逻辑自然衔接。\"\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:18:43Z",
+ "parsed": {
+  "id": "elf3-s2c2->s3c3",
+  "before": {
+   "people": "精灵女性（银色长发、尖耳、紫色眼瞳、戴红色吊坠耳环），处于极度惊讶表情，睁大双眼、冒冷汗、张嘴。",
+   "objects": "无关键物品。",
+   "scene": "特写，背景为白色/高光，衔接自悬崖顶地标。"
+  },
+  "after": {
+   "people": "黑发男性剑士（蓝色上衣、银色护肩护胸、深色长裤、黑色长靴、双手持剑），处于奔跑状态，表情紧张/吃力。",
+   "objects": "剑（剑士持有，双手握持朝前）、蜥蜴型魔物（出现于B07帧，从尘土中显现）。",
+   "scene": "荒野土地，背景为高耸的尘土云。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "NA",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "反应转揭示镜头，画面由精灵切换至黑发剑士，人物不同属于切镜类型允许的变化。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为静态惊讶反应，后段为持剑奔跑并逐渐揭示出魔物，动作状态的切换符合反应转揭示的逻辑。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段跨越悬崖的惊讶反应，后段直接揭示其看到的内容（被追逐场面），空间与转场逻辑自然衔接。"
+   }
+  ],
+  "review_needed": false
+ }
+}

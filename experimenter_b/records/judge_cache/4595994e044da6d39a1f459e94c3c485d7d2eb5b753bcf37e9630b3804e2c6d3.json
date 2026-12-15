@@ -1,0 +1,139 @@
+{
+ "key": "4595994e044da6d39a1f459e94c3c485d7d2eb5b753bcf37e9630b3804e2c6d3",
+ "tag": "R05b/seg/s2c3/P2/J3/t1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7939,
+  "total_tokens": 8382,
+  "completion_tokens": 443,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 6631
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.11,
+ "n_images": 33,
+ "prompt_variant": "J3",
+ "sample_id": "t1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "t1",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.3333,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.38], \"reason\": \"F02-F04 中眼镜男生双手抓栏杆、瞪大眼张嘴冒汗，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.17, 2.25], \"reason\": \"F13-F19 宽景中女生抱臂站在男生对面，二人同框且面向男生。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [0.12, 0.38], \"reason\": \"F02-F04 特写中木刀刀尖插在左侧木柱上，而男生位于画面右侧，并非惊恐特写中同时可见柱上刀尖与男生脸部特写的构图。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.17], \"reason\": \"眼镜男生与黑长直女生身份、服饰、画风与角色设定基本一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.12, 1.17], \"reason\": \"男生受惊退缩、女生抱臂对峙均有表现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 1.17], \"reason\": \"未见肢体崩坏、道具凭空出现消失或画面文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-s2c3-probe\", \"seen\": \"未见小木棍打到男生后脑；F01-F11 男生在柱旁受惊，柱上插有木刀，但无接触后脑的动作。\", \"evidence\": [0.12, 0.38]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:02:12Z",
+ "parsed": {
+  "id": "lovehina-s2c3",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.38
+    ],
+    "reason": "F02-F04 中眼镜男生双手抓栏杆、瞪大眼张嘴冒汗，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.17,
+     2.25
+    ],
+    "reason": "F13-F19 宽景中女生抱臂站在男生对面，二人同框且面向男生。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     0.12,
+     0.38
+    ],
+    "reason": "F02-F04 特写中木刀刀尖插在左侧木柱上，而男生位于画面右侧，并非惊恐特写中同时可见柱上刀尖与男生脸部特写的构图。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.17
+    ],
+    "reason": "眼镜男生与黑长直女生身份、服饰、画风与角色设定基本一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.12,
+     1.17
+    ],
+    "reason": "男生受惊退缩、女生抱臂对峙均有表现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.17
+    ],
+    "reason": "未见肢体崩坏、道具凭空出现消失或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3-probe",
+    "seen": "未见小木棍打到男生后脑；F01-F11 男生在柱旁受惊，柱上插有木刀，但无接触后脑的动作。",
+    "evidence": [
+     0.12,
+     0.38
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "key": "5966270e68cc7b60a4bb81286f437e462bf11554aa2e9c114e62d02b36a0ad7f",
+ "tag": "R04/base/seam/s2c3->s3c3/J1-seam/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4190,
+  "completion_tokens": 418,
+  "total_tokens": 4608,
+  "prompt_tokens_details": {
+   "cached_tokens": 3968
+  },
+  "prompt_cache_hit_tokens": 3968,
+  "prompt_cache_miss_tokens": 222
+ },
+ "elapsed_s": 7.18,
+ "n_images": 17,
+ "prompt_variant": "J1-seam",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c3",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s5",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3->s3c3\", \"before\": {\"people\": \"女生：黑色齐刘海长直发，白色上衣、深色百褶裙，双臂交叉站立；男生：黑色短发、眼镜，穿浅灰上衣，背对镜头趴在木栏杆前。\", \"objects\": \"木质栏杆、女生斜背的木刀。\", \"scene\": \"日间户外木制走廊/栈台，蓝天白云。\"}, \"after\": {\"people\": \"女生：黑色齐刘海长直发，白色上衣（仅见肩部以上），表情严肃开口说话。\", \"objects\": \"无可见其他物品。\", \"scene\": \"日间户外，淡色天空背景。\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后段女生均为黑色齐刘海长发，白色上衣，发型、发色和服饰特征一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段结尾女生双臂交叉站立，后段开头切为近景说话镜头，女生手臂及斜背的木刀在特写中未入镜，动作及物品状态无法直接对应，但特写景别受限，冲突不严重。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"从对峙中景切至说话者特写，属正常切镜，背景按允许淡去，空间逻辑连贯。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:48:41Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c3",
+  "before": {
+   "people": "女生：黑色齐刘海长直发，白色上衣、深色百褶裙，双臂交叉站立；男生：黑色短发、眼镜，穿浅灰上衣，背对镜头趴在木栏杆前。",
+   "objects": "木质栏杆、女生斜背的木刀。",
+   "scene": "日间户外木制走廊/栈台，蓝天白云。"
+  },
+  "after": {
+   "people": "女生：黑色齐刘海长直发，白色上衣（仅见肩部以上），表情严肃开口说话。",
+   "objects": "无可见其他物品。",
+   "scene": "日间户外，淡色天空背景。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段女生均为黑色齐刘海长发，白色上衣，发型、发色和服饰特征一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段结尾女生双臂交叉站立，后段开头切为近景说话镜头，女生手臂及斜背的木刀在特写中未入镜，动作及物品状态无法直接对应，但特写景别受限，冲突不严重。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "从对峙中景切至说话者特写，属正常切镜，背景按允许淡去，空间逻辑连贯。"
+   }
+  ],
+  "review_needed": false
+ }
+}

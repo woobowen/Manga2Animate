@@ -1,0 +1,137 @@
+{
+ "key": "5880478be83a9d7cc6a58aadcac42f94934642c7bf08688ff2b9ac5956ca062e",
+ "tag": "R07/elf3/seg/s3c3/P2/J3/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7803,
+  "total_tokens": 8207,
+  "completion_tokens": 404,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6629
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 27.1,
+ "n_images": 30,
+ "prompt_variant": "J3",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "kind": "segment",
+  "segment": 3,
+  "plan": "P2",
+  "sample": "s1",
+  "step": "lazy",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0,
+   1.125,
+   1.25,
+   1.75,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.25,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s3c3\", \"facts\": [{\"id\": \"elf3-S3-F1\", \"status\": \"PASS\", \"evidence\": [1.25, 2.25], \"reason\": \"男孩手持剑在前方奔跑，身后多只张大嘴的生物追赶。\"}, {\"id\": \"elf3-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.0, 3.38], \"reason\": \"画面左侧生物眼睛呈叉形，并张嘴露牙。\"}, {\"id\": \"elf3-S3-F3\", \"status\": \"PARTIAL\", \"evidence\": [2.75, 3.12], \"reason\": \"男孩在被打倒的生物旁抬起手臂跃起，但未见剑，也未见挥剑动作。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"0.5\", \"evidence\": [2.5, 3.0], \"reason\": \"男孩的服饰与发色基本一致，但第二段画面中其背后出现弓，剑消失。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [2.75, 3.0], \"reason\": \"男孩有抬臂跃起动作，但未见挥剑，缺少明确击打过程。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [2.5, 3.0], \"reason\": \"同一角色在第二段画面中剑消失、背后出现弓，且持续存在悬浮的黑色拟声符号。\"}], \"observations\": [{\"id\": \"elf3-s3c3-probe\", \"seen\": \"视频中可见约六只生物追赶男孩，其中一只呈被打倒状态。\", \"evidence\": [1.25, 3.0]}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T04:42:41Z",
+ "parsed": {
+  "id": "elf3-s3c3",
+  "facts": [
+   {
+    "id": "elf3-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     1.25,
+     2.25
+    ],
+    "reason": "男孩手持剑在前方奔跑，身后多只张大嘴的生物追赶。"
+   },
+   {
+    "id": "elf3-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.0,
+     3.38
+    ],
+    "reason": "画面左侧生物眼睛呈叉形，并张嘴露牙。"
+   },
+   {
+    "id": "elf3-S3-F3",
+    "status": "PARTIAL",
+    "evidence": [
+     2.75,
+     3.12
+    ],
+    "reason": "男孩在被打倒的生物旁抬起手臂跃起，但未见剑，也未见挥剑动作。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "0.5",
+    "evidence": [
+     2.5,
+     3.0
+    ],
+    "reason": "男孩的服饰与发色基本一致，但第二段画面中其背后出现弓，剑消失。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     2.75,
+     3.0
+    ],
+    "reason": "男孩有抬臂跃起动作，但未见挥剑，缺少明确击打过程。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     2.5,
+     3.0
+    ],
+    "reason": "同一角色在第二段画面中剑消失、背后出现弓，且持续存在悬浮的黑色拟声符号。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-s3c3-probe",
+    "seen": "视频中可见约六只生物追赶男孩，其中一只呈被打倒状态。",
+    "evidence": [
+     1.25,
+     3.0
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

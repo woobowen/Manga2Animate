@@ -1,0 +1,96 @@
+{
+ "key": "26c4de3ae10b2a555b44527266546de7094f1faf7cb0819b489e3cb52616e93e",
+ "tag": "R07/kick/seam/s1c3->s2c3/J1/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4438,
+  "completion_tokens": 418,
+  "total_tokens": 4856,
+  "prompt_tokens_details": {
+   "cached_tokens": 4224
+  },
+  "prompt_cache_hit_tokens": 4224,
+  "prompt_cache_miss_tokens": 214
+ },
+ "elapsed_s": 5.84,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3->s2c3",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c3->s2c3\", \"before\": {\"people\": \"双马尾黑发女孩，浅卡其色立领拉链外套，深色百褶裙，深色中筒袜，棕色鞋子，惊恐睁眼张嘴，额头有汗珠\", \"objects\": \"带有裂纹的圆柱体（位于画面右侧，未接触女孩），女孩的泪珠/汗珠\", \"scene\": \"浅灰色方格瓷砖地面，白色墙面，墙面有裂纹\"}, \"after\": {\"people\": \"同款双马尾黑发女孩，浅卡其色立领拉链外套，深色百褶裙，深色中筒袜，棕色鞋子，惊恐睁眼张嘴，额头有汗珠\", \"objects\": \"无（圆柱体已出画）\", \"scene\": \"抽象背景，白色底带有放射状速度线和黑色矩形框，无具体场景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [5.0], \"evidence_after\": [0.0], \"reason\": \"前后两段中女孩的发型、外套、裙子、袜子、鞋子在颜色和款式上完全一致，人物特征未发生改变。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [5.0], \"evidence_after\": [0.0], \"reason\": \"前段结尾女孩保持惊恐僵硬的状态，后段开头继续呈现同样表情，属于动作延续，圆柱体按允许规则出画，不扣分。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [5.0], \"evidence_after\": [0.0], \"reason\": \"切镜类型为动作延续且允许切至面部，前段结尾的惊恐与后段开头的惊恐表情在情绪和节奏上直接衔接。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:02:36Z",
+ "parsed": {
+  "id": "kick-s1c3->s2c3",
+  "before": {
+   "people": "双马尾黑发女孩，浅卡其色立领拉链外套，深色百褶裙，深色中筒袜，棕色鞋子，惊恐睁眼张嘴，额头有汗珠",
+   "objects": "带有裂纹的圆柱体（位于画面右侧，未接触女孩），女孩的泪珠/汗珠",
+   "scene": "浅灰色方格瓷砖地面，白色墙面，墙面有裂纹"
+  },
+  "after": {
+   "people": "同款双马尾黑发女孩，浅卡其色立领拉链外套，深色百褶裙，深色中筒袜，棕色鞋子，惊恐睁眼张嘴，额头有汗珠",
+   "objects": "无（圆柱体已出画）",
+   "scene": "抽象背景，白色底带有放射状速度线和黑色矩形框，无具体场景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前后两段中女孩的发型、外套、裙子、袜子、鞋子在颜色和款式上完全一致，人物特征未发生改变。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段结尾女孩保持惊恐僵硬的状态，后段开头继续呈现同样表情，属于动作延续，圆柱体按允许规则出画，不扣分。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     5.0
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "切镜类型为动作延续且允许切至面部，前段结尾的惊恐与后段开头的惊恐表情在情绪和节奏上直接衔接。"
+   }
+  ],
+  "review_needed": false
+ }
+}

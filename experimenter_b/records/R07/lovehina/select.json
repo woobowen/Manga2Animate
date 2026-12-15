@@ -1,0 +1,576 @@
+{
+ "story": "lovehina",
+ "methods": {
+  "A": {
+   "split": "A",
+   "rows": [
+    {
+     "method": "first",
+     "path": "111",
+     "qualified_J3": true,
+     "S_select_J3": 77.78,
+     "S_heldout_J3": 80.0,
+     "S_heldout_J2": 88.33,
+     "V_sum": 2.3892,
+     "calls": 0,
+     "tokens": 0,
+     "rounds": 0,
+     "wall_s": 0.0
+    },
+    {
+     "method": "independent (J3)",
+     "path": "331",
+     "qualified_J3": true,
+     "S_select_J3": 84.44,
+     "S_heldout_J3": 86.67,
+     "S_heldout_J2": 93.33,
+     "V_sum": 2.3951,
+     "calls": 31,
+     "tokens": 276053,
+     "rounds": 1,
+     "wall_s": 263.1
+    },
+    {
+     "method": "greedy (J3+J1)",
+     "path": "331",
+     "qualified_J3": true,
+     "S_select_J3": 84.44,
+     "S_heldout_J3": 86.67,
+     "S_heldout_J2": 93.33,
+     "V_sum": 2.3951,
+     "calls": 49,
+     "tokens": 361098,
+     "rounds": 4,
+     "wall_s": 457.4
+    },
+    {
+     "method": "J2+J1 DP",
+     "path": "211",
+     "qualified_J3": true,
+     "S_select_J3": 80.0,
+     "S_heldout_J3": 78.33,
+     "S_heldout_J2": 85.0,
+     "V_sum": 2.2947,
+     "calls": 81,
+     "tokens": 481802,
+     "rounds": 1,
+     "wall_s": 477.0
+    },
+    {
+     "method": "J3+J1 DP",
+     "path": "331",
+     "qualified_J3": true,
+     "S_select_J3": 84.44,
+     "S_heldout_J3": 86.67,
+     "S_heldout_J2": 93.33,
+     "V_sum": 2.3951,
+     "calls": 85,
+     "tokens": 532035,
+     "rounds": 1,
+     "wall_s": 588.5
+    },
+    {
+     "method": "DINO only",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 82.22,
+     "S_heldout_J3": 88.33,
+     "S_heldout_J2": 90.0,
+     "V_sum": 2.4099,
+     "calls": 0,
+     "tokens": 0,
+     "rounds": 0,
+     "wall_s": 0.0
+    },
+    {
+     "method": "J3+DINO equal",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 82.22,
+     "S_heldout_J3": 88.33,
+     "S_heldout_J2": 90.0,
+     "V_sum": 2.4099,
+     "calls": 85,
+     "tokens": 532035,
+     "rounds": 1,
+     "wall_s": 588.5
+    },
+    {
+     "method": "J3+DINO seam DP",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 82.22,
+     "S_heldout_J3": 88.33,
+     "S_heldout_J2": 90.0,
+     "V_sum": 2.4099,
+     "calls": 85,
+     "tokens": 532035,
+     "rounds": 1,
+     "wall_s": 588.5
+    },
+    {
+     "method": "lazy DP (J3)",
+     "path": "331",
+     "qualified_J3": true,
+     "S_select_J3": 84.44,
+     "S_heldout_J3": 86.67,
+     "S_heldout_J2": 93.33,
+     "V_sum": 2.3951,
+     "calls": 75,
+     "tokens": 457908,
+     "rounds": 9,
+     "wall_s": 644.6
+    },
+    {
+     "method": "UA-DP (J3)",
+     "path": "111",
+     "qualified_J3": true,
+     "S_select_J3": 77.78,
+     "S_heldout_J3": 80.0,
+     "S_heldout_J2": 88.33,
+     "V_sum": 2.3892,
+     "calls": 28,
+     "tokens": 190681,
+     "rounds": 10,
+     "wall_s": 324.3
+    },
+    {
+     "method": "VRLV (main)",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 82.22,
+     "S_heldout_J3": 88.33,
+     "S_heldout_J2": 90.0,
+     "V_sum": 2.4099,
+     "calls": 15,
+     "tokens": 102725,
+     "rounds": 2,
+     "wall_s": 190.7,
+     "units": 5
+    },
+    {
+     "method": "VRLV-full (same objective)",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 82.22,
+     "S_heldout_J3": 88.33,
+     "S_heldout_J2": 90.0,
+     "V_sum": 2.4099,
+     "calls": 85,
+     "tokens": 532035,
+     "rounds": 1,
+     "wall_s": 588.5
+    }
+   ],
+   "random_qualified": {
+    "n_qualified": 27,
+    "S_heldout_J3": 79.44,
+    "S_heldout_J2": 86.67
+   },
+   "vrlv_status": "QUALIFIED",
+   "vrlv_order": [
+    "s1c3",
+    "s2c2",
+    "s3c1",
+    "s1c3->s2c2",
+    "s2c2->s3c1"
+   ],
+   "vrlv_equals_full": true
+  },
+  "B": {
+   "split": "B",
+   "rows": [
+    {
+     "method": "first",
+     "path": "111",
+     "qualified_J3": true,
+     "S_select_J3": 78.89,
+     "S_heldout_J3": 78.33,
+     "S_heldout_J2": 91.67,
+     "V_sum": 2.3892,
+     "calls": 0,
+     "tokens": 0,
+     "rounds": 0,
+     "wall_s": 0.0
+    },
+    {
+     "method": "independent (J3)",
+     "path": "311",
+     "qualified_J3": true,
+     "S_select_J3": 81.11,
+     "S_heldout_J3": 80.0,
+     "S_heldout_J2": 86.67,
+     "V_sum": 2.4013,
+     "calls": 27,
+     "tokens": 230477,
+     "rounds": 1,
+     "wall_s": 155.3
+    },
+    {
+     "method": "greedy (J3+J1)",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 86.67,
+     "S_heldout_J3": 81.67,
+     "S_heldout_J2": 80.0,
+     "V_sum": 2.4099,
+     "calls": 45,
+     "tokens": 315386,
+     "rounds": 3,
+     "wall_s": 295.2
+    },
+    {
+     "method": "J2+J1 DP",
+     "path": "323",
+     "qualified_J3": true,
+     "S_select_J3": 86.67,
+     "S_heldout_J3": 80.0,
+     "S_heldout_J2": 78.33,
+     "V_sum": 2.4027,
+     "calls": 81,
+     "tokens": 481343,
+     "rounds": 1,
+     "wall_s": 446.6
+    },
+    {
+     "method": "J3+J1 DP",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 86.67,
+     "S_heldout_J3": 81.67,
+     "S_heldout_J2": 80.0,
+     "V_sum": 2.4099,
+     "calls": 81,
+     "tokens": 485896,
+     "rounds": 1,
+     "wall_s": 416.4
+    },
+    {
+     "method": "DINO only",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 86.67,
+     "S_heldout_J3": 81.67,
+     "S_heldout_J2": 80.0,
+     "V_sum": 2.4099,
+     "calls": 0,
+     "tokens": 0,
+     "rounds": 0,
+     "wall_s": 0.0
+    },
+    {
+     "method": "J3+DINO equal",
+     "path": "311",
+     "qualified_J3": true,
+     "S_select_J3": 81.11,
+     "S_heldout_J3": 80.0,
+     "S_heldout_J2": 86.67,
+     "V_sum": 2.4013,
+     "calls": 81,
+     "tokens": 485896,
+     "rounds": 1,
+     "wall_s": 416.4
+    },
+    {
+     "method": "J3+DINO seam DP",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 86.67,
+     "S_heldout_J3": 81.67,
+     "S_heldout_J2": 80.0,
+     "V_sum": 2.4099,
+     "calls": 81,
+     "tokens": 485896,
+     "rounds": 1,
+     "wall_s": 416.4
+    },
+    {
+     "method": "lazy DP (J3)",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 86.67,
+     "S_heldout_J3": 81.67,
+     "S_heldout_J2": 80.0,
+     "V_sum": 2.4099,
+     "calls": 48,
+     "tokens": 329320,
+     "rounds": 5,
+     "wall_s": 361.2
+    },
+    {
+     "method": "UA-DP (J3)",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 86.67,
+     "S_heldout_J3": 81.67,
+     "S_heldout_J2": 80.0,
+     "V_sum": 2.4099,
+     "calls": 39,
+     "tokens": 256236,
+     "rounds": 13,
+     "wall_s": 310.1
+    },
+    {
+     "method": "VRLV (main)",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 86.67,
+     "S_heldout_J3": 81.67,
+     "S_heldout_J2": 80.0,
+     "V_sum": 2.4099,
+     "calls": 15,
+     "tokens": 102205,
+     "rounds": 2,
+     "wall_s": 144.4,
+     "units": 5
+    },
+    {
+     "method": "VRLV-full (same objective)",
+     "path": "321",
+     "qualified_J3": true,
+     "S_select_J3": 86.67,
+     "S_heldout_J3": 81.67,
+     "S_heldout_J2": 80.0,
+     "V_sum": 2.4099,
+     "calls": 81,
+     "tokens": 485896,
+     "rounds": 1,
+     "wall_s": 416.4
+    }
+   ],
+   "random_qualified": {
+    "n_qualified": 27,
+    "S_heldout_J3": 80.37,
+    "S_heldout_J2": 84.81
+   },
+   "vrlv_status": "QUALIFIED",
+   "vrlv_order": [
+    "s1c3",
+    "s2c2",
+    "s3c1",
+    "s1c3->s2c2",
+    "s2c2->s3c1"
+   ],
+   "vrlv_equals_full": true
+  }
+ },
+ "b3": {
+  "orders": 216,
+  "frozen": {
+   "r_hat": 0.0767,
+   "reliability_dev": 0.306
+  },
+  "policies": {
+   "fixed_k1": {
+    "mean_spent": 7.5141,
+    "mean_generated": 3,
+    "qualified_rate": 1,
+    "qualified_orders": 216,
+    "S_select": 79.63,
+    "S_heldout_J3": 79.44,
+    "S_heldout_J2": 86.67,
+    "including_fallback": {
+     "S_heldout_J3": 79.44,
+     "S_heldout_J2": 86.67
+    }
+   },
+   "fixed_k2": {
+    "mean_spent": 15.0282,
+    "mean_generated": 6,
+    "qualified_rate": 1,
+    "qualified_orders": 216,
+    "S_select": 82.67,
+    "S_heldout_J3": 83.83,
+    "S_heldout_J2": 90.25,
+    "including_fallback": {
+     "S_heldout_J3": 83.83,
+     "S_heldout_J2": 90.25
+    }
+   },
+   "fixed_k3": {
+    "mean_spent": 22.5423,
+    "mean_generated": 9,
+    "qualified_rate": 1,
+    "qualified_orders": 216,
+    "S_select": 84.44,
+    "S_heldout_J3": 86.67,
+    "S_heldout_J2": 93.33,
+    "including_fallback": {
+     "S_heldout_J3": 86.67,
+     "S_heldout_J2": 93.33
+    }
+   },
+   "satisfice": {
+    "mean_spent": 7.5141,
+    "mean_generated": 3,
+    "qualified_rate": 1,
+    "qualified_orders": 216,
+    "S_select": 79.63,
+    "S_heldout_J3": 79.44,
+    "S_heldout_J2": 86.67,
+    "including_fallback": {
+     "S_heldout_J3": 79.44,
+     "S_heldout_J2": 86.67
+    }
+   },
+   "upper_bound_r0.0767_b1.0": {
+    "mean_spent": 7.5141,
+    "mean_generated": 3,
+    "qualified_rate": 1,
+    "qualified_orders": 216,
+    "S_select": 79.63,
+    "S_heldout_J3": 79.44,
+    "S_heldout_J2": 86.67,
+    "including_fallback": {
+     "S_heldout_J3": 79.44,
+     "S_heldout_J2": 86.67
+    }
+   },
+   "upper_bound_r0.0767_b2.0": {
+    "mean_spent": 8.2578,
+    "mean_generated": 3.37,
+    "qualified_rate": 1,
+    "qualified_orders": 216,
+    "S_select": 80.62,
+    "S_heldout_J3": 79.51,
+    "S_heldout_J2": 87.84,
+    "including_fallback": {
+     "S_heldout_J3": 79.51,
+     "S_heldout_J2": 87.84
+    }
+   },
+   "upper_bound_r0.0767_b5.0": {
+    "mean_spent": 15.5457,
+    "mean_generated": 7,
+    "qualified_rate": 1,
+    "qualified_orders": 216,
+    "S_select": 82.96,
+    "S_heldout_J3": 86.11,
+    "S_heldout_J2": 91.11,
+    "including_fallback": {
+     "S_heldout_J3": 86.11,
+     "S_heldout_J2": 91.11
+    }
+   },
+   "ei_b1.0": {
+    "mean_spent": 9.8009,
+    "mean_generated": 4.139,
+    "qualified_rate": 1,
+    "qualified_orders": 216,
+    "S_select": 81.94,
+    "S_heldout_J3": 83.84,
+    "S_heldout_J2": 89.12,
+    "including_fallback": {
+     "S_heldout_J3": 83.84,
+     "S_heldout_J2": 89.12
+    }
+   },
+   "ei_b2.0": {
+    "mean_spent": 12.1992,
+    "mean_generated": 5.333,
+    "qualified_rate": 1,
+    "qualified_orders": 216,
+    "S_select": 82.63,
+    "S_heldout_J3": 86.36,
+    "S_heldout_J2": 90.62,
+    "including_fallback": {
+     "S_heldout_J3": 86.36,
+     "S_heldout_J2": 90.62
+    }
+   },
+   "ei_b5.0": {
+    "mean_spent": 15.5507,
+    "mean_generated": 6.796,
+    "qualified_rate": 1,
+    "qualified_orders": 216,
+    "S_select": 83.73,
+    "S_heldout_J3": 85.19,
+    "S_heldout_J2": 90.19,
+    "including_fallback": {
+     "S_heldout_J3": 85.19,
+     "S_heldout_J2": 90.19
+    }
+   },
+   "ei_b2xR0.306": {
+    "mean_spent": 7.7372,
+    "mean_generated": 3.111,
+    "qualified_rate": 1,
+    "qualified_orders": 216,
+    "S_select": 79.94,
+    "S_heldout_J3": 80.28,
+    "S_heldout_J2": 87.31,
+    "including_fallback": {
+     "S_heldout_J3": 80.28,
+     "S_heldout_J2": 87.31
+    }
+   },
+   "VRLV at K=1": {
+    "mean_spent": 7.5141,
+    "mean_generated": 3,
+    "qualified_rate": 1.0,
+    "S_heldout_J3": 79.44,
+    "S_heldout_J2": 86.67,
+    "mean_review_calls": 16.33
+   },
+   "VRLV at K=2": {
+    "mean_spent": 15.0282,
+    "mean_generated": 6,
+    "qualified_rate": 1.0,
+    "S_heldout_J3": 83.52,
+    "S_heldout_J2": 88.52,
+    "mean_review_calls": 15.67
+   },
+   "VRLV at K=3": {
+    "mean_spent": 22.5423,
+    "mean_generated": 9,
+    "qualified_rate": 1.0,
+    "S_heldout_J3": 88.33,
+    "S_heldout_J2": 90.0,
+    "mean_review_calls": 15
+   }
+  }
+ },
+ "b4": {
+  "rows": [
+   {
+    "system": "whole K=1 (c1)",
+    "cost": 7.4727,
+    "qualified": true,
+    "S_heldout_J3": 83.33,
+    "S_heldout_J2": 91.67
+   },
+   {
+    "system": "whole K=2 (gates + V picks D01c1)",
+    "cost": 14.9454,
+    "qualified": true,
+    "S_heldout_J3": 83.33,
+    "S_heldout_J2": 91.67
+   },
+   {
+    "system": "split K=1 + VRLV",
+    "cost": 7.5141,
+    "qualified": 1.0,
+    "S_heldout_J3": 79.44,
+    "S_heldout_J2": 86.67
+   },
+   {
+    "system": "split K=2 + VRLV",
+    "cost": 15.0282,
+    "qualified": 1.0,
+    "S_heldout_J3": 83.52,
+    "S_heldout_J2": 88.52
+   },
+   {
+    "system": "split K=3 + VRLV",
+    "cost": 22.5423,
+    "qualified": 1.0,
+    "S_heldout_J3": 88.33,
+    "S_heldout_J2": 90.0
+   }
+  ],
+  "whole_V": {
+   "D01c1": 0.759188,
+   "D01c2": 0.740539
+  }
+ }
+}

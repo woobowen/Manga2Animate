@@ -1,0 +1,92 @@
+{
+ "key": "c29be878edf5dd3d7429239708b7460567837bf6d7be53f6c59c9e6a6554758c",
+ "tag": "R07/kick/J4/s1c1/u1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8945,
+  "total_tokens": 9358,
+  "completion_tokens": 413,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 7252
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 33.19,
+ "n_images": 36,
+ "prompt_variant": "J4",
+ "sample_id": "u1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1"
+ },
+ "raw_text": "{\"id\": \"kick-s1c1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"UNKNOWN\", \"evidence\": [], \"reason\": \"双马尾女孩在 1.88-4.00 秒的帧中出现，但在任何帧中都没有清楚显示她抬起头；只有 4.12-5.00 秒的眼睛特写，无法确定头部朝向。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [1.88, 3.00], \"reason\": \"一个带有裂纹的巨大灰色圆柱体在 1.88-4.00 秒期间出现在女孩上方，向画面右侧倾斜/下落。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.88, 4.12], \"reason\": \"双马尾女孩和两名西装男子与分镜设计相符，画风一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [1.88, 4.00], \"reason\": \"大型圆柱体出现并向女孩倾斜，但女孩向上的视线在画面中从未清楚显示。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [1.88, 4.12], \"reason\": \"对齐后没有发现肢体/面部崩坏、道具凭空出现或消失、文字/字幕。\"}], \"observations\": [{\"id\": \"kick-s1c1-probe\", \"seen\": \"一个小型灰色金属罐在旋转，周围有速度线和碎片，然后在 1.75-1.88 秒硬切到房间中的巨大圆柱体；没有可见的下落路径或与女孩的视线关系。\", \"evidence\": [0.0, 1.25, 1.88]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:33:13Z",
+ "parsed": {
+  "id": "kick-s1c1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "UNKNOWN",
+    "evidence": [],
+    "reason": "双马尾女孩在 1.88-4.00 秒的帧中出现，但在任何帧中都没有清楚显示她抬起头；只有 4.12-5.00 秒的眼睛特写，无法确定头部朝向。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     1.88,
+     3.0
+    ],
+    "reason": "一个带有裂纹的巨大灰色圆柱体在 1.88-4.00 秒期间出现在女孩上方，向画面右侧倾斜/下落。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.88,
+     4.12
+    ],
+    "reason": "双马尾女孩和两名西装男子与分镜设计相符，画风一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     1.88,
+     4.0
+    ],
+    "reason": "大型圆柱体出现并向女孩倾斜，但女孩向上的视线在画面中从未清楚显示。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     1.88,
+     4.12
+    ],
+    "reason": "对齐后没有发现肢体/面部崩坏、道具凭空出现或消失、文字/字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c1-probe",
+    "seen": "一个小型灰色金属罐在旋转，周围有速度线和碎片，然后在 1.75-1.88 秒硬切到房间中的巨大圆柱体；没有可见的下落路径或与女孩的视线关系。",
+    "evidence": [
+     0.0,
+     1.25,
+     1.88
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

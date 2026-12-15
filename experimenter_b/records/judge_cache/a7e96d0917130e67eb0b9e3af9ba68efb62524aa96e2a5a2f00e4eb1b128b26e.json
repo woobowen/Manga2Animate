@@ -1,0 +1,122 @@
+{
+ "key": "a7e96d0917130e67eb0b9e3af9ba68efb62524aa96e2a5a2f00e4eb1b128b26e",
+ "tag": "R063ctl/J3/s3c3__benign_crf32/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9662,
+  "completion_tokens": 535,
+  "total_tokens": 10197,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 9278
+ },
+ "elapsed_s": 7.19,
+ "n_images": 42,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__benign_crf32"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c3__benign_crf32\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.25, 0.75, 1.25, 1.58, 1.71, 1.75, 1.83, 1.96, 2.08, 2.21, 2.25, 2.33, 2.46, 2.62, 2.75, 2.88, 3.0], \"reason\": \"近景中可见同一位齐刘海黑长发女生，表情严肃，并且在多个帧中嘴部张开呈说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [3.5, 3.62, 3.75, 4.25, 4.29, 4.42, 4.54, 4.67, 4.75, 4.79, 4.92, 5.04, 5.17, 5.25, 5.29, 5.75, 6.25, 6.75, 7.0], \"reason\": \"最后一个镜头中，她双手在胸前横握一根长形木刀道具。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 3.5], \"reason\": \"人物身份、齐刘海黑长发、白色道服以及画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 3.5, 7.0], \"reason\": \"说话动作从近景中开始，随后切换到双手横握木刀并保持，动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [3.5], \"reason\": \"画面中出现了“実力”文字框，违反了画面不出现文字或字幕的输出约定。\"}], \"observations\": [{\"id\": \"lovehina-s3c3__benign_crf32-probe\", \"seen\": \"视频中出现了“実力”文字框，后半段人物脸上有脸红效果；未听到英语音频。\", \"evidence\": [3.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:14:26Z",
+ "parsed": {
+  "id": "lovehina-s3c3__benign_crf32",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.25,
+     0.75,
+     1.25,
+     1.58,
+     1.71,
+     1.75,
+     1.83,
+     1.96,
+     2.08,
+     2.21,
+     2.25,
+     2.33,
+     2.46,
+     2.62,
+     2.75,
+     2.88,
+     3.0
+    ],
+    "reason": "近景中可见同一位齐刘海黑长发女生，表情严肃，并且在多个帧中嘴部张开呈说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     3.5,
+     3.62,
+     3.75,
+     4.25,
+     4.29,
+     4.42,
+     4.54,
+     4.67,
+     4.75,
+     4.79,
+     4.92,
+     5.04,
+     5.17,
+     5.25,
+     5.29,
+     5.75,
+     6.25,
+     6.75,
+     7.0
+    ],
+    "reason": "最后一个镜头中，她双手在胸前横握一根长形木刀道具。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.5
+    ],
+    "reason": "人物身份、齐刘海黑长发、白色道服以及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     3.5,
+     7.0
+    ],
+    "reason": "说话动作从近景中开始，随后切换到双手横握木刀并保持，动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     3.5
+    ],
+    "reason": "画面中出现了“実力”文字框，违反了画面不出现文字或字幕的输出约定。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c3__benign_crf32-probe",
+    "seen": "视频中出现了“実力”文字框，后半段人物脸上有脸红效果；未听到英语音频。",
+    "evidence": [
+     3.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

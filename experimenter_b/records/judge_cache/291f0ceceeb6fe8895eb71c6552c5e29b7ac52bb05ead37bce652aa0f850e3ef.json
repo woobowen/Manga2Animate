@@ -1,0 +1,100 @@
+{
+ "key": "291f0ceceeb6fe8895eb71c6552c5e29b7ac52bb05ead37bce652aa0f850e3ef",
+ "tag": "R063ctl/J3/s2c1__orig/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7740,
+  "completion_tokens": 454,
+  "total_tokens": 8194,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 7356
+ },
+ "elapsed_s": 5.31,
+ "n_images": 32,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__orig"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1__orig\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.5], \"reason\": \"眼镜男生在木柱/栏杆旁张嘴惊恐、冒汗，手扶栏杆，呈受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.67, 1.25], \"reason\": \"较宽镜头中女生与眼镜男生同处一画面，女生抱臂并面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.12], \"reason\": \"眼镜男生惊恐特写的侧方可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 1.25], \"reason\": \"眼镜男生眼镜、白衬衫与女生黑长直、白上衣深色裙、抱臂木刀均与设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.12, 0.67, 1.25], \"reason\": \"受惊退缩特写与宽景对峙动作均完整出现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.04, 1.17], \"reason\": \"宽景连续帧中男生后脑附近木刀出现悬空、位置跳变，疑似穿模/凭空出现，存在画面完整性问题。\"}], \"observations\": [{\"id\": \"lovehina-s2c1__orig-probe\", \"seen\": \"宽景连续帧中男生后脑附近出现木刀/木棍，部分帧似接触或贴近后脑，但未见明确击打动作。\", \"evidence\": [1.04, 1.17]}], \"review_needed\": true}",
+ "time_utc": "2026-12-12T16:10:10Z",
+ "parsed": {
+  "id": "lovehina-s2c1__orig",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.5
+    ],
+    "reason": "眼镜男生在木柱/栏杆旁张嘴惊恐、冒汗，手扶栏杆，呈受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.67,
+     1.25
+    ],
+    "reason": "较宽镜头中女生与眼镜男生同处一画面，女生抱臂并面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.12
+    ],
+    "reason": "眼镜男生惊恐特写的侧方可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     1.25
+    ],
+    "reason": "眼镜男生眼镜、白衬衫与女生黑长直、白上衣深色裙、抱臂木刀均与设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.67,
+     1.25
+    ],
+    "reason": "受惊退缩特写与宽景对峙动作均完整出现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.04,
+     1.17
+    ],
+    "reason": "宽景连续帧中男生后脑附近木刀出现悬空、位置跳变，疑似穿模/凭空出现，存在画面完整性问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1__orig-probe",
+    "seen": "宽景连续帧中男生后脑附近出现木刀/木棍，部分帧似接触或贴近后脑，但未见明确击打动作。",
+    "evidence": [
+     1.04,
+     1.17
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

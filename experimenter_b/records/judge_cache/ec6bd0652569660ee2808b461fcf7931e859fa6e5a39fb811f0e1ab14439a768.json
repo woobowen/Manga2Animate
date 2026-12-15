@@ -1,0 +1,101 @@
+{
+ "key": "ec6bd0652569660ee2808b461fcf7931e859fa6e5a39fb811f0e1ab14439a768",
+ "tag": "R063ctl/SPEC/s2c1__local_glitch/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 593,
+  "completion_tokens": 530,
+  "total_tokens": 1123,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 465
+ },
+ "elapsed_s": 2.63,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1__local_glitch"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 3: 恰好一根木柱\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 恰好一条水平木质搁板/木板\", \"status\": \"CONSISTENT\", \"quote\": \"木板：木质，浅棕色，1块\", \"t0\": 0.0, \"t1\": 0.62}, {\"spec\": \"clip 3: 恰好一把木剑的剑尖\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 3: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"戴圆框眼镜\", \"t0\": 0.0, \"t1\": 0.62}, {\"spec\": \"clip 3: 惊恐表情，眼睛睁大呈圆点状并有汗珠\", \"status\": \"CONSISTENT\", \"quote\": \"面色苍白、满脸汗水、张嘴惊恐\", \"t0\": 0.0, \"t1\": 0.62}, {\"spec\": \"clip 4: 恰好一把木剑\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 恰好一根小棍\", \"status\": \"CONSISTENT\", \"quote\": \"木棍：女子双手抱臂时夹在腋下/肩后，木质，棕色，1根\", \"t0\": 0.67, \"t1\": 4.0}, {\"spec\": \"clip 4: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"戴圆框眼镜\", \"t0\": 0.67, \"t1\": 4.0}, {\"spec\": \"clip 4: 刺状头发竖起\", \"status\": \"CONSISTENT\", \"quote\": \"黑色短刺发\", \"t0\": 0.67, \"t1\": 4.0}, {\"spec\": \"clip 4: 一根小棍击中后脑\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:28:48Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: 恰好一根木柱",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 恰好一条水平木质搁板/木板",
+    "status": "CONSISTENT",
+    "quote": "木板：木质，浅棕色，1块",
+    "t0": 0.0,
+    "t1": 0.62
+   },
+   {
+    "spec": "clip 3: 恰好一把木剑的剑尖",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 3: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "戴圆框眼镜",
+    "t0": 0.0,
+    "t1": 0.62
+   },
+   {
+    "spec": "clip 3: 惊恐表情，眼睛睁大呈圆点状并有汗珠",
+    "status": "CONSISTENT",
+    "quote": "面色苍白、满脸汗水、张嘴惊恐",
+    "t0": 0.0,
+    "t1": 0.62
+   },
+   {
+    "spec": "clip 4: 恰好一把木剑",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 恰好一根小棍",
+    "status": "CONSISTENT",
+    "quote": "木棍：女子双手抱臂时夹在腋下/肩后，木质，棕色，1根",
+    "t0": 0.67,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "戴圆框眼镜",
+    "t0": 0.67,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: 刺状头发竖起",
+    "status": "CONSISTENT",
+    "quote": "黑色短刺发",
+    "t0": 0.67,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: 一根小棍击中后脑",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

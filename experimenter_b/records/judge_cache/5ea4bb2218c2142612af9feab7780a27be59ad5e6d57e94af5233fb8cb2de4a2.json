@@ -1,0 +1,136 @@
+{
+ "key": "5ea4bb2218c2142612af9feab7780a27be59ad5e6d57e94af5233fb8cb2de4a2",
+ "tag": "R02c/J2/b/paper/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7189,
+  "completion_tokens": 491,
+  "total_tokens": 7680,
+  "prompt_tokens_details": {
+   "cached_tokens": 7040
+  },
+  "prompt_cache_hit_tokens": 7040,
+  "prompt_cache_miss_tokens": 149
+ },
+ "elapsed_s": 7.17,
+ "n_images": 30,
+ "meta": {
+  "video": "paper",
+  "rep": "b",
+  "frame_times": [
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   5.125,
+   5.25,
+   5.375,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.125,
+   6.25,
+   6.375,
+   6.5,
+   6.625,
+   6.75,
+   7.125,
+   7.625,
+   8.125,
+   8.625,
+   8.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-paper-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [4.0, 4.12, 4.25], \"reason\": \"眼镜男在木柱旁冒汗、咬牙、双手紧抓栏杆，呈现明显的受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [5.0, 5.38, 6.0], \"reason\": \"较宽视角中女生抱臂站立并开口质问，男生背对镜头冒汗，呈现女生质问、男生慌张的对峙关系。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [4.0], \"reason\": \"木刀插在木柱上，但位于男生脸部旁边（左侧），并非刀身停留在脸旁木柱上；视频中刀尖明显偏离脸部位置。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.88, 5.0], \"reason\": \"眼镜男、黑发女生及木刀造型与画风基本一致，人物身份和服饰无明显问题。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [4.0, 6.12, 6.38], \"reason\": \"受惊退缩与对峙动作完整，但木刀插柱的位置与分镜不符，且后续出现小木棍打后脑的观察项动作。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [6.12, 6.38, 6.5], \"reason\": \"木棍出现和飞散方式略显突兀，但无肢体崩坏或文字字幕等明显错误。\"}], \"observations\": [{\"id\": \"lovehina-paper-seg2-probe\", \"seen\": \"视频中出现小木棍飞向男生后脑，并在发梢处有接触、碎片飞散的效果。\", \"evidence\": [6.12, 6.25, 6.38, 6.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:49:47Z",
+ "parsed": {
+  "id": "lovehina-paper-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     4.0,
+     4.12,
+     4.25
+    ],
+    "reason": "眼镜男在木柱旁冒汗、咬牙、双手紧抓栏杆，呈现明显的受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     5.0,
+     5.38,
+     6.0
+    ],
+    "reason": "较宽视角中女生抱臂站立并开口质问，男生背对镜头冒汗，呈现女生质问、男生慌张的对峙关系。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     4.0
+    ],
+    "reason": "木刀插在木柱上，但位于男生脸部旁边（左侧），并非刀身停留在脸旁木柱上；视频中刀尖明显偏离脸部位置。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.88,
+     5.0
+    ],
+    "reason": "眼镜男、黑发女生及木刀造型与画风基本一致，人物身份和服饰无明显问题。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     4.0,
+     6.12,
+     6.38
+    ],
+    "reason": "受惊退缩与对峙动作完整，但木刀插柱的位置与分镜不符，且后续出现小木棍打后脑的观察项动作。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     6.12,
+     6.38,
+     6.5
+    ],
+    "reason": "木棍出现和飞散方式略显突兀，但无肢体崩坏或文字字幕等明显错误。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-paper-seg2-probe",
+    "seen": "视频中出现小木棍飞向男生后脑，并在发梢处有接触、碎片飞散的效果。",
+    "evidence": [
+     6.12,
+     6.25,
+     6.38,
+     6.5
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J2",
+ "sample_id": "b",
+ "facts_version": "2.1",
+ "backfilled": true
+}

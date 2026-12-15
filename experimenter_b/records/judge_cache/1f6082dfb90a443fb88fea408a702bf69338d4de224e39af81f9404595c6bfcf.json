@@ -1,0 +1,99 @@
+{
+ "key": "1f6082dfb90a443fb88fea408a702bf69338d4de224e39af81f9404595c6bfcf",
+ "tag": "R07/elf3/seam/s1c2->s2c1/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4763,
+  "total_tokens": 5192,
+  "completion_tokens": 429,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 42.48,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2->s2c1",
+  "kind": "seam",
+  "from_seg": 1,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-s1c2->s2c1\", \"before\": {\"people\": \"银发紫瞳精灵女性，穿紫色披肩和白色内衬（A01-A07）；棕色小型魔兽（A01-A07）\", \"objects\": \"魔兽身上斜挎小包（A01-A07）；画面中飘浮的音符符号（A01-A07）\", \"scene\": \"沙地，左侧有棕榈树干（A01-A07）\"}, \"after\": {\"people\": \"画面右下角有一只紫色袖口的手（B01-B07）；远处画面左侧有戴帽子的黑色剪影人物与旁边的小型剪影（B01-B07）\", \"objects\": \"无\", \"scene\": \"蓝天背景下带有裂痕的灰色石台或高台边缘（B01-B07）\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"0.5\", \"evidence_before\": [4.5], \"evidence_after\": [0.0], \"reason\": \"前段是银发精灵的全身镜（A03），后段变为紫色袖口的局部特写，因允许切换人物视点，但切入角度和景别跨度极大，缺乏交代。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0\", \"evidence_before\": [4.5], \"evidence_after\": [0.0], \"reason\": \"前段精灵双手伸出食指在交流（A03），后段突然变成一只手伸直五指张开（B01），动作完全不连贯。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"0\", \"evidence_before\": [4.5], \"evidence_after\": [0.0], \"reason\": \"前段场景是平坦的沙地（A03），后段突然变成带有裂痕的悬崖石台，且人物关系从近距离面对魔兽变成远景剪影，空间与景别逻辑突变。\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:15:11Z",
+ "parsed": {
+  "id": "elf3-s1c2->s2c1",
+  "before": {
+   "people": "银发紫瞳精灵女性，穿紫色披肩和白色内衬（A01-A07）；棕色小型魔兽（A01-A07）",
+   "objects": "魔兽身上斜挎小包（A01-A07）；画面中飘浮的音符符号（A01-A07）",
+   "scene": "沙地，左侧有棕榈树干（A01-A07）"
+  },
+  "after": {
+   "people": "画面右下角有一只紫色袖口的手（B01-B07）；远处画面左侧有戴帽子的黑色剪影人物与旁边的小型剪影（B01-B07）",
+   "objects": "无",
+   "scene": "蓝天背景下带有裂痕的灰色石台或高台边缘（B01-B07）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0.5",
+    "evidence_before": [
+     4.5
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段是银发精灵的全身镜（A03），后段变为紫色袖口的局部特写，因允许切换人物视点，但切入角度和景别跨度极大，缺乏交代。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0",
+    "evidence_before": [
+     4.5
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段精灵双手伸出食指在交流（A03），后段突然变成一只手伸直五指张开（B01），动作完全不连贯。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "0",
+    "evidence_before": [
+     4.5
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段场景是平坦的沙地（A03），后段突然变成带有裂痕的悬崖石台，且人物关系从近距离面对魔兽变成远景剪影，空间与景别逻辑突变。"
+   }
+  ],
+  "review_needed": true
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "key": "3745b6a6573ec9049fef59119efdd9bea091e4879b6cd05007437e98f7442f66",
+ "tag": "R063/SPEC/s2c3/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 550,
+  "completion_tokens": 547,
+  "total_tokens": 1097,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 422
+ },
+ "elapsed_s": 2.76,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"clip 3: 一根木柱\", \"status\": \"NOT_OBSERVED\", \"quote\": \"木制走廊或建筑内，木柱和横木\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 3: 一根水平木横木\", \"status\": \"NOT_OBSERVED\", \"quote\": \"木制走廊或建筑内，木柱和横木\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 3: 一把木刀的刀尖\", \"status\": \"NOT_OBSERVED\", \"quote\": \"木刀：女性，1把，木制，棕色，扛在肩上\", \"t0\": 0.92, \"t1\": 4.0}, {\"spec\": \"clip 3: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"戴圆框眼镜\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 3: 惊恐表情，圆点状睁大的眼睛和汗滴\", \"status\": \"CONSISTENT\", \"quote\": \"表情惊恐，闭眼或睁大眼，张嘴\", \"t0\": 0.0, \"t1\": 0.79}, {\"spec\": \"clip 4: 一把木刀\", \"status\": \"CONSISTENT\", \"quote\": \"木刀：女性，1把，木制，棕色，扛在肩上\", \"t0\": 0.92, \"t1\": 4.0}, {\"spec\": \"clip 4: 一根小棍\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一副眼镜\", \"status\": \"CONSISTENT\", \"quote\": \"戴眼镜\", \"t0\": 0.92, \"t1\": 4.0}, {\"spec\": \"clip 4: 刺猬头竖起\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"clip 4: 一根小棍击中后脑\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-12T16:14:05Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "clip 3: 一根木柱",
+    "status": "NOT_OBSERVED",
+    "quote": "木制走廊或建筑内，木柱和横木",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: 一根水平木横木",
+    "status": "NOT_OBSERVED",
+    "quote": "木制走廊或建筑内，木柱和横木",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: 一把木刀的刀尖",
+    "status": "NOT_OBSERVED",
+    "quote": "木刀：女性，1把，木制，棕色，扛在肩上",
+    "t0": 0.92,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 3: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "戴圆框眼镜",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 3: 惊恐表情，圆点状睁大的眼睛和汗滴",
+    "status": "CONSISTENT",
+    "quote": "表情惊恐，闭眼或睁大眼，张嘴",
+    "t0": 0.0,
+    "t1": 0.79
+   },
+   {
+    "spec": "clip 4: 一把木刀",
+    "status": "CONSISTENT",
+    "quote": "木刀：女性，1把，木制，棕色，扛在肩上",
+    "t0": 0.92,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: 一根小棍",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一副眼镜",
+    "status": "CONSISTENT",
+    "quote": "戴眼镜",
+    "t0": 0.92,
+    "t1": 4.0
+   },
+   {
+    "spec": "clip 4: 刺猬头竖起",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "clip 4: 一根小棍击中后脑",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

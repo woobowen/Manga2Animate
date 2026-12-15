@@ -1,0 +1,99 @@
+{
+ "key": "60d19d5a706b15f4e570f5fceabb94d8062b318582b20d96abd0ec7bb6fc2c93",
+ "tag": "R07/elf3/seam/s2c2->s3c1/J1/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4767,
+  "total_tokens": 5277,
+  "completion_tokens": 510,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "image_tokens": 4193
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.89,
+ "n_images": 17,
+ "prompt_variant": "J1",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s4",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"elf3-s2c2->s3c1\",\n  \"before\": {\n    \"people\": \"银发紫瞳精灵女性，佩戴红色耳坠，处于极度惊讶、瞪眼、流汗、张嘴的状态（A01-A07）\",\n    \"objects\": \"左侧可见手的前景（A01-A07），背景为白色背景带集中线\",\n    \"scene\": \"极近景/特写，背景为白色/集中线，突出人物表情\"\n  },\n  \"after\": {\n    \"people\": \"黑发蓝瞳男性冒险者，身穿蓝白相间盔甲，手持长剑，微笑着奔跑（B01-B07）；身后有多只绿色和棕色的怪兽追逐（B05-B07）\",\n    \"objects\": \"长剑、盔甲、背后的刀鞘、怪兽（多只）、巨大的尘土云\",\n    \"scene\": \"中远景，户外沙地，背景为巨大的尘土云，表现追逐场面\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"0\",\n      \"evidence_before\": [4.25],\n      \"evidence_after\": [0.0],\n      \"reason\": \"前段为银发女性特写，后段为黑发男性全身/中景，人物及服饰完全不同，属于不同角色的切换，非同一人延续。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"0.5\",\n      \"evidence_before\": [4.25],\n      \"evidence_after\": [0.0],\n      \"reason\": \"前段动作是震惊的表情反应，后段动作是奔跑和追逐。属于反应转揭示的合理跳跃，但前段没有显示出慌乱或逃跑的迹象，且后段的剑和怪兽为新增物品和生物，状态上有一定跳跃感。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"1\",\n      \"evidence_before\": [4.25],\n      \"evidence_after\": [0.0],\n      \"reason\": \"前段是特写，后段突然扩大景别转为追逐场面，符合切镜类型“反应转揭示”和允许“突然扩大景别”的变化，空间上从局部情绪转为整体场景，逻辑合理。\"\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-13T05:18:04Z",
+ "parsed": {
+  "id": "elf3-s2c2->s3c1",
+  "before": {
+   "people": "银发紫瞳精灵女性，佩戴红色耳坠，处于极度惊讶、瞪眼、流汗、张嘴的状态（A01-A07）",
+   "objects": "左侧可见手的前景（A01-A07），背景为白色背景带集中线",
+   "scene": "极近景/特写，背景为白色/集中线，突出人物表情"
+  },
+  "after": {
+   "people": "黑发蓝瞳男性冒险者，身穿蓝白相间盔甲，手持长剑，微笑着奔跑（B01-B07）；身后有多只绿色和棕色的怪兽追逐（B05-B07）",
+   "objects": "长剑、盔甲、背后的刀鞘、怪兽（多只）、巨大的尘土云",
+   "scene": "中远景，户外沙地，背景为巨大的尘土云，表现追逐场面"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "0",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段为银发女性特写，后段为黑发男性全身/中景，人物及服饰完全不同，属于不同角色的切换，非同一人延续。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段动作是震惊的表情反应，后段动作是奔跑和追逐。属于反应转揭示的合理跳跃，但前段没有显示出慌乱或逃跑的迹象，且后段的剑和怪兽为新增物品和生物，状态上有一定跳跃感。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     4.25
+    ],
+    "evidence_after": [
+     0.0
+    ],
+    "reason": "前段是特写，后段突然扩大景别转为追逐场面，符合切镜类型“反应转揭示”和允许“突然扩大景别”的变化，空间上从局部情绪转为整体场景，逻辑合理。"
+   }
+  ],
+  "review_needed": false
+ }
+}

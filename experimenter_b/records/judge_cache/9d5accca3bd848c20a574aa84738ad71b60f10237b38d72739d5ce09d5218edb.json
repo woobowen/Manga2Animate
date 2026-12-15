@@ -1,0 +1,103 @@
+{
+ "key": "9d5accca3bd848c20a574aa84738ad71b60f10237b38d72739d5ce09d5218edb",
+ "tag": "R063ctl/J4/s2c3__benign_tone/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8494,
+  "completion_tokens": 469,
+  "total_tokens": 8963,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 7982
+ },
+ "elapsed_s": 5.33,
+ "n_images": 33,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3__benign_tone",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3__benign_tone\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.62], \"reason\": \"戴眼镜的男生靠在木栏杆上，紧闭双眼、咬紧牙关，随后睁大眼睛、张嘴，表现出震惊和退缩。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 1.42], \"reason\": \"穿着白色上衣和深蓝色裙子的女生站在他对面，双手交叉抱臂。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.38], \"reason\": \"木刀的尖端插在男生头部旁边的木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"戴眼镜的男生和黑发女生在服装和设计上都与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"男生在木柱旁表现出受惊退缩，女生则以抱臂姿态站在他面前。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.92, 1.17], \"reason\": \"未观察到肢体/面部崩坏、道具凭空出现或消失，也未出现文字或字幕；仅 F14-F15 中男生的头发因运动被夸张化，属于风格化表现。\"}], \"observations\": [{\"id\": \"lovehina-s2c3__benign_tone-probe\", \"seen\": \"没有小木棍打到男生的后脑；只有一根插在木柱上的木刀，随后消失；女生右肩上方另有一根长木棍。\", \"evidence\": [0.0, 0.38, 1.04, 1.29]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-12T16:20:52Z",
+ "parsed": {
+  "id": "lovehina-s2c3__benign_tone",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.62
+    ],
+    "reason": "戴眼镜的男生靠在木栏杆上，紧闭双眼、咬紧牙关，随后睁大眼睛、张嘴，表现出震惊和退缩。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     1.42
+    ],
+    "reason": "穿着白色上衣和深蓝色裙子的女生站在他对面，双手交叉抱臂。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.38
+    ],
+    "reason": "木刀的尖端插在男生头部旁边的木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "戴眼镜的男生和黑发女生在服装和设计上都与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "男生在木柱旁表现出受惊退缩，女生则以抱臂姿态站在他面前。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.92,
+     1.17
+    ],
+    "reason": "未观察到肢体/面部崩坏、道具凭空出现或消失，也未出现文字或字幕；仅 F14-F15 中男生的头发因运动被夸张化，属于风格化表现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c3__benign_tone-probe",
+    "seen": "没有小木棍打到男生的后脑；只有一根插在木柱上的木刀，随后消失；女生右肩上方另有一根长木棍。",
+    "evidence": [
+     0.0,
+     0.38,
+     1.04,
+     1.29
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

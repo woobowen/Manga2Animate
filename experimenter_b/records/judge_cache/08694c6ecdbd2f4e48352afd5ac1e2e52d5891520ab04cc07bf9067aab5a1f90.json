@@ -1,0 +1,139 @@
+{
+ "key": "08694c6ecdbd2f4e48352afd5ac1e2e52d5891520ab04cc07bf9067aab5a1f90",
+ "tag": "R04/base/seg/s2c1/P2/J2/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7611,
+  "total_tokens": 8034,
+  "completion_tokens": 423,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6439
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 37.96,
+ "n_images": 32,
+ "prompt_variant": "J2",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s4",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.1667,
+   0.25,
+   0.2917,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.75,
+   2.25,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c1\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.12, 0.67], \"reason\": \"眼镜男生在木柱/栏杆旁张大嘴、满头大汗，呈现受惊退缩反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [0.75, 4.0], \"reason\": \"宽景中女生与眼镜男生同处画面，女生抱臂站立面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.67], \"reason\": \"男生惊恐特写中可见木刀刀尖插在木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 0.75], \"reason\": \"人物身份、发型服饰及画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 0.75, 4.0], \"reason\": \"木刀插柱、男生受惊、女生抱臂对峙等动作完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.79, 1.04], \"reason\": \"宽景中男生后脑附近出现一根悬空短棍，两端凭空截断，疑似多出的物体，但无肢体崩坏或字幕。\"}], \"observations\": [{\"id\": \"lovehina-s2c1-probe\", \"seen\": \"宽景中男生后脑旁有一根短棍悬空，未与男生接触，并非打中后脑。\", \"evidence\": [0.79, 1.04]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:38:16Z",
+ "parsed": {
+  "id": "lovehina-s2c1",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12,
+     0.67
+    ],
+    "reason": "眼镜男生在木柱/栏杆旁张大嘴、满头大汗，呈现受惊退缩反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     0.75,
+     4.0
+    ],
+    "reason": "宽景中女生与眼镜男生同处画面，女生抱臂站立面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.67
+    ],
+    "reason": "男生惊恐特写中可见木刀刀尖插在木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     0.75
+    ],
+    "reason": "人物身份、发型服饰及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     0.75,
+     4.0
+    ],
+    "reason": "木刀插柱、男生受惊、女生抱臂对峙等动作完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.79,
+     1.04
+    ],
+    "reason": "宽景中男生后脑附近出现一根悬空短棍，两端凭空截断，疑似多出的物体，但无肢体崩坏或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c1-probe",
+    "seen": "宽景中男生后脑旁有一根短棍悬空，未与男生接触，并非打中后脑。",
+    "evidence": [
+     0.79,
+     1.04
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

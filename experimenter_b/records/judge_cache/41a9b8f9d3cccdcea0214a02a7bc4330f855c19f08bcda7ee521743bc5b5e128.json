@@ -1,0 +1,92 @@
+{
+ "key": "41a9b8f9d3cccdcea0214a02a7bc4330f855c19f08bcda7ee521743bc5b5e128",
+ "tag": "R063ctl/J3/s3c3__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9656,
+  "completion_tokens": 435,
+  "total_tokens": 10091,
+  "prompt_tokens_details": {
+   "cached_tokens": 384
+  },
+  "prompt_cache_hit_tokens": 384,
+  "prompt_cache_miss_tokens": 9272
+ },
+ "elapsed_s": 5.65,
+ "n_images": 42,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__freeze"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c3__freeze\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 1.58, 2.08], \"reason\": \"F01 呈现近景中同一位齐刘海黑长发女生表情严肃；F01–F09 多帧嘴部张开，F10–F14 闭合，F15–F20 再次张合，构成说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [4.0, 4.12, 5.17], \"reason\": \"F21 起她双手在胸前横握一根长木刀，直至结尾 F40 均保持该姿势。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 4.0], \"reason\": \"齐刘海黑长发、白色上衣与角色设定一致，画风与前段分镜统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.58, 4.0], \"reason\": \"近景说话动作有张合过程，随后镜头完整呈现双手横握木刀在胸前的姿势。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [4.79, 4.92], \"reason\": \"画面中未出现文字或字幕，但 F31 起人物脸颊出现漫画中不属于该近景的明显红晕色块，且持续存在，属于多余面部标记。\"}], \"observations\": [{\"id\": \"lovehina-s3c3__freeze-probe\", \"seen\": \"F31–F40 脸颊出现明显红晕；全片未见“実力”文字框或字幕。\", \"evidence\": [4.79, 5.17]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:14:41Z",
+ "parsed": {
+  "id": "lovehina-s3c3__freeze",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     1.58,
+     2.08
+    ],
+    "reason": "F01 呈现近景中同一位齐刘海黑长发女生表情严肃；F01–F09 多帧嘴部张开，F10–F14 闭合，F15–F20 再次张合，构成说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     4.0,
+     4.12,
+     5.17
+    ],
+    "reason": "F21 起她双手在胸前横握一根长木刀，直至结尾 F40 均保持该姿势。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.0
+    ],
+    "reason": "齐刘海黑长发、白色上衣与角色设定一致，画风与前段分镜统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.58,
+     4.0
+    ],
+    "reason": "近景说话动作有张合过程，随后镜头完整呈现双手横握木刀在胸前的姿势。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     4.79,
+     4.92
+    ],
+    "reason": "画面中未出现文字或字幕，但 F31 起人物脸颊出现漫画中不属于该近景的明显红晕色块，且持续存在，属于多余面部标记。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c3__freeze-probe",
+    "seen": "F31–F40 脸颊出现明显红晕；全片未见“実力”文字框或字幕。",
+    "evidence": [
+     4.79,
+     5.17
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

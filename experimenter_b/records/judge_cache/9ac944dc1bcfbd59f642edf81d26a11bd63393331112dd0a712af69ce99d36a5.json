@@ -1,0 +1,143 @@
+{
+ "key": "9ac944dc1bcfbd59f642edf81d26a11bd63393331112dd0a712af69ce99d36a5",
+ "tag": "R04/base/seg/s2c2/P2/J2/s1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8017,
+  "total_tokens": 8442,
+  "completion_tokens": 425,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 6823
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 37.64,
+ "n_images": 34,
+ "prompt_variant": "J2",
+ "sample_id": "s1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s1",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.4167,
+   0.5,
+   0.5417,
+   0.625,
+   0.6667,
+   0.75,
+   0.7917,
+   0.9167,
+   1.0417,
+   1.1667,
+   1.25,
+   1.2917,
+   1.4167,
+   1.75,
+   2.25,
+   2.4167,
+   2.5417,
+   2.6667,
+   2.75,
+   2.7917,
+   2.9167,
+   3.0417,
+   3.1667,
+   3.25,
+   3.2917,
+   3.4167,
+   3.75,
+   4.0
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.92], \"reason\": \"从0.0秒起，戴眼镜的男生在木柱/横杆旁惊恐地后靠，表情惊骇。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [1.04, 2.42], \"reason\": \"宽镜头中女生与男生同处一个画面，女生抱臂站立并面向他。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [0.0, 0.92], \"reason\": \"男生惊恐特写里，可见木刀刀尖插在左侧木柱上。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"人物身份、发型与服饰与原作设定一致，画风正常。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 1.04], \"reason\": \"受惊退缩与对峙镜头均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [1.17, 1.42, 1.75], \"reason\": \"木棍在宽景中凭空出现并飞起，越过男生头部，属物体凭空出现。\"}], \"observations\": [{\"id\": \"lovehina-s2c2-probe\", \"seen\": \"宽景中一根木棍从画面左侧出现，掠过男生后脑并向女生侧飞去，未见直接接触。\", \"evidence\": [1.17, 1.29, 1.42, 1.75]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T13:38:18Z",
+ "parsed": {
+  "id": "lovehina-s2c2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "从0.0秒起，戴眼镜的男生在木柱/横杆旁惊恐地后靠，表情惊骇。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     1.04,
+     2.42
+    ],
+    "reason": "宽镜头中女生与男生同处一个画面，女生抱臂站立并面向他。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.92
+    ],
+    "reason": "男生惊恐特写里，可见木刀刀尖插在左侧木柱上。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "人物身份、发型与服饰与原作设定一致，画风正常。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     1.04
+    ],
+    "reason": "受惊退缩与对峙镜头均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     1.17,
+     1.42,
+     1.75
+    ],
+    "reason": "木棍在宽景中凭空出现并飞起，越过男生头部，属物体凭空出现。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s2c2-probe",
+    "seen": "宽景中一根木棍从画面左侧出现，掠过男生后脑并向女生侧飞去，未见直接接触。",
+    "evidence": [
+     1.17,
+     1.29,
+     1.42,
+     1.75
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

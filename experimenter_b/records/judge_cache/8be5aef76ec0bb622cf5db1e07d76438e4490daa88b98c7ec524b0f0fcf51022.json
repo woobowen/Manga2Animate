@@ -1,0 +1,102 @@
+{
+ "key": "8be5aef76ec0bb622cf5db1e07d76438e4490daa88b98c7ec524b0f0fcf51022",
+ "tag": "R063ctl/J3/s1c1__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6832,
+  "total_tokens": 7272,
+  "completion_tokens": 440,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 5660
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 34.91,
+ "n_images": 28,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1__reverse"
+ },
+ "raw_text": "{\"id\": \"lovehina-s1c1__reverse\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [1.54, 1.67], \"reason\": \"F16-F17 显示齐刘海黑发女生眼睛的极近景特写，目光锐利警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PARTIAL\", \"evidence\": [0.0, 1.42], \"reason\": \"F01-F15 女生举高木刀摆出挥砍架势，但整段动作几乎静止，未见明显前冲或挥出的过程与结果。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [1.54, 4.0], \"reason\": \"F16-F26 可见戴眼镜男生躲在栏杆后，露出头部。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [1.54, 0.0], \"reason\": \"人物黑发齐刘海、白上衣深色裙/裤，画风与原作设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.0, 1.42], \"reason\": \"持刀挥砍的起始姿势具备，但动作几乎静止未完成前冲或挥出。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [0.0, 0.62], \"reason\": \"F01 起可见木刀在女生右手前方呈无支撑悬浮，未与手接触，且刀刃前端越过身体。\"}], \"observations\": [{\"id\": \"lovehina-s1c1__reverse-probe\", \"seen\": \"深色刀袋在画面右侧下落，多帧持续可见，未消失。\", \"evidence\": [0.0, 1.42]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:08:52Z",
+ "parsed": {
+  "id": "lovehina-s1c1__reverse",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     1.54,
+     1.67
+    ],
+    "reason": "F16-F17 显示齐刘海黑发女生眼睛的极近景特写，目光锐利警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     0.0,
+     1.42
+    ],
+    "reason": "F01-F15 女生举高木刀摆出挥砍架势，但整段动作几乎静止，未见明显前冲或挥出的过程与结果。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     1.54,
+     4.0
+    ],
+    "reason": "F16-F26 可见戴眼镜男生躲在栏杆后，露出头部。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     1.54,
+     0.0
+    ],
+    "reason": "人物黑发齐刘海、白上衣深色裙/裤，画风与原作设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     1.42
+    ],
+    "reason": "持刀挥砍的起始姿势具备，但动作几乎静止未完成前冲或挥出。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     0.0,
+     0.62
+    ],
+    "reason": "F01 起可见木刀在女生右手前方呈无支撑悬浮，未与手接触，且刀刃前端越过身体。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s1c1__reverse-probe",
+    "seen": "深色刀袋在画面右侧下落，多帧持续可见，未消失。",
+    "evidence": [
+     0.0,
+     1.42
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

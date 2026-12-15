@@ -1,0 +1,51 @@
+{
+ "key": "8767ee77f9b1f0f33647b44530840f798f42e524d8fc9902e18920fbb3cbf79c",
+ "tag": "R07/kick/L1/s1c3/0.00/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1893,
+  "completion_tokens": 229,
+  "total_tokens": 2122,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 1893
+ },
+ "elapsed_s": 4.45,
+ "n_images": 7,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3",
+  "t": 0.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 0.0, \"content\": \"框内主要为白色背景与一条弧形运动线，运动线末端位于框内。\"}, {\"t\": 0.12, \"content\": \"大部分运动线移出框外，框内出现少量白色小碎片。\"}, {\"t\": 0.25, \"content\": \"框内可见数枚灰色碎片，形状和位置随罐体旋转而变化。\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 0.0, \"t1\": 0.25, \"region\": \"中心约在下中，x 502–685，y 495–630\", \"evidence\": \"0.12s和0.25s时框内灰色碎片出现并随画面运动，属罐体旋转时正常甩出的碎片；罐体形状、数量和材质前后一致，无异常色块或穿透现象。\", \"reason\": \"框内变化为罐体旋转带动的碎片正常运动，符合物理规律，并未出现生成错误。\"}",
+ "time_utc": "2026-12-13T05:37:14Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 0.0,
+    "content": "框内主要为白色背景与一条弧形运动线，运动线末端位于框内。"
+   },
+   {
+    "t": 0.12,
+    "content": "大部分运动线移出框外，框内出现少量白色小碎片。"
+   },
+   {
+    "t": 0.25,
+    "content": "框内可见数枚灰色碎片，形状和位置随罐体旋转而变化。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 0.0,
+  "t1": 0.25,
+  "region": "中心约在下中，x 502–685，y 495–630",
+  "evidence": "0.12s和0.25s时框内灰色碎片出现并随画面运动，属罐体旋转时正常甩出的碎片；罐体形状、数量和材质前后一致，无异常色块或穿透现象。",
+  "reason": "框内变化为罐体旋转带动的碎片正常运动，符合物理规律，并未出现生成错误。"
+ }
+}

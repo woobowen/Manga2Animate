@@ -1,0 +1,62 @@
+{
+ "key": "e2c57f32ca8ef3c8387d6ebc761f382a656fc5cf13def88ad99c6e115dd18ea9",
+ "tag": "R07devctl/L1b/s1c3__benign_crf32/2.50/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3231,
+  "total_tokens": 3484,
+  "completion_tokens": 253,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2610
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 16.85,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c3__benign_crf32",
+  "t": 2.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 2.25, \"content\": \"木质立柱及右侧边缘的黑色发丝，背景为浅蓝色天空\"}, {\"t\": 2.38, \"content\": \"木质立柱及右侧边缘的黑色发丝，背景为浅蓝色天空\"}, {\"t\": 2.50, \"content\": \"黑色包体的上缘和包带局部，背景为速度线\"}, {\"t\": 2.62, \"content\": \"速度线，底部可见黑色包带一小段\"}, {\"t\": 2.75, \"content\": \"仅白色背景和黑色速度线，无具体物体\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 2.25, \"t1\": 2.75, \"region\": \"右上区域\", \"evidence\": \"2.25-2.38s为木质立柱，2.50-2.75s为抛出的黑色书包及速度线，与分镜中前后两个镜头切换内容一致\", \"reason\": \"该区域内容随镜头切换由背景立柱自然变为抛出的书包，属于合法的分镜切换与物体运动，非检测错误\"}",
+ "time_utc": "2026-12-13T03:21:27Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 2.25,
+    "content": "木质立柱及右侧边缘的黑色发丝，背景为浅蓝色天空"
+   },
+   {
+    "t": 2.38,
+    "content": "木质立柱及右侧边缘的黑色发丝，背景为浅蓝色天空"
+   },
+   {
+    "t": 2.5,
+    "content": "黑色包体的上缘和包带局部，背景为速度线"
+   },
+   {
+    "t": 2.62,
+    "content": "速度线，底部可见黑色包带一小段"
+   },
+   {
+    "t": 2.75,
+    "content": "仅白色背景和黑色速度线，无具体物体"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 2.25,
+  "t1": 2.75,
+  "region": "右上区域",
+  "evidence": "2.25-2.38s为木质立柱，2.50-2.75s为抛出的黑色书包及速度线，与分镜中前后两个镜头切换内容一致",
+  "reason": "该区域内容随镜头切换由背景立柱自然变为抛出的书包，属于合法的分镜切换与物体运动，非检测错误"
+ }
+}

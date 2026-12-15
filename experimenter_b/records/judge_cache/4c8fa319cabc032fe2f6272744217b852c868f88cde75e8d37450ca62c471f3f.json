@@ -1,0 +1,46 @@
+{
+ "key": "4c8fa319cabc032fe2f6272744217b852c868f88cde75e8d37450ca62c471f3f",
+ "tag": "R07devctl/L1b/s3c3__benign_zoom/1.25/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3261,
+  "total_tokens": 3438,
+  "completion_tokens": 177,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2641
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 10.81,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__benign_zoom",
+  "t": 1.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.0, \"content\": \"右中区域显示角色右耳及其内部轮廓，深色线条勾勒耳廓，肤色阴影填充，在1.00s-1.50s期间保持静止无变化\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 1.0, \"t1\": 1.5, \"region\": \"右中，像素框 x 914–960，y 225–315\", \"evidence\": \"框内为角色耳朵，与分镜格Panel 5角色耳朵位置一致，属于背景/人物细节的正常呈现，无多出物体或异常\", \"reason\": \"框内内容为角色耳朵的正常动画表现，与分镜设定相符，未发现持续矛盾或短时错误\"}",
+ "time_utc": "2026-12-13T03:23:33Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.0,
+    "content": "右中区域显示角色右耳及其内部轮廓，深色线条勾勒耳廓，肤色阴影填充，在1.00s-1.50s期间保持静止无变化"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 1.0,
+  "t1": 1.5,
+  "region": "右中，像素框 x 914–960，y 225–315",
+  "evidence": "框内为角色耳朵，与分镜格Panel 5角色耳朵位置一致，属于背景/人物细节的正常呈现，无多出物体或异常",
+  "reason": "框内内容为角色耳朵的正常动画表现，与分镜设定相符，未发现持续矛盾或短时错误"
+ }
+}

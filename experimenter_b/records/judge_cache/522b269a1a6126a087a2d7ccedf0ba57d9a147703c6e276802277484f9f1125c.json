@@ -1,0 +1,106 @@
+{
+ "key": "522b269a1a6126a087a2d7ccedf0ba57d9a147703c6e276802277484f9f1125c",
+ "tag": "R02b/J1/repeat2/seam12/paper->paper",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4217,
+  "total_tokens": 4727,
+  "completion_tokens": 510,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 3633
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 32.09,
+ "n_images": 17,
+ "meta": {
+  "kind": "seam",
+  "from_seg": 1,
+  "a": "paper",
+  "b": "paper",
+  "variant": "J1",
+  "rep": "repeat2",
+  "frame_times": [
+   3.0833,
+   3.2083,
+   3.3333,
+   3.4583,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-seam12-paper-paper\", \"before\": {\"people\": \"黑色长直发齐刘海、白色交领上衣、深灰色百褶裙的女生，表情愤怒，双手握木刀挥下\", \"objects\": \"女生手中的木刀（挥动状态），右侧悬浮/坠落的深蓝色方形包（带背带）\", \"scene\": \"白色速度线背景，无具体环境\"}, \"after\": {\"people\": \"黑色短发、戴圆框眼镜、白衬衫的男生，满脸冷汗、表情惊恐；黑色长直发女生在画面后方抱臂站立\", \"objects\": \"木刀插入木柱并留下裂痕，木屑飞溅，男生双手扒着木栏杆\", \"scene\": \"木制走廊/栏杆，蓝天白云背景\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.83, 3.71], \"evidence_after\": [3.88, 4.0], \"reason\": \"前段结尾的女生（黑长直、白衣、深裙）与后段开头B01中的女生黑长直、白衣特征一致；男生虽在前段背景中占比小，但后段B02中出现的眼镜、白衬衫与前段Panel 1一致。\"}, {\"name\": \"动作和物品状态\", \"score\": \"1\", \"evidence_before\": [3.83, 3.71], \"evidence_after\": [4.0, 4.12], \"reason\": \"前段结尾女生高举木刀向下挥砍（A07），后段开头B01延续了木刀挥下的特写（画面中有木刀刀刃），B02中木刀插在木柱上，动作因果连贯，物品（木刀）状态从挥动到插入木柱合理过渡。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.83], \"evidence_after\": [3.88, 4.0], \"reason\": \"切镜类型为动作接反应，前段结尾女生的攻击动作（A07）自然过渡到后段开头B01的木刀特写，紧接着B02男生的受惊反应，空间上从女生的动作视角转到男生的躲避视角，逻辑顺畅。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:48:03Z",
+ "parsed": {
+  "id": "lovehina-seam12-paper-paper",
+  "before": {
+   "people": "黑色长直发齐刘海、白色交领上衣、深灰色百褶裙的女生，表情愤怒，双手握木刀挥下",
+   "objects": "女生手中的木刀（挥动状态），右侧悬浮/坠落的深蓝色方形包（带背带）",
+   "scene": "白色速度线背景，无具体环境"
+  },
+  "after": {
+   "people": "黑色短发、戴圆框眼镜、白衬衫的男生，满脸冷汗、表情惊恐；黑色长直发女生在画面后方抱臂站立",
+   "objects": "木刀插入木柱并留下裂痕，木屑飞溅，男生双手扒着木栏杆",
+   "scene": "木制走廊/栏杆，蓝天白云背景"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.83,
+     3.71
+    ],
+    "evidence_after": [
+     3.88,
+     4.0
+    ],
+    "reason": "前段结尾的女生（黑长直、白衣、深裙）与后段开头B01中的女生黑长直、白衣特征一致；男生虽在前段背景中占比小，但后段B02中出现的眼镜、白衬衫与前段Panel 1一致。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.83,
+     3.71
+    ],
+    "evidence_after": [
+     4.0,
+     4.12
+    ],
+    "reason": "前段结尾女生高举木刀向下挥砍（A07），后段开头B01延续了木刀挥下的特写（画面中有木刀刀刃），B02中木刀插在木柱上，动作因果连贯，物品（木刀）状态从挥动到插入木柱合理过渡。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.83
+    ],
+    "evidence_after": [
+     3.88,
+     4.0
+    ],
+    "reason": "切镜类型为动作接反应，前段结尾女生的攻击动作（A07）自然过渡到后段开头B01的木刀特写，紧接着B02男生的受惊反应，空间上从女生的动作视角转到男生的躲避视角，逻辑顺畅。"
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1-seam",
+ "sample_id": "repeat2",
+ "facts_version": "2",
+ "backfilled": true
+}

@@ -1,0 +1,125 @@
+{
+ "key": "b896701cf49ec3d7c42209592943c8e408cb4a7157dcc8fbd75e3fe3cd645e46",
+ "tag": "R02/control/repeat/seg2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6855,
+  "completion_tokens": 388,
+  "total_tokens": 7243,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152
+  },
+  "prompt_cache_hit_tokens": 1152,
+  "prompt_cache_miss_tokens": 5703
+ },
+ "elapsed_s": 6.0,
+ "n_images": 29,
+ "meta": {
+  "step": "controls",
+  "control": "repeat",
+  "segment": 2,
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ],
+  "n_frames": 27
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [3.12], \"reason\": \"镜头中眼镜男生扶着木栏杆，仰身张嘴、冒汗，呈现受惊退缩的反应。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.71], \"reason\": \"较宽视角中女生抱臂站立与男生对峙，男生冒汗慌张，女生嘴唇开合似在质问。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"FAIL\", \"evidence\": [2.88], \"reason\": \"木刀从侧面插进木柱，并未位于眼镜男生脸旁，而是与他隔着一段距离。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [3.71], \"reason\": \"人物身份、黑发齐刘海女生造型和眼镜男生服饰均与设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [3.12], \"reason\": \"受惊反应、木刀插柱和对峙关系均完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [7.46], \"reason\": \"未见肢体或面部崩坏，无物体凭空出现消失，画面中无文字字幕。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg2-probe\", \"seen\": \"木刀从侧面插入木柱并溅出火花，没有小木棍打到男生后脑，也未接触男生。\", \"evidence\": [2.88]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:38:26Z",
+ "parsed": {
+  "id": "lovehina-c1-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     3.12
+    ],
+    "reason": "镜头中眼镜男生扶着木栏杆，仰身张嘴、冒汗，呈现受惊退缩的反应。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.71
+    ],
+    "reason": "较宽视角中女生抱臂站立与男生对峙，男生冒汗慌张，女生嘴唇开合似在质问。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "FAIL",
+    "evidence": [
+     2.88
+    ],
+    "reason": "木刀从侧面插进木柱，并未位于眼镜男生脸旁，而是与他隔着一段距离。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     3.71
+    ],
+    "reason": "人物身份、黑发齐刘海女生造型和眼镜男生服饰均与设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     3.12
+    ],
+    "reason": "受惊反应、木刀插柱和对峙关系均完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     7.46
+    ],
+    "reason": "未见肢体或面部崩坏，无物体凭空出现消失，画面中无文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg2-probe",
+    "seen": "木刀从侧面插入木柱并溅出火花，没有小木棍打到男生后脑，也未接触男生。",
+    "evidence": [
+     2.88
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "repeat1",
+ "facts_version": "2",
+ "backfilled": true
+}

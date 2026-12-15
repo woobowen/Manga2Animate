@@ -1,0 +1,55 @@
+{
+ "key": "f9a68d4ab13ac4d69df4c103b3e2cbdf5c7cbf1803aedf43c46281b8a806f127",
+ "tag": "R063ctl/J4-observe/s3c1__freeze/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7072,
+  "completion_tokens": 166,
+  "total_tokens": 7238,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 6944
+ },
+ "elapsed_s": 3.93,
+ "n_images": 33,
+ "prompt_variant": "J4-observe",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__freeze",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 3.88, \"people\": [\"黑长直齐刘海女性，穿白色上衣（仅露领口），皱眉张嘴说话，表情愤怒，随后闭嘴咬牙\"], \"props\": [], \"scene\": \"蓝天白云背景\", \"text\": \"无\"}, {\"t0\": 4.0, \"t1\": 7.0, \"people\": [\"黑长直齐刘海女性，穿白色交领上衣，双颊有红晕，皱眉张嘴/咬牙，双手握刀向前伸出\"], \"props\": [\"木刀：持有者女性，1把，木质，棕色\"], \"scene\": \"纯白/浅灰背景\", \"text\": \"无\"}], \"anomalies\": []}",
+ "time_utc": "2026-12-12T16:22:12Z",
+ "parsed": {
+  "shots": [
+   {
+    "t0": 0.0,
+    "t1": 3.88,
+    "people": [
+     "黑长直齐刘海女性，穿白色上衣（仅露领口），皱眉张嘴说话，表情愤怒，随后闭嘴咬牙"
+    ],
+    "props": [],
+    "scene": "蓝天白云背景",
+    "text": "无"
+   },
+   {
+    "t0": 4.0,
+    "t1": 7.0,
+    "people": [
+     "黑长直齐刘海女性，穿白色交领上衣，双颊有红晕，皱眉张嘴/咬牙，双手握刀向前伸出"
+    ],
+    "props": [
+     "木刀：持有者女性，1把，木质，棕色"
+    ],
+    "scene": "纯白/浅灰背景",
+    "text": "无"
+   }
+  ],
+  "anomalies": []
+ }
+}

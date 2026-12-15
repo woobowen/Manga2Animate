@@ -1,0 +1,133 @@
+{
+ "key": "9eb0ebb0b9f1efe6db3da56e5a4ec54e2b220c0ba971295acfab031761564b25",
+ "tag": "R07/lovehina/seg/D01c2w1/P2/J3/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6629,
+  "total_tokens": 7037,
+  "completion_tokens": 408,
+  "prompt_tokens_details": {
+   "cached_tokens": 6400,
+   "image_tokens": 5468
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 15.38,
+ "n_images": 27,
+ "prompt_variant": "J3",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c2w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s3",
+  "step": "whole",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.75,
+   2.25,
+   2.4583,
+   2.5833,
+   2.7083,
+   2.75,
+   2.8333,
+   2.9583,
+   3.0833,
+   3.2083,
+   3.25,
+   3.3333,
+   3.4583,
+   3.5833,
+   3.7083,
+   3.75,
+   3.7917
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c2w1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.12], \"reason\": \"F02 显示齐刘海黑发女生眼睛的近景，目光警觉/怀疑。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.96, 3.21], \"reason\": \"F16–F18 显示她手持木刀前冲/挥出，而非站着不动。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.25], \"reason\": \"F03 显示眼镜男生躲在栏杆后面、露出头。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.12, 2.96], \"reason\": \"黑发齐刘海女生与眼镜男生身份、发型服饰及画风与角色设定一致。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.96, 3.21], \"reason\": \"木刀挥出/前冲动作在F16–F18清晰发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.96, 3.46], \"reason\": \"深色刀袋在F16–F21出现后于F22起消失，存在道具凭空消失问题。\"}], \"observations\": [{\"id\": \"lovehina-D01c2w1-probe\", \"seen\": \"深色刀袋在F16–F21可见，随后在F22起不再出现。\", \"evidence\": [2.96, 3.46, 3.58]}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T03:26:45Z",
+ "parsed": {
+  "id": "lovehina-D01c2w1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.12
+    ],
+    "reason": "F02 显示齐刘海黑发女生眼睛的近景，目光警觉/怀疑。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.96,
+     3.21
+    ],
+    "reason": "F16–F18 显示她手持木刀前冲/挥出，而非站着不动。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.25
+    ],
+    "reason": "F03 显示眼镜男生躲在栏杆后面、露出头。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.12,
+     2.96
+    ],
+    "reason": "黑发齐刘海女生与眼镜男生身份、发型服饰及画风与角色设定一致。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.96,
+     3.21
+    ],
+    "reason": "木刀挥出/前冲动作在F16–F18清晰发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.96,
+     3.46
+    ],
+    "reason": "深色刀袋在F16–F21出现后于F22起消失，存在道具凭空消失问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c2w1-probe",
+    "seen": "深色刀袋在F16–F21可见，随后在F22起不再出现。",
+    "evidence": [
+     2.96,
+     3.46,
+     3.58
+    ]
+   }
+  ],
+  "review_needed": true
+ }
+}

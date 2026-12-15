@@ -1,0 +1,101 @@
+{
+ "key": "a6fa50a8966429480d1da8dd4339120d823e1007cf91f4318a68c4931e4e80fa",
+ "tag": "R05b/seam/s2c3->s3c1/S2/t5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "completion_tokens": 467,
+  "total_tokens": 4759,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096
+  },
+  "prompt_cache_hit_tokens": 4096,
+  "prompt_cache_miss_tokens": 196
+ },
+ "elapsed_s": 5.71,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c1",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t5",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-s2c3->s3c1\", \"before\": {\"people\": \"女生：黑色长直发齐刘海，白色交领上衣，深蓝灰色百褶裙，双臂交叉，肩扛一根木刀；男生：黑色短发，戴眼镜，白色衬衫，仅见背影及侧脸\", \"objects\": \"木刀1把（由女生持有，横扛在肩后）\", \"scene\": \"室外木质平台/走廊，背景为天空与木柱，白天\"}, \"after\": {\"people\": \"女生：黑色长直发齐刘海，白色交领上衣，面部表情为皱眉说话\", \"objects\": \"无可见道具（近景仅到肩部）\", \"scene\": \"室外，背景为天空与云，白天（背景淡去）\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前后段女生均为黑色长直发齐刘海、白色交领上衣，发型与服饰特征一致，近景与全景可辨识为同一人。\"}, {\"name\": \"动作和物品状态\", \"score\": \"0.5\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段女生双臂交叉、肩扛木刀；后段切为近景特写，木刀与手臂均不入镜，道具状态无法核验。因切镜类型为近景特写，属可接受的信息缺失，但道具延续性无法直接确认，故给0.5。\"}, {\"name\": \"空间与转场逻辑\", \"score\": \"1\", \"evidence_before\": [3.25, 4.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"对峙转特写，由中景切至女生面部近景，背景由木质平台淡去为天空，属允许的背景变化，空间逻辑自然。\"}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T14:14:02Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c1",
+  "before": {
+   "people": "女生：黑色长直发齐刘海，白色交领上衣，深蓝灰色百褶裙，双臂交叉，肩扛一根木刀；男生：黑色短发，戴眼镜，白色衬衫，仅见背影及侧脸",
+   "objects": "木刀1把（由女生持有，横扛在肩后）",
+   "scene": "室外木质平台/走廊，背景为天空与木柱，白天"
+  },
+  "after": {
+   "people": "女生：黑色长直发齐刘海，白色交领上衣，面部表情为皱眉说话",
+   "objects": "无可见道具（近景仅到肩部）",
+   "scene": "室外，背景为天空与云，白天（背景淡去）"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段女生均为黑色长直发齐刘海、白色交领上衣，发型与服饰特征一致，近景与全景可辨识为同一人。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "0.5",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双臂交叉、肩扛木刀；后段切为近景特写，木刀与手臂均不入镜，道具状态无法核验。因切镜类型为近景特写，属可接受的信息缺失，但道具延续性无法直接确认，故给0.5。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "对峙转特写，由中景切至女生面部近景，背景由木质平台淡去为天空，属允许的背景变化，空间逻辑自然。"
+   }
+  ],
+  "review_needed": false
+ }
+}

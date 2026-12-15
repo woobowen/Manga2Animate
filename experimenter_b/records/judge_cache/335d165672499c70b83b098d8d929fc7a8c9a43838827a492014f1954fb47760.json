@@ -1,0 +1,61 @@
+{
+ "key": "335d165672499c70b83b098d8d929fc7a8c9a43838827a492014f1954fb47760",
+ "tag": "R063/L1/s2c3/1.25/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3094,
+  "total_tokens": 3361,
+  "completion_tokens": 267,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2581
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 13.36,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3",
+  "t": 1.25
+ },
+ "raw_text": "{\"observed\": [{\"t\": 1.0, \"content\": \"右侧男性角色的后脑勺，左上方有一根木棍处于空中。\"}, {\"t\": 1.12, \"content\": \"木棍落到男性角色头顶，出现表示撞击的线和汗滴。\"}, {\"t\": 1.25, \"content\": \"木棍从画面中消失，男性角色头发被压扁。\"}, {\"t\": 1.38, \"content\": \"另一根木棍从右侧进入画面，男性角色保持低头姿势。\"}, {\"t\": 1.5, \"content\": \"第二根木棍停留在画面右边缘。\"}], \"verdict\": \"LEGAL\", \"t0\": 1.0, \"t1\": 1.5, \"region\": \"中心约在中心，像素框 x 0–1280，y 0–720（画面 1280x720）\", \"evidence\": \"帧 F02-F05 中木棍从空中落下击中男性角色头顶，随后消失，属于动画表现的击打动作，与分镜格 Panel 4 的意图一致。\", \"reason\": \"木棍的出现和消失是动画中角色被击打的合法表现，无生成错误。\"}",
+ "time_utc": "2026-12-12T16:07:08Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 1.0,
+    "content": "右侧男性角色的后脑勺，左上方有一根木棍处于空中。"
+   },
+   {
+    "t": 1.12,
+    "content": "木棍落到男性角色头顶，出现表示撞击的线和汗滴。"
+   },
+   {
+    "t": 1.25,
+    "content": "木棍从画面中消失，男性角色头发被压扁。"
+   },
+   {
+    "t": 1.38,
+    "content": "另一根木棍从右侧进入画面，男性角色保持低头姿势。"
+   },
+   {
+    "t": 1.5,
+    "content": "第二根木棍停留在画面右边缘。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 1.0,
+  "t1": 1.5,
+  "region": "中心约在中心，像素框 x 0–1280，y 0–720（画面 1280x720）",
+  "evidence": "帧 F02-F05 中木棍从空中落下击中男性角色头顶，随后消失，属于动画表现的击打动作，与分镜格 Panel 4 的意图一致。",
+  "reason": "木棍的出现和消失是动画中角色被击打的合法表现，无生成错误。"
+ }
+}

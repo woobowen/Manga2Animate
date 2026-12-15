@@ -1,0 +1,68 @@
+{
+ "key": "9853987c2094ee12885305bb391ce05b81bed5e5f8a50c99e0f0d7c5fa2d0eb8",
+ "tag": "R07/elf3/SPEC/s3c1/u3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 807,
+  "total_tokens": 1110,
+  "completion_tokens": 303,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 8.56,
+ "n_images": 0,
+ "prompt_variant": "SPEC",
+ "sample_id": "u3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1"
+ },
+ "raw_text": "{\"items\": [{\"spec\": \"Character 1 (boy) has short, layered two-tone dark blue/black hair\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"Character 1 (boy) has prominent light streaks in hair (allowed: streak may be small)\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}, {\"spec\": \"Strike shot shows exactly two main subjects\", \"status\": \"CONSISTENT\", \"quote\": \"黑发少年，蓝色披风、白色上衣，闭眼张嘴大笑，双手握剑举过头顶，上半身前倾\", \"t0\": 2.5, \"t1\": 2.88}, {\"spec\": \"Exactly one human character is visible\", \"status\": \"CONSISTENT\", \"quote\": \"黑发少年，蓝色披风、白色上衣，闭眼张嘴大笑，双手握剑举过头顶，上半身前倾\", \"t0\": 2.5, \"t1\": 2.88}, {\"spec\": \"One large monster head is visible on the left\", \"status\": \"NOT_OBSERVED\", \"quote\": \"\", \"t0\": 0.0, \"t1\": 0.0}]}",
+ "time_utc": "2026-12-13T05:46:01Z",
+ "parsed": {
+  "items": [
+   {
+    "spec": "Character 1 (boy) has short, layered two-tone dark blue/black hair",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "Character 1 (boy) has prominent light streaks in hair (allowed: streak may be small)",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   },
+   {
+    "spec": "Strike shot shows exactly two main subjects",
+    "status": "CONSISTENT",
+    "quote": "黑发少年，蓝色披风、白色上衣，闭眼张嘴大笑，双手握剑举过头顶，上半身前倾",
+    "t0": 2.5,
+    "t1": 2.88
+   },
+   {
+    "spec": "Exactly one human character is visible",
+    "status": "CONSISTENT",
+    "quote": "黑发少年，蓝色披风、白色上衣，闭眼张嘴大笑，双手握剑举过头顶，上半身前倾",
+    "t0": 2.5,
+    "t1": 2.88
+   },
+   {
+    "spec": "One large monster head is visible on the left",
+    "status": "NOT_OBSERVED",
+    "quote": "",
+    "t0": 0.0,
+    "t1": 0.0
+   }
+  ]
+ }
+}

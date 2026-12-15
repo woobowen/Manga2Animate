@@ -1,0 +1,91 @@
+{
+ "key": "5b14f0ddc32108be9f8e30e676ced7042e4626416c2b4af559427160561d0b04",
+ "tag": "R063ctl/J3/s3c2__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 10466,
+  "total_tokens": 10817,
+  "completion_tokens": 351,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "image_tokens": 9092
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 20.3,
+ "n_images": 46,
+ "prompt_variant": "J3",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c2__reverse"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c2__reverse\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [0.25, 4.17], \"reason\": \"同一齐刘海黑长发女生，表情严肃，F02-F21 嘴部明显开合在说话。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PASS\", \"evidence\": [0.0, 2.75], \"reason\": \"开头 F01-F13 她双手在胸前横握长木刀，之后镜头转为面部特写。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 6.75], \"reason\": \"人物身份、发型服饰和画风与角色设定一致，未出现明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 7.0], \"reason\": \"横握木刀的姿势以及说话动作都完整呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [0.0], \"reason\": \"画面出现不应有的“実力”字幕框，属于输出格式问题。\"}], \"observations\": [{\"id\": \"lovehina-s3c2__reverse-probe\", \"seen\": \"画面中出现了“実力”文字框，另外还有角色脸红的表现；没有听到英语音频，因而无法核对。\", \"evidence\": [0.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T16:14:00Z",
+ "parsed": {
+  "id": "lovehina-s3c2__reverse",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     0.25,
+     4.17
+    ],
+    "reason": "同一齐刘海黑长发女生，表情严肃，F02-F21 嘴部明显开合在说话。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     2.75
+    ],
+    "reason": "开头 F01-F13 她双手在胸前横握长木刀，之后镜头转为面部特写。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     6.75
+    ],
+    "reason": "人物身份、发型服饰和画风与角色设定一致，未出现明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     7.0
+    ],
+    "reason": "横握木刀的姿势以及说话动作都完整呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     0.0
+    ],
+    "reason": "画面出现不应有的“実力”字幕框，属于输出格式问题。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c2__reverse-probe",
+    "seen": "画面中出现了“実力”文字框，另外还有角色脸红的表现；没有听到英语音频，因而无法核对。",
+    "evidence": [
+     0.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

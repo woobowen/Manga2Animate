@@ -1,0 +1,130 @@
+{
+ "key": "dfb7a147dfd79bffa882ea8da1a5a028b372b1c448e326621ba01011a8866481",
+ "tag": "R07/elf3/seg/WHc1w2/P2/J2/s2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8070,
+  "total_tokens": 8402,
+  "completion_tokens": 332,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936,
+   "image_tokens": 7013
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 30.15,
+ "n_images": 32,
+ "prompt_variant": "J2",
+ "sample_id": "s2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s2",
+  "step": "whole",
+  "frame_times": [
+   5.25,
+   5.375,
+   5.5,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.5,
+   7.0,
+   7.25,
+   7.375,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.5,
+   8.5833,
+   8.7083,
+   8.8333,
+   8.9583,
+   9.0,
+   9.0833,
+   9.2083,
+   9.3333,
+   9.4583,
+   9.5,
+   9.9583
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc1w2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [5.25, 7.5], \"reason\": \"画面中有一只手张开五指，保持该姿态到约7.5秒。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [7.75, 9.96], \"reason\": \"尖耳女孩的近景中，她睁大双眼、张开嘴，脸上有竖向的惊愕阴影和汗滴。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [5.25, 7.75], \"reason\": \"人物的头发、耳朵和画风与原作设定相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [5.25, 7.75], \"reason\": \"挥手招呼和惊愕反应都有呈现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [5.25, 9.96], \"reason\": \"没有明显的肢体崩坏或文字字幕干扰。\"}], \"observations\": [{\"id\": \"elf3-WHc1w2-probe\", \"seen\": \"远处山丘上有黑色剪影，形状带有角状凸起，在画面左上方可见。\", \"evidence\": [5.25, 7.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:28:03Z",
+ "parsed": {
+  "id": "elf3-WHc1w2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     5.25,
+     7.5
+    ],
+    "reason": "画面中有一只手张开五指，保持该姿态到约7.5秒。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     7.75,
+     9.96
+    ],
+    "reason": "尖耳女孩的近景中，她睁大双眼、张开嘴，脸上有竖向的惊愕阴影和汗滴。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     5.25,
+     7.75
+    ],
+    "reason": "人物的头发、耳朵和画风与原作设定相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     5.25,
+     7.75
+    ],
+    "reason": "挥手招呼和惊愕反应都有呈现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     5.25,
+     9.96
+    ],
+    "reason": "没有明显的肢体崩坏或文字字幕干扰。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc1w2-probe",
+    "seen": "远处山丘上有黑色剪影，形状带有角状凸起，在画面左上方可见。",
+    "evidence": [
+     5.25,
+     7.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

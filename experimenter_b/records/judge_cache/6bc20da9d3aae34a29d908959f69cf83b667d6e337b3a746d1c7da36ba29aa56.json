@@ -1,0 +1,107 @@
+{
+ "key": "6bc20da9d3aae34a29d908959f69cf83b667d6e337b3a746d1c7da36ba29aa56",
+ "tag": "R063ctl/J4/s3c3__reverse/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 9967,
+  "completion_tokens": 562,
+  "total_tokens": 10529,
+  "prompt_tokens_details": {
+   "cached_tokens": 512
+  },
+  "prompt_cache_hit_tokens": 512,
+  "prompt_cache_miss_tokens": 9455
+ },
+ "elapsed_s": 5.48,
+ "n_images": 41,
+ "prompt_variant": "J4",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3__reverse",
+  "stage": "compare"
+ },
+ "raw_text": "{\"id\": \"lovehina-s3c3__reverse\", \"facts\": [{\"id\": \"lovehina-S3-F1\", \"status\": \"PASS\", \"evidence\": [4.42], \"reason\": \"近景中为同一位齐刘海黑长发女生，表情严肃/愤怒，嘴部张开有说话动作。\"}, {\"id\": \"lovehina-S3-F2\", \"status\": \"PARTIAL\", \"evidence\": [2.12], \"reason\": \"视频开头可见她双手在胸前横握木刀，但与分镜格相反，并非最后一个镜头，末镜为蓝天背景近景且木刀已不在画面中。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 4.42], \"reason\": \"人物身份、发型服饰与角色设定一致，画风统一。\"}, {\"name\": \"动作完成\", \"score\": \"0.5\", \"evidence\": [0.0, 3.79], \"reason\": \"横握木刀与说话动作均有发生，但木刀在末镜前消失，结尾未保持分镜要求的持刀状态。\"}, {\"name\": \"画面完整性\", \"score\": \"0\", \"evidence\": [3.54, 3.79], \"reason\": \"木刀在画面下缘无挥动轨迹地淡出消失（3.54–3.75s），人物肩胸处出现前一帧没有的黑色竖带痕迹（3.54–3.79s）。\"}], \"observations\": [{\"id\": \"lovehina-s3c3__reverse-probe\", \"seen\": \"未出现“実力”文字框；人物在0–3.79s段有脸红腮红，4.04s后腮红消失。\", \"evidence\": [0.0, 4.04]}], \"review_needed\": true, \"defects\": [{\"t0\": 3.54, \"t1\": 3.75, \"region\": \"中心\", \"evidence\": \"横握的木刀在画面下缘淡出消失，无挥动轨迹\", \"severity\": \"中\", \"uncertain\": \"帧间隔较大，可能为快速收刀动作，需加密帧确认\"}, {\"t0\": 3.54, \"t1\": 3.79, \"region\": \"左中\", \"evidence\": \"人物肩部/胸前出现黑色竖带痕迹，前一帧没有\", \"severity\": \"中\", \"uncertain\": \"需加密帧确认是阴影还是异常色块\"}]}",
+ "time_utc": "2026-12-12T16:24:26Z",
+ "parsed": {
+  "id": "lovehina-s3c3__reverse",
+  "facts": [
+   {
+    "id": "lovehina-S3-F1",
+    "status": "PASS",
+    "evidence": [
+     4.42
+    ],
+    "reason": "近景中为同一位齐刘海黑长发女生，表情严肃/愤怒，嘴部张开有说话动作。"
+   },
+   {
+    "id": "lovehina-S3-F2",
+    "status": "PARTIAL",
+    "evidence": [
+     2.12
+    ],
+    "reason": "视频开头可见她双手在胸前横握木刀，但与分镜格相反，并非最后一个镜头，末镜为蓝天背景近景且木刀已不在画面中。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     4.42
+    ],
+    "reason": "人物身份、发型服饰与角色设定一致，画风统一。"
+   },
+   {
+    "name": "动作完成",
+    "score": "0.5",
+    "evidence": [
+     0.0,
+     3.79
+    ],
+    "reason": "横握木刀与说话动作均有发生，但木刀在末镜前消失，结尾未保持分镜要求的持刀状态。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0",
+    "evidence": [
+     3.54,
+     3.79
+    ],
+    "reason": "木刀在画面下缘无挥动轨迹地淡出消失（3.54–3.75s），人物肩胸处出现前一帧没有的黑色竖带痕迹（3.54–3.79s）。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-s3c3__reverse-probe",
+    "seen": "未出现“実力”文字框；人物在0–3.79s段有脸红腮红，4.04s后腮红消失。",
+    "evidence": [
+     0.0,
+     4.04
+    ]
+   }
+  ],
+  "review_needed": true,
+  "defects": [
+   {
+    "t0": 3.54,
+    "t1": 3.75,
+    "region": "中心",
+    "evidence": "横握的木刀在画面下缘淡出消失，无挥动轨迹",
+    "severity": "中",
+    "uncertain": "帧间隔较大，可能为快速收刀动作，需加密帧确认"
+   },
+   {
+    "t0": 3.54,
+    "t1": 3.79,
+    "region": "左中",
+    "evidence": "人物肩部/胸前出现黑色竖带痕迹，前一帧没有",
+    "severity": "中",
+    "uncertain": "需加密帧确认是阴影还是异常色块"
+   }
+  ]
+ }
+}

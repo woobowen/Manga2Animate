@@ -1,0 +1,61 @@
+{
+ "key": "c945b0ca27ca2c9e80b00976a392b1361c191fc64daf6d37f1f31f9e0b89e1c8",
+ "tag": "R063ctl/L1/s3c1__orig/3.75/k1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3070,
+  "total_tokens": 3359,
+  "completion_tokens": 289,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 2556
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 11.56,
+ "n_images": 13,
+ "prompt_variant": "L1",
+ "sample_id": "k1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c1__orig",
+  "t": 3.75
+ },
+ "raw_text": "{\"observed\": [{\"t\": 3.50, \"content\": \"框内为白色背景区域，无任何物体或角色特征\"}, {\"t\": 3.62, \"content\": \"框内仍为纯白背景，左上角略有发丝边缘但无异常变化\"}, {\"t\": 3.75, \"content\": \"框内保持白色背景，无物体出现、消失或变形\"}, {\"t\": 3.88, \"content\": \"框内继续为空白白色区域，未见任何生成异常\"}, {\"t\": 4.00, \"content\": \"框内仍为白色背景，无突变、闪烁或伪影\"}], \"verdict\": \"LEGAL\", \"t0\": 3.50, \"t1\": 4.00, \"region\": \"左上角 x 182–228, y 0–45\", \"evidence\": \"框内自始至终为白色背景或极淡的头发边缘，没有出现物体凭空生成、道具数量/材质突变、奇怪色块或肢体异常；镜头由蓝天切换至白底属于正常场景切换，与分镜格（Panel 5 到 Panel 6）一致。\", \"reason\": \"标记区域在窗口内没有发生任何非法变化，前后帧均为正常画面内容，自动标记属于误报（误将对背景区域的检测当作缺陷）。\"}",
+ "time_utc": "2026-12-12T16:27:16Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 3.5,
+    "content": "框内为白色背景区域，无任何物体或角色特征"
+   },
+   {
+    "t": 3.62,
+    "content": "框内仍为纯白背景，左上角略有发丝边缘但无异常变化"
+   },
+   {
+    "t": 3.75,
+    "content": "框内保持白色背景，无物体出现、消失或变形"
+   },
+   {
+    "t": 3.88,
+    "content": "框内继续为空白白色区域，未见任何生成异常"
+   },
+   {
+    "t": 4.0,
+    "content": "框内仍为白色背景，无突变、闪烁或伪影"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 3.5,
+  "t1": 4.0,
+  "region": "左上角 x 182–228, y 0–45",
+  "evidence": "框内自始至终为白色背景或极淡的头发边缘，没有出现物体凭空生成、道具数量/材质突变、奇怪色块或肢体异常；镜头由蓝天切换至白底属于正常场景切换，与分镜格（Panel 5 到 Panel 6）一致。",
+  "reason": "标记区域在窗口内没有发生任何非法变化，前后帧均为正常画面内容，自动标记属于误报（误将对背景区域的检测当作缺陷）。"
+ }
+}

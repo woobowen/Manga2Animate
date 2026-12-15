@@ -1,0 +1,131 @@
+{
+ "key": "9177201f3d55cd2ceb4072b84a39aefe87688902f39e6ebb0bbd1e6e15001876",
+ "tag": "R07/kick/seg/s1c1/P2/J2/s5",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8318,
+  "total_tokens": 8663,
+  "completion_tokens": 345,
+  "prompt_tokens_details": {
+   "cached_tokens": 8192,
+   "image_tokens": 7252
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 18.75,
+ "n_images": 36,
+ "prompt_variant": "J2",
+ "sample_id": "s5",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s5",
+  "step": "full",
+  "frame_times": [
+   0.0,
+   0.25,
+   0.75,
+   1.25,
+   1.375,
+   1.5,
+   1.625,
+   1.75,
+   1.875,
+   2.0,
+   2.125,
+   2.25,
+   2.375,
+   2.5,
+   2.625,
+   2.75,
+   2.875,
+   3.0,
+   3.125,
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   4.125,
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   5.0
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s1c1\", \"facts\": [{\"id\": \"kick-S1-F1\", \"status\": \"PASS\", \"evidence\": [4.12], \"reason\": \"特写中女孩的眼球向上转动，瞳孔位于眼睛上方，表明她正向上看。\"}, {\"id\": \"kick-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.0], \"reason\": \"一个巨大的圆柱形物体（柱体）从画面右上方朝女孩下降，并使天花板开裂。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.0, 4.12], \"reason\": \"双马尾女孩身着连帽衫和短裙，与角色设定一致；画风与漫画角色设计相符。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [1.0, 4.12], \"reason\": \"顶部的罐体在空中翻滚，巨大的柱体向女孩落下，同时她抬起了视线。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 2.0, 4.5], \"reason\": \"没有出现肢体崩坏或物体凭空出现/消失；画面中没有文字或字幕。\"}], \"observations\": [{\"id\": \"kick-s1c1-probe\", \"seen\": \"一个小罐状物在空中翻滚，带有运动线，随后镜头切换为女孩与坠落的巨型柱体。\", \"evidence\": [1.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T04:52:42Z",
+ "parsed": {
+  "id": "kick-s1c1",
+  "facts": [
+   {
+    "id": "kick-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     4.12
+    ],
+    "reason": "特写中女孩的眼球向上转动，瞳孔位于眼睛上方，表明她正向上看。"
+   },
+   {
+    "id": "kick-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.0
+    ],
+    "reason": "一个巨大的圆柱形物体（柱体）从画面右上方朝女孩下降，并使天花板开裂。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.0,
+     4.12
+    ],
+    "reason": "双马尾女孩身着连帽衫和短裙，与角色设定一致；画风与漫画角色设计相符。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     1.0,
+     4.12
+    ],
+    "reason": "顶部的罐体在空中翻滚，巨大的柱体向女孩落下，同时她抬起了视线。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.0,
+     4.5
+    ],
+    "reason": "没有出现肢体崩坏或物体凭空出现/消失；画面中没有文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s1c1-probe",
+    "seen": "一个小罐状物在空中翻滚，带有运动线，随后镜头切换为女孩与坠落的巨型柱体。",
+    "evidence": [
+     1.0
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

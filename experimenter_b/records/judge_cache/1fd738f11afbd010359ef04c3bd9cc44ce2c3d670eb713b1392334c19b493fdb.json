@@ -1,0 +1,132 @@
+{
+ "key": "1fd738f11afbd010359ef04c3bd9cc44ce2c3d670eb713b1392334c19b493fdb",
+ "tag": "R07/lovehina/seg/D01c1w1/P2/J3/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6426,
+  "total_tokens": 6823,
+  "completion_tokens": 397,
+  "prompt_tokens_details": {
+   "cached_tokens": 6400,
+   "image_tokens": 5276
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 15.0,
+ "n_images": 26,
+ "prompt_variant": "J3",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "D01c1w1",
+  "kind": "segment",
+  "segment": 1,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "whole",
+  "frame_times": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75,
+   1.25,
+   1.5417,
+   1.6667,
+   1.75,
+   1.7917,
+   1.9167,
+   2.0417,
+   2.125,
+   2.1667,
+   2.25,
+   2.2917,
+   2.375,
+   2.4167,
+   2.5,
+   2.5417,
+   2.625,
+   2.7083
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-D01c1w1\", \"facts\": [{\"id\": \"lovehina-S1-F1\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01起即有齐刘海黑发女生眼部及面孔近景，目光警觉。\"}, {\"id\": \"lovehina-S1-F2\", \"status\": \"PASS\", \"evidence\": [2.25, 2.38], \"reason\": \"F17-F20显示女生持木刀前冲并挥出，动作明显。\"}, {\"id\": \"lovehina-S1-F3\", \"status\": \"PASS\", \"evidence\": [0.0], \"reason\": \"F01-F13画面右侧栏杆后可见戴眼镜男生探头。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0, 2.04], \"reason\": \"角色发型、服饰及画风与原作设定一致，无明显崩坏。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.04, 2.25, 2.38], \"reason\": \"从举刀到前冲挥出动作连贯完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"0.5\", \"evidence\": [2.17, 2.71], \"reason\": \"F22-F24画面中刀身及握刀的手在画面边缘突然被裁切消失，局部不完整。\"}], \"observations\": [{\"id\": \"lovehina-D01c1w1-probe\", \"seen\": \"F14-F17可见深色刀袋落下，随后在后续帧中消失。\", \"evidence\": [2.04, 2.25]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T03:25:22Z",
+ "parsed": {
+  "id": "lovehina-D01c1w1",
+  "facts": [
+   {
+    "id": "lovehina-S1-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01起即有齐刘海黑发女生眼部及面孔近景，目光警觉。"
+   },
+   {
+    "id": "lovehina-S1-F2",
+    "status": "PASS",
+    "evidence": [
+     2.25,
+     2.38
+    ],
+    "reason": "F17-F20显示女生持木刀前冲并挥出，动作明显。"
+   },
+   {
+    "id": "lovehina-S1-F3",
+    "status": "PASS",
+    "evidence": [
+     0.0
+    ],
+    "reason": "F01-F13画面右侧栏杆后可见戴眼镜男生探头。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.04
+    ],
+    "reason": "角色发型、服饰及画风与原作设定一致，无明显崩坏。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.04,
+     2.25,
+     2.38
+    ],
+    "reason": "从举刀到前冲挥出动作连贯完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "0.5",
+    "evidence": [
+     2.17,
+     2.71
+    ],
+    "reason": "F22-F24画面中刀身及握刀的手在画面边缘突然被裁切消失，局部不完整。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-D01c1w1-probe",
+    "seen": "F14-F17可见深色刀袋落下，随后在后续帧中消失。",
+    "evidence": [
+     2.04,
+     2.25
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

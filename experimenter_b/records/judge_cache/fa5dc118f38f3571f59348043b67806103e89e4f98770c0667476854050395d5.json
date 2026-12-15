@@ -1,0 +1,46 @@
+{
+ "key": "fa5dc118f38f3571f59348043b67806103e89e4f98770c0667476854050395d5",
+ "tag": "R07dev/L1b/s3c3/5.50/v1",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 3120,
+  "total_tokens": 3297,
+  "completion_tokens": 177,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "image_tokens": 2506
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 11.13,
+ "n_images": 13,
+ "prompt_variant": "L1b",
+ "sample_id": "v1",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s3c3",
+  "t": 5.5
+ },
+ "raw_text": "{\"observed\": [{\"t\": 5.25, \"content\": \"框内为纯白背景，无任何物体或人物部位，前后帧保持空白不变\"}], \"verdict\": \"LEGAL\", \"type\": \"合法差异\", \"t0\": 5.25, \"t1\": 5.75, \"region\": \"左上角，x 320–365，y 90–135\", \"evidence\": \"放大帧C01–C05在标记区域内均为均匀的白色背景，未出现任何角色、道具或异常标记；分镜格5、6中对应位置同样是纯白背景/无元素区域。\", \"reason\": \"标记区域是空白背景的一部分，视频与分镜均无内容对应，不存在持续矛盾或短时错误，属于构图/背景的合法差异。\"}",
+ "time_utc": "2026-12-13T03:20:40Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 5.25,
+    "content": "框内为纯白背景，无任何物体或人物部位，前后帧保持空白不变"
+   }
+  ],
+  "verdict": "LEGAL",
+  "type": "合法差异",
+  "t0": 5.25,
+  "t1": 5.75,
+  "region": "左上角，x 320–365，y 90–135",
+  "evidence": "放大帧C01–C05在标记区域内均为均匀的白色背景，未出现任何角色、道具或异常标记；分镜格5、6中对应位置同样是纯白背景/无元素区域。",
+  "reason": "标记区域是空白背景的一部分，视频与分镜均无内容对应，不存在持续矛盾或短时错误，属于构图/背景的合法差异。"
+ }
+}

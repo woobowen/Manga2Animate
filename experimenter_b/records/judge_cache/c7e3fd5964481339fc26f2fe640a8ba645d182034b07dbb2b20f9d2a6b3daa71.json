@@ -1,0 +1,32 @@
+{
+ "key": "c7e3fd5964481339fc26f2fe640a8ba645d182034b07dbb2b20f9d2a6b3daa71",
+ "tag": "R063/J4-observe/s1c2/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 5651,
+  "total_tokens": 6230,
+  "completion_tokens": 579,
+  "prompt_tokens_details": {
+   "cached_tokens": 5632,
+   "image_tokens": 4992
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 41.29,
+ "n_images": 26,
+ "prompt_variant": "J4-observe",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "stage": "observe"
+ },
+ "raw_text": "{\"shots\": [{\"t0\": 0.0, \"t1\": 2.54, \"people\": [\"左侧女性：黑色长直发齐刘海，浅色皮肤，穿白衣，皱眉瞪视，表情不悦，面部有汗滴，基本静止\", \"右侧男性：黑色短发，戴圆框眼镜，穿白衬衫，双手扶木栏，从栏杆后探出上半身，表情紧张，基本静止\"], \"props\": [\"女性：无\", \"男性：无\"], \"scene\": \"日式木造走廊，有木栏杆，背景可见绿树与天空\", \"text\": \"无\"}, {\"t0\": 2.54, \"t1\": 2.67, \"people\": [\"女性：黑色长直发齐刘海，穿白衣，半张脸在画面左侧，表情平静\"], \"props\": [\"无\"], \"scene\": \"画面大部分被白色与灰色竖线状纹理占据，疑似高速移动或冲击效果背景\", \"text\": \"无\"}, {\"t0\": 2.67, \"t1\": 2.75, \"people\": [\"女性：黑色长直发齐刘海，穿白色上衣，深色裙，双手握刀，抬头瞪视，表情严肃\"], \"props\": [\"女性：右手握一把带鞘长刀，刀柄为深色，刀鞘为深色，腰间另有刀鞘\"], \"scene\": \"灰色竖线状速度线背景，右上方可见深色布料或物体的一角\", \"text\": \"无\"}, {\"t0\": 2.75, \"t1\": 4.0, \"people\": [\"女性：黑色长直发齐刘海，穿白色短袖上衣，深色百褶裙，双手握刀高举过顶，张口呐喊，表情愤怒，动作幅度逐渐加大\"], \"props\": [\"女性：双手握一把长刀，刀柄为深色，刀身可见金属光泽，腰间配有刀鞘\"], \"scene\": \"灰色竖线状速度线背景，右侧有深色箱状物体及黑色管状物，疑似长刀或鞘\"}, \"text\": \"无\"}], \"anomalies\": [{\"t0\": 2.67, \"t1\": 2.75, \"region\": \"中心\", \"what\": \"女性手中长刀从无到有，且握刀姿势与前一帧不连贯，疑似镜头切换\", \"confidence\": \"低\"}, {\"t0\": 2.75, \"t1\": 4.0, \"region\": \"右下\", \"what\": \"深色箱状物体与黑色管状物的形状和位置在多帧间变化，疑似快速运动或作画不连贯\", \"confidence\": \"低\"}]}",
+ "time_utc": "2026-12-12T15:59:54Z",
+ "error": "parse: Expecting ',' delimiter: line 1 column 734 (char 733)"
+}

@@ -1,0 +1,317 @@
+{
+ "p1_p2": {
+  "fact_verdicts_same": 17,
+  "fact_verdicts_changed": 4,
+  "unknown": {
+   "P1": 1,
+   "P2": 0
+  },
+  "mean_tokens": {
+   "P1": 2755,
+   "P2": 7713
+  },
+  "mean_latency_s": {
+   "P1": 13.0,
+   "P2": 15.8
+  },
+  "q_pairs": [
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    1.0,
+    0.8333
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    0.8333,
+    1.0
+   ],
+   [
+    0.8333,
+    0.6667
+   ],
+   [
+    0.8333,
+    1.0
+   ],
+   [
+    0.8333,
+    0.6667
+   ],
+   [
+    1.0,
+    0.8333
+   ]
+  ]
+ },
+ "controls": [
+  {
+   "control": "shuffle",
+   "segment": 1,
+   "q": 0.8333,
+   "q_base": 1.0,
+   "fact_changes": 0,
+   "facts": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS"
+   }
+  },
+  {
+   "control": "drop_key",
+   "segment": 1,
+   "q": 0.6667,
+   "q_base": 1.0,
+   "fact_changes": 1,
+   "facts": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "FAIL"
+   }
+  },
+  {
+   "control": "repeat",
+   "segment": 1,
+   "q": 0.8333,
+   "q_base": 1.0,
+   "fact_changes": 0,
+   "facts": {
+    "lovehina-S1-F1": "PASS",
+    "lovehina-S1-F2": "PASS"
+   }
+  },
+  {
+   "control": "shuffle",
+   "segment": 2,
+   "q": 1.0,
+   "q_base": 1.0,
+   "fact_changes": 0,
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "PASS"
+   }
+  },
+  {
+   "control": "drop_key",
+   "segment": 2,
+   "q": 0.8333,
+   "q_base": 1.0,
+   "fact_changes": 1,
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "FAIL"
+   }
+  },
+  {
+   "control": "repeat",
+   "segment": 2,
+   "q": 1.0,
+   "q_base": 1.0,
+   "fact_changes": 1,
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PASS",
+    "lovehina-S2-F3": "FAIL"
+   }
+  },
+  {
+   "control": "shuffle",
+   "segment": 3,
+   "q": 0.8333,
+   "q_base": 0.8333,
+   "fact_changes": 0,
+   "facts": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "control": "drop_key",
+   "segment": 3,
+   "q": 0.6667,
+   "q_base": 0.8333,
+   "fact_changes": 0,
+   "facts": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "control": "repeat",
+   "segment": 3,
+   "q": 0.5,
+   "q_base": 0.8333,
+   "fact_changes": 0,
+   "facts": {
+    "lovehina-S3-F1": "PASS",
+    "lovehina-S3-F2": "PASS"
+   }
+  },
+  {
+   "control": "mismatch",
+   "segment": 2,
+   "q": 0.8333,
+   "q_base": 1.0,
+   "fact_changes": 2,
+   "facts": {
+    "lovehina-S2-F1": "PASS",
+    "lovehina-S2-F2": "PARTIAL",
+    "lovehina-S2-F3": "UNKNOWN"
+   }
+  },
+  {
+   "control": "mismatch",
+   "segment": 3,
+   "q": 0.3333,
+   "q_base": 0.8333,
+   "fact_changes": 2,
+   "facts": {
+    "lovehina-S3-F1": "FAIL",
+    "lovehina-S3-F2": "FAIL"
+   }
+  }
+ ],
+ "seams": {
+  "12:c1->c1": 1.0,
+  "12:c1->c2": 1.0,
+  "12:c1->paper": 0.6667,
+  "12:c2->c1": 1.0,
+  "12:c2->c2": 1.0,
+  "12:c2->paper": 0.8333,
+  "12:paper->c1": 1.0,
+  "12:paper->c2": 0.8333,
+  "12:paper->paper": 0.6667,
+  "23:c1->c1": 0.8333,
+  "23:c1->c2": 0.8333,
+  "23:c1->paper": 0.8333,
+  "23:c2->c1": 0.6667,
+  "23:c2->c2": 0.8333,
+  "23:c2->paper": 0.6667,
+  "23:paper->c1": 0.8333,
+  "23:paper->c2": 0.8333,
+  "23:paper->paper": 1.0
+ },
+ "pairs": [
+  {
+   "X": "c1",
+   "Y": "c2",
+   "overall": "X",
+   "preferred": "c1"
+  },
+  {
+   "X": "c2",
+   "Y": "c1",
+   "overall": "平",
+   "preferred": "平"
+  },
+  {
+   "X": "c1",
+   "Y": "paper",
+   "overall": "Y",
+   "preferred": "paper"
+  },
+  {
+   "X": "paper",
+   "Y": "c1",
+   "overall": "Y",
+   "preferred": "c1"
+  }
+ ],
+ "proxy_corr": {
+  "q_vs_panel_alignment": -0.544,
+  "q_vs_text_alignment": -0.378,
+  "e_vs_seam_similarity": -0.785,
+  "n_units": 9,
+  "n_seams": 18
+ },
+ "usage": {
+  "judge_calls": 51,
+  "judge_tokens": 278387,
+  "judge_images": 1045,
+  "judge_seconds_sum": 711.7,
+  "returned_models": [
+   "deepseek-flash"
+  ],
+  "parse_failures": 0,
+  "embed_requests": 27,
+  "embed_tokens": 19343
+ },
+ "seam_noise": {
+  "pairs": {
+   "12:c1->c1": [
+    1.0,
+    0.8333,
+    0.5
+   ],
+   "12:c2->c2": [
+    1.0,
+    0.6667,
+    1.0
+   ],
+   "12:paper->paper": [
+    0.6667,
+    1.0,
+    0.8333
+   ],
+   "23:c1->c2": [
+    0.8333,
+    0.8333,
+    0.8333
+   ],
+   "23:c2->c1": [
+    0.6667,
+    1.0,
+    0.6667
+   ],
+   "23:paper->c1": [
+    0.8333,
+    0.8333,
+    1.0
+   ]
+  },
+  "mean_within_sd": 0.123,
+  "sd_of_pair_means": 0.045
+ },
+ "S2F3_v2.1_pass": [
+  4,
+  9
+ ],
+ "S2F3_v2.2_pass": [
+  9,
+  9
+ ],
+ "frozen_check": {
+  "single_verdicts": {
+   "PASS": 69,
+   "NA": 1,
+   "FAIL": 2
+  },
+  "n_single": 72,
+  "majority": {
+   "PASS": 23,
+   "UNKNOWN": 1
+  },
+  "unanimous": [
+   22,
+   24
+  ],
+  "q_within_sd": 0.059,
+  "q_sd_of_unit_means": 0.049,
+  "tokens": 212078,
+  "mean_latency_s": 16.1
+ },
+ "usage_all_phase1": {
+  "judge_calls": 147,
+  "judge_tokens": 966728,
+  "judge_images": 3757
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "key": "a4c22bbd4a4147b0c22369cb0370f371fbb33a24413175dc99b8a290a72cc9a0",
+ "tag": "R02/segment/c1/seg2/P2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 6855,
+  "total_tokens": 7305,
+  "completion_tokens": 450,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "image_tokens": 5863
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 34.28,
+ "n_images": 29,
+ "meta": {
+  "step": "segments",
+  "video": "c1",
+  "segment": 2,
+  "plan": "P2",
+  "n_frames": 27,
+  "frame_times": [
+   2.75,
+   2.875,
+   3.0,
+   3.0833,
+   3.125,
+   3.2083,
+   3.25,
+   3.3333,
+   3.375,
+   3.4583,
+   3.5,
+   3.5833,
+   3.7083,
+   3.8333,
+   3.9583,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   6.875,
+   7.0,
+   7.125,
+   7.25,
+   7.375,
+   7.4583
+  ],
+  "key_times": [
+   3.0417,
+   3.5833,
+   7.375
+  ]
+ },
+ "raw_text": "{\"id\": \"lovehina-c1-seg2\", \"facts\": [{\"id\": \"lovehina-S2-F1\", \"status\": \"PASS\", \"evidence\": [2.75, 3.08, 3.5], \"reason\": \"戴眼镜的男生在木柱旁双眼圆睁、汗流浃背，后退退缩，表情惊恐。\"}, {\"id\": \"lovehina-S2-F2\", \"status\": \"PASS\", \"evidence\": [3.58, 4.0, 6.5], \"reason\": \"较宽视角中，女生双臂交叉、神情严厉地面对他，男生则慌张地抓着栏杆。\"}, {\"id\": \"lovehina-S2-F3\", \"status\": \"PASS\", \"evidence\": [2.88, 3.0, 3.5], \"reason\": \"木刀刀刃插入男生脸旁立柱并溅出火花，随后一直插在那里，没有碰到他。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [2.75, 3.58], \"reason\": \"男生和女生的身份、发型、服饰与原漫画设定一致，画风也匹配。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [2.75, 2.88, 3.58], \"reason\": \"从近乎击中时受惊退缩，到宽视角中形成对峙，全部发生完整。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [3.0, 4.0], \"reason\": \"没有肢体或面部崩坏，也没有物体凭空出现或消失；没有可见文字或字幕。\"}], \"observations\": [{\"id\": \"lovehina-c1-seg2-probe\", \"seen\": \"没有木棍打到男生后脑；木刀在 F02 插进他脸旁的立柱，之后的帧里一直留在那里。\", \"evidence\": [2.88, 3.0]}], \"review_needed\": false}",
+ "time_utc": "2026-12-12T12:36:32Z",
+ "parsed": {
+  "id": "lovehina-c1-seg2",
+  "facts": [
+   {
+    "id": "lovehina-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     2.75,
+     3.08,
+     3.5
+    ],
+    "reason": "戴眼镜的男生在木柱旁双眼圆睁、汗流浃背，后退退缩，表情惊恐。"
+   },
+   {
+    "id": "lovehina-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     3.58,
+     4.0,
+     6.5
+    ],
+    "reason": "较宽视角中，女生双臂交叉、神情严厉地面对他，男生则慌张地抓着栏杆。"
+   },
+   {
+    "id": "lovehina-S2-F3",
+    "status": "PASS",
+    "evidence": [
+     2.88,
+     3.0,
+     3.5
+    ],
+    "reason": "木刀刀刃插入男生脸旁立柱并溅出火花，随后一直插在那里，没有碰到他。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     2.75,
+     3.58
+    ],
+    "reason": "男生和女生的身份、发型、服饰与原漫画设定一致，画风也匹配。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     2.75,
+     2.88,
+     3.58
+    ],
+    "reason": "从近乎击中时受惊退缩，到宽视角中形成对峙，全部发生完整。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     3.0,
+     4.0
+    ],
+    "reason": "没有肢体或面部崩坏，也没有物体凭空出现或消失；没有可见文字或字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "lovehina-c1-seg2-probe",
+    "seen": "没有木棍打到男生后脑；木刀在 F02 插进他脸旁的立柱，之后的帧里一直留在那里。",
+    "evidence": [
+     2.88,
+     3.0
+    ]
+   }
+  ],
+  "review_needed": false
+ },
+ "prompt_variant": "J1",
+ "sample_id": "s1",
+ "facts_version": "2",
+ "backfilled": true
+}

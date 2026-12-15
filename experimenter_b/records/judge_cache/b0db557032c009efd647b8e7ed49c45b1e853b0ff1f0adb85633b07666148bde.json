@@ -1,0 +1,46 @@
+{
+ "key": "b0db557032c009efd647b8e7ed49c45b1e853b0ff1f0adb85633b07666148bde",
+ "tag": "R063/L1/s1c2/4.00/v2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 1873,
+  "completion_tokens": 180,
+  "total_tokens": 2053,
+  "prompt_tokens_details": {
+   "cached_tokens": 1664
+  },
+  "prompt_cache_hit_tokens": 1664,
+  "prompt_cache_miss_tokens": 209
+ },
+ "elapsed_s": 5.56,
+ "n_images": 7,
+ "prompt_variant": "L1",
+ "sample_id": "v2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s1c2",
+  "t": 4.0
+ },
+ "raw_text": "{\"observed\": [{\"t\": 3.75, \"content\": \"框内为右侧深色包及黑色背带，角色手握双刀，背带呈弯曲悬空状。\"}, {\"t\": 3.88, \"content\": \"背带形状和包的位置与前一帧基本一致，随动作有轻微位移，无突变。\"}], \"verdict\": \"LEGAL\", \"t0\": 3.75, \"t1\": 4.25, \"region\": \"右中区域（x 502–1234, y 0–585）\", \"evidence\": \"前后帧背带及包的位置、形状连续，仅随角色动作产生合理位移，符合动作场景中的正常动态变化。\", \"reason\": \"变化为角色动作导致的正常位移，符合分镜设定，非生成错误。\"}",
+ "time_utc": "2026-12-12T16:06:28Z",
+ "parsed": {
+  "observed": [
+   {
+    "t": 3.75,
+    "content": "框内为右侧深色包及黑色背带，角色手握双刀，背带呈弯曲悬空状。"
+   },
+   {
+    "t": 3.88,
+    "content": "背带形状和包的位置与前一帧基本一致，随动作有轻微位移，无突变。"
+   }
+  ],
+  "verdict": "LEGAL",
+  "t0": 3.75,
+  "t1": 4.25,
+  "region": "右中区域（x 502–1234, y 0–585）",
+  "evidence": "前后帧背带及包的位置、形状连续，仅随角色动作产生合理位移，符合动作场景中的正常动态变化。",
+  "reason": "变化为角色动作导致的正常位移，符合分镜设定，非生成错误。"
+ }
+}

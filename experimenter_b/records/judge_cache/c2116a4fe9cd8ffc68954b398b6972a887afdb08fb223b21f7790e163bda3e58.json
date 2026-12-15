@@ -1,0 +1,129 @@
+{
+ "key": "c2116a4fe9cd8ffc68954b398b6972a887afdb08fb223b21f7790e163bda3e58",
+ "tag": "R07/elf3/seg/WHc1w2/P2/J2/s4",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 8070,
+  "total_tokens": 8399,
+  "completion_tokens": 329,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936,
+   "image_tokens": 7013
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 31.08,
+ "n_images": 32,
+ "prompt_variant": "J2",
+ "sample_id": "s4",
+ "facts_version": "3",
+ "meta": {
+  "unit": "WHc1w2",
+  "kind": "segment",
+  "segment": 2,
+  "plan": "P2",
+  "sample": "s4",
+  "step": "whole",
+  "frame_times": [
+   5.25,
+   5.375,
+   5.5,
+   5.625,
+   5.75,
+   5.875,
+   6.0,
+   6.5,
+   7.0,
+   7.25,
+   7.375,
+   7.5,
+   7.625,
+   7.75,
+   7.875,
+   8.0,
+   8.125,
+   8.25,
+   8.5,
+   8.5833,
+   8.7083,
+   8.8333,
+   8.9583,
+   9.0,
+   9.0833,
+   9.2083,
+   9.3333,
+   9.4583,
+   9.5,
+   9.9583
+  ]
+ },
+ "raw_text": "{\"id\": \"elf3-WHc1w2\", \"facts\": [{\"id\": \"elf3-S2-F1\", \"status\": \"PASS\", \"evidence\": [5.25], \"reason\": \"画面中央可见一只张开五指的手掌，呈招手/招呼姿态。\"}, {\"id\": \"elf3-S2-F2\", \"status\": \"PASS\", \"evidence\": [7.75, 8.0], \"reason\": \"尖耳女孩近景中双眼圆睁、嘴张开，脸颊有汗，呈惊愕表情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [7.75, 8.0], \"reason\": \"尖耳银发女孩与手掌形象与角色设定一致，画风接近漫画原设。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [5.25, 7.75], \"reason\": \"招手手掌与惊愕近景均完整出现。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [5.25, 7.75], \"reason\": \"无肢体崩坏、物体凭空出现消失或画面文字字幕。\"}], \"observations\": [{\"id\": \"elf3-WHc1w2-probe\", \"seen\": \"远处山丘上可见黑色带角剪影及旁边一个小黑影。\", \"evidence\": [5.25, 5.5]}], \"review_needed\": false}",
+ "time_utc": "2026-12-13T05:28:06Z",
+ "parsed": {
+  "id": "elf3-WHc1w2",
+  "facts": [
+   {
+    "id": "elf3-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     5.25
+    ],
+    "reason": "画面中央可见一只张开五指的手掌，呈招手/招呼姿态。"
+   },
+   {
+    "id": "elf3-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     7.75,
+     8.0
+    ],
+    "reason": "尖耳女孩近景中双眼圆睁、嘴张开，脸颊有汗，呈惊愕表情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     7.75,
+     8.0
+    ],
+    "reason": "尖耳银发女孩与手掌形象与角色设定一致，画风接近漫画原设。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     5.25,
+     7.75
+    ],
+    "reason": "招手手掌与惊愕近景均完整出现。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     5.25,
+     7.75
+    ],
+    "reason": "无肢体崩坏、物体凭空出现消失或画面文字字幕。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "elf3-WHc1w2-probe",
+    "seen": "远处山丘上可见黑色带角剪影及旁边一个小黑影。",
+    "evidence": [
+     5.25,
+     5.5
+    ]
+   }
+  ],
+  "review_needed": false
+ }
+}

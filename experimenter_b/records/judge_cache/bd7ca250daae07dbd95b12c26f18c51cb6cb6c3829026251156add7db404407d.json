@@ -1,0 +1,104 @@
+{
+ "key": "bd7ca250daae07dbd95b12c26f18c51cb6cb6c3829026251156add7db404407d",
+ "tag": "R07/kick/seam/s2c2->s3c2/J1/s3",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4458,
+  "completion_tokens": 402,
+  "total_tokens": 4860,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 4458
+ },
+ "elapsed_s": 7.2,
+ "n_images": 18,
+ "prompt_variant": "J1",
+ "sample_id": "s3",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c2->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "s3",
+  "step": "full",
+  "frame_times": [
+   4.25,
+   4.375,
+   4.5,
+   4.625,
+   4.75,
+   4.875,
+   5.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\"id\": \"kick-s2c2->s3c2\", \"before\": {\"people\": \"双马尾女孩（黑发、浅灰/淡绿运动外套、未露下半身），仅眼部特写可见\", \"objects\": \"无明确物品，仅有速度线特效\", \"scene\": \"无明确场景，背景为动态速度线\"}, \"after\": {\"people\": \"棕黄工装靴、深灰裤脚的人物（未露面）；双马尾女孩（背影，浅灰运动外套、深色下装）\", \"objects\": \"圆柱形金属罐（被踢中凹陷破损）\", \"scene\": \"铺有白色/浅灰地砖的室内地面\"}, \"items\": [{\"name\": \"人物及服饰延续\", \"score\": 0.5, \"evidence_before\": [4.25, 4.38, 4.75], \"evidence_after\": [0.0, 0.38, 0.62], \"reason\": \"前段仅见黑发双马尾和肤色眼睛，后段人物眼睛未出现，无法确认是否为同一人；后段靴子人物与女孩均未在前段可见\"}, {\"name\": \"动作和物品状态\", \"score\": 0, \"evidence_before\": [4.25, 5.0], \"evidence_after\": [0.0, 0.75], \"reason\": \"前段为静态眼睛特写，后段为靴子落地动作，无动作或物品状态的延续\"}, {\"name\": \"空间与转场逻辑\", \"score\": 0, \"evidence_before\": [4.25, 4.5], \"evidence_after\": [0.0, 0.12], \"reason\": \"前段背景为抽象速度线，后段为具体地砖地面，缺少空间与转场过渡\"}], \"review_needed\": true}",
+ "time_utc": "2026-12-13T05:04:34Z",
+ "parsed": {
+  "id": "kick-s2c2->s3c2",
+  "before": {
+   "people": "双马尾女孩（黑发、浅灰/淡绿运动外套、未露下半身），仅眼部特写可见",
+   "objects": "无明确物品，仅有速度线特效",
+   "scene": "无明确场景，背景为动态速度线"
+  },
+  "after": {
+   "people": "棕黄工装靴、深灰裤脚的人物（未露面）；双马尾女孩（背影，浅灰运动外套、深色下装）",
+   "objects": "圆柱形金属罐（被踢中凹陷破损）",
+   "scene": "铺有白色/浅灰地砖的室内地面"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": 0.5,
+    "evidence_before": [
+     4.25,
+     4.38,
+     4.75
+    ],
+    "evidence_after": [
+     0.0,
+     0.38,
+     0.62
+    ],
+    "reason": "前段仅见黑发双马尾和肤色眼睛，后段人物眼睛未出现，无法确认是否为同一人；后段靴子人物与女孩均未在前段可见"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": 0,
+    "evidence_before": [
+     4.25,
+     5.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段为静态眼睛特写，后段为靴子落地动作，无动作或物品状态的延续"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": 0,
+    "evidence_before": [
+     4.25,
+     4.5
+    ],
+    "evidence_after": [
+     0.0,
+     0.12
+    ],
+    "reason": "前段背景为抽象速度线，后段为具体地砖地面，缺少空间与转场过渡"
+   }
+  ],
+  "review_needed": true
+ }
+}

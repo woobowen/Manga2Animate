@@ -1,0 +1,93 @@
+{
+ "key": "ea0d6f567e072b396dc30982ecc89c072ea9b1e5fe9ca143815e273ff69564fc",
+ "tag": "R07/kick/J4/s2c1/u2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 7289,
+  "total_tokens": 7630,
+  "completion_tokens": 341,
+  "prompt_tokens_details": {
+   "cached_tokens": 7168,
+   "image_tokens": 5908
+  },
+  "reasoning_tokens": 0,
+  "completion_tokens_details": {
+   "reasoning_tokens": 0
+  }
+ },
+ "elapsed_s": 16.58,
+ "n_images": 29,
+ "prompt_variant": "J4",
+ "sample_id": "u2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c1"
+ },
+ "raw_text": "{\"id\": \"kick-s2c1\", \"facts\": [{\"id\": \"kick-S2-F1\", \"status\": \"PASS\", \"evidence\": [0.0, 0.75], \"reason\": \"女孩近景中双眼睁大、嘴巴张开，呈惊恐表情。\"}, {\"id\": \"kick-S2-F2\", \"status\": \"PASS\", \"evidence\": [2.38, 2.62], \"reason\": \"画面切至一只睁大眼睛的特写，表现察觉到险情。\"}], \"items\": [{\"name\": \"人物与画风\", \"score\": \"1\", \"evidence\": [0.0], \"reason\": \"双马尾女孩的发型、服饰与漫画设定一致，画风为清晰动画风格。\"}, {\"name\": \"动作完成\", \"score\": \"1\", \"evidence\": [0.0, 2.38], \"reason\": \"先呈现女孩惊恐近景，再切至睁眼特写，本段应有动作完整发生。\"}, {\"name\": \"画面完整性\", \"score\": \"1\", \"evidence\": [0.0, 5.0], \"reason\": \"逐帧检查未见肢体、面部崩坏，无多余道具、文字或悬浮异常。\"}], \"observations\": [{\"id\": \"kick-s2c1-probe\", \"seen\": \"图像帧中未见画外喊声字幕或赶来人，仅见女孩表情与眼部特写。\", \"evidence\": [0.0, 5.0]}], \"review_needed\": false, \"defects\": []}",
+ "time_utc": "2026-12-13T05:34:07Z",
+ "parsed": {
+  "id": "kick-s2c1",
+  "facts": [
+   {
+    "id": "kick-S2-F1",
+    "status": "PASS",
+    "evidence": [
+     0.0,
+     0.75
+    ],
+    "reason": "女孩近景中双眼睁大、嘴巴张开，呈惊恐表情。"
+   },
+   {
+    "id": "kick-S2-F2",
+    "status": "PASS",
+    "evidence": [
+     2.38,
+     2.62
+    ],
+    "reason": "画面切至一只睁大眼睛的特写，表现察觉到险情。"
+   }
+  ],
+  "items": [
+   {
+    "name": "人物与画风",
+    "score": "1",
+    "evidence": [
+     0.0
+    ],
+    "reason": "双马尾女孩的发型、服饰与漫画设定一致，画风为清晰动画风格。"
+   },
+   {
+    "name": "动作完成",
+    "score": "1",
+    "evidence": [
+     0.0,
+     2.38
+    ],
+    "reason": "先呈现女孩惊恐近景，再切至睁眼特写，本段应有动作完整发生。"
+   },
+   {
+    "name": "画面完整性",
+    "score": "1",
+    "evidence": [
+     0.0,
+     5.0
+    ],
+    "reason": "逐帧检查未见肢体、面部崩坏，无多余道具、文字或悬浮异常。"
+   }
+  ],
+  "observations": [
+   {
+    "id": "kick-s2c1-probe",
+    "seen": "图像帧中未见画外喊声字幕或赶来人，仅见女孩表情与眼部特写。",
+    "evidence": [
+     0.0,
+     5.0
+    ]
+   }
+  ],
+  "review_needed": false,
+  "defects": []
+ }
+}

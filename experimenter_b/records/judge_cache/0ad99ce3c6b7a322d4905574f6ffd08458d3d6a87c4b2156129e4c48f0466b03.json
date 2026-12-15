@@ -1,0 +1,101 @@
+{
+ "key": "0ad99ce3c6b7a322d4905574f6ffd08458d3d6a87c4b2156129e4c48f0466b03",
+ "tag": "R05b/seam/s2c3->s3c2/S2/t2",
+ "prompt_version": "J1-2026-12-13",
+ "requested_model": "ecnu-max",
+ "returned_model": "deepseek-flash",
+ "usage": {
+  "prompt_tokens": 4292,
+  "completion_tokens": 505,
+  "total_tokens": 4797,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "prompt_cache_hit_tokens": 128,
+  "prompt_cache_miss_tokens": 4164
+ },
+ "elapsed_s": 7.36,
+ "n_images": 17,
+ "prompt_variant": "S2",
+ "sample_id": "t2",
+ "facts_version": "3",
+ "meta": {
+  "unit": "s2c3->s3c2",
+  "kind": "seam",
+  "from_seg": 2,
+  "sample": "t2",
+  "frame_times": [
+   3.25,
+   3.375,
+   3.5,
+   3.625,
+   3.75,
+   3.875,
+   4.0,
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   0.625,
+   0.75
+  ]
+ },
+ "raw_text": "{\n  \"id\": \"lovehina-s2c3->s3c2\",\n  \"before\": {\n    \"people\": \"左侧女生：黑色齐刘海长直发，穿白色上衣和深色百褶裙，双手抱胸站立；右侧男生：黑色短发，戴眼镜，穿浅色上衣，背对镜头，仅露出侧脸和上半身。\",\n    \"objects\": \"女生左肩后方斜靠着一根木刀，木刀位置、归属和状态在前段所有帧中保持一致；男生面前有木质栏杆。\",\n    \"scene\": \"户外，背景可见蓝天、白云和木质结构（栏杆和柱子）。\"\n  },\n  \"after\": {\n    \"people\": \"女生：黑色齐刘海长直发，穿白色上衣，近景特写，呈现说话神态，上一段中的男生未入镜。\",\n    \"objects\": \"木刀在近景中未入镜。\",\n    \"scene\": \"户外，背景为蓝天和白云，木质结构未入镜。\"\n  },\n  \"items\": [\n    {\n      \"name\": \"人物及服饰延续\",\n      \"score\": \"1\",\n      \"evidence_before\": [3.25, 4.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前后段女生的发型（黑色齐刘海长直发）和服饰（白色上衣）完全一致；男生按允许变化可以不入镜。\"\n    },\n    {\n      \"name\": \"动作和物品状态\",\n      \"score\": \"1\",\n      \"evidence_before\": [3.25, 4.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"前段女生双手抱胸、木刀靠在肩后，后段近景特写未涉及木刀，双方对峙状态的内在逻辑连贯。\"\n    },\n    {\n      \"name\": \"空间与转场逻辑\",\n      \"score\": \"1\",\n      \"evidence_before\": [3.25, 4.0],\n      \"evidence_after\": [0.0, 0.75],\n      \"reason\": \"从对峙全景切换至女生近景特写，符合‘对峙转特写’的切镜类型，背景淡去符合允许的变化。\"\n    }\n  ],\n  \"review_needed\": false\n}",
+ "time_utc": "2026-12-12T14:09:03Z",
+ "parsed": {
+  "id": "lovehina-s2c3->s3c2",
+  "before": {
+   "people": "左侧女生：黑色齐刘海长直发，穿白色上衣和深色百褶裙，双手抱胸站立；右侧男生：黑色短发，戴眼镜，穿浅色上衣，背对镜头，仅露出侧脸和上半身。",
+   "objects": "女生左肩后方斜靠着一根木刀，木刀位置、归属和状态在前段所有帧中保持一致；男生面前有木质栏杆。",
+   "scene": "户外，背景可见蓝天、白云和木质结构（栏杆和柱子）。"
+  },
+  "after": {
+   "people": "女生：黑色齐刘海长直发，穿白色上衣，近景特写，呈现说话神态，上一段中的男生未入镜。",
+   "objects": "木刀在近景中未入镜。",
+   "scene": "户外，背景为蓝天和白云，木质结构未入镜。"
+  },
+  "items": [
+   {
+    "name": "人物及服饰延续",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前后段女生的发型（黑色齐刘海长直发）和服饰（白色上衣）完全一致；男生按允许变化可以不入镜。"
+   },
+   {
+    "name": "动作和物品状态",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "前段女生双手抱胸、木刀靠在肩后，后段近景特写未涉及木刀，双方对峙状态的内在逻辑连贯。"
+   },
+   {
+    "name": "空间与转场逻辑",
+    "score": "1",
+    "evidence_before": [
+     3.25,
+     4.0
+    ],
+    "evidence_after": [
+     0.0,
+     0.75
+    ],
+    "reason": "从对峙全景切换至女生近景特写，符合‘对峙转特写’的切镜类型，背景淡去符合允许的变化。"
+   }
+  ],
+  "review_needed": false
+ }
+}
