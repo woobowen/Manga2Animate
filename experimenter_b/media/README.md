@@ -1,35 +1,148 @@
-# 生成视频索引
+# 从分镜到成片　逐条观看与读图指南
 
-共 49 个视频文件。33 条原片包括 6 条整段和 27 条分段。另有 14 条有声拼接和 2 条无声并排预览，均复用原片。所有文件的字节数和 SHA-256 见 [清单](../records/R07/benchmark.json)。课程实验资料，保留原作权属。
+想先看效果，可以下载本分支，在浏览器打开[双片播放器](对照.html)。精灵故事比较 223 和 233 的第 5 秒，女孩遇险的故事比较 113 和 321 的第 4 秒。两对视频都嵌入了[展示 PPT](../展示.pptx) 的第 9、10 页。
 
-[本地并排播放器](对照.html) 需下载整个分支后打开，视频不依赖外部链接。路径 223 表示依次选第 2、2、3 个版本。
+**怎样读编号？** s2c3 是第二段第 3 个版本。223 表示依次播放第一段第 2 版、第二段第 2 版、第三段第 3 版。编号只在同一故事中有效。文件末尾的 a2 表示第 2 次尝试。所有 49 个文件包括 6 条整段原片、27 条分段原片、14 条有声拼接和 2 条无声预览。后两类复用了原片。素材仅供课程实验，保留原作权属。
 
-## lovehina
+**怎样读分数？** 分段表列出视觉匹配分，越高表示画面越像分镜。分界时间是程序估计的两格分镜交替位置，从当前短片开头算起，实际镜头可能并未切换。拼接表中的两个转场分来自用于选片的前三次评审，低于 0.5 就不能通过。末列是另外两次评审对整部成片的百分制评分。原理见[详细报告第 3 至 5 节](../records/R07_实验B最终报告.zh-CN.md)。
 
-[原画与成片对照](../records/R07/lovehina/assets/comparison.jpg) · [全部选片结果](../records/R07/lovehina/tables.md)
+[输入、时长与费用](../records/R07/inputs.csv) · [文件校验值](../records/R07/benchmark.json) · [完整方法比较](../records/R07/summary_tables.md)
 
-**整段**　[D01c1](W01/W01_D01_ref_c1__a2.mp4)　[D01c2](W01/W01_D01_ref_c2__a1.mp4)
+## Love Hina　女生挥动木刀，男生受惊（开发故事）
 
-**分段**　[s1c1](W02/W02_lovehina_split_seg1_c1__a1.mp4)　[s1c2](W02/W02_lovehina_split_seg1_c2__a1.mp4)　[s1c3](W02/W02_lovehina_split_seg1_c3__a1.mp4)　[s2c1](W02/W02_lovehina_split_seg2_c1__a1.mp4)　[s2c2](W02/W02_lovehina_split_seg2_c2__a1.mp4)　[s2c3](W02/W02_lovehina_split_seg2_c3__a1.mp4)　[s3c1](W02/W02_lovehina_split_seg3_c1__a1.mp4)　[s3c2](W02/W02_lovehina_split_seg3_c2__a1.mp4)　[s3c3](W02/W02_lovehina_split_seg3_c3__a1.mp4)
+[图 01　分段依据](../records/R01/assets/lovehina_split_preview.jpg) 展示六格分镜如何按两格一组交给生成模型。[图 02　原稿、分镜和候选](../records/R07/lovehina/assets/comparison.jpg) 上方是漫画与彩色分镜，下方按剧情顺序分三行，绿色框标出按需方法选中的版本。
 
-**合成**　[111](W02/compare/path_111__s1c1_s2c1_s3c1.mp4)　[211](W02/compare/path_211__s1c2_s2c1_s3c1.mp4)　[321](W02/compare/path_321__s1c3_s2c2_s3c1.mp4)　[331](W02/compare/path_331__s1c3_s2c3_s3c1.mp4)　[sbs_first_vs_splitDP](W02/compare/sbs_first_vs_splitDP.mp4)　[sbs_whole_vs_splitDP](W02/compare/sbs_whole_vs_splitDP.mp4)
+### 整段生成　每条 15 秒
 
-## kick
+- [V01　整段第 1 版](W01/W01_D01_ref_c1__a2.mp4)　前 3 秒看包一闪而过、柱子和男生的反应。用它与分段版比较剧情推进速度。 [图 03　按播放顺序抽帧，定位上述事件](W01/W01_D01_ref_c1__a2.sheet.jpg)
+- [V02　整段第 2 版](W01/W01_D01_ref_c2__a1.mp4)　看结尾有没有文字框，再和第一版比较。画面有文字和模型说有文字是两件事。 [图 04　按播放顺序抽帧，定位上述事件](W01/W01_D01_ref_c2__a1.sheet.jpg)
 
-[原画与成片对照](../records/R07/kick/assets/comparison.jpg) · [全部选片结果](../records/R07/kick/tables.md)
+[图 05　三版整片抽帧](W01/D01_compare_c1_c2_paper.sheet.jpg) 将两次生成与上游演示对照。同一事件的出现时间可能不同，先找对应动作再比构图。
 
-**整段**　[WHc1](W03/W03_kick_whole_c1__a1.mp4)　[WHc2](W03/W03_kick_whole_c2__a1.mp4)
+### 分段生成　每段三版
 
-**分段**　[s1c1](W03/W03_kick_split_seg1_c1__a1.mp4)　[s1c2](W03/W03_kick_split_seg1_c2__a1.mp4)　[s1c3](W03/W03_kick_split_seg1_c3__a1.mp4)　[s2c1](W03/W03_kick_split_seg2_c1__a1.mp4)　[s2c2](W03/W03_kick_split_seg2_c2__a1.mp4)　[s2c3](W03/W03_kick_split_seg2_c3__a1.mp4)　[s3c1](W03/W03_kick_split_seg3_c1__a1.mp4)　[s3c2](W03/W03_kick_split_seg3_c2__a1.mp4)　[s3c3](W03/W03_kick_split_seg3_c3__a1.mp4)
+| 视频 | 时长 | 估计分界 | 视觉分 | 播放时关注什么 |
+|---|---:|---:|---:|---|
+| [V03　s1c1](W02/W02_lovehina_split_seg1_c1__a1.mp4) | 4 秒 | 2.50 秒 | 0.8252 | 观察女生特写怎样切到挥动动作。 [图 06　抽帧摘要](W02/s1c1.sheet.jpg) |
+| [V04　s1c2](W02/W02_lovehina_split_seg1_c2__a1.mp4) | 4 秒 | 2.75 秒 | 0.7307 | 重点看脸上的异色和 2.9 秒附近突然多出的道具。 [图 07　抽帧摘要](W02/s1c2.sheet.jpg) |
+| [V05　s1c3](W02/W02_lovehina_split_seg1_c3__a1.mp4) | 4 秒 | 2.50 秒 | 0.8374 | 看挥动时包和手的相对位置，与第 2 版比较。 [图 08　抽帧摘要](W02/s1c3.sheet.jpg) |
+| [V06　s2c1](W02/W02_lovehina_split_seg2_c1__a1.mp4) | 4 秒 | 0.75 秒 | 0.7424 | 观察从男生近景转到双方同框有多快。 [图 09　抽帧摘要](W02/s2c1.sheet.jpg) |
+| [V07　s2c2](W02/W02_lovehina_split_seg2_c2__a1.mp4) | 4 秒 | 1.00 秒 | 0.7510 | 留意男生受惊时柱边的木刀，再看女生的位置。 [图 10　抽帧摘要](W02/s2c2.sheet.jpg) |
+| [V08　s2c3](W02/W02_lovehina_split_seg2_c3__a1.mp4) | 4 秒 | 1.00 秒 | 0.7361 | 在男生表情特写处暂停，核对木刀与柱子的相对位置。 [图 11　抽帧摘要](W02/s2c3.sheet.jpg) |
+| [V09　s3c1](W02/W02_lovehina_split_seg3_c1__a1.mp4) | 7 秒 | 3.25 秒 | 0.8216 | 从女生说话的近景看到她双手举着木刀。 [图 12　抽帧摘要](W02/s3c1.sheet.jpg) |
+| [V10　s3c2](W02/W02_lovehina_split_seg3_c2__a1.mp4) | 7 秒 | 3.25 秒 | 0.7970 | 与第 1 版比较脸部角度和持物手势。 [图 13　抽帧摘要](W02/s3c2.sheet.jpg) |
+| [V11　s3c3](W02/W02_lovehina_split_seg3_c3__a1.mp4) | 7 秒 | 3.25 秒 | 0.8144 | 观察道具从特写外进入画面时的方向和长度。 [图 14　抽帧摘要](W02/s3c3.sheet.jpg) |
 
-**合成**　[111](W03/compare/path_111__s1c1_s2c1_s3c1.mp4)　[113](W03/compare/path_113__s1c1_s2c1_s3c3.mp4)　[121](W03/compare/path_121__s1c1_s2c2_s3c1.mp4)　[313](W03/compare/path_313__s1c3_s2c1_s3c3.mp4)　[321](W03/compare/path_321__s1c3_s2c2_s3c1.mp4)
+同段三版对照，每行代表一版，横向看动作、纵向看构图。[图 15　女生出手](W02/pool_overview_seg1.jpg) · [图 16　男生受惊](W02/pool_overview_seg2.jpg) · [图 17　女生持物](W02/pool_overview_seg3.jpg)
 
-## elf3
+### 有声成片　每条 15 秒，转场在第 4、8 秒
 
-[原画与成片对照](../records/R07/elf3/assets/comparison.jpg) · [全部选片结果](../records/R07/elf3/tables.md)
+| 视频 | 选法与对照意义 | 转场一 | 转场二 | 复看分 |
+|---|---|---:|---:|---:|
+| [V12　111](W02/compare/path_111__s1c1_s2c1_s3c1.mp4) | 每段直接取首版。看 4 秒、8 秒两次切换。 | 0.778 | 0.833 | 80.0 |
+| [V13　211](W02/compare/path_211__s1c2_s2c1_s3c1.mp4) | 基础评审整体选。与 111 只差开头，约 3 秒可见道具异常。 | 0.944 | 0.833 | 78.3 |
+| [V14　321](W02/compare/path_321__s1c3_s2c2_s3c1.mp4) | 按需方法选中。和 331 只差中段，比较男生受惊与女生出现的时机。 | 0.778 | 0.889 | 88.3 |
+| [V15　331](W02/compare/path_331__s1c3_s2c3_s3c1.mp4) | 加检查清单后按模型总分选。看 4 至 8 秒的构图变化。 | 0.833 | 0.889 | 86.7 |
 
-**整段**　[WHc1](W04/W04_elf3_whole_c1__a1.mp4)　[WHc2](W04/W04_elf3_whole_c2__a1.mp4)
+早期无声并排预览沿用当时的整体选片结果。右侧与当前按需方法的 321 需区分。
 
-**分段**　[s1c1](W04/W04_elf3_split_seg1_c1__a1.mp4)　[s1c2](W04/W04_elf3_split_seg1_c2__a1.mp4)　[s1c3](W04/W04_elf3_split_seg1_c3__a1.mp4)　[s2c1](W04/W04_elf3_split_seg2_c1__a1.mp4)　[s2c2](W04/W04_elf3_split_seg2_c2__a1.mp4)　[s2c3](W04/W04_elf3_split_seg2_c3__a2.mp4)　[s3c1](W04/W04_elf3_split_seg3_c1__a1.mp4)　[s3c2](W04/W04_elf3_split_seg3_c2__a1.mp4)　[s3c3](W04/W04_elf3_split_seg3_c3__a1.mp4)
+- [V16　首版与早期整体选片](W02/compare/sbs_first_vs_splitDP.mp4)　左边各取首版，右边按模型分组合。看第 3 秒女生挥动时手中出现了什么。
+- [V17　整段和拆段](W02/compare/sbs_whole_vs_splitDP.mp4)　左边整段第 1 版，右边分段拼接。约 3 秒比较左右叙事进度，不能逐帧当作相同动作。
 
-**合成**　[111](W04/compare/path_111__s1c1_s2c1_s3c1.mp4)　[221](W04/compare/path_221__s1c2_s2c2_s3c1.mp4)　[222](W04/compare/path_222__s1c2_s2c2_s3c2.mp4)　[223](W04/compare/path_223__s1c2_s2c2_s3c3.mp4)　[233](W04/compare/path_233__s1c2_s2c3_s3c3.mp4)
+## kick　物体坠落，男生赶来介入（验证故事）
+
+[图 18　分段依据](../records/R01/assets/kick_split_preview.jpg) 展示六格分镜如何按两格一组交给生成模型。[图 19　原稿、分镜和候选](../records/R07/kick/assets/comparison.jpg) 上方是漫画与彩色分镜，下方按剧情顺序分三行，绿色框标出按需方法选中的版本。 [图 20　九条原片抽帧](../records/R07/kick/assets/pool_overview.jpg) 每行是一条原片，从左到右读时间，每三行对应同一段剧情。
+
+### 整段生成　每条 15 秒
+
+- [V18　整段第 1 版](W03/W03_kick_whole_c1__a1.mp4)　观察物体落下、女孩抬头和男生赶到的先后顺序。整段两版中选中此条。
+- [V19　整段第 2 版](W03/W03_kick_whole_c2__a1.mp4)　同一剧本重新生成一次。看眼睛特写与男生出现之间有没有动作跳跃。
+
+### 分段生成　每段三版
+
+| 视频 | 时长 | 估计分界 | 视觉分 | 播放时关注什么 |
+|---|---:|---:|---:|---|
+| [V20　s1c1](W03/W03_kick_split_seg1_c1__a1.mp4) | 5 秒 | 2.00 秒 | 0.7312 | 第 4 秒后看单眼特写保持了多久。 |
+| [V21　s1c2](W03/W03_kick_split_seg1_c2__a1.mp4) | 5 秒 | 1.25 秒 | 0.6716 | 看物体由远及近时女孩在画面中的位置。 |
+| [V22　s1c3](W03/W03_kick_split_seg1_c3__a1.mp4) | 5 秒 | 1.50 秒 | 0.7502 | 看第 4 秒特写后怎样回到远景。 |
+| [V23　s2c1](W03/W03_kick_split_seg2_c1__a1.mp4) | 5 秒 | 2.50 秒 | 0.6862 | 看女孩正脸如何过渡到眼睛特写。 |
+| [V24　s2c2](W03/W03_kick_split_seg2_c2__a1.mp4) | 5 秒 | 3.25 秒 | 0.7308 | 与第 1 版比较特写从何时开始，占多长时间。 |
+| [V25　s2c3](W03/W03_kick_split_seg2_c3__a1.mp4) | 5 秒 | 2.75 秒 | 0.7213 | 注意眼睛在画面中的位置以及下一段往哪边接。 |
+| [V26　s3c1](W03/W03_kick_split_seg3_c1__a1.mp4) | 5 秒 | 1.75 秒 | 0.7982 | 观察落脚特写到全身动作的过渡。 |
+| [V27　s3c2](W03/W03_kick_split_seg3_c2__a1.mp4) | 5 秒 | 1.75 秒 | 0.7643 | 与第 1 版比较鞋子在画面中停留的时长。 |
+| [V28　s3c3](W03/W03_kick_split_seg3_c3__a1.mp4) | 5 秒 | 0.75 秒 | 0.7011 | 观察是否先出现男生的脸，再看他与坠物的位置关系。 |
+
+### 有声成片　每条 15 秒，转场在第 5、10 秒
+
+| 视频 | 选法与对照意义 | 转场一 | 转场二 | 复看分 |
+|---|---|---:|---:|---:|
+| [V29　111](W03/compare/path_111__s1c1_s2c1_s3c1.mp4) | 每段直接取首版。重点看第 10 秒的转场。 | 0.778 | 0.333 | 77.5 |
+| [V30　113](W03/compare/path_113__s1c1_s2c1_s3c3.mp4) | 贪心和按模型总分整体选择都选中它。第 4 秒后停在眼睛特写。 | 0.778 | 0.667 | 79.2 |
+| [V31　121](W03/compare/path_121__s1c1_s2c2_s3c1.mp4) | 视觉和模型分等权。与 111 只差中段，比较两处转场。 | 0.667 | 0.500 | 80.0 |
+| [V32　313](W03/compare/path_313__s1c3_s2c1_s3c3.mp4) | 基础评审整体选。与 113 只差开头，观察女孩抬头后的景别。 | 0.722 | 0.667 | 74.2 |
+| [V33　321](W03/compare/path_321__s1c3_s2c2_s3c1.mp4) | 按需方法和只看分镜都选中此版。看特写后怎样回到远景。 | 0.833 | 0.500 | 73.3 |
+
+## elf3　树下、挥手与追赶（验证故事）
+
+[图 21　分段依据](../records/R01/assets/elf3_split_preview.jpg) 展示六格分镜如何按两格一组交给生成模型。[图 22　原稿、分镜和候选](../records/R07/elf3/assets/comparison.jpg) 上方是漫画与彩色分镜，下方按剧情顺序分三行，绿色框标出按需方法选中的版本。 [图 23　九条原片抽帧](../records/R07/elf3/assets/pool_overview.jpg) 每行是一条原片，从左到右读时间，每三行对应同一段剧情。
+
+### 整段生成　每条 15 秒
+
+- [V34　整段第 1 版](W04/W04_elf3_whole_c1__a1.mp4)　直接生成整片。看挥手与追赶怎样衔接。内部转场未通过检查。
+- [V35　整段第 2 版](W04/W04_elf3_whole_c2__a1.mp4)　另一条整片也没通过转场检查。可对照 223，判断模型的顾虑是否合理。
+
+### 分段生成　每段三版
+
+| 视频 | 时长 | 估计分界 | 视觉分 | 播放时关注什么 |
+|---|---:|---:|---:|---|
+| [V36　s1c1](W04/W04_elf3_split_seg1_c1__a1.mp4) | 5 秒 | 2.75 秒 | 0.8230 | 从微笑的男孩转到树下场景，留意小动物的位置。 |
+| [V37　s1c2](W04/W04_elf3_split_seg1_c2__a1.mp4) | 5 秒 | 3.00 秒 | 0.8282 | 重点看最后 0.75 秒。这是 223 与 233 共用的开头。 |
+| [V38　s1c3](W04/W04_elf3_split_seg1_c3__a1.mp4) | 5 秒 | 3.00 秒 | 0.8236 | 与第 2 版比较树下场景出现的时间和人物位置。 |
+| [V39　s2c1](W04/W04_elf3_split_seg2_c1__a1.mp4) | 5 秒 | 4.00 秒 | 0.7525 | 远景和手占据较长时间，留意惊讶表情何时出现。 |
+| [V40　s2c2](W04/W04_elf3_split_seg2_c2__a1.mp4) | 5 秒 | 1.75 秒 | 0.8008 | 看开头手掌与远处人影的相对位置。223 的中段。 |
+| [V41　s2c3](W04/W04_elf3_split_seg2_c3__a2.mp4) | 5 秒 | 1.50 秒 | 0.8115 | 对照第 2 版，观察远处人影和近景表情。233 的中段。 |
+| [V42　s3c1](W04/W04_elf3_split_seg3_c1__a1.mp4) | 5 秒 | 2.50 秒 | 0.7693 | 约 3 秒有短暂黑底亮线。暂停后判断它是否破坏动作连续性。 |
+| [V43　s3c2](W04/W04_elf3_split_seg3_c2__a1.mp4) | 5 秒 | 2.75 秒 | 0.7850 | 与第 3 版比较追赶时男孩握着的道具。 |
+| [V44　s3c3](W04/W04_elf3_split_seg3_c3__a1.mp4) | 5 秒 | 2.50 秒 | 0.8094 | 看 2.3 至 3.2 秒，切镜后手中物体的颜色与形状有变化。 |
+
+### 有声成片　每条 15 秒，转场在第 5、10 秒
+
+| 视频 | 选法与对照意义 | 转场一 | 转场二 | 复看分 |
+|---|---|---:|---:|---:|
+| [V45　111](W04/compare/path_111__s1c1_s2c1_s3c1.mp4) | 每段取首版。约 13 秒看黑底亮线。 | 0.667 | 0.778 | 75.0 |
+| [V46　221](W04/compare/path_221__s1c2_s2c2_s3c1.mp4) | 按模型总分和贪心选择。与 223 只差追赶段，比较约 13 秒的画面。 | 0.722 | 0.778 | 65.0 |
+| [V47　222](W04/compare/path_222__s1c2_s2c2_s3c2.mp4) | 视觉与模型分等权。与 223 只差追赶段，留意道具是否连续。 | 0.722 | 0.667 | 73.3 |
+| [V48　223](W04/compare/path_223__s1c2_s2c2_s3c3.mp4) | 按需选择。第 5 秒转场通过，但在另外两次复看中得分低。 | 0.722 | 0.722 | 73.3 |
+| [V49　233](W04/compare/path_233__s1c2_s2c3_s3c3.mp4) | 只看视觉相似度。与 223 只差挥手段，第 5 秒转场未通过。 | 0.389 | 1.000 | 81.7 |
+
+## 报告插图与诊断图　怎样解读
+
+同一图表的 PNG 预览和 SVG 放大版共用一个图号。早期图用于解释方法为什么改变，正式比较以详细报告第 6 至 8 节为准。
+
+| 图像 | 横向、纵向或前后对照的含义 |
+|---|---|
+| [图 24　九条短片](../records/R07/assets/elf_versions.jpg) | 每列是树下、挥手或追赶的三个版本。列内取相同时刻，分别为片段内 4.30、0.45、1.50 秒。223 与 233 只换中列。 |
+| [图 25　眼睛特写](../records/R07/assets/kick_cut.jpg) | 上排 113，下排 321。四列是 3.80、4.25、4.60、4.90 秒。对比最右一列，两版在段末景别不同。 |
+| [图 26　道具变化](../records/R07/elf3/assets/evidence_s3c3_prop_change.jpg) | 上排第三段第 3 版，下排第 2 版。看上排 2.3 秒与 3.2 秒手中物体。高匹配分仍可能漏掉这种变化。 |
+| [图 27　包的短暂出现](../records/R03/assets/evidence_c1_seg1_bag.jpg) | 整段第 1 版开头约 2 秒。说明抽帧太疏时，模型拿不到动作证据。 |
+| [图 28　柱上道具](../records/R03/assets/evidence_S2F3_sword_pillar.jpg) | 看柱边的固定位置。比较只问一个可见状态与要求模型推断距离或因果的区别。 |
+| [图 29　上游片段的解读](../records/R03/assets/evidence_paper_seg2_stick.jpg) | 看柱边物体是否在震动。单帧不足以推断与人物头部发生接触。 |
+| [图 30　文字出现](../records/R03/assets/evidence_c2_seg3_text.jpg) | 整段第 2 版结尾。核对是否真的有文字框，用于与下一图比照。 |
+| [图 31　文字误报](../records/R03/assets/evidence_paper_seg3_text.jpg) | 上游成片结尾。对照原作中有字的格子，检查评审有没有把漫画文字说成视频内容。 |
+| [图 32　脸与道具异常](../records/R06/assets/evidence_s1c2_artifacts.jpg) | 第一段第 2 版，先看脸部色块，再看约 2.9 秒的持物变化。基础评审曾漏报。 |
+| [图 33　早期重复评分](../records/R06/assets/reliability.png) · [放大](../records/R06/assets/reliability.svg) | 比较同一检查做不同次数时的稳定程度。正式报告另按剧情位置估计，数值不能直接混用。 |
+| [图 34　早期按需评审](../records/R06/assets/review_budget.png) · [放大](../records/R06/assets/review_budget.svg) | 横轴是评审调用数，纵轴比较与基准的得分差。这个阶段按模型分挑选，不能拿来代替正式结果。 |
+| [图 35　开发故事的开销](../records/R06/assets/cost_quality.png) · [放大](../records/R06/assets/cost_quality.svg) | 横向是生成费，纵向是复看分。相近费用下比较得分即可，不要把开发故事当独立验证。 |
+| [图 36　按位置估计可靠度](../records/R067/assets/reliability_s.png) · [放大](../records/R067/assets/reliability_s.svg) | 比较同一段不同版本能否稳定区分。接近零表示评分波动足以淹没差别。 |
+| [图 37　模拟组合收益](../records/R067/assets/dp_gain_sim.png) · [放大](../records/R067/assets/dp_gain_sim.svg) | 横向增大相邻搭配的影响，纵向看整体选择相对逐段选择的增益。曲线来自模拟。 |
+| [图 38　评审次数和得分](../records/R07/assets/review_cost.png) · [放大](../records/R07/assets/review_cost.svg) | 横轴为评审次数，纵轴为模型复看分。颜色区分故事，同色点越靠左代表调用越少。 |
+| [图 39　长片搜索模拟](../records/R07/assets/scaling.png) · [放大](../records/R07/assets/scaling.svg) | 横轴为全查对象数量，纵轴为按需检查占比。不同颜色代表不同通过概率。提前无解也会减少检查。 |
+| [图 40　局部匹配 1](../records/R062/assets/heat_s1c1.jpg) | Love Hina 第一段首版，作为正常场景变化的参照。上方为分镜，下方为时间序列，暖色表示局部匹配较弱，不能直接确认为错误。 |
+| [图 41　局部匹配 2](../records/R062/assets/heat_s1c2.jpg) | Love Hina 第一段第 2 版，约 3 秒仔细核对多出的物体。上方为分镜，下方为时间序列，暖色表示局部匹配较弱，不能直接确认为错误。 |
+| [图 42　局部匹配 3](../records/R062/assets/heat_s1c3.jpg) | Love Hina 第一段第 3 版，检查背景变化也会不会产生红区。上方为分镜，下方为时间序列，暖色表示局部匹配较弱，不能直接确认为错误。 |
+| [图 43　Love Hina 费用与质量](../records/R07/assets/cost_quality_lovehina.png) · [放大](../records/R07/assets/cost_quality_lovehina.svg) | 越靠左花费越低，越靠上模型复看分越高。开发阶段试过多种停止条件，勿据此挑选验证故事的最佳参数。 |
+| [图 44　Love Hina 人为对照](../records/R064/assets/controls_s1c1.jpg) | 以第一段首版为底片，按图中标签比较原片与修改。红框标出局部变化位置，用于测试检测器，不能作为原片有缺陷的证据。 |
+| [图 45　kick 费用与质量](../records/R07/assets/cost_quality_kick.png) · [放大](../records/R07/assets/cost_quality_kick.svg) | 越靠左花费越低，越靠上模型复看分越高。比较每段一版与三版，注意低预算时只对通过者打分。 |
+| [图 46　kick 人为对照](../records/R07/kick/assets/controls_s1c1.jpg) | 以第一段首版为底片，按图中标签比较原片与修改。红框标出局部变化位置，用于测试检测器，不能作为原片有缺陷的证据。 |
+| [图 47　elf3 费用与质量](../records/R07/assets/cost_quality_elf3.png) · [放大](../records/R07/assets/cost_quality_elf3.svg) | 越靠左花费越低，越靠上模型复看分越高。观察费用更高时是否仍可能出现较低的复看分。 |
+| [图 48　elf3 人为对照](../records/R07/elf3/assets/controls_s1c1.jpg) | 以第一段首版为底片，按图中标签比较原片与修改。红框标出局部变化位置，用于测试检测器，不能作为原片有缺陷的证据。 |

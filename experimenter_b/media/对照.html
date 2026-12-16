@@ -1,14 +1,87 @@
 <!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>实验 B 动画对照</title>
-<style>body{font:18px/1.7 "Microsoft YaHei",sans-serif;margin:5vw;color:#193940;background:#faf8f2}h1{font-size:2em}select,button{padding:8px 12px;font:inherit;margin:3px;border:1px solid #adc5c8;background:white;color:inherit}button{background:#155763;color:white}section{display:grid;grid-template-columns:1fr 1fr;gap:2vw;margin:25px 0}video{display:block;width:100%;background:#162c33;margin-top:14px}article{min-width:0} @media(max-width:680px){section{grid-template-columns:1fr}}</style>
+<style>body{font:18px/1.7 "Microsoft YaHei",sans-serif;margin:2.6vw 4vw;color:#193940;background:#faf8f2}h1{font-size:1.65em;margin:0 0 12px}.caption{font-size:16px;margin:13px 0 0}#tip{color:#075c57;font-weight:bold}button{cursor:pointer}select{max-width:80%}select,button{padding:8px 12px;font:inherit;margin:3px;border:1px solid #adc5c8;background:white;color:inherit}button{background:#155763;color:white}section{display:grid;grid-template-columns:1fr 1fr;gap:2vw;margin:25px 0}video{display:block;width:100%;background:#162c33;margin-top:14px}article{min-width:0} @media(max-width:680px){section{grid-template-columns:1fr}}</style>
 <h1>让漫画动起来　双片对照</h1><label>故事 <select id="story"></select></label> <button id="go">同步播放</button><button id="stop">暂停</button><button id="reset">回到开头</button> <label>声音 <select id="sound"><option>左片</option><option>右片</option><option>静音</option></select></label>
-<section><article>左片 <select id="a"></select><video id="l" controls playsinline></video></article><article>右片 <select id="b"></select><video id="r" controls playsinline></video></article></section>
-<p id="tip"></p><p>三位数字依次表示各段的候选编号。WH 和 D01 为整段原片，s1c2 为第一段第 2 条。拖动左片进度条，再按同步播放即可从同一时刻比较。</p>
+<section><article>左片 <select id="a"></select><video id="l" controls playsinline></video><p class="caption"></p></article><article>右片 <select id="b"></select><video id="r" controls playsinline></video><p class="caption"></p></article></section>
+<p id="tip" aria-live="polite"></p><button id="focus">跳到对照位置</button><p>三位数字依次表示各段的版本号。两处转场分别看前一段结尾和后一段开头，0.5 分及以上通过。整片复看分来自另外两次模型评分，满分 100。WH 和 D01 为整段原片，s1c2 为第一段第 2 条。拖动左片进度条，再按同步播放即可从同一时刻比较。</p>
 <script>
 const data={"lovehina": {"D01c1": "W01/W01_D01_ref_c1__a2.mp4", "D01c2": "W01/W01_D01_ref_c2__a1.mp4", "s1c1": "W02/W02_lovehina_split_seg1_c1__a1.mp4", "s1c2": "W02/W02_lovehina_split_seg1_c2__a1.mp4", "s1c3": "W02/W02_lovehina_split_seg1_c3__a1.mp4", "s2c1": "W02/W02_lovehina_split_seg2_c1__a1.mp4", "s2c2": "W02/W02_lovehina_split_seg2_c2__a1.mp4", "s2c3": "W02/W02_lovehina_split_seg2_c3__a1.mp4", "s3c1": "W02/W02_lovehina_split_seg3_c1__a1.mp4", "s3c2": "W02/W02_lovehina_split_seg3_c2__a1.mp4", "s3c3": "W02/W02_lovehina_split_seg3_c3__a1.mp4", "111": "W02/compare/path_111__s1c1_s2c1_s3c1.mp4", "211": "W02/compare/path_211__s1c2_s2c1_s3c1.mp4", "321": "W02/compare/path_321__s1c3_s2c2_s3c1.mp4", "331": "W02/compare/path_331__s1c3_s2c3_s3c1.mp4", "sbs_first_vs_splitDP": "W02/compare/sbs_first_vs_splitDP.mp4", "sbs_whole_vs_splitDP": "W02/compare/sbs_whole_vs_splitDP.mp4"}, "kick": {"WHc1": "W03/W03_kick_whole_c1__a1.mp4", "WHc2": "W03/W03_kick_whole_c2__a1.mp4", "s1c1": "W03/W03_kick_split_seg1_c1__a1.mp4", "s1c2": "W03/W03_kick_split_seg1_c2__a1.mp4", "s1c3": "W03/W03_kick_split_seg1_c3__a1.mp4", "s2c1": "W03/W03_kick_split_seg2_c1__a1.mp4", "s2c2": "W03/W03_kick_split_seg2_c2__a1.mp4", "s2c3": "W03/W03_kick_split_seg2_c3__a1.mp4", "s3c1": "W03/W03_kick_split_seg3_c1__a1.mp4", "s3c2": "W03/W03_kick_split_seg3_c2__a1.mp4", "s3c3": "W03/W03_kick_split_seg3_c3__a1.mp4", "111": "W03/compare/path_111__s1c1_s2c1_s3c1.mp4", "113": "W03/compare/path_113__s1c1_s2c1_s3c3.mp4", "121": "W03/compare/path_121__s1c1_s2c2_s3c1.mp4", "313": "W03/compare/path_313__s1c3_s2c1_s3c3.mp4", "321": "W03/compare/path_321__s1c3_s2c2_s3c1.mp4"}, "elf3": {"WHc1": "W04/W04_elf3_whole_c1__a1.mp4", "WHc2": "W04/W04_elf3_whole_c2__a1.mp4", "s1c1": "W04/W04_elf3_split_seg1_c1__a1.mp4", "s1c2": "W04/W04_elf3_split_seg1_c2__a1.mp4", "s1c3": "W04/W04_elf3_split_seg1_c3__a1.mp4", "s2c1": "W04/W04_elf3_split_seg2_c1__a1.mp4", "s2c2": "W04/W04_elf3_split_seg2_c2__a1.mp4", "s2c3": "W04/W04_elf3_split_seg2_c3__a2.mp4", "s3c1": "W04/W04_elf3_split_seg3_c1__a1.mp4", "s3c2": "W04/W04_elf3_split_seg3_c2__a1.mp4", "s3c3": "W04/W04_elf3_split_seg3_c3__a1.mp4", "111": "W04/compare/path_111__s1c1_s2c1_s3c1.mp4", "221": "W04/compare/path_221__s1c2_s2c2_s3c1.mp4", "222": "W04/compare/path_222__s1c2_s2c2_s3c2.mp4", "223": "W04/compare/path_223__s1c2_s2c2_s3c3.mp4", "233": "W04/compare/path_233__s1c2_s2c3_s3c3.mp4"}},defs={elf3:['223','233','第 5 秒左右，比较女孩与小动物切到挥手画面的过渡。'],kick:['113','321','第 4 秒左右，比较直接切换与推近镜头。'],lovehina:['211','321','第 3 秒左右，比较人物脸部和手持道具。']}
+const descriptions={
+  "W01/W01_D01_ref_c1__a2.mp4": "V01　前 3 秒看包一闪而过、柱子和男生的反应。用它与分段版比较剧情推进速度。",
+  "W01/W01_D01_ref_c2__a1.mp4": "V02　看结尾有没有文字框，再和第一版比较。画面有文字和模型说有文字是两件事。",
+  "W02/W02_lovehina_split_seg1_c1__a1.mp4": "V03　第 1 段第 1 版　观察女生特写怎样切到挥动动作。 估计分镜分界在 2.50 秒。",
+  "W02/W02_lovehina_split_seg1_c2__a1.mp4": "V04　第 1 段第 2 版　重点看脸上的异色和 2.9 秒附近突然多出的道具。 估计分镜分界在 2.75 秒。",
+  "W02/W02_lovehina_split_seg1_c3__a1.mp4": "V05　第 1 段第 3 版　看挥动时包和手的相对位置，与第 2 版比较。 估计分镜分界在 2.50 秒。",
+  "W02/W02_lovehina_split_seg2_c1__a1.mp4": "V06　第 2 段第 1 版　观察从男生近景转到双方同框有多快。 估计分镜分界在 0.75 秒。",
+  "W02/W02_lovehina_split_seg2_c2__a1.mp4": "V07　第 2 段第 2 版　留意男生受惊时柱边的木刀，再看女生的位置。 估计分镜分界在 1.00 秒。",
+  "W02/W02_lovehina_split_seg2_c3__a1.mp4": "V08　第 2 段第 3 版　在男生表情特写处暂停，核对木刀与柱子的相对位置。 估计分镜分界在 1.00 秒。",
+  "W02/W02_lovehina_split_seg3_c1__a1.mp4": "V09　第 3 段第 1 版　从女生说话的近景看到她双手举着木刀。 估计分镜分界在 3.25 秒。",
+  "W02/W02_lovehina_split_seg3_c2__a1.mp4": "V10　第 3 段第 2 版　与第 1 版比较脸部角度和持物手势。 估计分镜分界在 3.25 秒。",
+  "W02/W02_lovehina_split_seg3_c3__a1.mp4": "V11　第 3 段第 3 版　观察道具从特写外进入画面时的方向和长度。 估计分镜分界在 3.25 秒。",
+  "W02/compare/path_111__s1c1_s2c1_s3c1.mp4": "V12　每段直接取首版。看 4 秒、8 秒两次切换。 两处转场分为 0.778 和 0.833，整片复看 80.0 分。",
+  "W02/compare/path_211__s1c2_s2c1_s3c1.mp4": "V13　基础评审整体选。与 111 只差开头，约 3 秒可见道具异常。 两处转场分为 0.944 和 0.833，整片复看 78.3 分。",
+  "W02/compare/path_321__s1c3_s2c2_s3c1.mp4": "V14　按需方法选中。和 331 只差中段，比较男生受惊与女生出现的时机。 两处转场分为 0.778 和 0.889，整片复看 88.3 分。",
+  "W02/compare/path_331__s1c3_s2c3_s3c1.mp4": "V15　加检查清单后按模型总分选。看 4 至 8 秒的构图变化。 两处转场分为 0.833 和 0.889，整片复看 86.7 分。",
+  "W02/compare/sbs_first_vs_splitDP.mp4": "V16　左边各取首版，右边按模型分组合。看第 3 秒女生挥动时手中出现了什么。",
+  "W02/compare/sbs_whole_vs_splitDP.mp4": "V17　左边整段第 1 版，右边分段拼接。约 3 秒比较左右叙事进度，不能逐帧当作相同动作。",
+  "W03/W03_kick_whole_c1__a1.mp4": "V18　观察物体落下、女孩抬头和男生赶到的先后顺序。整段两版中选中此条。",
+  "W03/W03_kick_whole_c2__a1.mp4": "V19　同一剧本重新生成一次。看眼睛特写与男生出现之间有没有动作跳跃。",
+  "W03/W03_kick_split_seg1_c1__a1.mp4": "V20　第 1 段第 1 版　第 4 秒后看单眼特写保持了多久。 估计分镜分界在 2.00 秒。",
+  "W03/W03_kick_split_seg1_c2__a1.mp4": "V21　第 1 段第 2 版　看物体由远及近时女孩在画面中的位置。 估计分镜分界在 1.25 秒。",
+  "W03/W03_kick_split_seg1_c3__a1.mp4": "V22　第 1 段第 3 版　看第 4 秒特写后怎样回到远景。 估计分镜分界在 1.50 秒。",
+  "W03/W03_kick_split_seg2_c1__a1.mp4": "V23　第 2 段第 1 版　看女孩正脸如何过渡到眼睛特写。 估计分镜分界在 2.50 秒。",
+  "W03/W03_kick_split_seg2_c2__a1.mp4": "V24　第 2 段第 2 版　与第 1 版比较特写从何时开始，占多长时间。 估计分镜分界在 3.25 秒。",
+  "W03/W03_kick_split_seg2_c3__a1.mp4": "V25　第 2 段第 3 版　注意眼睛在画面中的位置以及下一段往哪边接。 估计分镜分界在 2.75 秒。",
+  "W03/W03_kick_split_seg3_c1__a1.mp4": "V26　第 3 段第 1 版　观察落脚特写到全身动作的过渡。 估计分镜分界在 1.75 秒。",
+  "W03/W03_kick_split_seg3_c2__a1.mp4": "V27　第 3 段第 2 版　与第 1 版比较鞋子在画面中停留的时长。 估计分镜分界在 1.75 秒。",
+  "W03/W03_kick_split_seg3_c3__a1.mp4": "V28　第 3 段第 3 版　观察是否先出现男生的脸，再看他与坠物的位置关系。 估计分镜分界在 0.75 秒。",
+  "W03/compare/path_111__s1c1_s2c1_s3c1.mp4": "V29　每段直接取首版。重点看第 10 秒的转场。 两处转场分为 0.778 和 0.333，整片复看 77.5 分。",
+  "W03/compare/path_113__s1c1_s2c1_s3c3.mp4": "V30　贪心和按模型总分整体选择都选中它。第 4 秒后停在眼睛特写。 两处转场分为 0.778 和 0.667，整片复看 79.2 分。",
+  "W03/compare/path_121__s1c1_s2c2_s3c1.mp4": "V31　视觉和模型分等权。与 111 只差中段，比较两处转场。 两处转场分为 0.667 和 0.500，整片复看 80.0 分。",
+  "W03/compare/path_313__s1c3_s2c1_s3c3.mp4": "V32　基础评审整体选。与 113 只差开头，观察女孩抬头后的景别。 两处转场分为 0.722 和 0.667，整片复看 74.2 分。",
+  "W03/compare/path_321__s1c3_s2c2_s3c1.mp4": "V33　按需方法和只看分镜都选中此版。看特写后怎样回到远景。 两处转场分为 0.833 和 0.500，整片复看 73.3 分。",
+  "W04/W04_elf3_whole_c1__a1.mp4": "V34　直接生成整片。看挥手与追赶怎样衔接。内部转场未通过检查。",
+  "W04/W04_elf3_whole_c2__a1.mp4": "V35　另一条整片也没通过转场检查。可对照 223，判断模型的顾虑是否合理。",
+  "W04/W04_elf3_split_seg1_c1__a1.mp4": "V36　第 1 段第 1 版　从微笑的男孩转到树下场景，留意小动物的位置。 估计分镜分界在 2.75 秒。",
+  "W04/W04_elf3_split_seg1_c2__a1.mp4": "V37　第 1 段第 2 版　重点看最后 0.75 秒。这是 223 与 233 共用的开头。 估计分镜分界在 3.00 秒。",
+  "W04/W04_elf3_split_seg1_c3__a1.mp4": "V38　第 1 段第 3 版　与第 2 版比较树下场景出现的时间和人物位置。 估计分镜分界在 3.00 秒。",
+  "W04/W04_elf3_split_seg2_c1__a1.mp4": "V39　第 2 段第 1 版　远景和手占据较长时间，留意惊讶表情何时出现。 估计分镜分界在 4.00 秒。",
+  "W04/W04_elf3_split_seg2_c2__a1.mp4": "V40　第 2 段第 2 版　看开头手掌与远处人影的相对位置。223 的中段。 估计分镜分界在 1.75 秒。",
+  "W04/W04_elf3_split_seg2_c3__a2.mp4": "V41　第 2 段第 3 版　对照第 2 版，观察远处人影和近景表情。233 的中段。 估计分镜分界在 1.50 秒。",
+  "W04/W04_elf3_split_seg3_c1__a1.mp4": "V42　第 3 段第 1 版　约 3 秒有短暂黑底亮线。暂停后判断它是否破坏动作连续性。 估计分镜分界在 2.50 秒。",
+  "W04/W04_elf3_split_seg3_c2__a1.mp4": "V43　第 3 段第 2 版　与第 3 版比较追赶时男孩握着的道具。 估计分镜分界在 2.75 秒。",
+  "W04/W04_elf3_split_seg3_c3__a1.mp4": "V44　第 3 段第 3 版　看 2.3 至 3.2 秒，切镜后手中物体的颜色与形状有变化。 估计分镜分界在 2.50 秒。",
+  "W04/compare/path_111__s1c1_s2c1_s3c1.mp4": "V45　每段取首版。约 13 秒看黑底亮线。 两处转场分为 0.667 和 0.778，整片复看 75.0 分。",
+  "W04/compare/path_221__s1c2_s2c2_s3c1.mp4": "V46　按模型总分和贪心选择。与 223 只差追赶段，比较约 13 秒的画面。 两处转场分为 0.722 和 0.778，整片复看 65.0 分。",
+  "W04/compare/path_222__s1c2_s2c2_s3c2.mp4": "V47　视觉与模型分等权。与 223 只差追赶段，留意道具是否连续。 两处转场分为 0.722 和 0.667，整片复看 73.3 分。",
+  "W04/compare/path_223__s1c2_s2c2_s3c3.mp4": "V48　按需选择。第 5 秒转场通过，但在另外两次复看中得分低。 两处转场分为 0.722 和 0.722，整片复看 73.3 分。",
+  "W04/compare/path_233__s1c2_s2c3_s3c3.mp4": "V49　只看视觉相似度。与 223 只差挥手段，第 5 秒转场未通过。 两处转场分为 0.389 和 1.000，整片复看 81.7 分。"
+}
 const [story,a,b,l,r,sound,go,stopBtn,resetBtn,tip]=['story','a','b','l','r','sound','go','stop','reset','tip'].map(id=>document.getElementById(id))
 for(let k in defs)story.add(new Option(k,k))
 function pause(){l.pause();r.pause()}
-function load(){pause();l.src=data[story.value][a.value];r.src=data[story.value][b.value];sound.onchange()}
+const focusBtn=document.getElementById('focus')
+const captions=document.querySelectorAll('.caption')
+function load(){
+  pause()
+  const key=story.value
+  const [left,right,hint]=defs[key]
+  const defaultPair=a.value===left && b.value===right
+  for (const [i,sel] of [a,b].entries()){
+    const path=data[key][sel.value]
+    const video=i===0?l:r
+    video.src=path
+    captions[i].textContent=descriptions[path]
+  }
+  focusBtn.hidden=!defaultPair
+  tip.textContent=defaultPair?hint:'两侧均以当前文件开头为零秒。只有同一剧情位置的片段适合逐秒对照。'
+  sound.onchange()
+}
+focusBtn.onclick=()=>{
+  pause()
+  const start={elf3:4,kick:3.5,lovehina:2.5}[story.value]
+  for(const v of [l,r])v.currentTime=start
+  go.click()
+}
 sound.onchange=()=>{l.muted=sound.selectedIndex!==0;r.muted=sound.selectedIndex!==1}
 story.onchange=()=>{const k=story.value;[a,b].forEach((s,i)=>{s.length=0;for(let id in data[k])s.add(new Option(id,id));s.value=defs[k][i];s.onchange=load});tip.textContent=defs[k][2];load()}
 go.onclick=()=>{if(l.ended||l.currentTime>=r.duration)l.currentTime=0;r.currentTime=l.currentTime;Promise.all([l.play(),r.play()]).catch(pause)}

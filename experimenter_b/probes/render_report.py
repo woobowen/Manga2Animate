@@ -51,6 +51,19 @@ code,pre,pre code{white-space:pre-wrap;overflow-wrap:anywhere;font:8.3pt/1.5 Con
 img{max-height:335px;object-fit:contain;margin:9px auto}
 a{color:#096860} .mermaid svg{max-height:480px} strong{color:#005f56}
 """
+PAPER = """
+body{font-size:10.5pt;line-height:1.65}
+h2{font-size:16pt;padding-bottom:7px;margin:5px 0 12px}
+h2~h2{break-before:page}
+p{margin:8px 0}
+p:has(>em:only-child) {color:#435460;font-size:9.5pt;margin:6px 0 12px}
+em{font-style:normal}
+table{font-size:9.3pt;line-height:1.5;border-top:1.6px solid #163544;border-bottom:1.6px solid #163544}
+th,td{border:0;padding:5px 6px}
+th{color:#163544;border-bottom:1px solid #638291;background:white}
+tr:nth-child(even){background:#f3f7f7}
+img{max-height:290px}
+"""
 HEAD = """<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>{title}</title>
 <style>{css}</style>
 <script>window.MathJax = {{tex: {{inlineMath: [['$','$']], displayMath: [['$$','$$']]}}, svg: {{fontCache: 'global'}}}};</script>
@@ -95,7 +108,7 @@ def render(md_path: Path):
             f"@@MERMAID{i}@@", f'<div class="mermaid">{html.escape(m)}</div>')
     title = re.search(r"^# (.+)$", md_path.read_text(encoding="utf-8"), re.M)
     out_html = md_path.with_suffix(".html")
-    out_html.write_text(HEAD.format(title=html.escape(title.group(1) if title else md_path.stem), css=CSS) + body + TAIL,
+    out_html.write_text(HEAD.format(title=html.escape(title.group(1) if title else md_path.stem), css=CSS + (PAPER if md_path.name.startswith("R07_") else "")) + body + TAIL,
                         encoding="utf-8")
     out_pdf = md_path.with_suffix(".pdf")
     with sync_playwright() as pw:
@@ -105,7 +118,17 @@ def render(md_path: Path):
             page.route("https://cdn.jsdelivr.net/**",lambda route: route.fulfill(path=str(Path(asset_dir)/route.request.url.split('/')[-1]),content_type="application/javascript"))
         page.goto(out_html.resolve().as_uri())
         page.wait_for_function("document.title.includes('[ready]')")
-        page.evaluate("async()=>{await MathJax.startup.promise;await document.fonts.ready;document.querySelectorAll('a[href]').forEach(a=>{if(a.href.startsWith('file:'))a.removeAttribute('href')})}")
+        # Local files are not accessible to readers of a downloaded PDF.
+        page.evaluate("""async base => {
+            await MathJax.startup.promise
+            await document.fonts.ready
+            for (const a of document.querySelectorAll('a[href]')) {
+                if (!a.href.startsWith("file:")) continue
+                const parts = a.href.split("/experimenter_b/")
+                if (parts.length === 2) a.href = base + parts[1]
+                else a.removeAttribute("href")
+            }
+        }""", "https://github.com/woobowen/Manga2Animate/blob/experiment/b-selection/experimenter_b/")
         assert page.locator('mjx-merror').count()==0
         assert page.evaluate("Array.from(document.images).every(i=>i.naturalWidth>0)")
         page.pdf(path=str(out_pdf),print_background=True,prefer_css_page_size=True,display_header_footer=True,

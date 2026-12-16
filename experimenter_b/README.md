@@ -2,13 +2,15 @@
 
 **一段漫画生成了好几个动画版本，怎样挑出前后接得上、又贴近原作的一组？** 我们先按分镜匹配度排列候选，再按需检查片段和接缝。在 kick 和 elf3 两篇验证故事中，按需实跑共调用评审 51 次，同目标全量回放需要 162 次，减少 **68.5%**，选出的组合相同。这个比例只计算评审调用。观众偏好与远距离状态记忆仍待验证。
 
-[两页摘要](records/R07_答辩精简结论.zh-CN.pdf)　[详细报告](records/R07_实验B最终报告.zh-CN.pdf)　[课堂展示 PPTX](展示.pptx)　[全部视频](media/README.md)　[A 的交接说明](docs/交接给A.md)　[对照 main 核对](docs/计划核对.md)
+[两页摘要](records/R07_答辩精简结论.zh-CN.pdf)　[详细报告](records/R07_实验B最终报告.zh-CN.pdf)　[课堂展示 PPTX](展示.pptx)　[逐条图解与视频](media/README.md)　[A 的交接说明](docs/交接给A.md)　[对照 main 核对](docs/计划核对.md)
 
 ![elf3 原作、分镜与九个候选，绿色框为入选片段](records/R07/elf3/assets/comparison.jpg)
 
+*图 1　上方是精灵故事的原漫画与彩色分镜。下方三行分别对应树下、挥手、追赶。每行先给出两格参考图，再展示三个版本。绿色框从上往下依次选了第 2、2、3 版，组成 223。*
+
 ## 先看演示
 
-下载本分支后直接打开 [双片播放器](media/对照.html)。第一个例子是 elf3，约第 5 秒比较两种切镜方式。切到 kick 可比较第 4 秒的眼睛特写。PPT 第 5、6 页各嵌入两条视频，下载后用 PowerPoint 放映，分别点击两侧画面播放。不要向尚未打分的同学展示路径或评审结论。
+下载本分支后直接打开 [双片播放器](media/对照.html)。第一个例子是 elf3，约第 5 秒比较两种切镜方式。切到 kick 可比较第 4 秒的眼睛特写。PPT 第 9、10 页各嵌入两条视频，下载后用 PowerPoint 放映，分别点击两侧画面播放。不要向尚未打分的同学展示路径或评审结论。
 
 ## 从输入查到结果
 
@@ -46,7 +48,7 @@ python -m probes.release_check
 python -m unittest discover -s tests -t .
 ```
 
-重算一篇故事用 `python -m probes.r07_select --story elf3`，会覆盖该故事的选片表。三篇重算后运行 `python -m probes.r07_report_assets` 汇总，图表转换需支持 SVG 的 FFmpeg。人评包使用 `python -m probes.ballot` 单独生成。其余入口和公式见详细报告 §3、§9。
+重算一篇故事用 `python -m probes.r07_select --story elf3`，会覆盖该故事的选片表。三篇重算后运行 `python -m probes.r07_report_assets` 汇总，图表转换需支持 SVG 的 FFmpeg。人评包使用 `python -m probes.ballot` 单独生成。计算公式、评分复核与资料入口见详细报告附录 A 至 D。
 
 | 环节 | 主要代码 |
 |---|---|
